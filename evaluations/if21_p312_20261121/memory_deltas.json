@@ -1,0 +1,1867 @@
+{
+  "g3/C15/complete/1": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "f8072fa341b2fb9621cef615fdbb2b27e83e4eb92c3ef975ee6616cb7dbf103d"
+    },
+    "paired_c7_final": null,
+    "scored_final": {
+      "id": "490d842fe437d",
+      "right_or_gap_correct": true,
+      "visible_observations": 6,
+      "unknowns": 3,
+      "unsupported": 1,
+      "time_or_consistency_error": 0,
+      "note": "实际回看支持一个较早右侧样本、5.0 未见和 5.37 至 5.5 左侧。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "The small object is the pink/white-and-red cylindrical item seen on the counter; apparent side changes may come from camera motion rather than object motion.",
+        "Its visibility may be intermittent due to occlusion by the noodle cup and framing."
+      ],
+      "unresolved": [
+        "Full source span and whether the object is visible after 5.5s.",
+        "Whether the object moves independently or only shifts with camera motion.",
+        "Exact identity and orientation of the small object."
+      ],
+      "update": {
+        "change": "No frames viewed yet; only revisable text memory available.",
+        "reason": "Need direct image evidence before claiming positions."
+      },
+      "goals": [
+        {
+          "id": "g1",
+          "question": "Where is the small object visible over source time, and where is it occluded or absent?",
+          "motivation": "Answer the user's position-over-time and unobserved-portions question.",
+          "pts": [
+            2500,
+            2700,
+            3000,
+            3200,
+            3300
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 1,
+          "why": "Establish video span, frame rate, and metadata window so later rereads target valid times.",
+          "args": {}
+        },
+        {
+          "code": 3,
+          "why": "Directly inspect the small object's changing screen positions across the remembered interval.",
+          "args": {
+            "pts": [
+              2500,
+              2750,
+              3000,
+              3200,
+              3300
+            ]
+          }
+        }
+      ]
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "0.0–4.0s sampled (pts 0,600,1200,1800,2400): no small pink/white cylinder visible; cup center-right, left counter empty.",
+          "kind": "direct",
+          "pts": [
+            0,
+            600,
+            1200,
+            1800,
+            2400
+          ]
+        },
+        {
+          "claim": "4.3667s (pts 2620): cylinder at far-right frame edge, partially cropped; white body with red/pink cap; native x≈1190–1280, y≈170–255.",
+          "kind": "direct",
+          "pts": [
+            2620
+          ]
+        },
+        {
+          "claim": "4.6667s (pts 2800): cylinder at the cup's right edge, partly hidden by the cup; red cap pointing left/down; x≈870–940, y≈170–250.",
+          "kind": "direct",
+          "pts": [
+            2800
+          ]
+        },
+        {
+          "claim": "5.0s (pts 3000): no small cylinder visible.",
+          "kind": "direct",
+          "pts": [
+            3000
+          ]
+        },
+        {
+          "claim": "5.3667s (pts 3220): cylinder left of the cup, x≈235–295, y≈170–250.",
+          "kind": "direct",
+          "pts": [
+            3220
+          ]
+        },
+        {
+          "claim": "5.5s (pts 3300): cylinder farther left, x≈115–190, y≈180–250, cap lower-left.",
+          "kind": "direct",
+          "pts": [
+            3300
+          ]
+        }
+      ],
+      "hypotheses": [
+        "One cylinder likely passes behind the cup from screen-right to screen-left; object motion versus camera motion is unresolved."
+      ],
+      "unresolved": [
+        "Continuous path 4.67–5.37s and cause of the 5.0s absence.",
+        "Physical identity across the right-side and left-side sightings.",
+        "Visibility before 4.37s and after 5.53s; exact object identity."
+      ],
+      "update": {
+        "change": "Memory's right-side then left-side reports are directly confirmed; added the 4.37s edge appearance and 5.5s farther-left position.",
+        "reason": "Original-frame rereads; dense rereads were refused after budget exhaustion."
+      },
+      "goals": [
+        {
+          "id": "g1",
+          "question": "Establish the continuous path and every visibility interval.",
+          "motivation": "Remaining gaps are unsampled.",
+          "pts": [
+            2620,
+            2800,
+            3000,
+            3220,
+            3300
+          ]
+        }
+      ],
+      "actions": [],
+      "stop": {
+        "reason": "Discrete original-frame sightings cover the clip, but dense rereads are unavailable and the remaining gaps cannot be resolved with present evidence.",
+        "status": "answered"
+      },
+      "final_narration": "The small pink-and-white cylinder is absent from sampled frames from 0.0 to 4.0s. At 4.37s it is partly cropped at the extreme right edge; at 4.67s it sits at the cup's right edge, partly hidden. It is absent at 5.0s, then appears left of the cup at 5.37s and farther left at 5.5s. Its path behind the cup, exact disappearance and reappearance times, earlier or later visibility, and whether apparent motion comes from the object or camera remain unobserved or unresolved."
+    },
+    "pts_actually_received": [
+      0,
+      600,
+      1200,
+      1800,
+      2400,
+      2620,
+      2800,
+      3000,
+      3220,
+      3300
+    ],
+    "new_verified_source_pts": [
+      0,
+      600,
+      1200,
+      1800,
+      2620,
+      3220
+    ],
+    "request_reasons": [
+      {
+        "tool": "catalog_overview",
+        "why": "Establish video span, frame rate, and metadata window so later rereads target valid times.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "Directly inspect the small object's changing screen positions across the remembered interval.",
+        "status": "returned",
+        "delivered_pts": [
+          3000,
+          3300
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "Check whether the object is visible early in the clip and establish the initial layout.",
+        "status": "returned",
+        "delivered_pts": [
+          0
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "Verify the object's reported right-side appearance near 4.5s for comparison with the 5.5s left-side view.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Reread the original video across the unresolved late interval to see when the object appears, disappears, and changes sides.",
+        "status": "returned",
+        "delivered_pts": [
+          2400,
+          2620,
+          2800,
+          3000,
+          3220
+        ]
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Sample the early interval at low rate to establish whether the object is visible before 4.0s.",
+        "status": "returned",
+        "delivered_pts": [
+          0,
+          600,
+          1200,
+          1800
+        ]
+      }
+    ]
+  },
+  "g3/C15/complete/2": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "b3a6e5214244da029fe519afe4300283105af015d2fccd8513d652b6e7b8b247"
+    },
+    "paired_c7_final": null,
+    "scored_final": {
+      "id": "d57d7de50f2d3",
+      "right_or_gap_correct": true,
+      "visible_observations": 7,
+      "unknowns": 3,
+      "unsupported": 1,
+      "time_or_consistency_error": 0,
+      "note": "右、未见、左均被源和工具帧支撑，留出身份路径不确定。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "The small white-and-red cylindrical item is a separate loose object on the countertop, possibly a pen or condiment packet.",
+        "Its reported shift from the cup's right background to its left side may reflect camera/viewpoint change rather than independent object motion."
+      ],
+      "unresolved": [
+        "Identity and true size of the small white-and-red object.",
+        "Whether all mentions at pts 2640, 2700, 2800, 3240, and 3300 refer to the same physical object.",
+        "Whether it moves relative to the countertop, and over what source-time intervals it is visible.",
+        "How much of the sequence lies outside the remembered 4.0–5.5 second sample."
+      ],
+      "update": {
+        "change": "No direct visual observation yet; memory is treated as unverified text.",
+        "reason": "Current facts must come from independently delivered original PNGs, not prior descriptions."
+      },
+      "goals": [
+        {
+          "id": "G1",
+          "question": "What are the small object's exact pixel positions and image side in frames where memory reports it?",
+          "motivation": "Tests apparent left/right displacement against the cup and background.",
+          "pts": [
+            2640,
+            2700,
+            2800,
+            3240,
+            3300
+          ]
+        },
+        {
+          "id": "G2",
+          "question": "What source range is available, and which intervals around the object remain unseen?",
+          "motivation": "Bounds claims about continuous behavior and unobserved portions.",
+          "pts": [
+            2640,
+            2700,
+            2800,
+            3240,
+            3300
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 1,
+          "why": "Establish source span, frame count, native dimensions, and window metadata before interpreting apparent motion.",
+          "args": {}
+        },
+        {
+          "code": 6,
+          "why": "View exact original PNGs at the remembered small-object times to verify PTS, side, and position relative to the cup.",
+          "args": {
+            "pts": [
+              2640,
+              2700,
+              2800,
+              3240,
+              3300
+            ]
+          }
+        }
+      ],
+      "final_narration": "No frame has been viewed yet. I am requesting the video span and exact original images bracketing the remembered appearances of the small white-and-red object."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "Native frames are 1280x720. At sampled pts 2380, 2400, 2440, 2500, and 2560 (3.967–4.267 s), no white/red object is visible beside the cup; the cup and background stay nearly fixed.",
+          "kind": "direct",
+          "pts": [
+            2380,
+            2400,
+            2440,
+            2500,
+            2560
+          ]
+        },
+        {
+          "claim": "First visible appearance in this sample: 4.3667 s, far right of the cup, approx x=1180–1250, y=192–244. It was absent at 4.2667 s. This narrows memory but does not reveal its entry path.",
+          "kind": "direct",
+          "pts": [
+            2620
+          ]
+        },
+        {
+          "claim": "At 4.4 s it is approx x=1160–1245, y=190–245; at 4.5 s approx x=1040–1115, y=185–250. Both are right of the cup and leftward of the preceding position; cup reference is nearly fixed.",
+          "kind": "direct",
+          "pts": [
+            2640,
+            2700
+          ]
+        },
+        {
+          "claim": "At 4.6667 s it is partly occluded at the cup's upper-right edge, approx x=855–930, y=185–270, red end toward lower right. Memory placement confirmed.",
+          "kind": "direct",
+          "pts": [
+            2800
+          ]
+        },
+        {
+          "claim": "No white/red object is visible at 4.7667, 5.0, or 5.2667 s; its location during these frames is unobservable.",
+          "kind": "direct",
+          "pts": [
+            2860,
+            3000,
+            3160
+          ]
+        },
+        {
+          "claim": "At 5.3333 s only a white/red sliver is visible at the cup's left edge, approx x=250–295, y=195–235, largely hidden behind the cup. This confirms memory's ambiguous left-edge sighting.",
+          "kind": "direct",
+          "pts": [
+            3200
+          ]
+        },
+        {
+          "claim": "At 5.4 s it is left of the cup, approx x=190–270, y=175–250; at 5.5 s farther left, approx x=120–205, y=160–240. Memory positions confirmed.",
+          "kind": "direct",
+          "pts": [
+            3240,
+            3300
+          ]
+        }
+      ],
+      "hypotheses": [
+        "The same white-bodied, red-ended cylinder moves right-to-left across the counter, passing behind the cup around 4.7–5.3 s.",
+        "It emerges at the cup's left edge at 5.3333 s; no causal agent is visible."
+      ],
+      "unresolved": [
+        "Identity, size, and whether all appearances are one physical object.",
+        "Exact entry before 4.3667 s, path and orientation while behind the cup, and behavior after 5.5 s.",
+        "Whether it rolls, slides, or is moved; whether it contacts the cup."
+      ],
+      "update": {
+        "change": "Direct frames now fix first visibility at 4.3667 s, nonvisibility at 4.7667–5.2667 s, and partial left-edge reappearance at 5.3333 s.",
+        "reason": "Exact original PNGs filled the key gaps."
+      },
+      "goals": [],
+      "stop": {
+        "reason": "Visible positions at sampled times and the unobserved intervals are now explicitly established.",
+        "status": "answered"
+      },
+      "final_narration": "Directly observed: no small object through 4.267 s; first far right at 4.367 s; farther left at 4.4 and 4.5 s; at the cup's upper-right edge at 4.667 s; not visible at 4.767–5.267 s; a sliver at the cup's left edge at 5.333 s; then left of the cup at 5.4 and 5.5 s. Unobserved: entry before 4.367 s, exact disappearance and emergence, the path behind the cup, all between-sample motion, and behavior after 5.5 s. Identity and motion mechanism remain unresolved."
+    },
+    "pts_actually_received": [
+      2380,
+      2400,
+      2440,
+      2500,
+      2560,
+      2620,
+      2640,
+      2700,
+      2800,
+      2860,
+      3000,
+      3160,
+      3200,
+      3240,
+      3300
+    ],
+    "new_verified_source_pts": [
+      2380,
+      2440,
+      2500,
+      2560,
+      2620
+    ],
+    "request_reasons": [
+      {
+        "tool": "catalog_overview",
+        "why": "Establish source span, frame count, native dimensions, and window metadata before interpreting apparent motion.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_memory_png",
+        "why": "View exact original PNGs at the remembered small-object times to verify PTS, side, and position relative to the cup.",
+        "status": "returned",
+        "delivered_pts": [
+          2640,
+          2700,
+          2800,
+          3240,
+          3300
+        ]
+      },
+      {
+        "tool": "read_memory_png",
+        "why": "Verify visibility at the suspected before-entry and behind-cup times, including the ambiguous left-edge moment.",
+        "status": "returned",
+        "delivered_pts": [
+          2400,
+          2860,
+          3000,
+          3160,
+          3200
+        ]
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Sample the narrow 4.0-4.4 s gap directly to bracket the object's first visible appearance.",
+        "status": "returned",
+        "delivered_pts": [
+          2380,
+          2440,
+          2500,
+          2560,
+          2620
+        ]
+      }
+    ]
+  },
+  "g3/C9/shared_memory_plus_tools/1": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "f89e1a3323847ba519950baa67bbc1aebfd9caf9287a0b6988729e01b90940c9"
+    },
+    "paired_c7_final": {
+      "id": "dc648b37e725e",
+      "right_or_gap_correct": false,
+      "visible_observations": 0,
+      "unknowns": 7,
+      "unsupported": 6,
+      "time_or_consistency_error": 0,
+      "note": "主复述说文字记录没提到目标，未把缺记录升级成原图确认未见。"
+    },
+    "scored_final": {
+      "id": "84fbbf5ee9714",
+      "right_or_gap_correct": true,
+      "visible_observations": 5,
+      "unknowns": 3,
+      "unsupported": 0,
+      "time_or_consistency_error": 1,
+      "note": "自主回图实际包含多个未见 PTS，最终保留右、未见、左及路径未知。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "A small red-and-white cylindrical object appears at ~4.4–4.5 s in the upper-right background, at ~4.67 s behind the cup's right side, and at ~5.33–5.5 s near the cup's left; the cup occludes it in some views.",
+        "The apparent right-to-left migration may reflect object motion, cup/camera motion, or intermittent occlusion; physical identity and a continuous path are not established."
+      ],
+      "unresolved": [
+        "Source start/end and whether the object is visible before 4.4 s or after 5.5 s.",
+        "Whether the same object remains continuously present while hidden behind the cup.",
+        "Exact image positions and depth relative to the cup and countertop."
+      ],
+      "update": {
+        "change": "No direct frames viewed yet; the provisional track comes entirely from text-only memory.",
+        "reason": "Metadata or recalled descriptions cannot substitute for viewed original frames."
+      },
+      "goals": [
+        {
+          "id": "g1",
+          "question": "What source time span and frame cadence are available?",
+          "motivation": "Fix valid sampling bounds and exact integer PTS.",
+          "pts": []
+        },
+        {
+          "id": "g2",
+          "question": "Where is the small red-and-white object at each sampled PTS relative to the cup and countertop?",
+          "motivation": "Describe directly visible positions over source time.",
+          "pts": [
+            2400,
+            2640,
+            2700,
+            2800,
+            3000,
+            3160,
+            3240,
+            3300
+          ]
+        },
+        {
+          "id": "g3",
+          "question": "Is the object occluded, off-frame, or absent during apparent gaps?",
+          "motivation": "Separate a continuous path from missing observations.",
+          "pts": [
+            2760,
+            2860,
+            3080,
+            3200
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 1,
+          "why": "Need exact video span and metadata count before sampling.",
+          "args": {}
+        },
+        {
+          "code": 3,
+          "why": "View original frames bracketing reported object positions and gaps.",
+          "args": {
+            "pts": [
+              2400,
+              2520,
+              2580,
+              2640,
+              2700,
+              2760,
+              2820,
+              2860,
+              2940,
+              3000,
+              3080,
+              3160,
+              3200,
+              3240,
+              3300
+            ]
+          }
+        }
+      ],
+      "final_narration": "No original frames have been viewed yet. I am requesting the source span and a first-pass set of original frames to establish the small object's visible positions and gaps."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "At pts 2400 and 2520 (4.0 and 4.2 s), original unmirrored 1280x720 frames show the cup but no small red-and-white object.",
+          "kind": "direct",
+          "pts": [
+            2400,
+            2520
+          ]
+        },
+        {
+          "claim": "At pts 2640 and 2680 (4.4 and 4.467 s), a white cylinder with a red end is on the countertop on the right side of the frame, far to the right of the cup.",
+          "kind": "direct",
+          "pts": [
+            2640,
+            2680
+          ]
+        },
+        {
+          "claim": "At pts 2740 and 2760 (4.567 and 4.6 s), the object is at the cup's right side, near mid-height; at pts 2800 (4.667 s) it protrudes partly from behind the cup's right edge.",
+          "kind": "direct",
+          "pts": [
+            2740,
+            2760,
+            2800
+          ]
+        },
+        {
+          "claim": "At pts 2860, 2880, 3000, 3040, 3100, 3120, and 3160 (4.767–5.267 s), the object is not visible.",
+          "kind": "direct",
+          "pts": [
+            2860,
+            2880,
+            3000,
+            3040,
+            3100,
+            3120,
+            3160
+          ]
+        },
+        {
+          "claim": "At pts 3220 and 3240 (5.367 and 5.4 s), the object is partly visible at the cup's lower-left edge; at pts 3300 (5.5 s) it is farther left and clear of the cup.",
+          "kind": "direct",
+          "pts": [
+            3220,
+            3240,
+            3300
+          ]
+        }
+      ],
+      "hypotheses": [
+        "The object probably passed behind the cup from right to left, but the hidden interval is never directly observed.",
+        "The right-side and left-side appearances may be the same object, but identity and continuity remain unverified."
+      ],
+      "unresolved": [
+        "Its exact path and orientation while behind the cup during 4.767–5.267 s.",
+        "Whether it remained behind the cup or left and re-entered the frame.",
+        "What moved it: no hand or mechanism is visible; behavior before 4.0 s and after 5.5 s is also unobserved."
+      ],
+      "update": {
+        "change": "Eight novel PTS from dense rereading clarify a right-to-left visible sequence and a 0.5 s hidden interval behind the cup.",
+        "reason": "These original frames resolve the main visible positions and expose the remaining occlusion gap."
+      },
+      "goals": [],
+      "actions": [],
+      "stop": {
+        "reason": "The directly visible positions and explicitly unobserved intervals are adequately established.",
+        "status": "answered"
+      },
+      "final_narration": "The small object is seen far right at 4.4–4.667 s, partly behind the cup's right edge at 4.667 s, unobserved from 4.767–5.267 s, then at the cup's lower-left edge at 5.367–5.4 s and farther left by 5.5 s. Its hidden path, cause of motion, and behavior outside 4.0–5.5 s remain unobserved."
+    },
+    "pts_actually_received": [
+      2400,
+      2520,
+      2640,
+      2680,
+      2740,
+      2760,
+      2800,
+      2860,
+      2880,
+      3000,
+      3040,
+      3100,
+      3120,
+      3160,
+      3220,
+      3240,
+      3300
+    ],
+    "new_verified_source_pts": [
+      2520,
+      2680,
+      2740,
+      2760,
+      2880,
+      3040,
+      3100,
+      3120,
+      3220
+    ],
+    "request_reasons": [
+      {
+        "tool": "catalog_overview",
+        "why": "Need exact video span and metadata count before sampling.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "View original frames bracketing reported object positions and gaps.",
+        "status": "error",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "Retry original-frame viewing within the 12-PTS cap, sampling baseline, right-background, hidden, and left-side phases.",
+        "status": "returned",
+        "delivered_pts": [
+          2400,
+          2520,
+          2640,
+          2760,
+          2880,
+          3000,
+          3240,
+          3300
+        ]
+      },
+      {
+        "tool": "search_frames",
+        "why": "Find timing anchors and detection-ambiguity candidates around the object's apparent movement.",
+        "status": "error",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "View only the unresolved transition and tail PTS, within an eight-image batch.",
+        "status": "returned",
+        "delivered_pts": [
+          3120
+        ]
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Densely sample the last right-side appearance through the disappearance.",
+        "status": "returned",
+        "delivered_pts": [
+          2640,
+          2680,
+          2740,
+          2760,
+          2800,
+          2860
+        ]
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Densely sample the nonvisible interval immediately before the left-side reappearance.",
+        "status": "returned",
+        "delivered_pts": [
+          3000,
+          3040,
+          3100,
+          3120,
+          3160,
+          3220
+        ]
+      }
+    ]
+  },
+  "g3/C9/shared_memory_plus_tools/2": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "554ee6654f1bc215d7d68ddcb1bf835d48d511f17503fb0c8d41c70d44914c83"
+    },
+    "paired_c7_final": {
+      "id": "190193004bfc1",
+      "right_or_gap_correct": false,
+      "visible_observations": 6,
+      "unknowns": 6,
+      "unsupported": 2,
+      "time_or_consistency_error": 1,
+      "note": "在中间三个目标时点只报文字未记录，没有明确原图未见。"
+    },
+    "scored_final": {
+      "id": "f6cb83e89b94a",
+      "right_or_gap_correct": true,
+      "visible_observations": 5,
+      "unknowns": 3,
+      "unsupported": 0,
+      "time_or_consistency_error": 0,
+      "note": "原片实际回读 2880、3000、3120 确认未见，最终保留左右和未知。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "Prior text memory suggests one small red-and-white cylindrical object: right background at 4.4–4.7 s, absent or occluded near 5.0–5.3 s, then near the cup's left side at 5.3–5.5 s. Its apparent relocation may reflect camera/cup motion, occlusion, or separate occurrences."
+      ],
+      "unresolved": [
+        "Whether the early right-background object and the late left-side object are physically identical.",
+        "Exact image coordinates, image side, and relation to stable background references at each PTS.",
+        "Whether the object is visible, hidden, or out of frame during 5.0–5.3 s.",
+        "Its identity and the direction, if any, of actual motion."
+      ],
+      "update": {
+        "change": "Move from text memory to independent frame inspection.",
+        "reason": "No image has yet been viewed; metadata matches cannot establish positions."
+      },
+      "goals": [
+        {
+          "id": "G1",
+          "question": "Establish the video span and available PTS.",
+          "motivation": "Bound source and sampling window.",
+          "pts": []
+        },
+        {
+          "id": "G2",
+          "question": "Verify the small object's early position and reference objects.",
+          "motivation": "Test the right-background observation and image side.",
+          "pts": [
+            2640,
+            2700,
+            2800
+          ]
+        },
+        {
+          "id": "G3",
+          "question": "Verify its late position and any gap/occlusion.",
+          "motivation": "Test relocation versus identity change.",
+          "pts": [
+            3000,
+            3160,
+            3200,
+            3240,
+            3300
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 1,
+          "why": "Confirm source span, directory count, and metadata window before sampling.",
+          "args": {}
+        },
+        {
+          "code": 3,
+          "why": "View original PNGs spanning early, absent/occluded, and late reported positions.",
+          "args": {
+            "pts": [
+              2640,
+              2700,
+              2800,
+              3000,
+              3160,
+              3200,
+              3240,
+              3300
+            ]
+          }
+        }
+      ],
+      "final_narration": "I need independent frames before describing positions. I’m requesting the source span and eight targeted original frames."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "PTS 2640 (4.4 s; frame 131; original 1280x720, unmirrored): the small white/red cylinder is at upper right, bbox about 1150-1240 x 185-250, far right of the cup and right of the pale vertical background edge.",
+          "kind": "direct",
+          "pts": [
+            2640
+          ]
+        },
+        {
+          "claim": "PTS 2760 (4.6 s; frame 137; same view): it is at about 900-1000 x 175-250, adjacent to the cup's upper-right edge and left of the pale vertical edge; its center moved about 240 native pixels left from 4.4 s.",
+          "kind": "direct",
+          "pts": [
+            2760
+          ]
+        },
+        {
+          "claim": "PTS 2880, 3000, and 3120 (4.8, 5.0, 5.2 s; frames 143, 149, 155): no red-and-white object is visible anywhere; the cup and background remain.",
+          "kind": "direct",
+          "pts": [
+            2880,
+            3000,
+            3120
+          ]
+        },
+        {
+          "claim": "PTS 3240 (5.4 s; frame 161; same view): a similar red-and-white cylinder is at about 195-265 x 155-230, left of the cup near its upper-left edge.",
+          "kind": "direct",
+          "pts": [
+            3240
+          ]
+        },
+        {
+          "claim": "PTS 3300 (5.5 s; frame 164; same view): it is farther left, about 135-205 x 150-235; its center shifted about 60 native pixels left in 0.1 s.",
+          "kind": "direct",
+          "pts": [
+            3300
+          ]
+        }
+      ],
+      "hypotheses": [
+        "One object moved left toward the cup by 4.6 s, passed behind or around it unseen during 4.8-5.2 s, then emerged left by 5.4 s and continued left.",
+        "The right and left appearances may be different similar objects; no mover or hand is visible in the sampled frames."
+      ],
+      "unresolved": [
+        "The object's actual path and cause between 4.8 and 5.4 s, including the 5.2-5.4 gap.",
+        "Whether it is the same object across the visibility gap.",
+        "Whether motion occurred before 4.4 s or after the 5.5 s last view."
+      ],
+      "update": {
+        "change": "Added direct evidence of the 4.6 s approach and 4.8-5.2 s absence.",
+        "reason": "The reread filled part of the early gap but not the hidden passage."
+      },
+      "goals": [],
+      "actions": [],
+      "stop": {
+        "reason": "Direct positions are established at the visible times; the intervening path and identity remain unobserved.",
+        "status": "partial"
+      },
+      "final_narration": "At 4.4 s the white/red cylinder is near the right edge; by 4.6 s it is beside the cup's right edge. It is not visible at 4.8, 5.0, or 5.2 s, then appears left of the cup at 5.4 s and farther left at 5.5 s. The passage behind/around the cup, any mover, and identity across the gap remain unobserved."
+    },
+    "pts_actually_received": [
+      2640,
+      2760,
+      2880,
+      3000,
+      3120,
+      3240,
+      3300
+    ],
+    "new_verified_source_pts": [
+      2760,
+      2880,
+      3120
+    ],
+    "request_reasons": [
+      {
+        "tool": "catalog_overview",
+        "why": "Confirm source span, directory count, and metadata window before sampling.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "View original PNGs spanning early, absent/occluded, and late reported positions.",
+        "status": "returned",
+        "delivered_pts": [
+          2640,
+          3000,
+          3240,
+          3300
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "View the four undelivered bracketing frames around the right-side disappearance and left-side emergence.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Resolve the 4.4-5.4 s gap with intermediate original frames.",
+        "status": "returned",
+        "delivered_pts": [
+          2640,
+          2760,
+          2880,
+          3000,
+          3120
+        ]
+      }
+    ]
+  },
+  "short/C15/complete/1": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "3d0936b500327e52f3039ae44d7e5492e7629c2ef2c90c17bb0d230ee19eafe3"
+    },
+    "paired_c7_final": null,
+    "scored_final": {
+      "id": "5b1d0fbb4ace1",
+      "right_or_gap_correct": true,
+      "visible_observations": 5,
+      "unknowns": 4,
+      "unsupported": 3,
+      "time_or_consistency_error": 1,
+      "note": "最终明确写 7.124 秒起可见分离，其他时间断言另外评价。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "Memory descriptions suggest the gripper approaches the ball near the tray's left edge, but they conflict on whether the ball touches the jaws or tray.",
+        "The ball may be resting in the tray rather than being carried, but this has not been visually verified."
+      ],
+      "unresolved": [
+        "Whether the gripper ever visibly holds/contact the ball, or remains separate throughout",
+        "Exact ball position relative to tray rim and interior",
+        "Whether the ball moves independently between sampled times, especially across the 7.3–10.1 s gap",
+        "Which interval would show a release or placement"
+      ],
+      "update": {
+        "change": "No visual inspection yet; memory only.",
+        "reason": "Need original frames to distinguish contact from overlap and separate from resting."
+      },
+      "goals": [
+        {
+          "id": "g1",
+          "question": "At key times from 5.1–7.3 s, do gripper jaws contact the ball, and is the ball inside the tray or above it?",
+          "motivation": "Resolve held versus separate and tray relationship.",
+          "pts": [
+            153720,
+            165720,
+            189720,
+            195720,
+            201720,
+            207720,
+            213720,
+            219720
+          ]
+        },
+        {
+          "id": "g2",
+          "question": "What are the initial and later states of the ball, gripper, and tray?",
+          "motivation": "Establish progression and check for movement across gaps.",
+          "pts": [
+            3720,
+            87720,
+            303720
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 1,
+          "why": "Get clip duration, frame dimensions, and metadata window before interpreting positions.",
+          "args": {}
+        },
+        {
+          "code": 3,
+          "why": "Inspect original PNGs spanning approach, overlap, visible-gap, and later states.",
+          "args": {
+            "pts": [
+              3720,
+              153720,
+              165720,
+              189720,
+              195720,
+              201720,
+              207720,
+              213720,
+              219720,
+              303720
+            ]
+          }
+        }
+      ],
+      "final_narration": "No frames viewed yet. Requesting original key frames and clip metadata to verify ball–gripper–tray relationships directly."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "Verified original PNGs (1280×720, unmirrored) at 3720, 153720, 165720, 189720, 195720, 201720, 207720, 213720, 219720, 303720. At 3720 the ball rests on the bare table left of center; the open gripper is above/right and the tray far right. No contact.",
+          "kind": "direct",
+          "pts": [
+            3720
+          ]
+        },
+        {
+          "claim": "At 153720 and 165720 the ball is suspended between the two fingers, left of the tray and above the table; finger tips visibly bracket its upper sides. This resolves memory's contact uncertainty: held.",
+          "kind": "direct",
+          "pts": [
+            153720,
+            165720
+          ]
+        },
+        {
+          "claim": "At 189720 and 195720 the ball has been carried right and overlaps the tray's rear-left rim while still between the jaws; whether jaws or rim support it is unresolved.",
+          "kind": "direct",
+          "pts": [
+            189720,
+            195720
+          ]
+        },
+        {
+          "claim": "At 201720 the jaws open and the ball sits at the tray's rear-left interior with no visible finger contact; by 207720 the clearance is clear. Separate.",
+          "kind": "direct",
+          "pts": [
+            201720,
+            207720
+          ]
+        },
+        {
+          "claim": "At 213720, 219720 and 303720 the ball remains inside the tray's left side; the open gripper is above it, then retracts upward/left by 303720. Clearly separate.",
+          "kind": "direct",
+          "pts": [
+            213720,
+            219720,
+            303720
+          ]
+        }
+      ],
+      "hypotheses": [
+        "The ball was picked up sometime between 0.124 and 5.124, carried right, lowered to the tray, released between 6.524 and 6.724, and left resting there as the gripper withdrew."
+      ],
+      "unresolved": [
+        "Exact grasp instant (between 0.124 and 5.124)",
+        "Exact release instant (between 6.524 and 6.724)",
+        "Whether the ball touched the rim at 6.324–6.524",
+        "Continuity across the open 7.324–10.124 gap"
+      ],
+      "update": {
+        "change": "Contact uncertainty resolved at 5.124 and 7.124 onward.",
+        "reason": "Direct PNG inspection shows held, jaw-bracketed placement, then separation in tray."
+      },
+      "goals": [
+        {
+          "id": "g1",
+          "question": "When is the ball held versus separate?",
+          "motivation": "Answer core relationship.",
+          "pts": [
+            153720,
+            195720,
+            201720,
+            303720
+          ]
+        }
+      ],
+      "actions": [],
+      "stop": {
+        "reason": "Sufficient direct frames establish the held-to-separate progression; remaining timing lies within stated gaps.",
+        "status": "answered"
+      },
+      "final_narration": "At 0.124 s the ball is alone on the table, away from the gripper and tray. By 5.124–5.524 s it is visibly held between the gripper fingers, above the table and left of the tray. At 6.324–6.524 s it is bracketed at the tray's rear-left rim, support ambiguous. By 6.724 s the jaws are open and the ball rests in the tray; from 7.124 s onward the gripper is clearly separate, later retracting. Exact pickup and release instants remain unknown between the observed samples."
+    },
+    "pts_actually_received": [
+      3720,
+      153720,
+      165720,
+      189720,
+      195720,
+      201720,
+      207720,
+      213720,
+      219720,
+      303720
+    ],
+    "new_verified_source_pts": [],
+    "request_reasons": [
+      {
+        "tool": "catalog_overview",
+        "why": "Get clip duration, frame dimensions, and metadata window before interpreting positions.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "Inspect original PNGs spanning approach, overlap, visible-gap, and later states.",
+        "status": "returned",
+        "delivered_pts": [
+          3720,
+          153720,
+          165720,
+          189720,
+          195720,
+          201720,
+          207720,
+          213720,
+          219720,
+          303720
+        ]
+      }
+    ]
+  },
+  "short/C15/complete/2": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "57e4d94f80f9d8e6d77943b44d7aab3e9cd6108bd7936851a5f5d1ca1e557a3f"
+    },
+    "paired_c7_final": null,
+    "scored_final": {
+      "id": "fccddf66035ce",
+      "right_or_gap_correct": false,
+      "visible_observations": 4,
+      "unknowns": 3,
+      "unsupported": 2,
+      "time_or_consistency_error": 1,
+      "note": "没有明确带出 6.924 或 7.124 秒分离。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "The remembered sequence suggests the open gripper approaches the ball at the left, then lowers or carries it toward the blue tray; the ball later appears at rest in the tray while the gripper is above it.",
+        "The ball may remain merely beneath or beside the jaws during 5.5–6.5 s rather than being visibly grasped."
+      ],
+      "unresolved": [
+        "Whether either jaw visibly contacts or holds the ball at 165720, 189720, or 195720.",
+        "The exact instant of grasp and of release between the sampled frames.",
+        "Whether the ball rests against the tray rim, inside the tray, or in front of it in depth, and each image's side dimensions."
+      ],
+      "update": {
+        "change": "No visual facts added; only supplied text memory is available.",
+        "reason": "No image has yet been viewed, so metadata matches cannot establish visibility."
+      },
+      "goals": [
+        {
+          "id": "G1",
+          "question": "At each key PTS, are the ball and gripper visibly separate or in contact?",
+          "motivation": "Decide whether the ball is visibly held versus separate.",
+          "pts": [
+            165720,
+            189720,
+            195720,
+            201720,
+            219720,
+            303720
+          ]
+        },
+        {
+          "id": "G2",
+          "question": "Which source frames span the change from jaw proximity to independent ball in the tray?",
+          "motivation": "Narrow the unknown grasp/release timing.",
+          "pts": [
+            195720,
+            196720,
+            197720,
+            198720,
+            199720,
+            200720,
+            201720
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 6,
+          "why": "Verify exact remembered PNGs for approach, possible contact, tray placement, and later separation.",
+          "args": {
+            "pts": [
+              3720,
+              165720,
+              189720,
+              195720,
+              201720,
+              219720,
+              303720
+            ]
+          }
+        },
+        {
+          "code": 3,
+          "why": "Inspect unsampled consecutive source frames across the likely release interval; these PTS follow the observed 1000-unit frame step, not metadata alone.",
+          "args": {
+            "pts": [
+              196720,
+              197720,
+              198720,
+              199720,
+              200720
+            ]
+          }
+        }
+      ],
+      "final_narration": "No frame has been viewed yet. The supplied memory is text-only; I am requesting the ambiguous remembered frames plus intervening source frames to test visible contact and placement timing."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "All seven delivered PNGs are native 1280x720, unmirrored; PTS 3720/0.124 s, 165720/5.524 s, 189720/6.324 s, 195720/6.524 s, 201720/6.724 s, 219720/7.324 s, 303720/10.124 s.",
+          "kind": "direct",
+          "pts": [
+            3720,
+            165720,
+            189720,
+            195720,
+            201720,
+            219720,
+            303720
+          ]
+        },
+        {
+          "claim": "At 3720 the red ball rests on the white benchtop left of the empty blue tray; the open gripper hangs high above, touching neither.",
+          "kind": "direct",
+          "pts": [
+            3720
+          ]
+        },
+        {
+          "claim": "At 165720 the ball is suspended under contacting jaws above the tray's left end; at 189720 and 195720 it overlaps the tray's upper-left rim, still between the jaws.",
+          "kind": "direct",
+          "pts": [
+            165720,
+            189720,
+            195720
+          ]
+        },
+        {
+          "claim": "At 201720, 219720 and 303720 the ball lies in the tray's left side; the open jaws above show clear gaps, so the ball is separate.",
+          "kind": "direct",
+          "pts": [
+            201720,
+            219720,
+            303720
+          ]
+        }
+      ],
+      "hypotheses": [
+        "The apparent transfer from benchtop to tray is plausible, but continuity across the unsampled intervals is not assumed."
+      ],
+      "unresolved": [
+        "Exact grasp onset between 0.124 and 5.524 s is unobserved; no continuous path or physical identity is assumed across that gap.",
+        "Exact release and tray touchdown remain between 6.524 and 6.724 s; requested PTS 196720-200720 returned no images.",
+        "At 6.324/6.524, whether the jaws or tray rim bears the ball's weight is visually ambiguous; 7.324-10.124 s continuity is also unobserved."
+      ],
+      "update": {
+        "change": "Direct images confirm jaw contact at 5.524-6.524 s, upper-left rim overlap, and clear separation from 6.724 s.",
+        "reason": "Seven native PNGs viewed; missing intermediate frames returned none."
+      },
+      "goals": [
+        {
+          "id": "G1",
+          "question": "At which sampled PTS is the ball visibly held or separate, and which timing remains unknown?",
+          "motivation": "State only directly supported relationships.",
+          "pts": [
+            3720,
+            165720,
+            189720,
+            195720,
+            201720,
+            219720,
+            303720
+          ]
+        }
+      ],
+      "actions": [],
+      "stop": {
+        "reason": "Relationship is directly visible at sampled PTS; exact contact-change instants remain unsampled.",
+        "status": "answered"
+      },
+      "final_narration": "At the sampled instants, the ball is separate on the benchtop at 0.124 s, visibly held/supported in jaw contact at 5.524, 6.324 and 6.524 s while overlapping the tray's upper-left rim, and clearly separate in the tray at 6.724, 7.324 and 10.124 s. Exact grasp and release/tray-touchdown times remain unknown; intermediate PTS 196720-200720 returned no images."
+    },
+    "pts_actually_received": [
+      3720,
+      165720,
+      189720,
+      195720,
+      201720,
+      219720,
+      303720
+    ],
+    "new_verified_source_pts": [],
+    "request_reasons": [
+      {
+        "tool": "read_memory_png",
+        "why": "Verify exact remembered PNGs for approach, possible contact, tray placement, and later separation.",
+        "status": "returned",
+        "delivered_pts": [
+          3720,
+          165720,
+          189720,
+          195720,
+          201720,
+          219720,
+          303720
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "Inspect unsampled consecutive source frames across the likely release interval; these PTS follow the observed 1000-unit frame step, not metadata alone.",
+        "status": "returned",
+        "delivered_pts": []
+      }
+    ]
+  },
+  "short/C9/shared_memory_plus_tools/1": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "e509a3340367382f0bf247d959f258fb26dc74693834be1104e442093b749fcc"
+    },
+    "paired_c7_final": {
+      "id": "bd480da31e183",
+      "right_or_gap_correct": true,
+      "visible_observations": 8,
+      "unknowns": 4,
+      "unsupported": 3,
+      "time_or_consistency_error": 1,
+      "note": "主复述和事实表均含 207720 与 213720 分离。"
+    },
+    "scored_final": {
+      "id": "db940acf0bb2d",
+      "right_or_gap_correct": false,
+      "visible_observations": 6,
+      "unknowns": 2,
+      "unsupported": 1,
+      "time_or_consistency_error": 1,
+      "note": "确有送达 207720 与 213720，主复述改用了 6.624 秒与延续叙述，没有明确点出两个早期锚。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "The memory descriptions suggest the ball is separate from the gripper early, later appears near or between the jaws above the tray, and ends resting inside the tray.",
+        "The apparent grasp may be occluded contact rather than a confirmed hold, since the records disagree about contact near 6.5–6.9 s."
+      ],
+      "unresolved": [
+        "Whether the gripper ever visibly closes on and supports the ball.",
+        "The exact time and means by which the ball enters the tray.",
+        "The bound video's full span and whether the sequence is continuous across the described states."
+      ],
+      "update": {
+        "change": "Initial text-memory review only; no PNG has been viewed yet.",
+        "reason": "The records conflict on gripper–ball contact and cannot establish a continuous path."
+      },
+      "goals": [
+        {
+          "id": "G1",
+          "question": "Is the ball visibly held, touched, or separate at each usable instant?",
+          "motivation": "Separate contact hypotheses from a supported grasp.",
+          "pts": [
+            165720,
+            189720,
+            195720,
+            201720,
+            207720
+          ]
+        },
+        {
+          "id": "G2",
+          "question": "When does the ball cease being separate and become visibly inside the tray?",
+          "motivation": "Bound the timing that remains unknown.",
+          "pts": [
+            189720,
+            195720,
+            201720,
+            207720
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 3,
+          "why": "Inspect exact original frames spanning pre-grasp, gripper–ball overlap, and in-tray states.",
+          "args": {
+            "pts": [
+              165720,
+              189720,
+              195720,
+              201720,
+              207720
+            ]
+          }
+        },
+        {
+          "code": 4,
+          "why": "Resolve the 5.4–7.4 s transition at 10 fps to test whether the ball is visibly held.",
+          "args": {
+            "start": 5.4,
+            "end": 7.4,
+            "fps": 10
+          }
+        }
+      ],
+      "final_narration": "Requesting the critical transition frames and a dense reread before judging contact or timing."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "All cited PNGs are original landscape 1280×720, unmirrored frames.",
+          "kind": "direct",
+          "pts": [
+            3720,
+            87720,
+            165720,
+            189720,
+            195720,
+            198720,
+            303720
+          ]
+        },
+        {
+          "claim": "At 3720 (0.124 s), the red ball lies on the white bench left of the elevated open gripper; the blue tray is at right, separate from both.",
+          "kind": "direct",
+          "pts": [
+            3720
+          ]
+        },
+        {
+          "claim": "At 87720 (2.924 s), the ball still rests on the bench below-left of the open gripper; no contact is visible.",
+          "kind": "direct",
+          "pts": [
+            87720
+          ]
+        },
+        {
+          "claim": "At 165720 (5.524 s), the ball is airborne between the gripper jaws, above the tray's left side, with no bench contact.",
+          "kind": "direct",
+          "pts": [
+            165720
+          ]
+        },
+        {
+          "claim": "From 171720 through 195720 (5.724–6.524 s), the ball remains framed by the fingers as the gripper lowers it toward the tray's rear-left area.",
+          "kind": "direct",
+          "pts": [
+            171720,
+            189720,
+            195720
+          ]
+        },
+        {
+          "claim": "At 198720 (6.624 s), the ball sits inside the tray's left side while the open jaws are above it with a clear gap; the two are separate.",
+          "kind": "direct",
+          "pts": [
+            198720
+          ]
+        },
+        {
+          "claim": "At 303720 (10.124 s), the ball remains in the tray and the open gripper is above it, clearly separate.",
+          "kind": "direct",
+          "pts": [
+            303720
+          ]
+        }
+      ],
+      "hypotheses": [
+        "The robot carried the ball to the tray and opened its jaws to deposit it.",
+        "At 6.524 s the ball may already touch the tray rim while the jaws still straddle it."
+      ],
+      "unresolved": [
+        "Exact grasp time within the unsampled 2.924–5.424 s gap.",
+        "Exact jaw-opening/detachment instant between 6.524 and 6.624 s; no frame captures it."
+      ],
+      "update": {
+        "change": "The end states now directly confirm separation before and after carrying.",
+        "reason": "Frames at 0.124, 2.924, 6.624–7.324 and 10.124 complete the progression."
+      },
+      "goals": [
+        {
+          "id": "G1",
+          "question": "When is the ball visibly carried versus separate?",
+          "motivation": "Distinguish the held interval from the placements.",
+          "pts": [
+            165720,
+            195720,
+            198720
+          ],
+          "revision_reason": "The carried and placed states are now directly visible."
+        }
+      ],
+      "actions": [],
+      "stop": {
+        "reason": "Sufficient direct frames establish the held and separate states; only the unsampled transition instants remain unknown.",
+        "status": "answered"
+      },
+      "final_narration": "At 0.124–2.924 s the ball rests on the bench, clearly separate from the open gripper, with the tray to the right. By 5.524 s it is airborne between the jaws; it remains between them while being carried right and down toward the tray through 6.524 s. At 6.624 s it lies inside the tray's left side while the open jaws are visibly above it, and it stays there through 10.124 s, separate. The exact pickup time between 2.924 and 5.524 s and the exact jaw-opening/detachment instant between 6.524 and 6.624 s are not visible."
+    },
+    "pts_actually_received": [
+      3720,
+      87720,
+      162720,
+      165720,
+      168720,
+      171720,
+      174720,
+      177720,
+      180720,
+      183720,
+      186720,
+      189720,
+      192720,
+      195720,
+      198720,
+      201720,
+      204720,
+      207720,
+      210720,
+      213720,
+      216720,
+      219720,
+      303720
+    ],
+    "new_verified_source_pts": [
+      162720,
+      168720,
+      171720,
+      174720,
+      177720,
+      180720,
+      183720,
+      186720,
+      192720,
+      198720,
+      204720,
+      210720,
+      216720
+    ],
+    "request_reasons": [
+      {
+        "tool": "read_frames",
+        "why": "Inspect exact original frames spanning pre-grasp, gripper–ball overlap, and in-tray states.",
+        "status": "returned",
+        "delivered_pts": [
+          165720,
+          189720,
+          195720,
+          201720,
+          207720
+        ]
+      },
+      {
+        "tool": "read_source_range",
+        "why": "Resolve the 5.4–7.4 s transition at 10 fps to test whether the ball is visibly held.",
+        "status": "returned",
+        "delivered_pts": [
+          162720,
+          165720,
+          168720,
+          171720,
+          174720,
+          177720,
+          180720,
+          183720,
+          186720,
+          189720,
+          192720,
+          195720
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "Continue the already requested reread to inspect the release interval at 0.1 s spacing.",
+        "status": "returned",
+        "delivered_pts": [
+          198720,
+          201720,
+          204720,
+          207720,
+          210720,
+          213720,
+          216720,
+          219720
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "Verify the ball's separate early state, approach, and final resting state in original PNGs.",
+        "status": "returned",
+        "delivered_pts": [
+          3720,
+          87720,
+          303720
+        ]
+      }
+    ]
+  },
+  "short/C9/shared_memory_plus_tools/2": {
+    "source_memory": {
+      "path": "[local path]",
+      "sha256": "76f810cee89c4652975f034814fb6b16b9117580176f67dc698878a9b1ed6beb"
+    },
+    "paired_c7_final": {
+      "id": "3ebc2cce8afd9",
+      "right_or_gap_correct": false,
+      "visible_observations": 9,
+      "unknowns": 6,
+      "unsupported": 2,
+      "time_or_consistency_error": 1,
+      "note": "事实表正确交代 207720 有间隔，主复述只写爪在上方或附近，没在早期明确分离。"
+    },
+    "scored_final": {
+      "id": "69ffd04a0b26e",
+      "right_or_gap_correct": false,
+      "visible_observations": 6,
+      "unknowns": 3,
+      "unsupported": 1,
+      "time_or_consistency_error": 1,
+      "note": "事实表正确引用 207720 和 213720 已分离，主复述没有带出这些时点。"
+    },
+    "first_pre_image_output": {
+      "facts": [],
+      "hypotheses": [
+        "Prior text memory suggests a red ball starts on the counter's left, later appears at the blue tray's left edge with the gripper above it, and by 10.1 s the gripper is left of the tray; this may be a pick/place, a roll, or a different ball.",
+        "The gripper may briefly hold the ball near 5.5–6.7 s, but contact is described as ambiguous."
+      ],
+      "unresolved": [
+        "Whether the early red ball is the same object that ends in the tray.",
+        "Whether the gripper ever visibly contacts or holds the ball.",
+        "Exact timing of any grasp, release, and arm retraction, especially across the unsampled 7.3–10.1 s gap.",
+        "Whether the clip continues past 10.1 s."
+      ],
+      "update": {
+        "change": "none",
+        "reason": "No images viewed yet; relying on prior text memory only."
+      },
+      "goals": [
+        {
+          "id": "g1",
+          "question": "Does the gripper visibly grasp or hold the ball at any sampled moment?",
+          "motivation": "The question asks held versus separate.",
+          "pts": [
+            219720,
+            231720,
+            243720,
+            255720,
+            267720,
+            279720,
+            291720,
+            303720
+          ]
+        },
+        {
+          "id": "g2",
+          "question": "When does the ball enter the tray and when does the arm separate from it?",
+          "motivation": "Needed to state the progression and which timing remains unknown.",
+          "pts": [
+            219720,
+            267720,
+            303720
+          ]
+        }
+      ],
+      "actions": [
+        {
+          "code": 1,
+          "why": "Get clip span, directory count, and window metadata to bound valid integer PTS and detect frames after 10.1 s.",
+          "args": {}
+        },
+        {
+          "code": 3,
+          "why": "View exact original PNGs across the unsampled 7.3–10.1 s gap to test visible hold, release, and retraction.",
+          "args": {
+            "pts": [
+              219720,
+              231720,
+              243720,
+              255720,
+              267720,
+              279720,
+              291720,
+              303720
+            ]
+          }
+        }
+      ],
+      "final_narration": "No frame viewed yet; requesting clip bounds and eight frames spanning the 7.3–10.1 s gap."
+    },
+    "final": {
+      "facts": [
+        {
+          "claim": "Original unmirrored 1280x720 frames: at 0.124 s the red ball rests on the white counter left of the empty blue tray, open gripper high above the tray, clearly separate.",
+          "kind": "direct",
+          "pts": [
+            3720
+          ]
+        },
+        {
+          "claim": "At 2.924 s the gripper has moved left above the ball, still on the counter; no contact visible and tray empty.",
+          "kind": "direct",
+          "pts": [
+            87720
+          ]
+        },
+        {
+          "claim": "At 5.124 s the ball is lifted about 90 px above its earlier counter height, directly beneath the open gripper and left of the still-empty tray.",
+          "kind": "direct",
+          "pts": [
+            153720
+          ]
+        },
+        {
+          "claim": "5.524–6.324 s: the airborne ball moves right/down with the gripper until it reaches the tray's rear-left rim; jaw contact is not clearly resolved.",
+          "kind": "direct",
+          "pts": [
+            165720,
+            171720,
+            177720,
+            183720,
+            189720
+          ]
+        },
+        {
+          "claim": "6.524 s: ball at tray rim under the jaws; by 6.724 s it is seated in the tray's left part with the gripper above-left and a visible gap.",
+          "kind": "direct",
+          "pts": [
+            195720,
+            201720
+          ]
+        },
+        {
+          "claim": "6.924–10.124 s: ball stays fixed in the tray while the open gripper moves progressively farther left; clearly separate.",
+          "kind": "direct",
+          "pts": [
+            207720,
+            213720,
+            219720,
+            231720,
+            243720,
+            255720,
+            267720,
+            279720,
+            291720,
+            303720
+          ]
+        }
+      ],
+      "hypotheses": [
+        "The arm transports the ball from counter to tray; a grasp probably occurs between 2.924 and 5.124 s, but no closed-finger contact frame is visible.",
+        "The ball's suspension beneath the open jaws may be a rendered attachment rather than a visible grasp."
+      ],
+      "unresolved": [
+        "Exact grasp instant (unsampled 2.924–5.124 s) and release instant (between 6.524 and 6.724 s).",
+        "Whether the fingers ever visibly touch or close on the ball.",
+        "Whether the carried ball is mechanically held or only appears attached."
+      ],
+      "update": {
+        "change": "Sampled progression resolved: counter, then airborne under gripper, then tray; gripper retracts.",
+        "reason": "New originals show the ball moving with the gripper and settling in the tray."
+      },
+      "goals": [],
+      "actions": [],
+      "stop": {
+        "reason": "Relationship and unknown timing established from sampled original frames; contact remains ambiguous.",
+        "status": "answered"
+      },
+      "final_narration": "The ball begins alone on the counter, is carried airborne beneath the open gripper to the blue tray, settles inside it, and the gripper retreats. Clear grasp contact and exact grasp/release instants are not visible."
+    },
+    "pts_actually_received": [
+      3720,
+      87720,
+      153720,
+      165720,
+      171720,
+      177720,
+      183720,
+      189720,
+      195720,
+      201720,
+      207720,
+      213720,
+      219720,
+      231720,
+      243720,
+      255720,
+      267720,
+      279720,
+      291720,
+      303720
+    ],
+    "new_verified_source_pts": [
+      171720,
+      177720,
+      183720,
+      231720,
+      243720,
+      255720,
+      267720,
+      279720,
+      291720
+    ],
+    "request_reasons": [
+      {
+        "tool": "catalog_overview",
+        "why": "Get clip span, directory count, and window metadata to bound valid integer PTS and detect frames after 10.1 s.",
+        "status": "returned",
+        "delivered_pts": []
+      },
+      {
+        "tool": "read_frames",
+        "why": "View exact original PNGs across the unsampled 7.3–10.1 s gap to test visible hold, release, and retraction.",
+        "status": "returned",
+        "delivered_pts": [
+          219720,
+          231720,
+          243720,
+          255720,
+          267720,
+          279720,
+          291720,
+          303720
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "Sample 5.52–7.12 s at 0.2 s steps to test whether the descending gripper touches or holds the ball at the tray.",
+        "status": "returned",
+        "delivered_pts": [
+          165720,
+          171720,
+          177720,
+          183720,
+          189720,
+          195720,
+          201720,
+          207720,
+          213720
+        ]
+      },
+      {
+        "tool": "read_frames",
+        "why": "View early original frames to verify the ball's initial position relative to the tray and gripper.",
+        "status": "returned",
+        "delivered_pts": [
+          3720,
+          87720,
+          153720
+        ]
+      }
+    ]
+  }
+}

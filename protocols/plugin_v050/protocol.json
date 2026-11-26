@@ -1,0 +1,14 @@
+{
+  "provider": "deepseek-account",
+  "model": "deepseek-flash",
+  "reasoningEffort": "max",
+  "maxTokens": 32768,
+  "coarse_fps": 5,
+  "seed": 2026112505,
+  "workers": 3,
+  "tasks": {
+    "scene01.mp4": "Describe the station from opening to ending. Trace independently visible changes in the moving contents and nearby fixed references. Check the status panel or labels if they help explain what is visible. Keep the strongest evidence and distinguish visible changes from unsupported identity or continuity.",
+    "scene04.mp4": "Describe the visible sequence at the workbench. Trace how visible items and their relationship to the labeled work areas change, identify useful fixed references, and verify ambiguities wherever the available evidence warrants doing so. State what remains unresolved."
+  },
+  "design": "Three versions and two source/tasks, six first-attempt native DSH sessions. Seed-shuffle all six admission slots with up to three concurrent sessions and record exact dispatch. Shared prompts, facts format and 5 FPS source rights. Optional help is a versioned product feature. No skill or example forced. No live data pooled with offline."
+}

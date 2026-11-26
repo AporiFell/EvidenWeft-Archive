@@ -1,0 +1,199 @@
+{
+  "study": "CP-IF21 / P2-15",
+  "date": "2026-11-21",
+  "status": "completed_offline_experiment",
+  "arms": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R5_no_semantic",
+    "R4_noise",
+    "R5_noise"
+  ],
+  "goals": 17,
+  "scoreable_goals_per_arm": 16,
+  "trials": 153,
+  "nomination_catalogs": 11,
+  "catalogs_with_test_goals": 9,
+  "indexed_nominations_distinct_frames": 1026,
+  "source_review": {
+    "excluded_by_user_sha256": "7f74580c0426420011267f3ad0c68bfa8a53c91b2ae74fa168912a72d4a201cf",
+    "excluded_in_formal_run": true,
+    "replacement": {
+      "path": "[local path]",
+      "sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf"
+    },
+    "replacement_provenance": "http[local path]"
+  },
+  "verified": {
+    "attachments": 396,
+    "history_files": 47725,
+    "historical_external_paths": 25,
+    "regression_tests": 136,
+    "all_prediction_receipt_hashes_verified": true,
+    "fps_and_windows_limits": {
+      "distinct_reads": 12,
+      "initial_catalog_reads": 6,
+      "windows": 2,
+      "frames_per_window": 3,
+      "max_window_seconds": 2.25,
+      "max_window_fps": 8,
+      "metadata_page_max": 12
+    }
+  },
+  "environment": {
+    "python": "3.12.14",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "onnxruntime": "1.23.2 CPU",
+    "tokenizers": "0.22.1"
+  },
+  "commands": {
+    "replay": "See the PowerShell block in P2_15_REPORT.md.",
+    "verify_history": "from pathlib import Path; from if17_research import freeze; freeze.engine.HERE=Path('p215_research').resolve(); freeze.verify(Path('p215_discovery_20261121').resolve())"
+  },
+  "code": [
+    {
+      "path": "[local path]",
+      "sha256": "fa822b43c03e57aa53a42d98727f49f7fdcdb09deb290704d4eb4f1ee507d753"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "cc9bfe89dfb96014e2c168bdfaafd10056b3b9c8a4ce278b20b9401801b8c14d"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "421897c45103285f886ecf8ef6099d4a788a49e45d8779b4e924e2701432669c"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "f2460c4f83c2e3385de0c2d69afd05a07e618ad644fc77be7058091975e1185c"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "6bd3ac5d7161187a02c38fdc59f992ce50fa1eb3083cccde0153690e3086dcb5"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "a7f2adb9433d8aa967c4f0f8b2babc92501c2367c0c14e9d26df2c095323e154"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "2b602ba4a30884d01c35b512610ba9927f5978e08af8c3ef300dc0de1bcd98e3"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "771002d7bbb86a52cfe30adb054cd7f1745e084dfd318f5acf54b0940b8ff744"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "51fd90aa0842f8111fa64c62df047bd205ba02ebb1a084ac6888bbab6c473333"
+    },
+    {
+      "path": "[local path]",
+      "sha256": "af12506b9904275f22445bb728846c4481fbdcfe3a38d5cd3ce91afad637503e"
+    }
+  ],
+  "artifacts": {
+    "assets/heldout_source_url.txt": {
+      "path": "[local path]",
+      "sha256": "a87ffcd140071a56333340338e510a9d8e1eb9191608d79620f52c94b965fd15"
+    },
+    "assets/sources.json": {
+      "path": "[local path]",
+      "sha256": "7ee57aea21b0cd316d8aa7a3d638b7c22049d3bc4b0bf2a2e1e6bf0ae1f85471"
+    },
+    "P2_15_REPORT.md": {
+      "path": "[local path]",
+      "sha256": "a513736bf8b3250b9fa9c81eb484b53486c85de910c11d3013ff6370df75634e"
+    },
+    "history_lock.json": {
+      "path": "[local path]",
+      "sha256": "e829f32eacf4c49952d7e7b0afe5c462137403f2fe696fc0fe0c46ba4abeec01"
+    },
+    "history_verification.json": {
+      "path": "[local path]",
+      "sha256": "e275fb6fbcf11eeb0fefb1e2db8bbc3779ad3a23d2e058dfa5d2e1f1f3e09f12"
+    },
+    "protocol_lock.json": {
+      "path": "[local path]",
+      "sha256": "7079c39e4404d93287728e409f2f71f94f8edf8521f9a3b19dc8c9419afb37d8"
+    },
+    "public_goals.json": {
+      "path": "[local path]",
+      "sha256": "5b6ebcbe77c6c562fb8b032a94d022511d3cfa9e7aa4add16926ca73fe694b6c"
+    },
+    "evaluation_only/reference.json": {
+      "path": "[local path]",
+      "sha256": "99350f7c14bda48955a8517fabbc9a1457f3c9e6255e92433a92f95229926345"
+    },
+    "reference_review/inspected_sample_map.json": {
+      "path": "[local path]",
+      "sha256": "073c670ed6bfcef7893b3bd33a80378c0738ff752739328f55c98444740b0cb4"
+    },
+    "library/manifest.json": {
+      "path": "[local path]",
+      "sha256": "4b6ba3215fe211e2c1449a024594720131bb7f11dcc1adf3782fc964d43b5c7e"
+    },
+    "semantic/run_manifest.json": {
+      "path": "[local path]",
+      "sha256": "b4f6b6fb010316274238a07288b26a92132de7cd7d5f49611e9fa2fa4903897b"
+    },
+    "retrieval/manifest.json": {
+      "path": "[local path]",
+      "sha256": "84ab024abf06d123f6389d597c90b530c05742c6c0c55ab1cdac336b2755e704"
+    },
+    "semantic_adjudication.json": {
+      "path": "[local path]",
+      "sha256": "78ddef1a228fb8e49f97fca75ceb230473729e39d6d55fe69ed0bfa80f07adc4"
+    },
+    "evaluation.json": {
+      "path": "[local path]",
+      "sha256": "358121abd03dc5031245aca942c81d97c753ce9b46edf8152d05c91a58fc03e1"
+    },
+    "role_table.csv": {
+      "path": "[local path]",
+      "sha256": "8012f3a164e5c1bd0b09aa184f7120537f5ab44504efb1f1f49f0bdca1add643"
+    },
+    "paired_deltas.json": {
+      "path": "[local path]",
+      "sha256": "53c0347d53d65c6bbea5b7731479852a2caaf2d5e376c48a21bc15986e968baf"
+    },
+    "source_and_membership_audit.json": {
+      "path": "[local path]",
+      "sha256": "1e7cafe04ac3cf52abf60980bdd2ef157ca34b73b655b3959e023ec48ee2d364"
+    },
+    "INTERFACE_AUDIT.md": {
+      "path": "[local path]",
+      "sha256": "7d24af87b0276b387830d8343b0869c13d1747252d623819b38508d11b2afe45"
+    },
+    "portal_audit.json": {
+      "path": "[local path]",
+      "sha256": "63bed9fa99872e2df80d4206c3832961e00f4bb45dc4c6c38638ad66d62d50fb"
+    },
+    "manual_portal_receipt.json": {
+      "path": "[local path]",
+      "sha256": "a422b337695b98dcd2249f2d26aa70316998bcd9ef0ee9253df7b7a875cd1cbb"
+    },
+    "regression.log": {
+      "path": "[local path]",
+      "sha256": "55f56f2b432492ed635836021b78d5fbb78d9910ed9e826211142058f063d13d"
+    },
+    "regression_project_only.log": {
+      "path": "[local path]",
+      "sha256": "c92e5c6b972a9c7bc00bb1aa6a08dd3277f3a90b261d77ca1042e20b0f2f848a"
+    },
+    "regression_replay.log": {
+      "path": "[local path]",
+      "sha256": "78c878af53f78540964780fdd953d42258bcd2258c03cf7da7658a17a814599e"
+    }
+  },
+  "independent_delivery_scope": "Local native image receiver; no provider or M9 run.",
+  "replay_notes": [
+    "The initial general test discovery included a third-party package test. The project-only run succeeded.",
+    "Initial quantized ONNX downloads were truncated; files used in this run were reassembled and verified before inference.",
+    "Out-of-reference reads are unjudged; study does not claim whole-video absence or physical identity."
+  ]
+}

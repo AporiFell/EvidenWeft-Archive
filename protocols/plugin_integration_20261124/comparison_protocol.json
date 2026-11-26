@@ -1,0 +1,31 @@
+{
+  "provider": "deepseek-account",
+  "model": "deepseek-flash",
+  "reasoningEffort": "max",
+  "maxTokens": 32768,
+  "base_fps": 5,
+  "counterbalanced_start_order": [
+    "hist01/base",
+    "fresh01/new",
+    "hist02/base",
+    "hist01/new",
+    "fresh01/base",
+    "hist02/new"
+  ],
+  "tools": "Native DSH Cordis bundle. Same baseline original access and purpose/coverage options, with improved engine and tools as the treatment. No file, shell, web or workflow tools.",
+  "same_in_both_arms": "Two identical public prompts per paired clip. The second is an opportunity to revisit with tools only if helpful, and is not an instruction to read specific frames. No fixed image or window budget in either turn.",
+  "goals": {
+    "hist01": {
+      "file": "hist01.mkv",
+      "question": "What visible features remain stable in this clip, and what visual changes can you directly verify? Where useful, bound the time of a change with original images."
+    },
+    "hist02": {
+      "file": "hist02.mp4",
+      "question": "Describe the changes in the foreground object and its surrounding references. Explain which states are directly visible and which parts of the process remain uncertain."
+    },
+    "fresh01": {
+      "file": "fresh03.mp4",
+      "question": "Compare the visual content in the opening, middle and ending of the clip. Which changes and repeated visual details can you support with original images?"
+    }
+  }
+}

@@ -1,0 +1,352 @@
+{
+  "study": "IF-28 / P2-22",
+  "complete": true,
+  "cwd": "[local path]",
+  "controls": 640,
+  "prediction_routes": 320,
+  "local_native_received": 30391,
+  "model_acknowledgements": 0,
+  "agent_if_needed_later": {
+    "harness": "DeepSeek Harness",
+    "model": "deepseek-account/deepseek-flash",
+    "reasoning": "max"
+  },
+  "locked_historical_w0_streams": 68,
+  "new_original_capture_sources": 2,
+  "controlled_derivative": 1,
+  "excluded_source_sha256": "7f74580c0426420011267f3ad0c68bfa8a53c91b2ae74fa168912a72d4a201cf",
+  "new_media": {
+    "overhead": {
+      "path": "[local path]",
+      "sha256": "f73c96536cce2a7486ec827b023ea8c7b8f90bbfa2f7927dbc7cfda2668e981f"
+    },
+    "turn": {
+      "path": "[local path]",
+      "sha256": "3564fe1bcd915585677cf87ef2535ca848f13bd7c6557e923d7e3570b1b770f9"
+    },
+    "edited": {
+      "path": "[local path]",
+      "sha256": "068fedef974e05134ef54501cacea5119b441ed819dbc95f63b50b53df9e2111"
+    }
+  },
+  "source_acquisition": {
+    "traffic_archive": {
+      "path": "[local path]",
+      "sha256": "8f3307c3ce70503cde217c53b9ce010472f1e2b6633892007b3f5d8c00b81134"
+    },
+    "archive_video_member": "project/ds0/video/traffic.mp4",
+    "annotation_used": false,
+    "constructed_ffmpeg_filter": "[0:v]trim=duration=8,setpts=PTS-STARTPTS,scale=480:270,setsar=1,fps=20[a];[1:v]trim=duration=8,setpts=PTS-STARTPTS,scale=480:270,setsar=1,fps=20,tpad=stop_mode=clone:stop_duration=6[b];[a][b]concat=n=2:v=1:a=0[outv]",
+    "ffmpeg_output_options": [
+      "-map",
+      "[outv]",
+      "-an",
+      "-c:v",
+      "libx264",
+      "-pix_fmt",
+      "yuv420p"
+    ],
+    "input_order": [
+      "traffic.mp4",
+      "user camera 360 original"
+    ],
+    "derivative_ground_truth_used_by_predictor": false
+  },
+  "commands": [
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.prepare",
+        "--out",
+        "p222_extremes_20261121",
+        "--card",
+        "[local path]"
+      ],
+      "log": null
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.prepare",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.reference",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.run",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "a0a09fc85101a6c94e03c090e0535370751044e405a806073eabbb6ffbc49890"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.uniform",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p215_research.regression",
+        "--out",
+        "p217_triggered_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "ce357fb776dcf9c51a973b61cde819c71f10cd5abcac79c6a3325e8b74ac8fec"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.score",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "cafd8f8e996d3bac9468361510b7ba9adb1658feb3fd8b1fc5665f60f3124463"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.review",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "argv": [
+        "[local path]",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "p222_research.audit",
+        "--out",
+        "p222_extremes_20261121"
+      ],
+      "log": {
+        "path": "[local path]",
+        "sha256": "6200bd87d8b46595f86cc29ca79c7f6fc5e9542a31aec3036c0fbf7032af662d"
+      }
+    }
+  ],
+  "artifacts": {
+    "P2_22_REPORT.md": {
+      "path": "[local path]",
+      "sha256": "8220fa55cf2d0ff61a7a53168d1221885c9e885507e8e6e08c9361a354a4e11e"
+    },
+    "protocol_lock.json": {
+      "path": "[local path]",
+      "sha256": "0868b6b241715cca5b5e2919ed32bbbaa29b9e9a8fcfac8b8468114df47d2180"
+    },
+    "source_and_goal_manifest.json": {
+      "path": "[local path]",
+      "sha256": "bbc5a7f35837a57c66f56449adea6a51daebd54197106239ad156c1d5552edfb"
+    },
+    "E0_reference_lock.json": {
+      "path": "[local path]",
+      "sha256": "4f544166ad10f4cf427820d00a0538ec0f334cace0e669d8276196993512d618"
+    },
+    "video_segment_and_transition_audit.json": {
+      "path": "[local path]",
+      "sha256": "0dbf6b359c99b222a9b328ffde41c52e30c4feb90dc401961bd9814347b7d045"
+    },
+    "candidate_dimension_roots.jsonl": {
+      "path": "[local path]",
+      "sha256": "2a355b79bb5e4ab244d584ceef45803b1137093bef1fc5c1ba5755c9b07cf6b1"
+    },
+    "cross_dimension_extremes.jsonl": {
+      "path": "[local path]",
+      "sha256": "b2d36944b6cb67286281ebdb7e95b55348fa4b6b8a3deb474481e0d51b056347"
+    },
+    "candidate_priority_trace.jsonl": {
+      "path": "[local path]",
+      "sha256": "f9e467dc91c8ecf10d7bc9e661a22432e481c37de49390a88f4dd56067e23277"
+    },
+    "local_substitution_trace.jsonl": {
+      "path": "[local path]",
+      "sha256": "83583caa65b663574eb42e0ddc8a148719839c93112ebe7dbf0587b4b6d6f373"
+    },
+    "source_revisit_receipts.jsonl": {
+      "path": "[local path]",
+      "sha256": "491cc89f9d0a38f32276344eabd614f2f9d91dfd6812ac8085dcf17c17ee3d84"
+    },
+    "visible_stream_receipts.jsonl": {
+      "path": "[local path]",
+      "sha256": "d6291d331fe470ecf76a7ac673d246140687fdd4cd36ebc905184e36cbaa1608"
+    },
+    "paired_uniform_global.json": {
+      "path": "[local path]",
+      "sha256": "2547585ab0dc3e644a455839b1971c830cf08f413ae00f741bdc0d276a1f7da3"
+    },
+    "paired_uniform_public_scope.json": {
+      "path": "[local path]",
+      "sha256": "2a406eb19c770acd7156b697448b203f5943cedca65efad8f201aed174360ec6"
+    },
+    "positive_role_scores.csv": {
+      "path": "[local path]",
+      "sha256": "b79cf1d23374cb8b8fe88d803cfdf6f2c2219a65e89f6d81564f44ce8e74ebc3"
+    },
+    "strict_vs_broad_scores.csv": {
+      "path": "[local path]",
+      "sha256": "bbb834e3d5efe32310b208bb58deeac67a224e61ef69370941fdde75af6638c1"
+    },
+    "matched_prefix_diagnostic.csv": {
+      "path": "[local path]",
+      "sha256": "dd0e7e5450859f1c6e3c35d9bc023efdc17fa7548ef955c7db768a1a2bb1fa5c"
+    },
+    "ablation_and_counterexamples.json": {
+      "path": "[local path]",
+      "sha256": "8cdc6dc8e168d27374389b19ab2cb2a1fea7ef5b988f3f5bff203538282fe20c"
+    },
+    "failure_attribution.json": {
+      "path": "[local path]",
+      "sha256": "d2ddce732cd3a066719b04d675a69365750c54f64b2867723e7552390ab017ea"
+    },
+    "source_and_history_audit.json": {
+      "path": "[local path]",
+      "sha256": "81d03534cace18d132e1c6e469fd24c9be7d500a6f0dbb6dced865198e34085c"
+    },
+    "small_sample_fixture.json": {
+      "path": "[local path]",
+      "sha256": "216ba0a574cce40153a233a4f5396380d6e8d77ca075e69b73cc01b51880958f"
+    },
+    "goal_results.json": {
+      "path": "[local path]",
+      "sha256": "c036616c4af6af8066f3ee646d8ed25d0178d5edf1b5e5629f33e82b64e68ed8"
+    },
+    "algorithm_lock.json": {
+      "path": "[local path]",
+      "sha256": "89d1009de0d83e3c2e3d1791564b018cbe6916005d63c68c90c85b8a64f0bd61"
+    },
+    "count_only.json": {
+      "path": "[local path]",
+      "sha256": "a55e9c49881e1a220bcefd4ec4aba9de78ad852293c949eb18cee516ba60fea0"
+    },
+    "natural_D6.json": {
+      "path": "[local path]",
+      "sha256": "a3f3b216fbf59e29ec1a2cd63715cb97364c9568aeb33ae0b474744b8d034a0f"
+    },
+    "final_stream_index.json": {
+      "path": "[local path]",
+      "sha256": "afc4cfa2a7f12a1d6a7d12b117b177ee17beb273df01f33d18ebf96423abe5ec"
+    },
+    "visual_review/index.json": {
+      "path": "[local path]",
+      "sha256": "31c49af1dcba570825b495cb57e91de552273a9052961e824d83129954b7c1aa"
+    },
+    "visual_review/positive_and_counterexamples.png": {
+      "path": "[local path]",
+      "sha256": "9c47e617af8dd865f66db815e9a8423d70b69307b62cbb3b3ec361b856825d99"
+    }
+  },
+  "code": {
+    "protocol.json": {
+      "path": "[local path]",
+      "sha256": "15997731f9227225376fae0378ac24752538977bbf51396319a242176dd460fa"
+    },
+    "audit.py": {
+      "path": "[local path]",
+      "sha256": "0d2e87314d36a705ee1ca8e762b4aeebd5b00dab58d7c8dc0227ed52183efdfc"
+    },
+    "extremes.py": {
+      "path": "[local path]",
+      "sha256": "2ae0d6ca293b896f8453fe184b03987831fd3779bad69dcd5f685ea8e306aedb"
+    },
+    "prepare.py": {
+      "path": "[local path]",
+      "sha256": "18172a6749dd451be00ca312cd7943c12128515ec587ac42612cd2cb6904b018"
+    },
+    "reference.py": {
+      "path": "[local path]",
+      "sha256": "db3962f061abce73ea8109d1b2086554edec2249ccd993d246766b15e32a91dd"
+    },
+    "review.py": {
+      "path": "[local path]",
+      "sha256": "4037cf22d035498562abbf8e8c981c3ac52c19329f027ee452bfd636f916b4e4"
+    },
+    "routing.py": {
+      "path": "[local path]",
+      "sha256": "729dbcb53c97482d9ce9914e0ae9f2d2ed5b4971e3fd1c28e6c9f1119952e2eb"
+    },
+    "run.py": {
+      "path": "[local path]",
+      "sha256": "aa75eac1185a566c7bea76d2e4a727f942cc3cc87b02e523cf37ede4372bd80e"
+    },
+    "score.py": {
+      "path": "[local path]",
+      "sha256": "9909045492b70fb7608be747ead2bd1518cfbb4408acdbe8f86f76c5c9f17c8b"
+    },
+    "uniform.py": {
+      "path": "[local path]",
+      "sha256": "5ed53514ba5b8bc1508932ef0d828d77c27506b6bb883389d9b94d0d79571d23"
+    }
+  }
+}

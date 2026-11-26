@@ -1,0 +1,62 @@
+{
+  "protocol": {
+    "path": "[local path]",
+    "sha256": "c7bdba55c5f5ebee3368909932d6e9b969f8f230334b9f96164444cce0064273"
+  },
+  "rules": {
+    "experiment": "P3-11 direct native visual description",
+    "date": "2026-11-21",
+    "route": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "reasoningEffort": "max",
+      "maxTokens": 32768
+    },
+    "target_pts": {
+      "short": [
+        189720,
+        207720,
+        213720,
+        219720,
+        303720
+      ],
+      "g3": [
+        2640,
+        2860,
+        3000,
+        3240
+      ]
+    },
+    "s0_repeats": 2,
+    "grading": [
+      "correct",
+      "wrong",
+      "omitted",
+      "uncertain"
+    ],
+    "retry_only": "At most one rerun of a technical failure when an attempt did not deliver a verified completed visible answer. Preserve all results. Never retry to improve the descriptive score.",
+    "s1_rule": "After locking S0 adjudication, at most one fresh native session on each of the first two of [short_207720, short_213720, short_219720] with at least one omission or uncertainty, except two explicit errors on the same target. Use the prelocked neutral relationship prompt. Never use S1 to qualify S2.",
+    "s2_rule": "A frame qualifies only if both independent S0 answers correctly state the registered target relation without a contradictory claim. Select the first qualified early short gap in [213720,207720,219720]; if none qualify, prefer qualified G3 2640 then 3240. The late short gap and overlap are controls, not substitutes for the difficult early cases.",
+    "s2_conditions": [
+      "native_single_matched_prompt",
+      "scaled_single",
+      "native_independent_multi",
+      "scaled_independent_multi",
+      "scaled_equal_cell_sheet"
+    ],
+    "s2_target_scale": [
+      340,
+      191
+    ],
+    "s2_repeats": 2,
+    "delivery_policy": "Production first images and query results are independent, end-to-end source-sized PNG payloads at the observable SDK boundary. Never use a mosaic in this route. Do not modify history or infer model-internal image resolution."
+  },
+  "code": {
+    "path": "[local path]",
+    "sha256": "7111d2f3b07c081107e2a1e759173914010da3dfc218caa6e824846388fdfd93"
+  },
+  "frames": {
+    "path": "[local path]",
+    "sha256": "988c3291cc6de2f217e46f2dbcca193ea03da191be60e35b5c04f23f5eab2ce8"
+  }
+}
