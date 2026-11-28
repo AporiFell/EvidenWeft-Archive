@@ -96,3 +96,7 @@
 - [integration/v0.6.0/REMAINING_AUDIT.md](integration/v0.6.0/REMAINING_AUDIT.md)
 - [integration/v0.6.0/RUN_NOTES.md](integration/v0.6.0/RUN_NOTES.md)
 - [integration/v0.6.0/V060_REPORT.md](integration/v0.6.0/V060_REPORT.md)
+
+## Historical source configuration
+
+- [39 configuration and environment records](protocols/legacy-source-config/) · [SHA-256 inventory](protocols/legacy-source-config/sha256.json)
