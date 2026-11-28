@@ -11,6 +11,7 @@ EvidenWeft Archive 保存离线视频观察研究的协议、数据、诊断和�
 | 想找什么 | 入口 |
 |---|---|
 | 0.6.0、DACF-AMR 和阶段一至八 | [0.6.0 以来的研究索引](post-0.6.0/) |
+| DSH 插件迁出的实验源码及对应数据 | [DSH 插件研究归档](dsh-plugin/) |
 | 更早的项目与版本 | [历史索引](INDEX.md) · [原有记录清单](reproducibility/inventory.json) |
 | 最新实测以及结果边界 | [阶段八报告](post-0.6.0/partial_modules_stage8/STAGE8_REPORT.md) · [评分数据](post-0.6.0/partial_modules_stage8/evaluation.json) |
 | 公开素材与工件校验 | [生成式合成素材](post-0.6.0/SYNTHETIC_FIXTURES.json) · [公开归档清单](post-0.6.0/PUBLICATION_MANIFEST.json) |
@@ -22,6 +23,7 @@ EvidenWeft Archive 保存离线视频观察研究的协议、数据、诊断和�
 | 目录 | 内容 |
 |---|---|
 | [post-0.6.0/](post-0.6.0/) | 0.6.0 以来的协议、评分、日志和合成素材 |
+| [dsh-plugin/](dsh-plugin/) | DSH 插件相关实验源码、快照清单及数据索引 |
 | [experiments/](experiments/) · [integration/](integration/) | 研究报告与插件工程验收 |
 | [observations/](observations/) · [failure-cases/](failure-cases/) | 工具记录、证据收据与失败归因 |
 | [evaluations/](evaluations/) · [protocols/](protocols/) | 对照、消融和封存协议 |
@@ -55,10 +57,9 @@ print(f"Verified {len(rows)} archive files")
 
 ### 2. 用公开素材验证实际索引
 
-把 Archive 与 [dsh-VisuReach](https://github.com/duahciM/dsh-visureach) 克隆到同一父目录。切换插件仓库到 `modules-stage8`，从插件仓库根运行。环境使用 Python 3.12、NumPy、OpenCV、Pillow、FFmpeg 和 FFprobe，安装说明见 [VisuReach 快速开始](https://github.com/duahciM/dsh-visureach#快速开始)。
+把 Archive 与 [dsh-VisuReach](https://github.com/duahciM/dsh-visureach) 克隆到同一父目录。从插件仓库的 `main` 根目录运行。环境使用 Python 3.12、NumPy、OpenCV、Pillow、FFmpeg 和 FFprobe，安装说明见 [VisuReach 快速开始](https://github.com/duahciM/dsh-visureach#快速开始)。
 
 ~~~powershell
-git switch --detach modules-stage8
 $video = '../EvidenWeft-Archive/post-0.6.0/partial_modules_stage8/inputs/shared_structure.mkv'
 ffprobe -v error -select_streams v:0 -show_entries stream=time_base,width,height -of json $video
 python video_observer_offline060/python/index_video.py --video $video --out ./smoke-index --fps 5
