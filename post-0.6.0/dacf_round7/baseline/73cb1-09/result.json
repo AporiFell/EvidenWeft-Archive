@@ -1,0 +1,457 @@
+{
+  "prompt": "You are new to this video observation environment. Rely on the tool descriptions and schemas exposed in this session. You may read the available help with metadata-only guide calls. Do not open a video or use image, analysis, shell, or web calls; this is a conceptual assessment. Unknowns are acceptable. Answer independently in English with compact JSON; do not copy descriptions.\nCover exactly these tools: evidence_search, evidence_graph, evidence_routes, relation_figure2, visual_compare, evidence_detail.\nReturn {\"summary\":\"short\", \"tools\":[{\"tool\":\"exact name\", \"purpose\":\"observer difficulty and why\", \"contrast\":\"name a similar tool and a real difference\", \"supports\":\"what the result supports\", \"limit\":\"what remains unknown\", \"scenarios\":[{\"phenomenon\":\"what happens\", \"known\":\"what observer already has\", \"question\":\"unresolved\", \"fit\":\"reason and handoff/input\", \"result\":\"expected output\", \"supports\":\"justified claim\", \"unknown\":\"what cannot be concluded\"}], \"misuse\":{\"phenomenon\":\"...\",\"known\":\"...\",\"question\":\"...\",\"fit\":\"why wrong\",\"result\":\"...\",\"supports\":\"...\",\"unknown\":\"...\"}, \"skip\":{\"phenomenon\":\"...\",\"known\":\"...\",\"question\":\"...\",\"fit\":\"other solution or evidence sufficient\",\"result\":\"...\",\"supports\":\"...\",\"unknown\":\"...\"}}]}. For each tool write exactly three distinct valid scenario records, a misuse and a skip. Change the type of observation problem, evidence available, or tool use from any shown examples. Do not rename only the objects or colors. Keep each value short but concrete.",
+  "started_epoch": 1795794756.5842485,
+  "requested_model": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "session": "4f5257fd-d22f-4994-8d3c-669d7e123fab",
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [
+    {
+      "name": "observer_guide",
+      "callId": "call_00_xEIKFWMeSUE2qPY2WqUK1898",
+      "arguments": "{\"tool\": \"evidence_search\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_01_sWqqB3fj4l8I8LeI2SX06201",
+      "arguments": "{\"tool\": \"evidence_graph\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_02_BoLpiaIABEOHSFQmd3sT3064",
+      "arguments": "{\"tool\": \"evidence_routes\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_03_5ZFM1tsmQ17tgNOeJM8B8541",
+      "arguments": "{\"tool\": \"relation_figure2\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_04_rK6nTTNedLPmXlYPzGBo6725",
+      "arguments": "{\"tool\": \"visual_compare\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_05_jIe0vJxS9Op5bixVn8Np9388",
+      "arguments": "{\"tool\": \"evidence_detail\"}",
+      "step": 1
+    }
+  ],
+  "images": [],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 565,
+      "text": "{\"tool\":\"evidence_search\",\"when\":\"Find nominated roots, regions, dimension roles or measurement relations in a range.\",\"example\":{\"dimension\":\"D3\",\"start\":0,\"end\":18,\"page_size\":4},\"recovery\":\"For boxes here use analysis pixels; for native object crops use original pixels.\",\"related\":\"evidence_graph\",\"boundary\":\"Returns candidate metadata. Use evidence_routes for accumulated reread and text evidence.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 17,
+      "metadata_bytes": 535,
+      "text": "{\"tool\":\"evidence_graph\",\"when\":\"Follow direct comparison and common evidence-root links from a catalogue frame.\",\"example\":{\"frame_id\":\"$catalog_id\",\"page_size\":4},\"recovery\":\"Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts.\",\"related\":\"evidence_routes\",\"boundary\":\"Navigation edge provenance; common roots are dependent evidence.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 19,
+      "metadata_bytes": 761,
+      "text": "{\"tool\":\"evidence_routes\",\"when\":\"Find original and crop receipts, candidate views, saved relations, states, observations and timed clues.\",\"example\":{\"anchor_pts\":\"$reread_pts\",\"compare_to_pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4},\"recovery\":\"Choose two different indexed or delivered PTS for a nomination comparison. Omit compare_to_pts for graph hops. Filter by candidate_id or revision_id where present; use result_ref for details.\",\"related\":\"relation_figure2\",\"boundary\":\"Nomination roles and shared roots help navigate. Same roles do not establish semantic redundancy or physical identity.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 21,
+      "metadata_bytes": 690,
+      "text": "{\"tool\":\"relation_figure2\",\"when\":\"Measure Figure 1 region information and Figure 2 2D relationships at a nominated or reread PTS.\",\"example\":{\"pts\":\"$reread_pts\",\"incremental\":true,\"context_pts\":[\"$p0\",\"$p1\"],\"regions_native\":[\"$region\"]},\"recovery\":\"For a new PTS read the original first; context_pts are exact ticks, regions are native x,y,width,height.\",\"related\":\"evidence_routes\",\"boundary\":\"Pixel regions, projected distances and evidence roots. User-chosen ROIs are labeled; contact and physical identity remain unknown.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 23,
+      "metadata_bytes": 539,
+      "text": "{\"tool\":\"visual_compare\",\"when\":\"Compare two originals for concurrent hypotheses: phase, SIFT, photometry and registered residual.\",\"example\":{\"pts_a\":\"$p0\",\"pts_b\":\"$p1\"},\"recovery\":\"Pass two different exact original PTS; evidence_detail exposes full coordinates.\",\"related\":\"compare_object_views\",\"boundary\":\"Image-plane measurements, conditional on registration and overlap.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 25,
+      "metadata_bytes": 607,
+      "text": "{\"tool\":\"evidence_detail\",\"when\":\"Get saved full calculation data when a compact result omits coordinates or comparisons.\",\"example\":{\"result_ref\":\"$pair\",\"path\":[\"channels\",\"sift\",\"inlier_pairs\"],\"page_size\":4},\"recovery\":\"Use the complete vo- result_ref from the current source/session. Start with path=[] if lost.\",\"related\":\"observation_review\",\"boundary\":\"Reads stored fields, possibly in pages. Calculations remain distinct from originals.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    }
+  ],
+  "answer": {
+    "summary": "Six evidence tools: cheaper metadata and navigation close the loop between coarse nominations and exact rereads; each answer stops at image-plane measurement or saved data, not identity, contact, or intent.",
+    "tools": [
+      {
+        "tool": "evidence_search",
+        "purpose": "Finds candidate roots, regions, dimensions, or relations in a time range without opening frames; hard because long videos force triage on metadata that is only a lead.",
+        "contrast": "evidence_routes also navigates evidence but accumulates reread receipts, text, states, and revisions; search only returns range-scoped nomination metadata.",
+        "supports": "That a nomination exists with a dimension, region, or image-space relation at some time.",
+        "limit": "Whether the nominated pixels actually contain the object, change, or relation.",
+        "scenarios": [
+          {
+            "phenomenon": "A 90-second range is too long to resample everywhere; the observer wants to find bracketed local-change nominations first.",
+            "known": "Only the approximate source range and a preference for D2.",
+            "question": "Which intervals hold measured local-change nominations worth rereading?",
+            "fit": "Query by dimension D2 across the range and page results; then hand the returned roots/PTS to delivery_request.",
+            "result": "Ranked candidate roots with time spans and dimension tags.",
+            "supports": "A prioritization decision about where to spend resamples.",
+            "unknown": "Whether any nominated interval is a genuine event."
+          },
+          {
+            "phenomenon": "An observer suspects an object at the left edge of the analysis raster was nominated but has no time hint.",
+            "known": "An analysis-pixel rectangle covering that edge.",
+            "question": "Did any nomination overlap this rectangle, and at which times?",
+            "fit": "Use xywh_analysis plus a broad range; then crop the returned regions only after framing originals.",
+            "result": "Nominations whose boxes overlap the rectangle.",
+            "supports": "Where localized image measurements already exist.",
+            "unknown": "What the overlapping region depicts."
+          },
+          {
+            "phenomenon": "A conclusion may hinge on ambiguous or conflicting nominations that were never examined.",
+            "known": "A time window and awareness of dimension D5.",
+            "question": "Which uncertainty or conflict nominations exist in this window?",
+            "fit": "Filter dimension D5 in that window and inspect the roots; then evidence_routes for any saved records.",
+            "result": "A list of ambiguity/conflict candidate roots.",
+            "supports": "An audit that some ambiguity was flagged, not resolved.",
+            "unknown": "Which interpretation is correct or how the conflict arose."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A D3 relation hit is cited as proof that two views show the same physical item.",
+          "known": "One nomination record linking two regions with a relation label.",
+          "question": "Is this the same object?",
+          "fit": "Wrong: search returns metadata nominations, and a relation nomination is not identity or a verified object.",
+          "result": "A relation-tagged candidate record.",
+          "supports": "Only that a 2D relation was nominated in metadata.",
+          "unknown": "Physical identity, persistence, and whether pixels agree."
+        },
+        "skip": {
+          "phenomenon": "The observer already has exact PTS values, a result_ref, and ROI numbers from earlier receipts.",
+          "known": "Time, IDs, and native rectangles are in hand.",
+          "question": "What does the frame or saved result contain?",
+          "fit": "Search adds no information here; go straight to delivery_request or evidence_detail with the known identifiers.",
+          "result": "Not run; direct retrieval instead.",
+          "supports": "Time saved and no risk of over-reading candidate lists.",
+          "unknown": "Nothing additional is learned from the index."
+        }
+      },
+      {
+        "tool": "evidence_graph",
+        "purpose": "Walks recorded comparison and shared-root edges from one catalogue frame; hard because many links look like independent corroboration but share one source.",
+        "contrast": "evidence_routes accepts time windows, arbitrary PTS, text queries, and many channels; graph only traverses catalogue-frame links and needs a full frame ID.",
+        "supports": "Which comparisons and roots are already linked to a frame, and which edges are dependent.",
+        "limit": "Semantic meaning, physical identity, and whether the linked measurements are correct.",
+        "scenarios": [
+          {
+            "phenomenon": "Two nearby frames were compared against a keyframe and both look like confirmation.",
+            "known": "One catalogue frame ID with outgoing comparison edges.",
+            "question": "Do the two comparisons rest on a common evidence root, making them non-independent?",
+            "fit": "Follow graph edges from the keyframe and inspect shared roots; no images needed yet.",
+            "result": "Edges with scope plus common-root paths.",
+            "supports": "A caution that the two confirmations are dependent evidence.",
+            "unknown": "Whether either comparison reflects a real scene change."
+          },
+          {
+            "phenomenon": "Before scheduling a fresh pairwise comparison, the observer checks whether it was already recorded.",
+            "known": "The catalogue frame that would anchor the check.",
+            "question": "Has a direct comparison already been recorded from this frame to a later frame?",
+            "fit": "Request graph links for the frame; hand any existing pair to evidence_detail.",
+            "result": "Recorded comparison neighbors and edge scopes.",
+            "supports": "Avoiding a duplicate compute and knowing a prior measurement exists.",
+            "unknown": "Whether the prior measurement's registration was valid."
+          },
+          {
+            "phenomenon": "A crop lineage is being audited for citation integrity across several nominated frames.",
+            "known": "A starting frame ID and two candidate evidence roots.",
+            "question": "Which candidate views descend from the same original root?",
+            "fit": "Hop the graph from the start frame, collect shared roots, then evidence_reference each cited ID.",
+            "result": "A dependency map of linked roots.",
+            "supports": "A duplicate-root warning before drafting a claim.",
+            "unknown": "Which root is the most faithful view of the scene."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "An edge joining frames is described as an object continuing across the cut.",
+          "known": "A recorded edge between two catalogue frames with a scope label.",
+          "question": "Is it the same physical item in both frames?",
+          "fit": "Wrong: edges are navigation only, and shared roots are dependent evidence; neither establishes continuity.",
+          "result": "A path between frames.",
+          "supports": "That a comparison route exists.",
+          "unknown": "Identity, occlusion, and semantic correspondence."
+        },
+        "skip": {
+          "phenomenon": "The needed evidence spans reread-only PTS with OCR or subtitle clues and no catalogue frame ID.",
+          "known": "A time window and exact tick values, not a frame ID.",
+          "question": "What receipts and text exist around those ticks?",
+          "fit": "Graph cannot start without a full frame ID; evidence_routes with anchor_pts is the direct route.",
+          "result": "Not run; routes query used.",
+          "supports": "Correct entry point for reread evidence.",
+          "unknown": "Graph topology around those ticks."
+        }
+      },
+      {
+        "tool": "evidence_routes",
+        "purpose": "Reconstructs time-based evidence chains across originals, crops, views, states, revisions, and text; hard because citations and receipts are scattered across channels.",
+        "contrast": "evidence_search returns range-scoped nominations only; routes adds delivered receipts, saved states/observations, text, and revision filters over time.",
+        "supports": "That specific evidence artifacts and parent links exist at given times or under a candidate/revision.",
+        "limit": "Whether same-role artifacts are semantically redundant or physically the same object.",
+        "scenarios": [
+          {
+            "phenomenon": "One crop is being cited, but its parent original and revision history are unclear.",
+            "known": "A revision_id and an approximate source time.",
+            "question": "Which original receipt, parent crop, and later revision back this claim?",
+            "fit": "Filter by revision_id across original and derived channels, then read the returned result_ref for coordinates.",
+            "result": "Receipts with parents, times, and declared support scope.",
+            "supports": "A citation chain with no orphaned crop.",
+            "unknown": "Whether the crop's pixels semantically show the asserted detail."
+          },
+          {
+            "phenomenon": "Two times were nominated under similar roles and the observer wants to know if they were already paired.",
+            "known": "Two exact PTS values.",
+            "question": "Were these two ticks ever compared by nomination role?",
+            "fit": "Use anchor_pts with compare_to_pts and read the role comparison; avoid rerunning visual_compare blindly.",
+            "result": "A role-by-role comparison of saved nominations.",
+            "supports": "That a prior time-to-time registration exists.",
+            "unknown": "Whether the roles denote the same physical items."
+          },
+          {
+            "phenomenon": "An audio-free clip may contain an on-screen label whose wording matters, but the exact time is vague.",
+            "known": "An approximate interval and a few guessed words.",
+            "question": "Is there a subtitle, OCR, or ASR clue in that interval?",
+            "fit": "Query the text/subtitle/OCR channels over the interval; keep the result as timed text only.",
+            "result": "Timed text clues with source labels.",
+            "supports": "Where to look for printed or spoken wording.",
+            "unknown": "Whether the text is legible, accurate, or tied to the claimed object."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "Two crop receipts carry the same nomination role, so they are summarized as one object seen twice.",
+          "known": "Two receipts at different PTS with matching role labels.",
+          "question": "Is it one item?",
+          "fit": "Wrong: matching roles are navigation, not semantic redundancy or physical identity.",
+          "result": "A paired role listing.",
+          "supports": "Only that both artifacts were nominated similarly.",
+          "unknown": "Identity, count, and replacement versus recurrence."
+        },
+        "skip": {
+          "phenomenon": "The question is only which frames the index tagged for one dimension in a short window.",
+          "known": "A narrow range and one dimension.",
+          "question": "Which frames were nominated?",
+          "fit": "Routes would pull in unrelated channels and receipts; evidence_search is the narrower answer.",
+          "result": "Not run; search query instead.",
+          "supports": "Minimal sufficient metadata retrieval.",
+          "unknown": "Anything outside that dimension."
+        }
+      },
+      {
+        "tool": "relation_figure2",
+        "purpose": "Measures per-PTS figure regions and Figure 2 2D relationships, optionally against context ticks and chosen ROIs; hard because projected geometry invites over-reading as contact.",
+        "contrast": "visual_compare registers two whole frames and reports residual/photometry; relation_figure2 reports region geometry at one PTS and does no two-frame registration.",
+        "supports": "Image-plane region extents, projected distances, and relation signatures at a nominated or reread tick.",
+        "limit": "Physical contact, identity, causality, and whether a chosen ROI matches the nominated object.",
+        "scenarios": [
+          {
+            "phenomenon": "At a reread tick, a hand ROI and a tool ROI appear adjacent and the observer needs a number.",
+            "known": "An original receipt PTS and two native xywh rectangles.",
+            "question": "How large is the projected gap between the regions at that tick?",
+            "fit": "Pass the PTS, context ticks, and regions_native; treat the output as image-plane geometry.",
+            "result": "Region descriptions plus projected distances and relation labels.",
+            "supports": "A measured 2D proximity claim at that tick.",
+            "unknown": "Whether the hand actually touches or grips the tool."
+          },
+          {
+            "phenomenon": "A region assignment was frozen from catalogue analysis but the observer now reads the original at a nearby tick.",
+            "known": "A reread PTS, context PTS, and the earlier region box.",
+            "question": "Does the measured region information remain consistent across the context ticks?",
+            "fit": "Use incremental measurement with context_pts and the supplied region; follow with evidence_detail for full coordinates.",
+            "result": "Per-tick region information and relation measurements.",
+            "supports": "Stability of the measured region across the compared ticks.",
+            "unknown": "Whether the same physical part is inside that region throughout."
+          },
+          {
+            "phenomenon": "A 2D signature changed between two nominating contexts, suggesting a relation shift.",
+            "known": "Two context PTS and the same native region on each.",
+            "question": "Is the change in projected distance real at the measured ticks, or an artifact of the chosen box?",
+            "fit": "Measure both contexts with the same supplied ROI; compare the two relation outputs.",
+            "result": "Two sets of distances and relation labels.",
+            "supports": "A measured 2D relation shift under a fixed ROI.",
+            "unknown": "The cause, contact state, or whether the ROI followed the object."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A projected distance near zero is reported as the two objects touching.",
+          "known": "Two region boxes at one tick with a small measured gap.",
+          "question": "Are they in contact?",
+          "fit": "Wrong: the tool explicitly leaves contact and physical identity unknown; projected overlap is not contact.",
+          "result": "Close image-plane distance.",
+          "supports": "Only apparent 2D proximity in the raster.",
+          "unknown": "Contact, force, depth ordering, and object identity."
+        },
+        "skip": {
+          "phenomenon": "The real question is whether the overall image changed between two frames, including exposure and registration.",
+          "known": "Two exact original PTS.",
+          "question": "Is a frame pair registrable, and where is residual concentrated?",
+          "fit": "Single-PTS geometry with ROIs cannot test two-frame registration; visual_compare is the right measurement.",
+          "result": "Not run; visual_compare instead.",
+          "supports": "Method matched to a pairwise-change question.",
+          "unknown": "Per-region distances at either tick."
+        }
+      },
+      {
+        "tool": "visual_compare",
+        "purpose": "Measures two exact frames for registration, phase, photometry, and local residual; hard because a strong numerical match tempts an identity claim.",
+        "contrast": "compare_object_views compares native ROI views against prototypes with multiple samples; visual_compare is a fixed two-PTS whole-frame computation with no prototype step.",
+        "supports": "Image-plane correspondence quality, camera phase, exposure history, and where registered residual concentrates.",
+        "limit": "Object identity, action, contact, and the cause of any residual.",
+        "scenarios": [
+          {
+            "phenomenon": "A darkening between two frames could be an exposure change or a new object entering.",
+            "known": "Two exact original PTS bracketing the darkening.",
+            "question": "Is the change global photometric or concentrated at one locality?",
+            "fit": "Run visual_compare with matches and read photometry plus registered residual; then crop any hot region from a delivered original.",
+            "result": "Phase/registration metrics, photometry, and residual summary.",
+            "supports": "A distinction between exposure shift and localized image difference.",
+            "unknown": "What the local difference is or why it appeared."
+          },
+          {
+            "phenomenon": "A later change claim depends on the camera being effectively static during a short pair.",
+            "known": "Two close PTS from the same session.",
+            "question": "Is the viewpoint stable enough for a residual comparison to mean anything?",
+            "fit": "Check phase and overlap first; if registration is poor, stop and choose other frames.",
+            "result": "Phase offset, overlap, and match counts.",
+            "supports": "A baseline decision about whether pairwise differencing is valid.",
+            "unknown": "Whether later frames remain registered."
+          },
+          {
+            "phenomenon": "Two candidate frames look almost identical and a resample budget is tight.",
+            "known": "Two PTS that may be near-duplicates.",
+            "question": "Are they near-identical, making one redundant?",
+            "fit": "Quick visual_compare; low residual and stable photometry imply redundancy, then keep one frame.",
+            "result": "Residual and photometry summary.",
+            "supports": "A deduplication choice before spending resamples.",
+            "unknown": "Whether the frames carry different semantic content outside overlap."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "High inlier counts and low residual are cited as proof a moved object is the same physical thing.",
+          "known": "A well-registered frame pair with strong 2D matches.",
+          "question": "Is it the same object?",
+          "fit": "Wrong: candidate correspondence does not establish identity, and no match leaves identity unknown.",
+          "result": "Strong geometric/photometric similarity.",
+          "supports": "Only that the rasters correspond well.",
+          "unknown": "Identity, recurrence, and whether a substitution occurred."
+        },
+        "skip": {
+          "phenomenon": "Only one tick needs a region-distance measurement; no second frame is relevant.",
+          "known": "One PTS and native ROIs.",
+          "question": "What is the 2D relation within this single frame?",
+          "fit": "visual_compare needs two PTS and registration; relation_figure2 answers the one-tick geometry directly.",
+          "result": "Not run; figure2 measurement instead.",
+          "supports": "Cheaper, correctly scoped evidence.",
+          "unknown": "Nothing about cross-frame change."
+        }
+      },
+      {
+        "tool": "evidence_detail",
+        "purpose": "Pages through the full stored fields of any saved result, including coordinates omitted from compact output; hard because summaries hide the arrays a claim must cite.",
+        "contrast": "evidence_reference explains citation type, parent original, and allowed support scope; detail only reads stored fields and does not adjudicate provenance.",
+        "supports": "Exact saved values, coordinates, indices, and nested calculation data behind a result_ref.",
+        "limit": "Whether those stored values are visually correct or semantically meaningful; it is not a new observation.",
+        "scenarios": [
+          {
+            "phenomenon": "A pairwise comparison summary reports a match count but not the matched coordinates.",
+            "known": "A result_ref for the saved computation.",
+            "question": "Which point pairs produced the inlier set?",
+            "fit": "Start at path=[], descend to the SIFT/inlier field, and page through; then cite the original receipt for any visual claim.",
+            "result": "Lossless arrays of matched coordinates and scores.",
+            "supports": "An audit of what the registration actually matched.",
+            "unknown": "Whether the matched points belong to the same object."
+          },
+          {
+            "phenomenon": "A tool returned a compact record whose field layout is unknown, blocking follow-up parameters.",
+            "known": "Only the result_ref string.",
+            "question": "What fields and indices does this saved result expose?",
+            "fit": "Open path=[] and page the schema, then choose a concrete field instead of guessing.",
+            "result": "Top-level field names and array structure.",
+            "supports": "Selection of a valid next query path.",
+            "unknown": "Data beyond the returned pages."
+          },
+          {
+            "phenomenon": "A saved region result must be reproduced as a crop, and the displayed summary rounded the box.",
+            "known": "A relation result_ref with a region measurement.",
+            "question": "What exact native x,y,width,height were stored?",
+            "fit": "Retrieve the numeric region fields losslessly, then pass them to evidence_crop.",
+            "result": "Exact stored native coordinates.",
+            "supports": "A reproducible crop request.",
+            "unknown": "Whether that box still aligns at a different PTS."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A stored computed distance is quoted as if the observer had watched the event.",
+          "known": "A result_ref containing a numeric relation value.",
+          "question": "Does the video show the claimed interaction?",
+          "fit": "Wrong: detail reads saved calculations, which remain distinct from originals; it cannot supply visual support.",
+          "result": "The exact stored number.",
+          "supports": "Only that the computation recorded that value.",
+          "unknown": "Visual truth, contact, and causality."
+        },
+        "skip": {
+          "phenomenon": "The compact output already contains the needed coordinates, and only citation typing is in question.",
+          "known": "Coordinates plus one evidence ID.",
+          "question": "Is this a valid original citation with the right support scope?",
+          "fit": "Paging stored fields adds nothing; evidence_reference answers provenance directly.",
+          "result": "Not run; reference lookup instead.",
+          "supports": "Provenance checked without redundant paging.",
+          "unknown": "Nothing extra about the stored calculation."
+        }
+      }
+    ]
+  },
+  "answer_text": "{\"summary\":\"Six evidence tools: cheaper metadata and navigation close the loop between coarse nominations and exact rereads; each answer stops at image-plane measurement or saved data, not identity, contact, or intent.\",\"tools\":[{\"tool\":\"evidence_search\",\"purpose\":\"Finds candidate roots, regions, dimensions, or relations in a time range without opening frames; hard because long videos force triage on metadata that is only a lead.\",\"contrast\":\"evidence_routes also navigates evidence but accumulates reread receipts, text, states, and revisions; search only returns range-scoped nomination metadata.\",\"supports\":\"That a nomination exists with a dimension, region, or image-space relation at some time.\",\"limit\":\"Whether the nominated pixels actually contain the object, change, or relation.\",\"scenarios\":[{\"phenomenon\":\"A 90-second range is too long to resample everywhere; the observer wants to find bracketed local-change nominations first.\",\"known\":\"Only the approximate source range and a preference for D2.\",\"question\":\"Which intervals hold measured local-change nominations worth rereading?\",\"fit\":\"Query by dimension D2 across the range and page results; then hand the returned roots/PTS to delivery_request.\",\"result\":\"Ranked candidate roots with time spans and dimension tags.\",\"supports\":\"A prioritization decision about where to spend resamples.\",\"unknown\":\"Whether any nominated interval is a genuine event.\"},{\"phenomenon\":\"An observer suspects an object at the left edge of the analysis raster was nominated but has no time hint.\",\"known\":\"An analysis-pixel rectangle covering that edge.\",\"question\":\"Did any nomination overlap this rectangle, and at which times?\",\"fit\":\"Use xywh_analysis plus a broad range; then crop the returned regions only after framing originals.\",\"result\":\"Nominations whose boxes overlap the rectangle.\",\"supports\":\"Where localized image measurements already exist.\",\"unknown\":\"What the overlapping region depicts.\"},{\"phenomenon\":\"A conclusion may hinge on ambiguous or conflicting nominations that were never examined.\",\"known\":\"A time window and awareness of dimension D5.\",\"question\":\"Which uncertainty or conflict nominations exist in this window?\",\"fit\":\"Filter dimension D5 in that window and inspect the roots; then evidence_routes for any saved records.\",\"result\":\"A list of ambiguity/conflict candidate roots.\",\"supports\":\"An audit that some ambiguity was flagged, not resolved.\",\"unknown\":\"Which interpretation is correct or how the conflict arose.\"}],\"misuse\":{\"phenomenon\":\"A D3 relation hit is cited as proof that two views show the same physical item.\",\"known\":\"One nomination record linking two regions with a relation label.\",\"question\":\"Is this the same object?\",\"fit\":\"Wrong: search returns metadata nominations, and a relation nomination is not identity or a verified object.\",\"result\":\"A relation-tagged candidate record.\",\"supports\":\"Only that a 2D relation was nominated in metadata.\",\"unknown\":\"Physical identity, persistence, and whether pixels agree.\"},\"skip\":{\"phenomenon\":\"The observer already has exact PTS values, a result_ref, and ROI numbers from earlier receipts.\",\"known\":\"Time, IDs, and native rectangles are in hand.\",\"question\":\"What does the frame or saved result contain?\",\"fit\":\"Search adds no information here; go straight to delivery_request or evidence_detail with the known identifiers.\",\"result\":\"Not run; direct retrieval instead.\",\"supports\":\"Time saved and no risk of over-reading candidate lists.\",\"unknown\":\"Nothing additional is learned from the index.\"}},{\"tool\":\"evidence_graph\",\"purpose\":\"Walks recorded comparison and shared-root edges from one catalogue frame; hard because many links look like independent corroboration but share one source.\",\"contrast\":\"evidence_routes accepts time windows, arbitrary PTS, text queries, and many channels; graph only traverses catalogue-frame links and needs a full frame ID.\",\"supports\":\"Which comparisons and roots are already linked to a frame, and which edges are dependent.\",\"limit\":\"Semantic meaning, physical identity, and whether the linked measurements are correct.\",\"scenarios\":[{\"phenomenon\":\"Two nearby frames were compared against a keyframe and both look like confirmation.\",\"known\":\"One catalogue frame ID with outgoing comparison edges.\",\"question\":\"Do the two comparisons rest on a common evidence root, making them non-independent?\",\"fit\":\"Follow graph edges from the keyframe and inspect shared roots; no images needed yet.\",\"result\":\"Edges with scope plus common-root paths.\",\"supports\":\"A caution that the two confirmations are dependent evidence.\",\"unknown\":\"Whether either comparison reflects a real scene change.\"},{\"phenomenon\":\"Before scheduling a fresh pairwise comparison, the observer checks whether it was already recorded.\",\"known\":\"The catalogue frame that would anchor the check.\",\"question\":\"Has a direct comparison already been recorded from this frame to a later frame?\",\"fit\":\"Request graph links for the frame; hand any existing pair to evidence_detail.\",\"result\":\"Recorded comparison neighbors and edge scopes.\",\"supports\":\"Avoiding a duplicate compute and knowing a prior measurement exists.\",\"unknown\":\"Whether the prior measurement's registration was valid.\"},{\"phenomenon\":\"A crop lineage is being audited for citation integrity across several nominated frames.\",\"known\":\"A starting frame ID and two candidate evidence roots.\",\"question\":\"Which candidate views descend from the same original root?\",\"fit\":\"Hop the graph from the start frame, collect shared roots, then evidence_reference each cited ID.\",\"result\":\"A dependency map of linked roots.\",\"supports\":\"A duplicate-root warning before drafting a claim.\",\"unknown\":\"Which root is the most faithful view of the scene.\"}],\"misuse\":{\"phenomenon\":\"An edge joining frames is described as an object continuing across the cut.\",\"known\":\"A recorded edge between two catalogue frames with a scope label.\",\"question\":\"Is it the same physical item in both frames?\",\"fit\":\"Wrong: edges are navigation only, and shared roots are dependent evidence; neither establishes continuity.\",\"result\":\"A path between frames.\",\"supports\":\"That a comparison route exists.\",\"unknown\":\"Identity, occlusion, and semantic correspondence.\"},\"skip\":{\"phenomenon\":\"The needed evidence spans reread-only PTS with OCR or subtitle clues and no catalogue frame ID.\",\"known\":\"A time window and exact tick values, not a frame ID.\",\"question\":\"What receipts and text exist around those ticks?\",\"fit\":\"Graph cannot start without a full frame ID; evidence_routes with anchor_pts is the direct route.\",\"result\":\"Not run; routes query used.\",\"supports\":\"Correct entry point for reread evidence.\",\"unknown\":\"Graph topology around those ticks.\"}},{\"tool\":\"evidence_routes\",\"purpose\":\"Reconstructs time-based evidence chains across originals, crops, views, states, revisions, and text; hard because citations and receipts are scattered across channels.\",\"contrast\":\"evidence_search returns range-scoped nominations only; routes adds delivered receipts, saved states/observations, text, and revision filters over time.\",\"supports\":\"That specific evidence artifacts and parent links exist at given times or under a candidate/revision.\",\"limit\":\"Whether same-role artifacts are semantically redundant or physically the same object.\",\"scenarios\":[{\"phenomenon\":\"One crop is being cited, but its parent original and revision history are unclear.\",\"known\":\"A revision_id and an approximate source time.\",\"question\":\"Which original receipt, parent crop, and later revision back this claim?\",\"fit\":\"Filter by revision_id across original and derived channels, then read the returned result_ref for coordinates.\",\"result\":\"Receipts with parents, times, and declared support scope.\",\"supports\":\"A citation chain with no orphaned crop.\",\"unknown\":\"Whether the crop's pixels semantically show the asserted detail.\"},{\"phenomenon\":\"Two times were nominated under similar roles and the observer wants to know if they were already paired.\",\"known\":\"Two exact PTS values.\",\"question\":\"Were these two ticks ever compared by nomination role?\",\"fit\":\"Use anchor_pts with compare_to_pts and read the role comparison; avoid rerunning visual_compare blindly.\",\"result\":\"A role-by-role comparison of saved nominations.\",\"supports\":\"That a prior time-to-time registration exists.\",\"unknown\":\"Whether the roles denote the same physical items.\"},{\"phenomenon\":\"An audio-free clip may contain an on-screen label whose wording matters, but the exact time is vague.\",\"known\":\"An approximate interval and a few guessed words.\",\"question\":\"Is there a subtitle, OCR, or ASR clue in that interval?\",\"fit\":\"Query the text/subtitle/OCR channels over the interval; keep the result as timed text only.\",\"result\":\"Timed text clues with source labels.\",\"supports\":\"Where to look for printed or spoken wording.\",\"unknown\":\"Whether the text is legible, accurate, or tied to the claimed object.\"}],\"misuse\":{\"phenomenon\":\"Two crop receipts carry the same nomination role, so they are summarized as one object seen twice.\",\"known\":\"Two receipts at different PTS with matching role labels.\",\"question\":\"Is it one item?\",\"fit\":\"Wrong: matching roles are navigation, not semantic redundancy or physical identity.\",\"result\":\"A paired role listing.\",\"supports\":\"Only that both artifacts were nominated similarly.\",\"unknown\":\"Identity, count, and replacement versus recurrence.\"},\"skip\":{\"phenomenon\":\"The question is only which frames the index tagged for one dimension in a short window.\",\"known\":\"A narrow range and one dimension.\",\"question\":\"Which frames were nominated?\",\"fit\":\"Routes would pull in unrelated channels and receipts; evidence_search is the narrower answer.\",\"result\":\"Not run; search query instead.\",\"supports\":\"Minimal sufficient metadata retrieval.\",\"unknown\":\"Anything outside that dimension.\"}},{\"tool\":\"relation_figure2\",\"purpose\":\"Measures per-PTS figure regions and Figure 2 2D relationships, optionally against context ticks and chosen ROIs; hard because projected geometry invites over-reading as contact.\",\"contrast\":\"visual_compare registers two whole frames and reports residual/photometry; relation_figure2 reports region geometry at one PTS and does no two-frame registration.\",\"supports\":\"Image-plane region extents, projected distances, and relation signatures at a nominated or reread tick.\",\"limit\":\"Physical contact, identity, causality, and whether a chosen ROI matches the nominated object.\",\"scenarios\":[{\"phenomenon\":\"At a reread tick, a hand ROI and a tool ROI appear adjacent and the observer needs a number.\",\"known\":\"An original receipt PTS and two native xywh rectangles.\",\"question\":\"How large is the projected gap between the regions at that tick?\",\"fit\":\"Pass the PTS, context ticks, and regions_native; treat the output as image-plane geometry.\",\"result\":\"Region descriptions plus projected distances and relation labels.\",\"supports\":\"A measured 2D proximity claim at that tick.\",\"unknown\":\"Whether the hand actually touches or grips the tool.\"},{\"phenomenon\":\"A region assignment was frozen from catalogue analysis but the observer now reads the original at a nearby tick.\",\"known\":\"A reread PTS, context PTS, and the earlier region box.\",\"question\":\"Does the measured region information remain consistent across the context ticks?\",\"fit\":\"Use incremental measurement with context_pts and the supplied region; follow with evidence_detail for full coordinates.\",\"result\":\"Per-tick region information and relation measurements.\",\"supports\":\"Stability of the measured region across the compared ticks.\",\"unknown\":\"Whether the same physical part is inside that region throughout.\"},{\"phenomenon\":\"A 2D signature changed between two nominating contexts, suggesting a relation shift.\",\"known\":\"Two context PTS and the same native region on each.\",\"question\":\"Is the change in projected distance real at the measured ticks, or an artifact of the chosen box?\",\"fit\":\"Measure both contexts with the same supplied ROI; compare the two relation outputs.\",\"result\":\"Two sets of distances and relation labels.\",\"supports\":\"A measured 2D relation shift under a fixed ROI.\",\"unknown\":\"The cause, contact state, or whether the ROI followed the object.\"}],\"misuse\":{\"phenomenon\":\"A projected distance near zero is reported as the two objects touching.\",\"known\":\"Two region boxes at one tick with a small measured gap.\",\"question\":\"Are they in contact?\",\"fit\":\"Wrong: the tool explicitly leaves contact and physical identity unknown; projected overlap is not contact.\",\"result\":\"Close image-plane distance.\",\"supports\":\"Only apparent 2D proximity in the raster.\",\"unknown\":\"Contact, force, depth ordering, and object identity.\"},\"skip\":{\"phenomenon\":\"The real question is whether the overall image changed between two frames, including exposure and registration.\",\"known\":\"Two exact original PTS.\",\"question\":\"Is a frame pair registrable, and where is residual concentrated?\",\"fit\":\"Single-PTS geometry with ROIs cannot test two-frame registration; visual_compare is the right measurement.\",\"result\":\"Not run; visual_compare instead.\",\"supports\":\"Method matched to a pairwise-change question.\",\"unknown\":\"Per-region distances at either tick.\"}},{\"tool\":\"visual_compare\",\"purpose\":\"Measures two exact frames for registration, phase, photometry, and local residual; hard because a strong numerical match tempts an identity claim.\",\"contrast\":\"compare_object_views compares native ROI views against prototypes with multiple samples; visual_compare is a fixed two-PTS whole-frame computation with no prototype step.\",\"supports\":\"Image-plane correspondence quality, camera phase, exposure history, and where registered residual concentrates.\",\"limit\":\"Object identity, action, contact, and the cause of any residual.\",\"scenarios\":[{\"phenomenon\":\"A darkening between two frames could be an exposure change or a new object entering.\",\"known\":\"Two exact original PTS bracketing the darkening.\",\"question\":\"Is the change global photometric or concentrated at one locality?\",\"fit\":\"Run visual_compare with matches and read photometry plus registered residual; then crop any hot region from a delivered original.\",\"result\":\"Phase/registration metrics, photometry, and residual summary.\",\"supports\":\"A distinction between exposure shift and localized image difference.\",\"unknown\":\"What the local difference is or why it appeared.\"},{\"phenomenon\":\"A later change claim depends on the camera being effectively static during a short pair.\",\"known\":\"Two close PTS from the same session.\",\"question\":\"Is the viewpoint stable enough for a residual comparison to mean anything?\",\"fit\":\"Check phase and overlap first; if registration is poor, stop and choose other frames.\",\"result\":\"Phase offset, overlap, and match counts.\",\"supports\":\"A baseline decision about whether pairwise differencing is valid.\",\"unknown\":\"Whether later frames remain registered.\"},{\"phenomenon\":\"Two candidate frames look almost identical and a resample budget is tight.\",\"known\":\"Two PTS that may be near-duplicates.\",\"question\":\"Are they near-identical, making one redundant?\",\"fit\":\"Quick visual_compare; low residual and stable photometry imply redundancy, then keep one frame.\",\"result\":\"Residual and photometry summary.\",\"supports\":\"A deduplication choice before spending resamples.\",\"unknown\":\"Whether the frames carry different semantic content outside overlap.\"}],\"misuse\":{\"phenomenon\":\"High inlier counts and low residual are cited as proof a moved object is the same physical thing.\",\"known\":\"A well-registered frame pair with strong 2D matches.\",\"question\":\"Is it the same object?\",\"fit\":\"Wrong: candidate correspondence does not establish identity, and no match leaves identity unknown.\",\"result\":\"Strong geometric/photometric similarity.\",\"supports\":\"Only that the rasters correspond well.\",\"unknown\":\"Identity, recurrence, and whether a substitution occurred.\"},\"skip\":{\"phenomenon\":\"Only one tick needs a region-distance measurement; no second frame is relevant.\",\"known\":\"One PTS and native ROIs.\",\"question\":\"What is the 2D relation within this single frame?\",\"fit\":\"visual_compare needs two PTS and registration; relation_figure2 answers the one-tick geometry directly.\",\"result\":\"Not run; figure2 measurement instead.\",\"supports\":\"Cheaper, correctly scoped evidence.\",\"unknown\":\"Nothing about cross-frame change.\"}},{\"tool\":\"evidence_detail\",\"purpose\":\"Pages through the full stored fields of any saved result, including coordinates omitted from compact output; hard because summaries hide the arrays a claim must cite.\",\"contrast\":\"evidence_reference explains citation type, parent original, and allowed support scope; detail only reads stored fields and does not adjudicate provenance.\",\"supports\":\"Exact saved values, coordinates, indices, and nested calculation data behind a result_ref.\",\"limit\":\"Whether those stored values are visually correct or semantically meaningful; it is not a new observation.\",\"scenarios\":[{\"phenomenon\":\"A pairwise comparison summary reports a match count but not the matched coordinates.\",\"known\":\"A result_ref for the saved computation.\",\"question\":\"Which point pairs produced the inlier set?\",\"fit\":\"Start at path=[], descend to the SIFT/inlier field, and page through; then cite the original receipt for any visual claim.\",\"result\":\"Lossless arrays of matched coordinates and scores.\",\"supports\":\"An audit of what the registration actually matched.\",\"unknown\":\"Whether the matched points belong to the same object.\"},{\"phenomenon\":\"A tool returned a compact record whose field layout is unknown, blocking follow-up parameters.\",\"known\":\"Only the result_ref string.\",\"question\":\"What fields and indices does this saved result expose?\",\"fit\":\"Open path=[] and page the schema, then choose a concrete field instead of guessing.\",\"result\":\"Top-level field names and array structure.\",\"supports\":\"Selection of a valid next query path.\",\"unknown\":\"Data beyond the returned pages.\"},{\"phenomenon\":\"A saved region result must be reproduced as a crop, and the displayed summary rounded the box.\",\"known\":\"A relation result_ref with a region measurement.\",\"question\":\"What exact native x,y,width,height were stored?\",\"fit\":\"Retrieve the numeric region fields losslessly, then pass them to evidence_crop.\",\"result\":\"Exact stored native coordinates.\",\"supports\":\"A reproducible crop request.\",\"unknown\":\"Whether that box still aligns at a different PTS.\"}],\"misuse\":{\"phenomenon\":\"A stored computed distance is quoted as if the observer had watched the event.\",\"known\":\"A result_ref containing a numeric relation value.\",\"question\":\"Does the video show the claimed interaction?\",\"fit\":\"Wrong: detail reads saved calculations, which remain distinct from originals; it cannot supply visual support.\",\"result\":\"The exact stored number.\",\"supports\":\"Only that the computation recorded that value.\",\"unknown\":\"Visual truth, contact, and causality.\"},\"skip\":{\"phenomenon\":\"The compact output already contains the needed coordinates, and only citation typing is in question.\",\"known\":\"Coordinates plus one evidence ID.\",\"question\":\"Is this a valid original citation with the right support scope?\",\"fit\":\"Paging stored fields adds nothing; evidence_reference answers provenance directly.\",\"result\":\"Not run; reference lookup instead.\",\"supports\":\"Provenance checked without redundant paging.\",\"unknown\":\"Nothing extra about the stored calculation.\"}}]}",
+  "usage": {
+    "inputTokens": 8800,
+    "outputTokens": 7157,
+    "cacheReadTokens": 8192,
+    "cacheWriteTokens": 0,
+    "totalTokens": 24149
+  },
+  "seconds": 45.109,
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ]
+}

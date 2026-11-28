@@ -1,0 +1,208 @@
+{
+  "scope_cases": {
+    "control": {
+      "decode_and_preparation_seconds": 5.033781099999942,
+      "local_and_m5_seconds": 0.6212874999991982,
+      "no_gate_ablation_shared_cache_seconds": 0.004372999999759486,
+      "exact_reads": 40,
+      "retained_original_png_bytes": 656604,
+      "filter_inputs_counted": 312,
+      "exact_decode_wall_seconds": 3.572607,
+      "stored_result_bytes": 4367890
+    },
+    "control-jitter": {
+      "decode_and_preparation_seconds": 5.038821299999654,
+      "local_and_m5_seconds": 0.6121733999998469,
+      "no_gate_ablation_shared_cache_seconds": 0.004196400000182621,
+      "exact_reads": 40,
+      "retained_original_png_bytes": 656604,
+      "filter_inputs_counted": 312,
+      "exact_decode_wall_seconds": 3.582174,
+      "stored_result_bytes": 4397220
+    },
+    "paired": {
+      "decode_and_preparation_seconds": 2.425492399999712,
+      "local_and_m5_seconds": 0.5659918000001198,
+      "no_gate_ablation_shared_cache_seconds": 0.0022289999997155974,
+      "exact_reads": 24,
+      "retained_original_png_bytes": 328686,
+      "filter_inputs_counted": 70,
+      "exact_decode_wall_seconds": 1.640611,
+      "stored_result_bytes": 3303275
+    },
+    "panning": {
+      "decode_and_preparation_seconds": 2.406920700000228,
+      "local_and_m5_seconds": 0.5568874999999025,
+      "no_gate_ablation_shared_cache_seconds": 0.0027621999997791136,
+      "exact_reads": 24,
+      "retained_original_png_bytes": 346256,
+      "filter_inputs_counted": 70,
+      "exact_decode_wall_seconds": 1.619917,
+      "stored_result_bytes": 2513124
+    },
+    "street": {
+      "decode_and_preparation_seconds": 2.1147345999997924,
+      "local_and_m5_seconds": 0.17829899999924237,
+      "no_gate_ablation_shared_cache_seconds": 0.0012521999997261446,
+      "exact_reads": 12,
+      "retained_original_png_bytes": 6929899,
+      "filter_inputs_counted": 60,
+      "exact_decode_wall_seconds": 1.330342,
+      "stored_result_bytes": 1208643
+    }
+  },
+  "common_sampling": {
+    "exact_reads": 41,
+    "retained_original_png_bytes": 672887,
+    "filter_inputs_counted": 319,
+    "exact_decode_wall_seconds": 3.707996
+  },
+  "sampling_arms": [
+    {
+      "route": "clip",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 45607,
+      "wall_seconds": 1.1698551999998017
+    },
+    {
+      "route": "edge",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 49003,
+      "wall_seconds": 1.1214459000002535
+    },
+    {
+      "route": "gray",
+      "cold_exact_reads": 1,
+      "cold_decode_filter_inputs": 8,
+      "bytes_of_selected_originals": 49018,
+      "wall_seconds": 1.4056368000001385
+    },
+    {
+      "route": "hsv",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 45597,
+      "wall_seconds": 1.12424959999953
+    },
+    {
+      "route": "own_color",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 49202,
+      "wall_seconds": 1.1560028000003513
+    },
+    {
+      "route": "own_luma",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 49202,
+      "wall_seconds": 1.1391216000001805
+    },
+    {
+      "route": "peer_gap",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 54884,
+      "wall_seconds": 1.1504975000007107
+    },
+    {
+      "route": "peer_x",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 54839,
+      "wall_seconds": 1.1430780999999115
+    },
+    {
+      "route": "peer_y",
+      "cold_exact_reads": 2,
+      "cold_decode_filter_inputs": 16,
+      "bytes_of_selected_originals": 57887,
+      "wall_seconds": 1.5112657999998191
+    },
+    {
+      "route": "ref_gap",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 57728,
+      "wall_seconds": 1.1390497000002142
+    },
+    {
+      "route": "ref_x",
+      "cold_exact_reads": 1,
+      "cold_decode_filter_inputs": 8,
+      "bytes_of_selected_originals": 57694,
+      "wall_seconds": 1.3955413000003318
+    },
+    {
+      "route": "ref_y",
+      "cold_exact_reads": 2,
+      "cold_decode_filter_inputs": 16,
+      "bytes_of_selected_originals": 57887,
+      "wall_seconds": 1.4905650000000605
+    },
+    {
+      "route": "relative_color",
+      "cold_exact_reads": 1,
+      "cold_decode_filter_inputs": 8,
+      "bytes_of_selected_originals": 49136,
+      "wall_seconds": 1.3080777999994098
+    },
+    {
+      "route": "relative_luma",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 49193,
+      "wall_seconds": 1.1417351999998573
+    },
+    {
+      "route": "round_robin",
+      "cold_exact_reads": 0,
+      "cold_decode_filter_inputs": 0,
+      "bytes_of_selected_originals": 54839,
+      "wall_seconds": 1.1565514000003532
+    },
+    {
+      "route": "time",
+      "cold_exact_reads": 2,
+      "cold_decode_filter_inputs": 16,
+      "bytes_of_selected_originals": 48246,
+      "wall_seconds": 1.5964963999995234
+    }
+  ],
+  "stage1_A0_A1_A2_A3_preserved": true,
+  "dsh": [
+    {
+      "run": "agent/native/result.json",
+      "wall_seconds": 107.422,
+      "usage": {
+        "inputTokens": 1780,
+        "outputTokens": 19465,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 21245
+      }
+    },
+    {
+      "run": "agent_scope_retry/native/result.json",
+      "wall_seconds": 47.906,
+      "usage": {
+        "inputTokens": 985,
+        "outputTokens": 8994,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 9979
+      }
+    }
+  ],
+  "dsh_total_usage": {
+    "inputTokens": 2765,
+    "outputTokens": 28459,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "totalTokens": 31224
+  },
+  "study_directory_bytes_at_summary": 158994113,
+  "scope": "Source decode filters measured per exact read. Common preparation and repeated arm wall times are separate. Allocated volume may differ because input copies use hard links. Provider currency was not audited."
+}

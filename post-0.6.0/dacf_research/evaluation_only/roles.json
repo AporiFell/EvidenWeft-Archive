@@ -1,0 +1,17 @@
+{
+  "scope":"Positive image evidence intervals assessed from originals before any prediction, not a complete scene-change annotation.",
+  "roles":{
+    "bench":[{"id":"B10","pts":[168960,171008],"kind":"late coexistence","scope":"I at left and II/PASS right near the first return."}],
+    "doorway":[{"id":"D06","pts":[6517,6786],"kind":"door-wall-floor co-visibility","scope":"Brown edge on the left while pale wall, skirting or floor jointly visible."}],
+    "reverse_doorway":[{"id":"R-enter","pts":[2090,3290],"kind":"doorway and bedroom co-visibility","scope":"Doorframe with bed and/or fan behind it during opening approach."},
+      {"id":"R-return","pts":[13490,13800],"kind":"late doorway and bedroom","scope":"Last sampled departure view of bed across framing edge before room-side view resumes."}],
+    "pan_return":[],
+    "cut":[],
+    "linear":[],
+    "detour":[],
+    "local_bridge":[],
+    "static":[]
+  },
+  "manual_scoring_roles":{"bench":{"late_layout":"B10"},"doorway":{"lock_to_hall":"D06"},"reverse_doorway":{"room_landmarks_to_bed":"R-enter","bed_to_recurrence":"R-return"}},
+  "negative_boundaries":["Static is an exact zero-path control.","Hard cut has a bracket but no blended intermediate state.","Pan/return can have strong visible change and anchors, without establishing distinct physical rooms.","Doorway pictures cannot prove the physical crossing time."]
+}

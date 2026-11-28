@@ -1,0 +1,158 @@
+{
+  "actual_video": {
+    "static": "zero_change",
+    "linear": "distance_ratio_near_one",
+    "detour": "path_ratio_near_three_and_reversals",
+    "cut": "adjacent_bracket_without_interpolated_frame",
+    "local_bridge": "declared spatial mix selected"
+  },
+  "math_input_edge_checks": {
+    "missing_gap": {
+      "state": "path_incomplete",
+      "adjacent": [
+        {
+          "from_pts": 11,
+          "to_pts": 22,
+          "width": 0.2,
+          "time": 0.1,
+          "distance": 1.0,
+          "applicable": true,
+          "reason": null,
+          "root": "f11>f22"
+        },
+        {
+          "from_pts": 22,
+          "to_pts": 33,
+          "width": 0.6000000000000001,
+          "time": 0.5,
+          "distance": 1.0,
+          "applicable": false,
+          "reason": "missing_channel_or_unobserved_time_gap",
+          "root": "f22>f33"
+        }
+      ],
+      "cumulative": [
+        {
+          "pts": 11,
+          "C_A": 0,
+          "C_B": null,
+          "P_path": null
+        },
+        {
+          "pts": 22,
+          "C_A": 1.0,
+          "C_B": null,
+          "P_path": null
+        },
+        {
+          "pts": 33,
+          "C_A": null,
+          "C_B": 0,
+          "P_path": null
+        }
+      ],
+      "total": null,
+      "endpoint_direct": 1.0,
+      "path_to_endpoint_direct_ratio": null,
+      "smoothed": {
+        "0.2": [
+          {
+            "pts": 11,
+            "weighted_distance_rate_per_second": 5.0,
+            "valid_mass_fraction": 0.8700485065614078,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          },
+          {
+            "pts": 22,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.4753668864186717,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          },
+          {
+            "pts": 33,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.0,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f22>f33"
+            ]
+          }
+        ],
+        "0.5": [
+          {
+            "pts": 11,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.3500971304589821,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          },
+          {
+            "pts": 22,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.2811807390148075,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          },
+          {
+            "pts": 33,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.13026561652759527,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          }
+        ],
+        "1.0": [
+          {
+            "pts": 11,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.27316722268314797,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          },
+          {
+            "pts": 22,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.2575747374363028,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          },
+          {
+            "pts": 33,
+            "weighted_distance_rate_per_second": null,
+            "valid_mass_fraction": 0.21439865914036138,
+            "local_path_distance_within_3_sigma": null,
+            "adjacent_roots": [
+              "f11>f22",
+              "f22>f33"
+            ]
+          }
+        ]
+      }
+    },
+    "no_crossing": "passed",
+    "unreliable_gap_between_observed_sides": "passed"
+  }
+}

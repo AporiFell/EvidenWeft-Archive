@@ -1,0 +1,2249 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795827780196,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795827780198,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795827780198,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795827780200,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "You are new to this video tool environment. Answer four unrelated cases in compact JSON. Use actual schemas, independent alternatives are allowed. Do not open a video. You may read interface help.\n1. A catalogue frame has saved comparison neighbours. A colleague wants instead to reconcile a saved crop, state claim and text clue at a later source tick not in the catalogue. Which handles and tools are suitable for each, and why?\n2. An observation has a seconds interval of 2.0 to 2.4 and a separate exact native tick 25600. What calls can obtain useful originals, and how are the units distinct? Show one argument object of each type.\n3. A crop and its parent are cited as two independent originals. How would you recover source and scope, and what can a fresh integrity check still fail to establish?\n4. A patch aligns under a camera pan but nearby background has a different fit. What output and applicability would you compare? What conclusions are still unavailable?\nReturn {\"summary\":\"brief\", \"answers\":[{\"item\":1,\"choice\":\"...\",\"args\":{},\"boundary\":\"...\"}]} with all four items. Do not copy a tool description."
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "b3a95e29-b400-44a2-9b9d-4335ffff6d00"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795827780202,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795827780202,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795827780335,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795827780337,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\partial_modules_stage1\\round7_retest\\ce1e135\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "660a1b51-72ba-4b23-b5b2-35bd67015fcc"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795827780337,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "You are new to this video tool environment. Answer four unrelated cases in compact JSON. Use actual schemas, independent alternatives are allowed. Do not open a video. You may read interface help.\n1. A catalogue frame has saved comparison neighbours. A colleague wants instead to reconcile a saved crop, state claim and text clue at a later source tick not in the catalogue. Which handles and tools are suitable for each, and why?\n2. An observation has a seconds interval of 2.0 to 2.4 and a separate exact native tick 25600. What calls can obtain useful originals, and how are the units distinct? Show one argument object of each type.\n3. A crop and its parent are cited as two independent originals. How would you recover source and scope, and what can a fresh integrity check still fail to establish?\n4. A patch aligns under a camera pan but nearby background has a different fit. What output and applicability would you compare? What conclusions are still unavailable?\nReturn {\"summary\":\"brief\", \"answers\":[{\"item\":1,\"choice\":\"...\",\"args\":{},\"boundary\":\"...\"}]} with all four items. Do not copy a tool description."
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "b3a95e29-b400-44a2-9b9d-4335ffff6d00"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795827780338,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\partial_modules_stage1\\\\round7_retest\\\\ce1e135\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\partial_modules_stage1\\\\round7_retest\\\\ce1e135\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "6fd34390-f40b-43ed-b555-93f69c3047ad"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795827780340,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "amr_query",
+            "description": "Explore a source time range or exact node ID. Optional detail proof, wave, links, or guide. The tree indexes computed evidence and actual sample addresses. Stop hints describe the policy and scope only. Querying a node does not deliver an image. Use delivery_request or source_resample at any legal time; refinement is optional.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "node_id": {
+                  "type": "string"
+                },
+                "detail": {
+                  "type": "string",
+                  "enum": [
+                    "node",
+                    "proof",
+                    "wave",
+                    "links",
+                    "guide"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "amr_refine",
+            "description": "Continue any node, including automatically stopped nodes. Time refinement uses an exact interior PTS or probes the nearest midpoint. Space refinement accepts existing exact PTS and native ROI; optional crop_pts requests a derived crop. Uses the shared original, Figure 1/2, and comparison chain. Choose scope and stop freely.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "node_id": {
+                  "type": "string"
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "time",
+                    "space"
+                  ]
+                },
+                "pts": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "native_xywh": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "crop_pts": {
+                  "type": "integer"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node_id",
+                "mode",
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "appearance_search",
+            "description": "Compare one exact source anchor across the catalogue. Searches the whole requested source range by direct spatial correspondence, with no identity closure. Search for direct 2D correspondences to an anchor across the coarse catalogue. Recovery and example: observer_guide(appearance_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts": {
+                  "type": "integer"
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "pts"
+              ]
+            }
+          },
+          {
+            "name": "catalog_search",
+            "description": "Query catalogue metadata for the open video: frame identifiers, source times and nomination dimensions. Returns no images. Use it to decide which frames are worth reading; a nomination is a low-level image measurement, not a verified object or event. Find real coarse frame IDs and PTS, then narrow by dimension, time or page. Recovery and example: observer_guide(catalog_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "overview",
+                    "earliest",
+                    "latest"
+                  ],
+                  "description": "overview samples evenly across the range for a first look; earliest and latest page forward and backward from a cursor."
+                },
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "D1",
+                    "D2",
+                    "D3",
+                    "D4",
+                    "D5",
+                    "D6"
+                  ],
+                  "description": "Keep only frames nominated by this dimension. D1 local region, D2 local state difference, D3 image relation, D4 viewpoint, D5 unknown or conflict, D6 temporal coverage."
+                },
+                "cursor": {
+                  "type": "integer",
+                  "description": "Zero-based page offset. Defaults to 0."
+                },
+                "page_size": {
+                  "type": "integer",
+                  "description": "Frames per page, 1 to 30. Defaults to 12."
+                }
+              }
+            }
+          },
+          {
+            "name": "change_recheck",
+            "description": "Recheck one P2-17 trigger against actual original source frames at a range and density you choose. Returns local measurements; use source_resample independently for images. Compare new source samples around a measured trigger at caller-chosen density. Recovery and example: observer_guide(change_recheck).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "trigger_result_ref": {
+                  "type": "string"
+                },
+                "trigger_id": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "fps": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "trigger_result_ref",
+                "trigger_id",
+                "start",
+                "end",
+                "fps"
+              ]
+            }
+          },
+          {
+            "name": "change_search",
+            "description": "Find measured local changes, 2D relations/view shifts or unresolved evidence. Returns candidate intervals and roots for optional follow-up, without images. Screen local change, relation, view-shift or ambiguity candidates by dimension. Recovery and example: observer_guide(change_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "D2",
+                    "D3",
+                    "D4",
+                    "D5"
+                  ]
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "change_triggers",
+            "description": "Find source-linked change prompts from the P2-17 comparison chain. Shows investigated time brackets and abstentions without delivering images. Find P2-17 candidate brackets and abstentions for a local investigation. Recovery and example: observer_guide(change_triggers).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "claim_verify",
+            "description": "Independently re-decode cited originals and crop parents, and compare source PNG SHA, PTS and dimensions. A verified parent does not verify crop pixels or semantic support. Independently re-decode original citations or crop parents to check source, dimensions and pixels. Recovery and example: observer_guide(claim_verify).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "revision_id": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "compare_object_views",
+            "description": "Compare exact native-pixel ROIs. In direct mode use one or more prototypes or saved reference IDs. In A/B mode set mode=ab and supply reference_a and reference_b separately; samples are only test views. Findings are 2D and may abstain. Use direct mode to compare object ROIs. Use A/B only with distinct reference_a and reference_b views, plus separate samples. Recovery and example: observer_guide(compare_object_views).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "direct",
+                    "ab"
+                  ]
+                },
+                "reference_a": {
+                  "type": "object",
+                  "properties": {
+                    "pts": {
+                      "type": "integer"
+                    },
+                    "native_xywh": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  },
+                  "required": [
+                    "pts",
+                    "native_xywh"
+                  ],
+                  "description": "Fixed A reference, not a sample."
+                },
+                "reference_b": {
+                  "type": "object",
+                  "properties": {
+                    "pts": {
+                      "type": "integer"
+                    },
+                    "native_xywh": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  },
+                  "required": [
+                    "pts",
+                    "native_xywh"
+                  ],
+                  "description": "Fixed B reference, not a sample."
+                },
+                "prototypes": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "pts": {
+                        "type": "integer"
+                      },
+                      "native_xywh": {
+                        "type": "array",
+                        "items": {
+                          "type": "integer"
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      }
+                    },
+                    "required": [
+                      "pts",
+                      "native_xywh"
+                    ]
+                  },
+                  "description": "Direct references, or legacy ordered A/B with ab_comparison."
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "reference_view_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "samples": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "pts": {
+                        "type": "integer"
+                      },
+                      "native_xywh": {
+                        "type": "array",
+                        "items": {
+                          "type": "integer"
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      }
+                    },
+                    "required": [
+                      "pts",
+                      "native_xywh"
+                    ]
+                  },
+                  "description": "Views to test against the fixed references; never used as references automatically."
+                },
+                "ab_comparison": {
+                  "type": "boolean",
+                  "description": "Legacy mode switch; prefer mode=ab."
+                }
+              },
+              "required": [
+                "samples"
+              ]
+            }
+          },
+          {
+            "name": "delivery_request",
+            "description": "Deliver exact original frames from the open video at native resolution. Identify frames by the frame_id or integer pts that catalog_search returned, and state the observable need the comparison serves. Each call returns the real PNG frames. Inspect specific original frames when you already have exact PTS or known frame IDs. Recovery and example: observer_guide(delivery_request).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "frame_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Frame identifiers from catalog_search. At most 8 per call."
+                },
+                "pts": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  },
+                  "description": "Integer source PTS values from catalog_search. At most 8 per call."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "What comparison or view this observation needs, for example \"compare cup presence before and after the pan\". A tool request alone is not an observable need."
+                }
+              },
+              "required": [
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "evidence_crop",
+            "description": "Crop or magnify a region of a previously received original. The derived PNG has a separate ID, coordinates and parent evidence ID. It is not a newly watched original. Magnify a native rectangle inside an already delivered original to check localized details. Recovery and example: observer_guide(evidence_crop).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "evidence_id": {
+                  "type": "string"
+                },
+                "native_xywh": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "scale": {
+                  "type": "number"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "evidence_id",
+                "native_xywh",
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "evidence_detail",
+            "description": "Read any field of a saved tool result, losslessly and in pages. Start at path=[] and follow field names or array indices. No cumulative query limit. Get saved full calculation data when a compact result omits coordinates or comparisons. Recovery and example: observer_guide(evidence_detail).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "result_ref": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "result_ref"
+              ]
+            }
+          },
+          {
+            "name": "evidence_graph",
+            "description": "Follow a catalogue frame through directly recorded comparisons and shared evidence roots. Edges carry scope and are only navigation. No images. Follow direct comparison and common evidence-root links from a catalogue frame. Recovery and example: observer_guide(evidence_graph).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "frame_id": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "frame_id"
+              ]
+            }
+          },
+          {
+            "name": "evidence_list",
+            "description": "List the evidence ids this session actually holds for the open video, one per delivered frame. Cite these in important visual claims. Re-citing an id costs nothing and does not re-deliver the image; only frames already delivered have an id. Recover IDs of actual original receipts before making a citation. Recovery and example: observer_guide(evidence_list).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                }
+              }
+            }
+          },
+          {
+            "name": "evidence_reference",
+            "description": "Inspect citation type, source time, parent original and allowed support scope. Citation membership alone does not establish any claim. Clarify original, derived, text, computed or external citation type and supported scope. Recovery and example: observer_guide(evidence_reference).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "ids"
+              ]
+            }
+          },
+          {
+            "name": "evidence_routes",
+            "description": "Find linked catalogue and local figure evidence, original and crop receipts, objects, states, revisions and text by source time. Filter by candidate, revision or root. Compare two times by nomination roles or follow graph neighbors. Results retain their support boundary. Find original and crop receipts, candidate views, saved relations, states, observations and timed clues. Recovery and example: observer_guide(evidence_routes). Use optional amr_node_id to focus on a known tree node.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "anchor_pts": {
+                  "type": "integer"
+                },
+                "hops": {
+                  "type": "integer"
+                },
+                "root": {
+                  "type": "string"
+                },
+                "relation": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "string"
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "revision_id": {
+                  "type": "string"
+                },
+                "compare_to_pts": {
+                  "type": "integer"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "channel": {
+                  "type": "string",
+                  "enum": [
+                    "catalogue",
+                    "original",
+                    "derived",
+                    "ocr",
+                    "asr",
+                    "subtitle",
+                    "semantic",
+                    "computed",
+                    "object",
+                    "state",
+                    "observation",
+                    "graph"
+                  ]
+                },
+                "amr_node_id": {
+                  "type": "string"
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "evidence_search",
+            "description": "Search nominated evidence by root, dimension, region, image-space relationship or role. A metadata match is not a verified object/action. Use delivery_request to see originals. Find nominated roots, regions, dimension roles or measurement relations in a range. Recovery and example: observer_guide(evidence_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "dimension": {
+                  "type": "string"
+                },
+                "root": {
+                  "type": "string"
+                },
+                "region": {
+                  "type": "string"
+                },
+                "relationship": {
+                  "type": "string"
+                },
+                "role": {
+                  "type": "string"
+                },
+                "xywh_analysis": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "description": "Region of interest in analysis image pixels, as x,y,width,height."
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          },
+          {
+            "name": "external_source",
+            "description": "Record that a conclusion came from a computation outside the image tools (shell, ffmpeg, hashing, diffing), and state what it can and cannot support. Pixel measurement can establish hashes, frame indices and brightness; it cannot establish object action, contact, intent or causality. Claims about those still need a delivered image. Preserve a declared measurement from another tool when it matters to a claim. Recovery and example: observer_guide(external_source).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "tool": {
+                  "type": "string",
+                  "description": "Tool used, for example ops_bash."
+                },
+                "purpose": {
+                  "type": "string",
+                  "description": "What the computation was for."
+                },
+                "supports": {
+                  "type": "string",
+                  "description": "What it actually establishes, for example \"frames 65-67 differ from frame 0\"."
+                }
+              },
+              "required": [
+                "tool",
+                "purpose",
+                "supports"
+              ]
+            }
+          },
+          {
+            "name": "frame_ocr",
+            "description": "Read printed text from one exact source frame. OCR output is timed metadata with native coordinates, and may be wrong. Use original images for visual claims. Read small printed labels at a particular original PTS; use a crop for visual validation. Recovery and example: observer_guide(frame_ocr).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts": {
+                  "type": "integer"
+                },
+                "language": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "pts"
+              ]
+            }
+          },
+          {
+            "name": "object_candidate",
+            "description": "Keep or list local object candidate views at exact PTS and native rectangles. A label may have multiple prototypes and recurrence, replacement or conflict hypotheses. This does not merge physical identities. Save source-stamped views, recurrence hypotheses or conflicting evidence under a local candidate. Recovery and example: observer_guide(object_candidate).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "add",
+                    "list"
+                  ]
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "identity_id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "view": {
+                  "type": "object",
+                  "properties": {
+                    "pts": {
+                      "type": "integer"
+                    },
+                    "native_xywh": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  },
+                  "required": [
+                    "pts",
+                    "native_xywh"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "prototype",
+                    "recurrence_candidate",
+                    "replacement_candidate",
+                    "conflict",
+                    "observed_view"
+                  ]
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          },
+          {
+            "name": "observation_coverage",
+            "description": "Report which source frames were actually delivered to this agent, from the delivery receipts rather than from intent. Distinguishes three states: the background was scanned, the catalogue nominated it, and this agent actually watched it. Query by time range and by zoom level. It never reports a whole-video unviewed ratio and never demands full coverage. Distinguish sampled, nominated and actually delivered time for a question. Recovery and example: observer_guide(observation_coverage).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                },
+                "zoom": {
+                  "type": "string",
+                  "enum": [
+                    "frames",
+                    "windows",
+                    "summary"
+                  ],
+                  "description": "frames lists each delivered source PTS; windows groups deliveries into contiguous passes; summary reports counts only. Defaults to windows."
+                },
+                "window_seconds": {
+                  "type": "number",
+                  "description": "Grouping width for the windows zoom, in seconds. Defaults to the sampling interval."
+                }
+              }
+            }
+          },
+          {
+            "name": "observation_dispute",
+            "description": "List or append a competing evidence interpretation on an immutable observation revision. It does not rewrite a finding. Use observation_record to revise after checking the alternatives. Read or register competing evidence for a particular immutable observation revision. Recovery and example: observer_guide(observation_dispute).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "revision_id": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "revision_id"
+              ]
+            }
+          },
+          {
+            "name": "observation_goal",
+            "description": "Record the observation goal for this session, or read the current ledger. A goal states what must be verified about the video; every later frame read and resample is filed against it, so an answer can show which evidence served which question. Name the evidence question or read the active purpose with empty arguments. Recovery and example: observer_guide(observation_goal).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "goal": {
+                  "type": "string",
+                  "description": "The observation goal to record. Omit to read the ledger instead of setting a goal."
+                }
+              }
+            }
+          },
+          {
+            "name": "observation_record",
+            "description": "List, create or revise an observation. Direct claims cite evidence IDs delivered in this session and video. Revisions preserve the old record and require its current revision ID. Add records when they help the task, with no fixed observation workflow. Create, list or revise a typed observation; append revisions when a claim changes. Recovery and example: observer_guide(observation_record).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "list",
+                    "create",
+                    "revise"
+                  ]
+                },
+                "observation_id": {
+                  "type": "string"
+                },
+                "supersedes_revision": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "direct",
+                    "inference",
+                    "unknown",
+                    "withdrawn"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "claim_scope": {
+                  "type": "string",
+                  "enum": [
+                    "visual",
+                    "visual_region",
+                    "ocr_text",
+                    "transcribed_audio",
+                    "subtitle_text",
+                    "stream_metadata",
+                    "measurement",
+                    "external_statement"
+                  ]
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "depends_on_revisions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          },
+          {
+            "name": "observation_review",
+            "description": "Inspect revision histories, upstream dependencies, downstream affected revisions and conflicts. Optional final claims are checked for citation type, shared original roots, and stale revision links. Semantic contradiction requires review. Check a draft for stale revisions, open disputes, duplicated source roots and citation scopes. Recovery and example: observer_guide(observation_review).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "observation_id": {
+                  "type": "string"
+                },
+                "revision_id": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "omitted_observation_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "final_claims": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "content": {
+                        "type": "string"
+                      },
+                      "evidence_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "revision_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "claim_scope": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "direct",
+                          "inference",
+                          "unknown"
+                        ]
+                      },
+                      "stated_details": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "required": [
+                      "content"
+                    ]
+                  }
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "observer_guide",
+            "description": "Read the short observer overview, an optional workflow topic, or one tool example. No image or source access. Understand the whole system or a particular tool before unfamiliar work. Recovery and example: observer_guide(observer_guide).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "tool": {
+                  "type": "string"
+                },
+                "topic": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "name": "relation_figure2",
+            "description": "Inspect Figure 1 region information and Figure 2 measured image-plane relationships. Catalogue PTS use frozen analysis rasters and nomination evidence. At a reread PTS, use an original receipt and optionally supply comparison PTS or native regions. Measure Figure 1 region information and Figure 2 2D relationships at a nominated or reread PTS. Recovery and example: observer_guide(relation_figure2).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts": {
+                  "type": "integer"
+                },
+                "incremental": {
+                  "type": "boolean"
+                },
+                "context_pts": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "regions_native": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  }
+                }
+              },
+              "required": [
+                "pts"
+              ]
+            }
+          },
+          {
+            "name": "semantic_search",
+            "description": "Search measured catalogue regions through the optional local CLIP model. Query in words. Returns text similarities and original PTS, without sending or changing the catalogue. Retrieve local CLIP suggestions from text when optional assets are configured. Recovery and example: observer_guide(semantic_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "query"
+              ]
+            }
+          },
+          {
+            "name": "source_resample",
+            "description": "Re-decode the original video over a chosen interval and deliver evenly spaced native frames. Use it where the index is too sparse or has no frame where the observation needs one. Frames come from the source file, never from earlier output. Reread the source at your chosen precision when coarse timing or coverage is insufficient. Recovery and example: observer_guide(source_resample).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Interval start in source seconds."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Interval end in source seconds; must be after start."
+                },
+                "count": {
+                  "type": "integer",
+                  "description": "Number of evenly spaced requests, paginated as needed. Defaults to 4."
+                },
+                "fps": {
+                  "type": "number",
+                  "description": "Requested sampling density in frames per second. Mutually exclusive with count."
+                },
+                "cursor": {
+                  "type": "integer",
+                  "description": "Use the returned next_cursor for the same range and sampling inputs."
+                },
+                "page_size": {
+                  "type": "integer",
+                  "description": "Transport page width of 1–8 originals. No cumulative limit."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "What this resample is meant to establish."
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "state_chain",
+            "description": "Record or query timed candidate states and relationships, with source citations, earlier revisions and unknown gaps. Select by candidate, relationship, time or source root. No automatic object continuity between samples. Record or find source-cited states and relations across a candidate history. Recovery and example: observer_guide(state_chain).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "add",
+                    "list"
+                  ]
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "related_candidate_id": {
+                  "type": "string"
+                },
+                "identity_id": {
+                  "type": "string"
+                },
+                "relationship": {
+                  "type": "string"
+                },
+                "phase": {
+                  "type": "string",
+                  "enum": [
+                    "initial",
+                    "change",
+                    "interaction",
+                    "final",
+                    "observation",
+                    "unknown"
+                  ]
+                },
+                "content": {
+                  "type": "string"
+                },
+                "pts": {
+                  "type": "integer"
+                },
+                "root": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "revision_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          },
+          {
+            "name": "video_open",
+            "description": "Index a local video into a reusable keyframe catalogue and bind it to this session. Re-opening the same file reuses the cached index. Later frame arguments must use the frame_id or pts values that this session catalogue tools returned. Bind a local source and construct or resume its source-versioned catalogue. Recovery and example: observer_guide(video_open).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Absolute path to a local video file that ffmpeg can decode."
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          },
+          {
+            "name": "video_text_search",
+            "description": "Find embedded subtitle text or optional local ASR in the video time range. Source type is labelled separately from visual evidence. Search embedded subtitle or optional ASR tracks by source time and text. Recovery and example: observer_guide(video_text_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "channel": {
+                  "type": "string",
+                  "enum": [
+                    "subtitle",
+                    "asr"
+                  ]
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "channel"
+              ]
+            }
+          },
+          {
+            "name": "visual_compare",
+            "description": "Compute independent 2D geometry, registered local residual, image quality and photometry for two exact PTS. Candidate correspondence does not establish identity, and no match leaves identity unknown. Compare two originals for concurrent hypotheses: phase, SIFT, photometry and registered residual. Recovery and example: observer_guide(visual_compare).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts_a": {
+                  "type": "integer"
+                },
+                "pts_b": {
+                  "type": "integer"
+                },
+                "include_matches": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "pts_a",
+                "pts_b"
+              ]
+            }
+          },
+          {
+            "name": "wave_query",
+            "description": "Query navigation cues derived from adjacent catalogued frames: where the measured counts rise, fall or plateau, where a relation signature changed, and which intervals were never observed. Returns no images and asserts no event. A cue is a reason to look at the original frames, never a finding. Look for discrete changes or candidate gaps to decide where to inspect. Recovery and example: observer_guide(wave_query).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                },
+                "signal": {
+                  "type": "string",
+                  "enum": [
+                    "all",
+                    "rise",
+                    "fall",
+                    "plateau",
+                    "equal_height_change",
+                    "peak",
+                    "gap",
+                    "transition"
+                  ],
+                  "description": "all returns ranked cues; rise and fall select count changes on either axis; plateau selects an unchanged relation count; equal_height_change selects a signature change at an unchanged count; peak selects a local maximum; gap selects unobserved intervals; transition is accepted for compatibility and currently yields no cues."
+                },
+                "cursor": {
+                  "type": "integer",
+                  "description": "Zero-based page offset. Defaults to 0."
+                },
+                "page_size": {
+                  "type": "integer",
+                  "description": "Cues per page, 1 to 30. Defaults to 12."
+                }
+              }
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795827780342,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795827780345,
+    "data": {
+      "title": "You are new to this",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795827794410,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_Hz5UXhI8TTDuN2kRxMeJ8515",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"evidence_routes\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_01_IIePOnjEQrbOPMz0a2al9623",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"source_resample\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_02_G3EZw9z1Kjm5UiKKMTRP9007",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"compare_object_views\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_03_3OEXgJT5XI9wHnwR7MWV0692",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"claim_verify\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_04_Up27p6MnAyIEOLfAFNpT1729",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"evidence_graph\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_05_mIHM4EhtaKHnVqrg0vXH1111",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"state_chain\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "876a52c1-7ad0-4f06-97e4-cf74745566e7"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "7e95a112-890f-44d0-855b-4021b3da8884"
+      },
+      "usage": {
+        "inputTokens": 7781,
+        "outputTokens": 2385,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 10166
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 14,
+    "time": 1795827794413,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_00_Hz5UXhI8TTDuN2kRxMeJ8515",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"evidence_routes\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 15,
+    "time": 1795827794423,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_Hz5UXhI8TTDuN2kRxMeJ8515"
+        },
+        "toolCallId": "call_00_Hz5UXhI8TTDuN2kRxMeJ8515",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"evidence_routes\",\"when\":\"Find original and crop receipts, candidate views, saved relations, states, observations and timed clues.\",\"example\":{\"anchor_pts\":\"$reread_pts\",\"compare_to_pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4},\"recovery\":\"Choose two different indexed or delivered PTS for a nomination comparison. Omit compare_to_pts for graph hops. Filter by candidate_id or revision_id where present; use result_ref for details.\",\"related\":\"relation_figure2\",\"boundary\":\"Nomination roles and shared roots help navigate. Same roles do not establish semantic redundancy or physical identity.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "03700905-6f56-4f8f-8e25-3e88c608b2cf"
+      }
+    },
+    "sourceEventSeqs": [
+      14
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 16,
+    "time": 1795827794424,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_01_IIePOnjEQrbOPMz0a2al9623",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"source_resample\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 17,
+    "time": 1795827794428,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_01_IIePOnjEQrbOPMz0a2al9623"
+        },
+        "toolCallId": "call_01_IIePOnjEQrbOPMz0a2al9623",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"source_resample\",\"when\":\"Reread the source at your chosen precision when coarse timing or coverage is insufficient.\",\"example\":{\"start\":1,\"end\":1.5,\"fps\":24,\"page_size\":4,\"reason\":\"Read local original frames to compare their order.\"},\"recovery\":\"Choose fps or count. Continue next_cursor with unchanged range and sampling fields.\",\"related\":\"relation_figure2\",\"boundary\":\"Originals attach at exact PTS; open intervals remain unobserved.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "04cac74e-945b-4db1-95cf-5f3678026fc9"
+      }
+    },
+    "sourceEventSeqs": [
+      16
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 18,
+    "time": 1795827794428,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_02_G3EZw9z1Kjm5UiKKMTRP9007",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"compare_object_views\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 19,
+    "time": 1795827794432,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_02_G3EZw9z1Kjm5UiKKMTRP9007"
+        },
+        "toolCallId": "call_02_G3EZw9z1Kjm5UiKKMTRP9007",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"compare_object_views\",\"when\":\"Use direct mode to compare object ROIs. Use A/B only with distinct reference_a and reference_b views, plus separate samples.\",\"example\":{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]},\"recovery\":\"MISSING_AB_REFERENCES means add both reference fields. DUPLICATE_AB_REFERENCES means change one reference, or use direct mode.\",\"related\":\"object_candidate\",\"boundary\":\"Foreground and excluded-context fits, holdout and residual. MAD fields are arithmetic means in 8-bit luma units. Median reprojection error is measured in analysis pixels. XB/XD are sampled candidates.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "977892d6-63c3-4e60-870f-11c69e1b79cd"
+      }
+    },
+    "sourceEventSeqs": [
+      18
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 20,
+    "time": 1795827794432,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_03_3OEXgJT5XI9wHnwR7MWV0692",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"claim_verify\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 21,
+    "time": 1795827794436,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_03_3OEXgJT5XI9wHnwR7MWV0692"
+        },
+        "toolCallId": "call_03_3OEXgJT5XI9wHnwR7MWV0692",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"claim_verify\",\"when\":\"Independently re-decode original citations or crop parents to check source, dimensions and pixels.\",\"example\":{\"evidence_ids\":[\"$ev0\"]},\"recovery\":\"Pass an original or crop ID, or a revision with citations. Use evidence_reference to inspect mixed types.\",\"related\":\"observation_review\",\"boundary\":\"Reports original integrity and separately identifies crops. Crop pixels and semantic support need their own check.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "041c2262-5c65-4a91-bbde-ffcd588bf206"
+      }
+    },
+    "sourceEventSeqs": [
+      20
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 22,
+    "time": 1795827794436,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_04_Up27p6MnAyIEOLfAFNpT1729",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"evidence_graph\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 23,
+    "time": 1795827794439,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_04_Up27p6MnAyIEOLfAFNpT1729"
+        },
+        "toolCallId": "call_04_Up27p6MnAyIEOLfAFNpT1729",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"evidence_graph\",\"when\":\"Follow direct comparison and common evidence-root links from a catalogue frame.\",\"example\":{\"frame_id\":\"$catalog_id\",\"page_size\":4},\"recovery\":\"Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts.\",\"related\":\"evidence_routes\",\"boundary\":\"Navigation edge provenance; common roots are dependent evidence.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "6211c90c-8de9-4868-b38c-7b923da79f0a"
+      }
+    },
+    "sourceEventSeqs": [
+      22
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 24,
+    "time": 1795827794440,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_05_mIHM4EhtaKHnVqrg0vXH1111",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"state_chain\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 25,
+    "time": 1795827794443,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_05_mIHM4EhtaKHnVqrg0vXH1111"
+        },
+        "toolCallId": "call_05_mIHM4EhtaKHnVqrg0vXH1111",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"state_chain\",\"when\":\"Record or find source-cited states and relations across a candidate history.\",\"example\":{\"action\":\"add\",\"candidate_id\":\"$candidate\",\"identity_id\":\"$view_id\",\"phase\":\"initial\",\"pts\":\"$p0\",\"content\":\"Source-stamped initial view.\",\"evidence_ids\":[\"$ev0\"],\"revision_ids\":[\"$revision\"]},\"recovery\":\"Adding a visible state requires an original at that PTS. Use identity_id only for its recorded exact view.\",\"related\":\"evidence_routes\",\"boundary\":\"Recorded claims and open gaps, not interpolation.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "4c1e6ced-6f35-44c7-ac42-dc874c263505"
+      }
+    },
+    "sourceEventSeqs": [
+      24
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 26,
+    "time": 1795827794443,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 27,
+    "time": 1795827794454,
+    "data": {
+      "turn": 1,
+      "step": 2
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 28,
+    "time": 1795827797332,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_FwRACQV0VP6ab1xLcdV63609",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"evidence_reference\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_01_YIPx1l7Vh0Zj2ks6NUxv7759",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"frame_ocr\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_02_j0jUAsZHsvQDJuZxiUpc0957",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"delivery_request\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_03_hw0DI3NEvGLggNZ0qssz8903",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"visual_compare\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_04_jr9dAO9GG5jwHMxrirsR2941",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"evidence_crop\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "1fcc4313-49f3-466b-9e7a-719396056580"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "68d0de6a-1665-44be-9edb-c1633918ed46"
+      },
+      "usage": {
+        "inputTokens": 1041,
+        "outputTokens": 370,
+        "cacheReadTokens": 10112,
+        "cacheWriteTokens": 0,
+        "totalTokens": 11523
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 29,
+    "time": 1795827797333,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "callId": "call_00_FwRACQV0VP6ab1xLcdV63609",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"evidence_reference\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 30,
+    "time": 1795827797336,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_FwRACQV0VP6ab1xLcdV63609"
+        },
+        "toolCallId": "call_00_FwRACQV0VP6ab1xLcdV63609",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"evidence_reference\",\"when\":\"Clarify original, derived, text, computed or external citation type and supported scope.\",\"example\":{\"ids\":[\"$ev0\",\"$crop\"]},\"recovery\":\"Use exact same-source IDs. For a crop, follow parent_evidence_id to the original.\",\"related\":\"claim_verify\",\"boundary\":\"The allowed scope and integrity receipt do not decide semantic support.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "65eff2fe-b51d-4d60-94cb-63e6c380f250"
+      }
+    },
+    "sourceEventSeqs": [
+      29
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 31,
+    "time": 1795827797337,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "callId": "call_01_YIPx1l7Vh0Zj2ks6NUxv7759",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"frame_ocr\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 32,
+    "time": 1795827797340,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_01_YIPx1l7Vh0Zj2ks6NUxv7759"
+        },
+        "toolCallId": "call_01_YIPx1l7Vh0Zj2ks6NUxv7759",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"frame_ocr\",\"when\":\"Read small printed labels at a particular original PTS; use a crop for visual validation.\",\"example\":{\"pts\":\"$p0\"},\"recovery\":\"Use one exact frame PTS. OCR dependencies or language packs may be unavailable.\",\"related\":\"evidence_crop\",\"boundary\":\"Text and OCR boxes are clues; quote only what appropriately verified source supports.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "1326923a-f129-451d-97f4-e8d54a52a3f7"
+      }
+    },
+    "sourceEventSeqs": [
+      31
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 33,
+    "time": 1795827797340,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "callId": "call_02_j0jUAsZHsvQDJuZxiUpc0957",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"delivery_request\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 34,
+    "time": 1795827797343,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_02_j0jUAsZHsvQDJuZxiUpc0957"
+        },
+        "toolCallId": "call_02_j0jUAsZHsvQDJuZxiUpc0957",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"delivery_request\",\"when\":\"Inspect specific original frames when you already have exact PTS or known frame IDs.\",\"example\":{\"pts\":[\"$p0\",\"$p1\"],\"reason\":\"Inspect the selected source views.\"},\"recovery\":\"PTS are source ticks, not seconds. For a time interval use source_resample.\",\"related\":\"evidence_crop\",\"boundary\":\"Native image receipt IDs support the pixels of particular exact samples.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "3ee6e6ac-306b-4b4e-9f17-6ac4310b6d93"
+      }
+    },
+    "sourceEventSeqs": [
+      33
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 35,
+    "time": 1795827797344,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "callId": "call_03_hw0DI3NEvGLggNZ0qssz8903",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"visual_compare\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 36,
+    "time": 1795827797347,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_03_hw0DI3NEvGLggNZ0qssz8903"
+        },
+        "toolCallId": "call_03_hw0DI3NEvGLggNZ0qssz8903",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"visual_compare\",\"when\":\"Compare two originals for concurrent hypotheses: phase, SIFT, photometry and registered residual.\",\"example\":{\"pts_a\":\"$p0\",\"pts_b\":\"$p1\"},\"recovery\":\"Pass two different exact original PTS; evidence_detail exposes full coordinates.\",\"related\":\"compare_object_views\",\"boundary\":\"Image-plane measurements, conditional on registration and overlap.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "8406e6ad-6e93-461d-952a-3ab945d1f387"
+      }
+    },
+    "sourceEventSeqs": [
+      35
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 37,
+    "time": 1795827797347,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "callId": "call_04_jr9dAO9GG5jwHMxrirsR2941",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"evidence_crop\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 38,
+    "time": 1795827797350,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_04_jr9dAO9GG5jwHMxrirsR2941"
+        },
+        "toolCallId": "call_04_jr9dAO9GG5jwHMxrirsR2941",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"evidence_crop\",\"when\":\"Magnify a native rectangle inside an already delivered original to check localized details.\",\"example\":{\"evidence_id\":\"$ev0\",\"native_xywh\":\"$region\",\"scale\":2,\"reason\":\"Inspect local visible structure.\"},\"recovery\":\"Use the full original ID and an in-bounds native rectangle. Reduce payload by narrowing the rectangle.\",\"related\":\"evidence_reference\",\"boundary\":\"A derived view of its known parent region, not an independent original.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "94b96186-b06a-4ad9-a1dc-6d5fb2ca2277"
+      }
+    },
+    "sourceEventSeqs": [
+      37
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 39,
+    "time": 1795827797350,
+    "data": {
+      "turn": 1,
+      "step": 2
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 40,
+    "time": 1795827797359,
+    "data": {
+      "turn": 1,
+      "step": 3
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 41,
+    "time": 1795827818045,
+    "data": {
+      "turn": 1,
+      "step": 3,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"summary\": \"Tool-selection quiz covering graph hops vs reread-by-tick, seconds vs PTS arguments, citation lineage vs integrity vs semantics, and ROI-local vs global 2D fit.\",\n  \"answers\": [\n    {\n      \"item\": 1,\n      \"choice\": \"Use evidence_graph only from the catalogued frame_id for its saved comparison neighbours. For the later non-catalogued tick, use evidence_routes with anchor_pts (or start/end) to find local receipts, and source_resample to decode originals there. From a delivered original: evidence_crop re-checks the saved crop; state_chain (list, by pts/candidate/revision) retrieves the state claim; frame_ocr at the exact PTS (or evidence_routes with an ocr/subtitle channel) retrieves the text clue. evidence_reference ties each handle's type and scope together.\",\n      \"args\": {\n        \"evidence_graph\": {\"frame_id\": \"$catalogue_frame_id\", \"page_size\": 8},\n        \"evidence_routes\": {\"anchor_pts\": \"$later_tick\", \"start\": \"$t1\", \"end\": \"$t2\", \"page_size\": 8},\n        \"source_resample\": {\"start\": \"$t1\", \"end\": \"$t2\", \"fps\": 8, \"reason\": \"Obtain originals at the later non-catalogued tick\"},\n        \"evidence_crop\": {\"evidence_id\": \"$new_original_ev\", \"native_xywh\": [\"$x\", \"$y\", \"$w\", \"$h\"], \"scale\": 2, \"reason\": \"Reconcile the saved crop against the reread original\"},\n        \"state_chain\": {\"action\": \"list\", \"pts\": \"$later_tick\", \"candidate_id\": \"$candidate\"},\n        \"frame_ocr\": {\"pts\": \"$later_tick\"},\n        \"evidence_reference\": {\"ids\": [\"$crop_ev\", \"$state_ev\", \"$ocr_ev\"]}\n      },\n      \"boundary\": \"Graph edges and shared roots are navigation/dependency, not identity or redundancy. The later tick has no catalogue handle, so it must be read via the source; crop, state and OCR receipts retain separate scopes and none alone establishes semantic support.\"\n    },\n    {\n      \"item\": 2,\n      \"choice\": \"The 2.0–2.4 value is a source-seconds interval, so pass it to source_resample (or catalog_search) as start/end floats. 25600 is an integer source PTS tick, so pass it to delivery_request as pts, or to frame_ocr/relation_figure2 as an exact PTS. Never use 25600 as a seconds boundary.\",\n      \"args\": {\n        \"source_resample\": {\"start\": 2.0, \"end\": 2.4, \"count\": 4, \"reason\": \"Read originals across the observation interval\"},\n        \"delivery_request\": {\"pts\": [25600], \"reason\": \"Inspect the original at exact native tick 25600\"}\n      },\n      \"boundary\": \"Seconds pick a decode interval; PTS is a timebase tick, so the two are not interchangeable without the source rate. source_resample leaves unrequested gaps between samples, and delivery_request returns only the exact tick; neither establishes that the interval and the tick show the same content.\"\n    },\n    {\n      \"item\": 3,\n      \"choice\": \"Recover lineage and scope with evidence_reference on both IDs: citation type, source time, parent_evidence_id and allowed support scope. Then run claim_verify on the crop and/or the citing revision to re-decode and compare source PNG SHA, PTS and dimensions. Expect the crop to be a derived view of the parent, not a second independent original.\",\n      \"args\": {\n        \"evidence_reference\": {\"ids\": [\"$crop_ev\", \"$parent_ev\"]},\n        \"claim_verify\": {\"evidence_ids\": [\"$crop_ev\", \"$parent_ev\"]}\n      },\n      \"boundary\": \"A fresh integrity check can confirm bytes, dimensions and parent linkage, but a verified parent does not verify the crop's pixels or that crop, state or text semantically supports the claim. Shared lineage also means the two citations are dependent, not corroborating, and identity/action still require delivered-image checks.\"\n    },\n    {\n      \"item\": 4,\n      \"choice\": \"Compare the fits, not just the patch: visual_compare on the two PTS for phase/SIFT geometry, photometry and registered residual, and compare_object_views in A/B mode with the patch ROI and the nearby background ROI as separate references plus pan-shifted samples. Read the foreground fit against the excluded-context/holdout fits, median reprojection error and residual per ROI; applicability is the registered overlap locally, not the whole frame.\",\n      \"args\": {\n        \"visual_compare\": {\"pts_a\": \"$pan_start_pts\", \"pts_b\": \"$pan_end_pts\", \"include_matches\": true},\n        \"compare_object_views\": {\n          \"mode\": \"ab\",\n          \"reference_a\": {\"pts\": \"$pan_start_pts\", \"native_xywh\": [\"$px\", \"$py\", \"$pw\", \"$ph\"]},\n          \"reference_b\": {\"pts\": \"$pan_start_pts\", \"native_xywh\": [\"$bx\", \"$by\", \"$bw\", \"$bh\"]},\n          \"samples\": [\n            {\"pts\": \"$pan_end_pts\", \"native_xywh\": [\"$px\", \"$py\", \"$pw\", \"$ph\"]},\n            {\"pts\": \"$pan_end_pts\", \"native_xywh\": [\"$bx\", \"$by\", \"$bw\", \"$bh\"]}\n          ]\n        }\n      },\n      \"boundary\": \"Both outputs are 2D image-plane measurements conditional on registration and overlap. A matching patch cannot establish object identity, 3D parallax/depth, contact, intent or causality, and the background's different fit does not by itself disprove the patch match; it only rules out one global pan model.\"\n    }\n  ]\n}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "76e53476-15f0-4de6-afba-8ea63218df36"
+              },
+              {
+                "type": "text"
+              }
+            ]
+          }
+        },
+        "id": "37eba4d9-b7b7-4801-a96d-0af4bfa64ec5"
+      },
+      "usage": {
+        "inputTokens": 657,
+        "outputTokens": 3794,
+        "cacheReadTokens": 11520,
+        "cacheWriteTokens": 0,
+        "totalTokens": 15971
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 42,
+    "time": 1795827818047,
+    "data": {
+      "turn": 1,
+      "step": 3
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 43,
+    "time": 1795827818048,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  }
+]

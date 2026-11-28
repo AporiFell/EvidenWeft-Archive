@@ -1,0 +1,460 @@
+{
+  "detour": {
+    "bounds": [
+      [
+        1000,
+        3000
+      ],
+      [
+        3800,
+        5800
+      ],
+      [
+        6600,
+        8600
+      ]
+    ],
+    "roles": [],
+    "relations": [],
+    "controls": [
+      {
+        "kind": "dissolve_visual_regime",
+        "pts": [
+          1000,
+          3000
+        ],
+        "witness_pts": [
+          800,
+          1000,
+          1800,
+          2400,
+          3000,
+          3200
+        ],
+        "note": "The full-raster blue texture blends gradually into a different yellow texture."
+      },
+      {
+        "kind": "dissolve_visual_regime",
+        "pts": [
+          3800,
+          5800
+        ],
+        "witness_pts": [
+          3600,
+          3800,
+          4600,
+          5200,
+          5800,
+          6000
+        ],
+        "note": "The yellow texture fades to the blue one; the interior is not a fully stable view."
+      },
+      {
+        "kind": "dissolve_visual_regime",
+        "pts": [
+          6600,
+          8600
+        ],
+        "witness_pts": [
+          6400,
+          6600,
+          7200,
+          8000,
+          8600,
+          8800
+        ],
+        "note": "Blue to yellow texture recurs. Context intervals keep separate IDs."
+      }
+    ]
+  },
+  "cut": {
+    "bounds": [
+      [
+        2800,
+        3000
+      ]
+    ],
+    "roles": [],
+    "relations": [],
+    "controls": [
+      {
+        "kind": "hard_cut_visual_regime",
+        "pts": [
+          2800,
+          3000
+        ],
+        "witness_pts": [
+          2600,
+          2800,
+          3000,
+          3200
+        ],
+        "note": "Different full-raster patterns on adjacent real frame addresses. No physical scene inventory."
+      }
+    ]
+  },
+  "camera": {
+    "bounds": [],
+    "roles": [],
+    "relations": [],
+    "controls": [
+      {
+        "kind": "presentation_change_only",
+        "pts": [
+          1550,
+          1600
+        ],
+        "witness_pts": [
+          1400,
+          1550,
+          1600,
+          1650
+        ],
+        "note": "The background texture changes, but the drawn structures are still present. Physical separation and useful context cut are not established."
+      },
+      {
+        "kind": "presentation_change_only",
+        "pts": [
+          2550,
+          2600
+        ],
+        "witness_pts": [
+          2400,
+          2550,
+          2600,
+          2650
+        ],
+        "note": "Background texture returns. Similar visual components and changed viewpoints are not scene identity."
+      }
+    ],
+    "evaluation_scope": "Constructed background retexture and viewpoint changes; no separate document-scene role."
+  },
+  "real_return": {
+    "bounds": [
+      [
+        559,
+        3910
+      ],
+      [
+        6703,
+        10055
+      ]
+    ],
+    "roles": [
+      {
+        "id": "bed_before",
+        "pts": [
+          0,
+          559
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "wall_first",
+        "pts": [
+          1676,
+          2793
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "sofa_initial",
+        "pts": [
+          3910,
+          4700
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "sofa_and_table",
+        "pts": [
+          4800,
+          6200
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "wall_return",
+        "pts": [
+          7821,
+          8379
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "bed_return",
+        "pts": [
+          10055,
+          11028
+        ],
+        "native_roi": null
+      }
+    ],
+    "relations": [
+      [
+        "bed_before",
+        "wall_first",
+        "sofa_initial"
+      ],
+      [
+        "sofa_and_table",
+        "wall_return",
+        "bed_return"
+      ]
+    ],
+    "controls": [
+      {
+        "kind": "observed_spatial_context_change",
+        "pts": [
+          559,
+          3910
+        ],
+        "witness_pts": [
+          0,
+          559,
+          1117,
+          1676,
+          2234,
+          2793,
+          3352,
+          3910,
+          4469
+        ],
+        "note": "A view with the bed gives way, via wall/doorway occlusion and partial visibility, to the area with the sofa. The precise crossing and absence of hidden cuts are unknown."
+      },
+      {
+        "kind": "observed_spatial_context_change",
+        "pts": [
+          6703,
+          10055
+        ],
+        "witness_pts": [
+          6145,
+          6703,
+          7262,
+          7821,
+          8379,
+          8938,
+          9497,
+          10055,
+          10614
+        ],
+        "note": "The sofa view is followed by a doorway/wall and a bed view. The similar bed view does not merge the open-ended appearances."
+      }
+    ]
+  },
+  "reel": {
+    "bounds": [
+      [
+        2500,
+        2600
+      ],
+      [
+        6500,
+        7600
+      ],
+      [
+        11500,
+        11600
+      ]
+    ],
+    "subcoarse_insert": {
+      "bound": [
+        13200,
+        13400
+      ],
+      "visible_only_at_pts": 13300
+    },
+    "roles": [
+      {
+        "id": "B_panel_before",
+        "pts": [
+          2800,
+          3300
+        ],
+        "native_roi": [
+          214,
+          22,
+          30,
+          24
+        ]
+      },
+      {
+        "id": "B_panel_on",
+        "pts": [
+          3400,
+          4600
+        ],
+        "native_roi": [
+          214,
+          22,
+          30,
+          24
+        ]
+      },
+      {
+        "id": "B_panel_after",
+        "pts": [
+          4800,
+          6000
+        ],
+        "native_roi": [
+          214,
+          22,
+          30,
+          24
+        ]
+      },
+      {
+        "id": "B_slider_before",
+        "pts": [
+          3000,
+          4500
+        ],
+        "native_roi": [
+          101,
+          103,
+          28,
+          25
+        ]
+      },
+      {
+        "id": "B_slider_near",
+        "pts": [
+          5200,
+          6100
+        ],
+        "native_roi": [
+          149,
+          102,
+          62,
+          30
+        ]
+      },
+      {
+        "id": "C_panel_before",
+        "pts": [
+          7800,
+          8500
+        ],
+        "native_roi": [
+          26,
+          55,
+          36,
+          36
+        ]
+      },
+      {
+        "id": "C_panel_on",
+        "pts": [
+          8700,
+          10300
+        ],
+        "native_roi": [
+          26,
+          55,
+          36,
+          36
+        ]
+      },
+      {
+        "id": "C_panel_after",
+        "pts": [
+          10600,
+          11200
+        ],
+        "native_roi": [
+          26,
+          55,
+          36,
+          36
+        ]
+      },
+      {
+        "id": "C_tab_before",
+        "pts": [
+          7800,
+          9400
+        ],
+        "native_roi": [
+          174,
+          93,
+          25,
+          16
+        ]
+      },
+      {
+        "id": "C_tab_near",
+        "pts": [
+          10100,
+          11100
+        ],
+        "native_roi": [
+          172,
+          122,
+          31,
+          33
+        ]
+      },
+      {
+        "id": "open_early",
+        "pts": [
+          0,
+          1800
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "open_late",
+        "pts": [
+          11900,
+          12900
+        ],
+        "native_roi": null
+      },
+      {
+        "id": "source_only_short_insert",
+        "pts": [
+          13300,
+          13300
+        ],
+        "native_roi": null
+      }
+    ],
+    "relations": [
+      [
+        "B_panel_before",
+        "B_panel_on",
+        "B_panel_after"
+      ],
+      [
+        "B_slider_before",
+        "B_slider_near"
+      ],
+      [
+        "C_panel_before",
+        "C_panel_on",
+        "C_panel_after"
+      ],
+      [
+        "C_tab_before",
+        "C_tab_near"
+      ]
+    ],
+    "controls": []
+  },
+  "real_pan": {
+    "bounds": [],
+    "roles": [],
+    "relations": [],
+    "controls": [],
+    "evaluation_scope": "Only registered fixed-space pan example; reviewed frames need not exhaust all real content."
+  },
+  "long_street": {
+    "bounds": [],
+    "roles": [],
+    "relations": [],
+    "controls": [],
+    "evaluation_scope": "Long mostly fixed view with local movement. Reviewed time windows are negative context controls, not dense annotations."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "stage": "EvidenWeft / VisuReach M2 M5 partial implementation stage 1",
+  "local_date": "2026-11-28",
+  "reports": {
+    "audit": "MODULE_AUDIT.md",
+    "technical_plan": "M2_M5_PLAN.md",
+    "stage_result": "STAGE1_REPORT.md",
+    "round7_closeout": "ROUND7_CLOSEOUT.md",
+    "architecture_section": "ARCHITECTURE_DELTA.md",
+    "architecture_receipt": "architecture_update.json",
+    "reproduce": "RUN_NOTES.md"
+  },
+  "reproducibility": {
+    "pre_prediction_hashes": "freeze.json",
+    "source_and_observed_roi_1": "inputs/paired/observations.json",
+    "source_and_observed_roi_2": "inputs/panning/observations.json",
+    "renderer_heldout_reference": "evaluation/renderer_truth.json",
+    "factorial_comparison": "evaluation/results.json",
+    "deterministic_arm_replay": "reproduction/verification.json",
+    "generated_native_photometric_counterexample": "photometric_control/result.json",
+    "local_counterexample_image": "evaluation/lookalike_counterexample.png",
+    "originals_and_comparison_roots_1": "first_run/paired/evidence.json",
+    "originals_and_comparison_roots_2": "first_run/panning/evidence.json",
+    "runtime_feature_switches": "query.mjs"
+  },
+  "acceptance": {
+    "ds_harness_original_and_candidate": "round7_retest/summary-verified.json",
+    "same_question_lock": "round7_retest/lock.json",
+    "module_understanding": "module_agent/independent/result.json",
+    "amr_plan": "amr_plan_retry/plan.json",
+    "amr_evidence_and_units": "engineering-retry/result.json"
+  },
+  "preserved_failures": {
+    "scope_plan": "amr_plan/failure.json",
+    "unusable_coarse_frame_in_graph": "engineering/result.json",
+    "first_round7_receipt_reader": "round7_retest/postprocess_failure.json",
+    "round7_preliminary_summary": "round7_retest/summary.json"
+  },
+  "scope_limit": "Supplied local episodes and ROI, two new synthetic full videos, a derived photometric control, one installed-plugin and AMR local engineering smoke. Only optional research outputs. Physical identity and final Agent understanding gains remain unresolved."
+}

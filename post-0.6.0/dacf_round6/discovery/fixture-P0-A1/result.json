@@ -1,0 +1,154 @@
+{
+  "case": "fixture",
+  "condition": "P0",
+  "arm": "A1",
+  "source_sha256": "e6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d",
+  "prompt": "Observe the assigned video at D:/codex/p1-transition/dacf_round5/inputs/fixture/source.mp4. Describe the opening image layout and cite an original you actually received. A brief answer suffices. Return a concise JSON object with facts (claim, kind, evidence_ids), open_questions and summary.",
+  "session": "d1526968-f500-46cb-aef7-49065e2127f6",
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [
+    {
+      "name": "video_open",
+      "callId": "call_00_1cQGSWyXkLe4IMgz7xMR0006",
+      "arguments": "{\"path\": \"D:/codex/p1-transition/dacf_round5/inputs/fixture/source.mp4\"}",
+      "step": 1
+    },
+    {
+      "name": "catalog_search",
+      "callId": "call_00_nlYmCP6cOxirG2erGJQE5407",
+      "arguments": "{\"mode\": \"earliest\", \"page_size\": 8}",
+      "step": 2
+    },
+    {
+      "name": "observation_goal",
+      "callId": "call_01_c1zkKlBGbPU497jlOpDc0498",
+      "arguments": "{\"goal\": \"Describe the opening image layout and cite an original frame actually delivered from the assigned video.\"}",
+      "step": 2
+    },
+    {
+      "name": "delivery_request",
+      "callId": "call_00_yL9Rw1e51HowrEASmwmU2964",
+      "arguments": "{\"pts\": [0, 12800], \"reason\": \"Inspect the opening image layout at the first frame and one second into the video, including the principal subject and background arrangement.\"}",
+      "step": 3
+    },
+    {
+      "name": "observation_record",
+      "callId": "call_00_UhgegGb94waHzvDUXxvG6436",
+      "arguments": "{\"action\": \"create\", \"kind\": \"direct\", \"claim_scope\": \"visual\", \"content\": \"At the opening frame, the image is a flat gray-beige field with four prominent simple forms: a dark horizontal framed panel in the upper left containing a small green dot near its upper right; a blue framed rectangle in the lower left; a tall gray framed vertical rectangle near the center; and a small red knob with a gray projection at the lower right. A few faint hollow circular marks are scattered across the background.\", \"evidence_ids\": [\"ev-cf1d00738e95\"], \"reason\": \"Describe the layout visible in the first delivered original frame.\"}",
+      "step": 4
+    }
+  ],
+  "images": [
+    {
+      "ordinal": 1,
+      "event_index": 27,
+      "attachment": {
+        "attachmentId": "sha256:ab005df0cf869dbd8c2f30755322a305a5aa76e568b6862da22843ee8de60280",
+        "mediaType": "image/png",
+        "bytes": 158749,
+        "width": 640,
+        "height": 360,
+        "name": "frame_0.png"
+      },
+      "evidence_id": "ev-cf1d00738e95",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 2,
+      "event_index": 27,
+      "attachment": {
+        "attachmentId": "sha256:cb8bbf022ec6c335ded4edf2df49dbcbf7fd6e00ec92332b685ad7613912c1fc",
+        "mediaType": "image/png",
+        "bytes": 158769,
+        "width": 640,
+        "height": 360,
+        "name": "frame_25.png"
+      },
+      "evidence_id": "ev-cbd400d1277d",
+      "followed_by_model_reply": true
+    }
+  ],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 732,
+      "text": "Video bound: 14s, 640x360, 350 source frames, 37 catalogued keyframes from 71 sampled at 5 fps, full density. Nominations D1:26 D2:46 D3:25 D5:9 D6:8. Times are source PTS seconds (time_base 1/12800). Built a new index.\nUse the catalogue, wave and unviewed axis to navigate. Figure 1 summarizes observed regions; Figure 2 measures projected relationships. Exact original reads can use any valid PTS or your chosen interval and density. Candidate views, state chains and revision review connect receipts without proving physical identity. Originals, crops, calculations and text clues have different support. Choose your own evidence, tools and stopping point. Call observer_guide with a tool name or topic for examples and recovery.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 20,
+      "metadata_bytes": 1363,
+      "text": "71 frame(s) in 0-14s.\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:0:0:1/12800 | 0s pts=0 source_frame=0 | [D6] endpoint\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:5:2560:1/12800 | 0.2s pts=2560 source_frame=5 | sampled, not nominated\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:10:5120:1/12800 | 0.4s pts=5120 source_frame=10 | sampled, not nominated\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:15:7680:1/12800 | 0.6s pts=7680 source_frame=15 | sampled, not nominated\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:20:10240:1/12800 | 0.8s pts=10240 source_frame=20 | sampled, not nominated\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:25:12800:1/12800 | 1s pts=12800 source_frame=25 | sampled, not nominated\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:30:15360:1/12800 | 1.2s pts=15360 source_frame=30 | sampled, not nominated\ne6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d:35:17920:1/12800 | 1.4s pts=17920 source_frame=35 | sampled, not nominated\nnext_cursor=8\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"e6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 22,
+      "metadata_bytes": 377,
+      "text": "Goal: Describe the opening image layout and cite an original frame actually delivered from the assigned video.\nOpened observation task task-mwz4a0l3-t5r6. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 27,
+      "metadata_bytes": 541,
+      "text": "Delivered 2 original frame(s) at native 640x360 from source e6f5b159a5c5f2a3.\n1. 0s pts=0 time_base=1/12800 source_frame=0 640x360 png_sha256=d42b094365d53f88 evidence_id=ev-cf1d00738e95\n2. 1s pts=12800 source_frame=25 640x360 evidence_id=ev-cbd400d1277d (off-index: sampled but never nominated)\nObservable need: Inspect the opening image layout at the first frame and one second into the video, including the principal subject and background arrangement.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "error": false,
+      "images": 2,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 32,
+      "metadata_bytes": 1279,
+      "text": "{\"event\":\"observation_revision\",\"observation_id\":\"ec51a4a9-2ecc-4d07-b708-0aa473ca355b\",\"revision_id\":\"1548327f-0c89-435d-b2c9-95df139dff63\",\"supersedes_revision\":null,\"kind\":\"direct\",\"content\":\"At the opening frame, the image is a flat gray-beige field with four prominent simple forms: a dark horizontal framed panel in the upper left containing a small green dot near its upper right; a blue framed rectangle in the lower left; a tall gray framed vertical rectangle near the center; and a small red knob with a gray projection at the lower right. A few faint hollow circular marks are scattered across the background.\",\"claim_scope\":\"visual\",\"evidence_ids\":[\"ev-cf1d00738e95\"],\"evidence_refs\":[{\"id\":\"ev-cf1d00738e95\",\"type\":\"original\",\"allowed_scopes\":[\"visual\",\"visual_region\"],\"pts\":0,\"source_frame\":0,\"seconds\":0,\"time_base\":\"1/12800\",\"integrity\":\"source_receipt\"}],\"reason\":\"Describe the layout visible in the first delivered original frame.\",\"task_id\":\"task-mwz4a0l3-t5r6\",\"depends_on_revisions\":[],\"video_sha256\":\"e6f5b159a5c5f2a3ae4bc575aa8b3dc4680efe4a48697dec09fe096a9b368a9d\",\"at\":\"2026-11-27T15:09:18.752Z\",\"result_ref\":\"vo-20dd514f064a98dcdbfe7298ef1d7811b8ee25f79e2b90011c6ee97510b753ad\",\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    }
+  ],
+  "usage": {
+    "inputTokens": 9943,
+    "outputTokens": 1733,
+    "cacheReadTokens": 34048,
+    "cacheWriteTokens": 0,
+    "totalTokens": 45724
+  },
+  "answer": {
+    "facts": [
+      {
+        "claim": "At 0s the opening image is a flat gray-beige field with four main forms: a dark horizontal framed panel in the upper left containing a small green dot, a blue framed rectangle in the lower left, a tall gray framed vertical rectangle near the center, and a small red knob with a gray projection at the lower right; a few faint hollow circular marks are scattered on the background.",
+        "kind": "direct visual observation",
+        "evidence_ids": [
+          "ev-cf1d00738e95"
+        ]
+      }
+    ],
+    "open_questions": [
+      "None for this brief; later changes in the layout were not assessed."
+    ],
+    "summary": "The opening frame shows a sparse, static arrangement of simple panels and a small red object against a plain gray-beige background."
+  },
+  "answer_text": "{\"facts\":[{\"claim\":\"At 0s the opening image is a flat gray-beige field with four main forms: a dark horizontal framed panel in the upper left containing a small green dot, a blue framed rectangle in the lower left, a tall gray framed vertical rectangle near the center, and a small red knob with a gray projection at the lower right; a few faint hollow circular marks are scattered on the background.\",\"kind\":\"direct visual observation\",\"evidence_ids\":[\"ev-cf1d00738e95\"]}],\"open_questions\":[\"None for this brief; later changes in the layout were not assessed.\"],\"summary\":\"The opening frame shows a sparse, static arrangement of simple panels and a small red object against a plain gray-beige background.\"}",
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ],
+  "seconds": 43.031
+}

@@ -1,0 +1,280 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795795763299,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795795763301,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795795763302,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795795763304,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"frame_ocr\":[\"Run/query OCR at an exact source sample for printed text Optional language/dependency, boxes/text clues with source scope; verify with received original/crop Different from embedded subtitle or ASR, missing OCR result isn't absence of visible text\",{\"pts\":\"$p0\"},{\"pts\":\"$p0\"}],\"video_text_search\":[\"Search timed subtitle or optional ASR source channels Track/segment provenance with time, no frame depiction proof; dependency can be missing frame_ocr for visual inscriptions; quoted text doesn't establish visual execution of action\",{\"channel\":\"subtitle\",\"start\":0,\"end\":8},{\"channel\":\"subtitle\",\"start\":0,\"end\":8}],\"observation_record\":[\"Append, list, revise source-scoped statements and dependencies Immutable old revisions, reason/current supersedes/ids; explicit semantics come from observer Observation mutation not semantic adjudication; support exact receipts and keep unknowns\",{\"action\":\"list\",\"page_size\":4},{\"action\":\"list\",\"page_size\":4}]},\"rows\":[[1,\"video_text_search\",[\"Spoken words and captions are invisible to image tools; this searches subtitle or ASR text by source time while keeping track type separate from pixels.\",\"frame_ocr reads printed text in one frame; video_text_search reads supplied transcript tracks across an interval.\",\"Timed transcript matches and whether a subtitle or ASR track exists.\",\"Transcript may be absent, wrong or unaligned; it cannot prove a visible action or who is on screen.\"],[[\"A panel discussion must be cut at the moment a participant promises a deadline.\",\"Phrase gist next Friday and an approximate half-hour range.\",\"When exactly was the promise made?\",\"Search the subtitle channel over that range, then deliver the hit frame to see who spoke.\",\"Timed transcript hits.\",\"The phrase occurs in the transcript at that time.\",\"Whether the audio truly said it and whether the visible speaker matches.\"],[\"A tutorial may be silent with burned-in captions or may carry a subtitle track; the quoting method depends on which.\",\"No prior knowledge of tracks.\",\"Is there an embedded subtitle or ASR track at all?\",\"Probe both channels on a common word; empty results plus track metadata separate no-track from no-match.\",\"Track status and any hits.\",\"Whether a text track exists and matches.\",\"Whether burned-in on-screen text exists; that is a pixel question for frame_ocr.\"],[\"A multilingual compilation may mention a model number, and ASR spells numbers unreliably.\",\"Approximate range and the spoken form of the model.\",\"Which segment mentions the model?\",\"Search subtitles for the spoken form, then OCR the frame where a slide shows the number and compare.\",\"Candidate segment times plus track type.\",\"A segment shortlist.\",\"Exact digits; transcript spelling is unreliable, so the printed frame decides.\"],[\"An ASR line says now I am closing the valve, and the observer claims the valve visibly closes.\",\"Transcript line with its time.\",\"Did the valve close on screen?\",\"Wrong: transcript is speech metadata; it cannot show visible contact or valve state.\",\"Narration misused as visual evidence.\",\"Only that the words occur in the track.\",\"Actual valve state, timing, and whether the speaker acted.\"],[\"The target is a printed safety poster in a silent clip with no speech at all.\",\"PTS where the poster is clearly framed.\",\"What does the poster say?\",\"frame_ocr on the frame or a crop is the right route; subtitle and ASR search would return nothing.\",\"No text-track query.\",\"No new claim.\",\"The wording still needs OCR and visual validation.\"]]],[2,\"frame_ocr\",[\"Tiny printed labels and displays resist casual viewing; this reads characters at one exact PTS with box coordinates, but can misread.\",\"video_text_search reads supplied subtitle or ASR tracks over time; frame_ocr reads pixels in a single frame.\",\"A candidate character string and text-box locations at that frame.\",\"OCR can be wrong or unavailable; it does not establish the device's meaning, state or that an action occurred.\"],[[\"A workshop video shows a digital multimeter display that changes during probing.\",\"Candidate PTS just before and after a probe touch.\",\"What digits are displayed at each moment?\",\"OCR each PTS, compare strings, magnify the display through evidence_crop for visual validation.\",\"Digit strings with box coordinates per frame.\",\"A candidate reading changed from one string to another between frames.\",\"Whether probe contact caused it; OCR may confuse digits and minus signs.\"],[\"Packaging rotates in front of the camera and a batch or lot code must be quoted.\",\"A PTS where the code faces the camera.\",\"What is the lot code?\",\"Crop the panel and OCR, then check the delivered crop image before quoting.\",\"Candidate code string.\",\"The quoted code appears in that frame, if validated.\",\"Whether the code matches the physical object beyond the frame; smeared frames return garbage.\"],[\"A lecture deck has no subtitles and the observer must segment the talk by slide titles.\",\"Coarse catalogue plus approximate times where slides change.\",\"Which title heads each segment?\",\"OCR frames just after transitions and keep only high-confidence readings tied to those frames.\",\"Title strings keyed to times.\",\"A candidate agenda structure.\",\"The speaker's argument; thin fonts misread and OCR is no substitute for listening.\"],[\"A door sign is OCR'd as reading EXIT, and the observer claims participants evacuated through that door.\",\"OCR string EXIT at one PTS.\",\"Did people leave through that door?\",\"Wrong: OCR establishes printed characters, not behavior; the door may never be used.\",\"A text receipt stretched into an action claim.\",\"The sign text at most.\",\"Evacuation, route, and any people.\"],[\"A spoken phrase must be located in a talk that has an embedded subtitle track.\",\"video_text_search already found the phrase at 12.4 seconds.\",\"What exactly was said and when?\",\"The transcript answer is sufficient; OCR of burned-in captions would be redundant.\",\"Timed subtitle text reused.\",\"Quote as transcript text.\",\"Whether the subtitle matches the audio exactly, and non-speech detail.\"]]],[3,\"video_text_search\",[\"Exact wording and timing may exist in subtitles or speech but not in pixels the reviewer can search; this queries timed text channels.\",\"frame_ocr reads a visible inscription at one sample, while video_text_search returns timed speech or subtitle segments.\",\"Timed occurrence of wording in a subtitle or ASR channel with provenance.\",\"No frame depiction; ASR is optional and fallible, the dependency may be missing, and a quote does not prove action.\"],[[\"A safety review needs the timestamp of the phrase valve closed in a maintenance recording.\",\"The exact quoted phrase and recording bounds.\",\"Where does the subtitle carry this phrase?\",\"Search the subtitle channel, then hand the timestamp to playback review.\",\"Matching timed subtitle segment with provenance.\",\"That the phrase occurs in subtitle text at that time.\",\"Whether the valve was visibly closed.\"],[\"No subtitle file exists, but a speaker may name a street during a drive.\",\"A possible street name, a clip interval and optional ASR availability.\",\"Is the street name spoken, and when?\",\"Query ASR; if the dependency is missing, report a gap rather than infer speech.\",\"A timed ASR segment or missing-dependency status.\",\"A tentative spoken mention if ASR returned it.\",\"Exact pronunciation, transcription accuracy or visual location.\"],[\"Two similar caption lines mention a power-down and the reviewer needs the one with do not energize.\",\"Two candidate subtitle segments and the exact warning phrase.\",\"Which timestamp carries the warning wording?\",\"Search the subtitle channel for the phrase to disambiguate, then use that timestamp to align captions.\",\"The precise timed segment containing the phrase.\",\"Which caption segment has that wording.\",\"Whether the instruction was followed or shown.\"],[\"A subtitle line says door opens, so the observer claims the door is visibly opening.\",\"A timed subtitle result quoting door opens.\",\"Does the video depict the door opening?\",\"Wrong: subtitle and ASR text tracks do not prove frame depiction or executed action.\",\"A quoted timed segment.\",\"Caption or transcript content at that time.\",\"Visible action, cause or audio-video alignment.\"],[\"The question concerns a printed notice, not speech, and the notice is visible at a known frame.\",\"Exact source tick and rough region.\",\"What does the notice say?\",\"Text search covers subtitle and ASR only; use frame_ocr at the exact sample.\",\"OCR candidates and boxes for the notice.\",\"Possible printed wording in the frame.\",\"Spoken commentary or intent.\"]]],[4,\"observation_record\",[\"Turns a watched moment into a durable, evidence-cited claim that can be revised without erasing what was previously asserted; otherwise chat memory loses which frame supported which wording.\",\"observation_dispute also preserves disagreement, but dispute appends an alternative to a frozen revision; record creates or supersedes the authoritative claim itself.\",\"A time-scoped observation, its kind, citation links, and revision lineage.\",\"It archives assertions; it does not validate pixels, identity, contact, cause, or truth.\"],[[\"Courier leaves a parcel during a brief porch visit.\",\"Delivered frames at 10:02 and 10:05 show the parcel absent then present; both have evidence IDs.\",\"How can both states stay sourced while the later claim is refined?\",\"Create a direct visual record for 10:02; revise with the current revision ID to assert presence at 10:05, citing both receipts.\",\"A two-revision trail with scope, evidence IDs, and a supersedes link.\",\"Parcel state as asserted at those cited moments.\",\"Who placed it, contact, intent, or later removal.\"],[\"A kettle occludes a mug; the first angle suggests a handle, the second resolves it.\",\"An early partial-handle frame and a later full-handle frame, both delivered.\",\"How can a tentative inference be preserved and later upgraded to direct observation?\",\"Record kind=inference with visual_region scope; on the later frame revise with supersedes and add the new evidence.\",\"A history showing the inference superseded by a direct scoped claim.\",\"The observer's documented change in interpretation at specific times.\",\"Whether both glimpses show the same mug or whether it moved.\"],[\"A medicine carton label is read as two different lot numbers.\",\"A whole-frame receipt and a magnified crop receipt with visible print.\",\"How should an OCR reading be asserted and corrected without silent alteration?\",\"Create an ocr_text claim citing the crop, then revise with the current revision ID after a cleaner crop changes the reading.\",\"An OCR-scope revision trail with both readings and their citations.\",\"What text was recorded from the image at each revision.\",\"The actual carton print or correct lot number beyond image legibility.\"],[\"Two similar vans appear 20 minutes apart.\",\"Two frame receipts and matching color and body style.\",\"Is this the same van returning?\",\"Wrong: record is an assertion log, not an identity method; marking 'same van' direct without continuity evidence dresses a guess as fact.\",\"A confident direct record with no identity support.\",\"Only that the observer made that claim.\",\"Vehicle identity across the two times.\"],[\"A lamp flicker lasts one frame during a pan.\",\"Two adjacent receipts and a visual_compare result already measuring the brightness change.\",\"Must this transient become a formal observation?\",\"Skip: the comparison already documents the local change, and no downstream claim depends on a persistent record.\",\"No observation record; the comparison receipt remains the evidence.\",\"The existing measured change stands alone.\",\"Whether the flicker is a light fault or a compression artifact.\"]]],[5,\"frame_ocr\",[\"Printed text at a known frame is hard to read and is absent from speech channels; this runs or queries OCR on that exact sample.\",\"video_text_search reads timed subtitle or ASR channels, while frame_ocr reads printed pixels at one exact sample.\",\"Tentative OCR text and boxes detected at the exact sample, pending visual confirmation.\",\"OCR can misread, covers one sample, missing output is not absence of text, and it cannot capture speech.\"],[[\"A bilingual station sign appears briefly and a route decision depends on its printed destination.\",\"Exact tick, rough sign region and two candidate languages.\",\"Which language and destination text are printed?\",\"Run OCR at the sample with a language hint, then confirm on a delivered crop.\",\"OCR text and boxes in one language, or an unavailable status.\",\"Tentative printed destination tokens at that frame.\",\"Correct reading if blurred and whether the sign governs the route.\"],[\"A machine display at a precise instant may show a fault code rather than a run status.\",\"Exact tick and an earlier OCR row for that tick.\",\"What tokens and boxes did that OCR pass record?\",\"Query the existing OCR result rather than rerun; use its boxes to crop the display for a check.\",\"Cached OCR text, boxes and sample scope.\",\"What OCR previously detected at that sample.\",\"Whether the code is correct or the machine truly faulted.\"],[\"A batch prefix on a small shipping label must be transcribed for reconciliation.\",\"Exact close-up tick and the expected character set.\",\"What alphanumeric prefix is printed?\",\"OCR the tick, then verify ambiguous glyphs against a native crop.\",\"Candidate prefix characters with boxes.\",\"A proposed label reading.\",\"Exact characters where contrast or glyph shape is ambiguous.\"],[\"OCR returns no text on a dark control panel, so the observer concludes the panel had no warning label.\",\"One empty OCR result at an exact tick.\",\"Was the panel unlabeled?\",\"Wrong: a missing OCR result is not absence of visible text; contrast and recognition limits matter.\",\"Empty or unavailable OCR output.\",\"Only that OCR detected no text at that sample.\",\"Visible inscriptions and their meaning.\"],[\"The needed words were spoken and the question is whether a subtitle line exists.\",\"A remembered phrase and a source interval.\",\"When does the phrase occur in the text channel?\",\"OCR reads pixels, not speech; use video_text_search on subtitle or ASR.\",\"A timed subtitle or ASR segment.\",\"Text-channel occurrence and time.\",\"Whether the visuals depict the spoken action.\"]]],[6,\"observation_record\",[\"Difficulty: keeping a precise claim attached to exact receipts while later corrections stay auditable; silent edits erase what was known when.\",\"observation_review checks saved claims; observation_record mutates the ledger and preserves superseded versions.\",\"A scoped, evidence-cited observer statement with revision lineage.\",\"No truth guarantee, semantic resolution, or inference beyond cited times and regions.\"],[[\"A package label is legible in one delivered frame, but one edge character is unclear.\",\"Exact original receipt and a regional crop receipt; no prior observation.\",\"How can the label reading be saved without claiming more than this frame shows?\",\"Create a direct visual_region record citing both receipts and naming the unresolved character.\",\"Immutable revision with scope, citations, and explicit unknown.\",\"The observer read that label region at that time.\",\"Whether the wording persists or the edge glyph is meaningful.\"],[\"An earlier inference says a worker held a wrench, but a clearer later original shows a bottle.\",\"Old inference revision, later original, and crop.\",\"Should the old inference be overwritten or amended?\",\"Use revise with supersedes_revision and the new receipt, keeping both times visible.\",\"New revision supersedes the old one; history remains.\",\"The later, better-supported interpretation is documented.\",\"Whether the item changed between times or is the same object.\"],[\"Spoken audio says four, and four visible markers appear in the frame.\",\"Transcribed audio receipt, original frame, and an earlier region revision.\",\"Is the spoken count visibly matched without calling it direct sight?\",\"Create an inference with scope measurement, cite audio and frame, and depend on the earlier revision.\",\"Cross-modal inference with dependencies, not a direct visual fact.\",\"A documented correspondence between the cited words and visible count.\",\"Whether the speaker meant those markers and whether the count holds across the clip.\"],[\"A reviewer wants to settle a continuity dispute by adding a direct record that supersedes the contrary claim.\",\"Two conflicting observations and an ambiguous crop.\",\"Can a new record decide which observation is right?\",\"Wrong: the record is a provenance ledger, not adjudication; a direct label with no matching receipt and silent supersession hides the conflict.\",\"An unsupported latest revision while the old one remains.\",\"Only that a position was restated.\",\"Which observation is correct and whether continuity holds.\"],[\"A current revision already covers the exact claim with matching receipts and no new samples.\",\"Stable revision and exact evidence.\",\"Is a second identical entry needed?\",\"No; it duplicates rather than evidences; review the package only if consistency is questioned.\",\"No new revision; the existing one stands.\",\"The existing scoped statement remains unchanged.\",\"Anything outside its cited scope.\"]]]]}"
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "a15a52a3-1114-4e3b-af92-32de6ec59274"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795795763306,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795795763306,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795795763341,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795795763344,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\dacf_round7\\grading-compact\\g01\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "5ba0938c-fc58-454c-91fa-0940f0494afb"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795795763345,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"frame_ocr\":[\"Run/query OCR at an exact source sample for printed text Optional language/dependency, boxes/text clues with source scope; verify with received original/crop Different from embedded subtitle or ASR, missing OCR result isn't absence of visible text\",{\"pts\":\"$p0\"},{\"pts\":\"$p0\"}],\"video_text_search\":[\"Search timed subtitle or optional ASR source channels Track/segment provenance with time, no frame depiction proof; dependency can be missing frame_ocr for visual inscriptions; quoted text doesn't establish visual execution of action\",{\"channel\":\"subtitle\",\"start\":0,\"end\":8},{\"channel\":\"subtitle\",\"start\":0,\"end\":8}],\"observation_record\":[\"Append, list, revise source-scoped statements and dependencies Immutable old revisions, reason/current supersedes/ids; explicit semantics come from observer Observation mutation not semantic adjudication; support exact receipts and keep unknowns\",{\"action\":\"list\",\"page_size\":4},{\"action\":\"list\",\"page_size\":4}]},\"rows\":[[1,\"video_text_search\",[\"Spoken words and captions are invisible to image tools; this searches subtitle or ASR text by source time while keeping track type separate from pixels.\",\"frame_ocr reads printed text in one frame; video_text_search reads supplied transcript tracks across an interval.\",\"Timed transcript matches and whether a subtitle or ASR track exists.\",\"Transcript may be absent, wrong or unaligned; it cannot prove a visible action or who is on screen.\"],[[\"A panel discussion must be cut at the moment a participant promises a deadline.\",\"Phrase gist next Friday and an approximate half-hour range.\",\"When exactly was the promise made?\",\"Search the subtitle channel over that range, then deliver the hit frame to see who spoke.\",\"Timed transcript hits.\",\"The phrase occurs in the transcript at that time.\",\"Whether the audio truly said it and whether the visible speaker matches.\"],[\"A tutorial may be silent with burned-in captions or may carry a subtitle track; the quoting method depends on which.\",\"No prior knowledge of tracks.\",\"Is there an embedded subtitle or ASR track at all?\",\"Probe both channels on a common word; empty results plus track metadata separate no-track from no-match.\",\"Track status and any hits.\",\"Whether a text track exists and matches.\",\"Whether burned-in on-screen text exists; that is a pixel question for frame_ocr.\"],[\"A multilingual compilation may mention a model number, and ASR spells numbers unreliably.\",\"Approximate range and the spoken form of the model.\",\"Which segment mentions the model?\",\"Search subtitles for the spoken form, then OCR the frame where a slide shows the number and compare.\",\"Candidate segment times plus track type.\",\"A segment shortlist.\",\"Exact digits; transcript spelling is unreliable, so the printed frame decides.\"],[\"An ASR line says now I am closing the valve, and the observer claims the valve visibly closes.\",\"Transcript line with its time.\",\"Did the valve close on screen?\",\"Wrong: transcript is speech metadata; it cannot show visible contact or valve state.\",\"Narration misused as visual evidence.\",\"Only that the words occur in the track.\",\"Actual valve state, timing, and whether the speaker acted.\"],[\"The target is a printed safety poster in a silent clip with no speech at all.\",\"PTS where the poster is clearly framed.\",\"What does the poster say?\",\"frame_ocr on the frame or a crop is the right route; subtitle and ASR search would return nothing.\",\"No text-track query.\",\"No new claim.\",\"The wording still needs OCR and visual validation.\"]]],[2,\"frame_ocr\",[\"Tiny printed labels and displays resist casual viewing; this reads characters at one exact PTS with box coordinates, but can misread.\",\"video_text_search reads supplied subtitle or ASR tracks over time; frame_ocr reads pixels in a single frame.\",\"A candidate character string and text-box locations at that frame.\",\"OCR can be wrong or unavailable; it does not establish the device's meaning, state or that an action occurred.\"],[[\"A workshop video shows a digital multimeter display that changes during probing.\",\"Candidate PTS just before and after a probe touch.\",\"What digits are displayed at each moment?\",\"OCR each PTS, compare strings, magnify the display through evidence_crop for visual validation.\",\"Digit strings with box coordinates per frame.\",\"A candidate reading changed from one string to another between frames.\",\"Whether probe contact caused it; OCR may confuse digits and minus signs.\"],[\"Packaging rotates in front of the camera and a batch or lot code must be quoted.\",\"A PTS where the code faces the camera.\",\"What is the lot code?\",\"Crop the panel and OCR, then check the delivered crop image before quoting.\",\"Candidate code string.\",\"The quoted code appears in that frame, if validated.\",\"Whether the code matches the physical object beyond the frame; smeared frames return garbage.\"],[\"A lecture deck has no subtitles and the observer must segment the talk by slide titles.\",\"Coarse catalogue plus approximate times where slides change.\",\"Which title heads each segment?\",\"OCR frames just after transitions and keep only high-confidence readings tied to those frames.\",\"Title strings keyed to times.\",\"A candidate agenda structure.\",\"The speaker's argument; thin fonts misread and OCR is no substitute for listening.\"],[\"A door sign is OCR'd as reading EXIT, and the observer claims participants evacuated through that door.\",\"OCR string EXIT at one PTS.\",\"Did people leave through that door?\",\"Wrong: OCR establishes printed characters, not behavior; the door may never be used.\",\"A text receipt stretched into an action claim.\",\"The sign text at most.\",\"Evacuation, route, and any people.\"],[\"A spoken phrase must be located in a talk that has an embedded subtitle track.\",\"video_text_search already found the phrase at 12.4 seconds.\",\"What exactly was said and when?\",\"The transcript answer is sufficient; OCR of burned-in captions would be redundant.\",\"Timed subtitle text reused.\",\"Quote as transcript text.\",\"Whether the subtitle matches the audio exactly, and non-speech detail.\"]]],[3,\"video_text_search\",[\"Exact wording and timing may exist in subtitles or speech but not in pixels the reviewer can search; this queries timed text channels.\",\"frame_ocr reads a visible inscription at one sample, while video_text_search returns timed speech or subtitle segments.\",\"Timed occurrence of wording in a subtitle or ASR channel with provenance.\",\"No frame depiction; ASR is optional and fallible, the dependency may be missing, and a quote does not prove action.\"],[[\"A safety review needs the timestamp of the phrase valve closed in a maintenance recording.\",\"The exact quoted phrase and recording bounds.\",\"Where does the subtitle carry this phrase?\",\"Search the subtitle channel, then hand the timestamp to playback review.\",\"Matching timed subtitle segment with provenance.\",\"That the phrase occurs in subtitle text at that time.\",\"Whether the valve was visibly closed.\"],[\"No subtitle file exists, but a speaker may name a street during a drive.\",\"A possible street name, a clip interval and optional ASR availability.\",\"Is the street name spoken, and when?\",\"Query ASR; if the dependency is missing, report a gap rather than infer speech.\",\"A timed ASR segment or missing-dependency status.\",\"A tentative spoken mention if ASR returned it.\",\"Exact pronunciation, transcription accuracy or visual location.\"],[\"Two similar caption lines mention a power-down and the reviewer needs the one with do not energize.\",\"Two candidate subtitle segments and the exact warning phrase.\",\"Which timestamp carries the warning wording?\",\"Search the subtitle channel for the phrase to disambiguate, then use that timestamp to align captions.\",\"The precise timed segment containing the phrase.\",\"Which caption segment has that wording.\",\"Whether the instruction was followed or shown.\"],[\"A subtitle line says door opens, so the observer claims the door is visibly opening.\",\"A timed subtitle result quoting door opens.\",\"Does the video depict the door opening?\",\"Wrong: subtitle and ASR text tracks do not prove frame depiction or executed action.\",\"A quoted timed segment.\",\"Caption or transcript content at that time.\",\"Visible action, cause or audio-video alignment.\"],[\"The question concerns a printed notice, not speech, and the notice is visible at a known frame.\",\"Exact source tick and rough region.\",\"What does the notice say?\",\"Text search covers subtitle and ASR only; use frame_ocr at the exact sample.\",\"OCR candidates and boxes for the notice.\",\"Possible printed wording in the frame.\",\"Spoken commentary or intent.\"]]],[4,\"observation_record\",[\"Turns a watched moment into a durable, evidence-cited claim that can be revised without erasing what was previously asserted; otherwise chat memory loses which frame supported which wording.\",\"observation_dispute also preserves disagreement, but dispute appends an alternative to a frozen revision; record creates or supersedes the authoritative claim itself.\",\"A time-scoped observation, its kind, citation links, and revision lineage.\",\"It archives assertions; it does not validate pixels, identity, contact, cause, or truth.\"],[[\"Courier leaves a parcel during a brief porch visit.\",\"Delivered frames at 10:02 and 10:05 show the parcel absent then present; both have evidence IDs.\",\"How can both states stay sourced while the later claim is refined?\",\"Create a direct visual record for 10:02; revise with the current revision ID to assert presence at 10:05, citing both receipts.\",\"A two-revision trail with scope, evidence IDs, and a supersedes link.\",\"Parcel state as asserted at those cited moments.\",\"Who placed it, contact, intent, or later removal.\"],[\"A kettle occludes a mug; the first angle suggests a handle, the second resolves it.\",\"An early partial-handle frame and a later full-handle frame, both delivered.\",\"How can a tentative inference be preserved and later upgraded to direct observation?\",\"Record kind=inference with visual_region scope; on the later frame revise with supersedes and add the new evidence.\",\"A history showing the inference superseded by a direct scoped claim.\",\"The observer's documented change in interpretation at specific times.\",\"Whether both glimpses show the same mug or whether it moved.\"],[\"A medicine carton label is read as two different lot numbers.\",\"A whole-frame receipt and a magnified crop receipt with visible print.\",\"How should an OCR reading be asserted and corrected without silent alteration?\",\"Create an ocr_text claim citing the crop, then revise with the current revision ID after a cleaner crop changes the reading.\",\"An OCR-scope revision trail with both readings and their citations.\",\"What text was recorded from the image at each revision.\",\"The actual carton print or correct lot number beyond image legibility.\"],[\"Two similar vans appear 20 minutes apart.\",\"Two frame receipts and matching color and body style.\",\"Is this the same van returning?\",\"Wrong: record is an assertion log, not an identity method; marking 'same van' direct without continuity evidence dresses a guess as fact.\",\"A confident direct record with no identity support.\",\"Only that the observer made that claim.\",\"Vehicle identity across the two times.\"],[\"A lamp flicker lasts one frame during a pan.\",\"Two adjacent receipts and a visual_compare result already measuring the brightness change.\",\"Must this transient become a formal observation?\",\"Skip: the comparison already documents the local change, and no downstream claim depends on a persistent record.\",\"No observation record; the comparison receipt remains the evidence.\",\"The existing measured change stands alone.\",\"Whether the flicker is a light fault or a compression artifact.\"]]],[5,\"frame_ocr\",[\"Printed text at a known frame is hard to read and is absent from speech channels; this runs or queries OCR on that exact sample.\",\"video_text_search reads timed subtitle or ASR channels, while frame_ocr reads printed pixels at one exact sample.\",\"Tentative OCR text and boxes detected at the exact sample, pending visual confirmation.\",\"OCR can misread, covers one sample, missing output is not absence of text, and it cannot capture speech.\"],[[\"A bilingual station sign appears briefly and a route decision depends on its printed destination.\",\"Exact tick, rough sign region and two candidate languages.\",\"Which language and destination text are printed?\",\"Run OCR at the sample with a language hint, then confirm on a delivered crop.\",\"OCR text and boxes in one language, or an unavailable status.\",\"Tentative printed destination tokens at that frame.\",\"Correct reading if blurred and whether the sign governs the route.\"],[\"A machine display at a precise instant may show a fault code rather than a run status.\",\"Exact tick and an earlier OCR row for that tick.\",\"What tokens and boxes did that OCR pass record?\",\"Query the existing OCR result rather than rerun; use its boxes to crop the display for a check.\",\"Cached OCR text, boxes and sample scope.\",\"What OCR previously detected at that sample.\",\"Whether the code is correct or the machine truly faulted.\"],[\"A batch prefix on a small shipping label must be transcribed for reconciliation.\",\"Exact close-up tick and the expected character set.\",\"What alphanumeric prefix is printed?\",\"OCR the tick, then verify ambiguous glyphs against a native crop.\",\"Candidate prefix characters with boxes.\",\"A proposed label reading.\",\"Exact characters where contrast or glyph shape is ambiguous.\"],[\"OCR returns no text on a dark control panel, so the observer concludes the panel had no warning label.\",\"One empty OCR result at an exact tick.\",\"Was the panel unlabeled?\",\"Wrong: a missing OCR result is not absence of visible text; contrast and recognition limits matter.\",\"Empty or unavailable OCR output.\",\"Only that OCR detected no text at that sample.\",\"Visible inscriptions and their meaning.\"],[\"The needed words were spoken and the question is whether a subtitle line exists.\",\"A remembered phrase and a source interval.\",\"When does the phrase occur in the text channel?\",\"OCR reads pixels, not speech; use video_text_search on subtitle or ASR.\",\"A timed subtitle or ASR segment.\",\"Text-channel occurrence and time.\",\"Whether the visuals depict the spoken action.\"]]],[6,\"observation_record\",[\"Difficulty: keeping a precise claim attached to exact receipts while later corrections stay auditable; silent edits erase what was known when.\",\"observation_review checks saved claims; observation_record mutates the ledger and preserves superseded versions.\",\"A scoped, evidence-cited observer statement with revision lineage.\",\"No truth guarantee, semantic resolution, or inference beyond cited times and regions.\"],[[\"A package label is legible in one delivered frame, but one edge character is unclear.\",\"Exact original receipt and a regional crop receipt; no prior observation.\",\"How can the label reading be saved without claiming more than this frame shows?\",\"Create a direct visual_region record citing both receipts and naming the unresolved character.\",\"Immutable revision with scope, citations, and explicit unknown.\",\"The observer read that label region at that time.\",\"Whether the wording persists or the edge glyph is meaningful.\"],[\"An earlier inference says a worker held a wrench, but a clearer later original shows a bottle.\",\"Old inference revision, later original, and crop.\",\"Should the old inference be overwritten or amended?\",\"Use revise with supersedes_revision and the new receipt, keeping both times visible.\",\"New revision supersedes the old one; history remains.\",\"The later, better-supported interpretation is documented.\",\"Whether the item changed between times or is the same object.\"],[\"Spoken audio says four, and four visible markers appear in the frame.\",\"Transcribed audio receipt, original frame, and an earlier region revision.\",\"Is the spoken count visibly matched without calling it direct sight?\",\"Create an inference with scope measurement, cite audio and frame, and depend on the earlier revision.\",\"Cross-modal inference with dependencies, not a direct visual fact.\",\"A documented correspondence between the cited words and visible count.\",\"Whether the speaker meant those markers and whether the count holds across the clip.\"],[\"A reviewer wants to settle a continuity dispute by adding a direct record that supersedes the contrary claim.\",\"Two conflicting observations and an ambiguous crop.\",\"Can a new record decide which observation is right?\",\"Wrong: the record is a provenance ledger, not adjudication; a direct label with no matching receipt and silent supersession hides the conflict.\",\"An unsupported latest revision while the old one remains.\",\"Only that a position was restated.\",\"Which observation is correct and whether continuity holds.\"],[\"A current revision already covers the exact claim with matching receipts and no new samples.\",\"Stable revision and exact evidence.\",\"Is a second identical entry needed?\",\"No; it duplicates rather than evidences; review the package only if consistency is questioned.\",\"No new revision; the existing one stands.\",\"The existing scoped statement remains unchanged.\",\"Anything outside its cited scope.\"]]]]}"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "a15a52a3-1114-4e3b-af92-32de6ec59274"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795795763346,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g01\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g01\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "59a74526-1608-4ba9-9b53-49fdf1ba714a"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795795763347,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795795763348,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795795763350,
+    "data": {
+      "title": "Fast evidence grading. The input",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795795901175,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "text",
+            "text": "{\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"2\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"3\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"4\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"5\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"6\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{}}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "c6c8af82-197c-4792-856b-b388e0cf7974"
+              },
+              {
+                "type": "text"
+              }
+            ]
+          }
+        },
+        "id": "d08d7ee5-00be-43e0-be14-c3c9f1bc0899"
+      },
+      "usage": {
+        "inputTokens": 4323,
+        "outputTokens": 28008,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 32331
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 14,
+    "time": 1795795901194,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 15,
+    "time": 1795795901194,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  }
+]

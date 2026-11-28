@@ -1,0 +1,31 @@
+{
+  "attempts_and_limitations": [
+    {
+      "stage": "ROI perturbation",
+      "first": "Native frame parity was constant on the every-fourth-frame grid, so the supposed alternation only tested a fixed shift.",
+      "retained": "scope_run/control-jitter/result.json",
+      "recovered": "roi_jitter_retry/comparison.json"
+    },
+    {
+      "stage": "Street local correspondence",
+      "status": "11/11 supplied visible edges abstained. No real-source identity trajectory met the current gate.",
+      "retained": "scope_run/street/result.json"
+    },
+    {
+      "stage": "Automatic ROI and episode discovery",
+      "status": "Large synthetic miss rate and no accepted street temporal links. Additional real proposals are unassessed, not ground-truth false positives.",
+      "retained": "automatic/street/evaluation.json"
+    },
+    {
+      "stage": "Agent judgement",
+      "status": "First prompt's ledger excerpt omitted explicit source ID. The first answer misapplied a different source's revision. Second answer corrected scope with source-labelled evidence, and did not follow the requested response wrapper.",
+      "retained": "agent/native/result.json",
+      "recovered": "agent_scope_retry/native/result.json"
+    },
+    {
+      "stage": "Independent time-holdout wrapper",
+      "first": "ImportError: prepare is implemented by Stage 1 study, not exported by Stage 2 scoped module.",
+      "recovered": "evaluation/independent_time_holdout.json"
+    }
+  ]
+}

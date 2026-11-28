@@ -1,0 +1,511 @@
+{
+  "r01": {
+    "phase": "baseline",
+    "task": "tools-3",
+    "source": "baseline\\73cb1-09\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": []
+  },
+  "r02": {
+    "phase": "baseline",
+    "task": "match-2",
+    "source": "baseline\\73cb1-01\\result.json",
+    "parse": "schematic_tokens_recovered",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": [
+      {
+        "id": "A06",
+        "checks": [
+          {
+            "tool": "evidence_reference",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "claim_verify",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      },
+      {
+        "id": "A07",
+        "checks": [
+          {
+            "tool": "amr_refine",
+            "errors": [],
+            "placeholder_types": [
+              ".pts[0]: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "source_resample",
+            "errors": [],
+            "placeholder_types": [
+              ".start: resolve placeholder to number",
+              ".end: resolve placeholder to number"
+            ],
+            "verdict": "guarded_placeholder"
+          }
+        ]
+      },
+      {
+        "id": "A08",
+        "checks": []
+      },
+      {
+        "id": "A09",
+        "checks": [
+          {
+            "tool": "observation_review",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "evidence_reference",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "claim_verify",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      },
+      {
+        "id": "A10",
+        "checks": [
+          {
+            "tool": "evidence_reference",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "observation_dispute",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "observation_record",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "observation_review",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      }
+    ]
+  },
+  "r03": {
+    "phase": "baseline",
+    "task": "tools-5",
+    "source": "baseline\\73cb1-04\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": []
+  },
+  "r04": {
+    "phase": "baseline",
+    "task": "tools-2",
+    "source": "baseline\\73cb1-05\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": []
+  },
+  "r05": {
+    "phase": "baseline",
+    "task": "tools-1",
+    "source": "baseline\\73cb1-02\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": []
+  },
+  "r06": {
+    "phase": "baseline",
+    "task": "tools-6",
+    "source": "baseline\\73cb1-08\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": []
+  },
+  "r07": {
+    "phase": "baseline",
+    "task": "architecture",
+    "source": "baseline\\73cb1-07\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": [
+      {
+        "id": "Did a D2-nominated local region change between two exact source frames?",
+        "checks": [
+          {
+            "tool": "catalog_search",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "delivery_request",
+            "errors": [],
+            "placeholder_types": [
+              ".pts[0]: resolve placeholder to integer",
+              ".pts[1]: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "visual_compare",
+            "errors": [],
+            "placeholder_types": [
+              ".pts_a: resolve placeholder to integer",
+              ".pts_b: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "compare_object_views",
+            "errors": [],
+            "placeholder_types": [
+              ".prototypes[0].pts: resolve placeholder to integer",
+              ".prototypes[0].native_xywh: resolve placeholder to array",
+              ".samples[0].pts: resolve placeholder to integer",
+              ".samples[0].native_xywh: resolve placeholder to array"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "observation_record",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      },
+      {
+        "id": "What does the source show around a P2-17 change bracket?",
+        "checks": [
+          {
+            "tool": "change_triggers",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "change_recheck",
+            "errors": [],
+            "placeholder_types": [
+              ".start: resolve placeholder to number",
+              ".end: resolve placeholder to number"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "source_resample",
+            "errors": [],
+            "placeholder_types": [
+              ".start: resolve placeholder to number",
+              ".end: resolve placeholder to number"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "visual_compare",
+            "errors": [],
+            "placeholder_types": [
+              ".pts_a: resolve placeholder to integer",
+              ".pts_b: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "state_chain",
+            "errors": [],
+            "placeholder_types": [
+              ".pts: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          }
+        ]
+      },
+      {
+        "id": "What does a small printed label say, and is the delivered frame genuine?",
+        "checks": [
+          {
+            "tool": "catalog_search",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "delivery_request",
+            "errors": [],
+            "placeholder_types": [
+              ".pts[0]: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "evidence_crop",
+            "errors": [],
+            "placeholder_types": [
+              ".native_xywh: resolve placeholder to array"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "frame_ocr",
+            "errors": [],
+            "placeholder_types": [
+              ".pts: resolve placeholder to integer"
+            ],
+            "verdict": "guarded_placeholder"
+          },
+          {
+            "tool": "claim_verify",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      }
+    ]
+  },
+  "r08": {
+    "phase": "baseline",
+    "task": "match-1",
+    "source": "baseline\\73cb1-06\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": [
+      {
+        "id": "A01",
+        "checks": [
+          {
+            "tool": "change_search",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "source_resample",
+            "errors": [
+              ".start: expected number",
+              ".end: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "observation_coverage",
+            "errors": [
+              ".start: expected number",
+              ".end: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "evidence_crop",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      },
+      {
+        "id": "A02",
+        "checks": [
+          {
+            "tool": "source_resample",
+            "errors": [
+              ".start: expected number",
+              ".end: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "evidence_crop",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      },
+      {
+        "id": "A03",
+        "checks": [
+          {
+            "tool": "evidence_detail",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "evidence_detail",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "evidence_reference",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "evidence_crop",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          }
+        ]
+      },
+      {
+        "id": "A04",
+        "checks": [
+          {
+            "tool": "appearance_search",
+            "errors": [
+              ".pts: expected integer",
+              ".start: expected number",
+              ".end: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "compare_object_views",
+            "errors": [
+              ".prototypes[0].pts: expected integer",
+              ".prototypes[0].native_xywh[0]: expected integer",
+              ".prototypes[0].native_xywh[1]: expected integer",
+              ".prototypes[0].native_xywh[2]: expected integer",
+              ".prototypes[0].native_xywh[3]: expected integer",
+              ".samples[0].pts: expected integer",
+              ".samples[0].native_xywh[0]: expected integer",
+              ".samples[0].native_xywh[1]: expected integer",
+              ".samples[0].native_xywh[2]: expected integer",
+              ".samples[0].native_xywh[3]: expected integer",
+              ".samples[1].pts: expected integer",
+              ".samples[1].native_xywh[0]: expected integer",
+              ".samples[1].native_xywh[1]: expected integer",
+              ".samples[1].native_xywh[2]: expected integer",
+              ".samples[1].native_xywh[3]: expected integer"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "object_candidate",
+            "errors": [
+              ".view.pts: expected integer",
+              ".view.native_xywh[0]: expected integer",
+              ".view.native_xywh[1]: expected integer",
+              ".view.native_xywh[2]: expected integer",
+              ".view.native_xywh[3]: expected integer"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "source_resample",
+            "errors": [
+              ".start: expected number",
+              ".end: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          }
+        ]
+      },
+      {
+        "id": "A05",
+        "checks": [
+          {
+            "tool": "visual_compare",
+            "errors": [
+              ".pts_a: expected integer",
+              ".pts_b: expected integer"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "evidence_detail",
+            "errors": [],
+            "placeholder_types": [],
+            "verdict": "schema_valid"
+          },
+          {
+            "tool": "relation_figure2",
+            "errors": [
+              ".pts: expected integer",
+              ".context_pts[0]: expected integer",
+              ".regions_native[0][0]: expected number",
+              ".regions_native[0][1]: expected number",
+              ".regions_native[0][2]: expected number",
+              ".regions_native[0][3]: expected number",
+              ".regions_native[1][0]: expected number",
+              ".regions_native[1][1]: expected number",
+              ".regions_native[1][2]: expected number",
+              ".regions_native[1][3]: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          },
+          {
+            "tool": "source_resample",
+            "errors": [
+              ".start: expected number",
+              ".end: expected number"
+            ],
+            "placeholder_types": [],
+            "verdict": "invalid"
+          }
+        ]
+      }
+    ]
+  },
+  "r09": {
+    "phase": "baseline",
+    "task": "tools-4",
+    "source": "baseline\\73cb1-03\\result.json",
+    "parse": "structured",
+    "stop": {
+      "kind": "completed"
+    },
+    "checks": []
+  }
+}

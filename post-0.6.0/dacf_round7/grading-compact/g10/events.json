@@ -1,0 +1,273 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795796202609,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795796202611,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795796202611,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795796202613,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"claim_verify\":[\"Re-decode eligible cited original or crop parent to test media integrity Reports hashes/size/source, separates derived scope; pass evidence IDs or revision; can compute new decode Integrity is not proof the prose is true or a crop is an independent original\",{\"evidence_ids\":[\"$ev0\"]},{\"evidence_ids\":[\"$ev0\"]}],\"evidence_crop\":[\"Expose localized pixels of previously delivered original via native box/scale Fresh derived attachment preserves original parent and box; not a new PTS/independent root Use delivered evidence_id not frame ID; cropping doesn't regain hidden detail or change source resolution\",{\"evidence_id\":\"$ev0\",\"native_xywh\":\"$region\",\"scale\":2,\"reason\":\"Inspect local visible structure.\"},{\"evidence_id\":\"$ev0\",\"native_xywh\":\"$region\",\"scale\":2,\"reason\":\"Inspect local visible structure.\"}],\"observation_dispute\":[\"Register or inspect competing evidence against immutable revision Same-source counter evidence and reason for add; preserves earlier claims Does not revise or resolve automatically; follow with observation_record and observation_review if justified\",{\"revision_id\":\"$revision\"},{\"revision_id\":\"$revision\"}]},\"rows\":[[1,\"evidence_crop\",[\"Localized detail can be too small or ambiguous in a full delivered frame; this magnifies an in-bounds native rectangle and returns a derived image with its parent and coordinates.\",\"delivery_request returns new original frames at native resolution and can add times; evidence_crop only derives a crop from one existing parent and adds no new coverage.\",\"A magnified derived view of a known parent region, tied to the parent evidence ID and crop rectangle.\",\"Derived, not independent: no pixels beyond the parent, no new time, and high scale interpolates rather than creating real detail.\"],[[\"A tiny stamped code on a part is illegible in the full frame.\",\"Delivered original plus a native rectangle around the stamp.\",\"Is there a readable pattern, and does it match a reference?\",\"Crop and magnify the stamp, then OCR or cite the derived view.\",\"Derived crop ID with scaled pixels.\",\"Visible glyph structure within that parent region.\",\"True text if the parent lacks resolution; anything outside the rectangle.\"],[\"Hand and handle seem to touch at a narrow junction.\",\"Delivered frame covering the contact area.\",\"Gap or contact in this frame?\",\"Magnify only the junction; the full frame is too coarse to judge the boundary.\",\"Derived magnified junction view.\",\"Visible separation or contact at that instant.\",\"Force, grip, intent, or neighboring times.\"],[\"A bright streak might be codec artifact or overlay, contaminating a nomination.\",\"Delivered frame and the flagged region.\",\"Real content, or compression/overlay artifact?\",\"Crop the region to inspect blockiness or overlay edges, scaling carefully to avoid inventing structure.\",\"Derived crop showing local artifact form.\",\"Whether the streak has artifact-like local structure.\",\"Real-world cause and whether the nomination is otherwise valid.\"],[\"A blurry plate is magnified four times and a serial number is read off the crop.\",\"One low-resolution parent region.\",\"Does the serial match the manifest?\",\"Wrong: the crop is derived and scaling interpolates, so digits read from it are not independent evidence.\",\"A smooth but ambiguous magnified image.\",\"Only the parent's coarse pattern.\",\"The actual serial.\"],[\"An object moved between two times.\",\"Two delivered frames where the object is already easy to see.\",\"Did it shift left?\",\"No missing detail; cropping adds nothing and the question is cross-time comparison.\",\"compare_object_views on native ROIs.\",\"Measured 2D change for that ROI pair.\",\"Why it moved.\"]]],[2,\"observation_dispute\",[\"Keeps a live disagreement attached to the exact observation revision it challenges; silent edits otherwise make it impossible to tell whether evidence was contested or merely replaced.\",\"observation_record creates or supersedes the claim; dispute appends an alternative to a frozen revision and leaves the original unchanged.\",\"A documented, evidence-linked contest and its unresolved status.\",\"It does not adjudicate, prove the challenger, alter the original, or establish the event.\"],[[\"A five-person count at a doorway may omit someone behind a pillar.\",\"The final count revision says five; a later delivered frame shows a partially hidden sixth torso.\",\"How can the count be challenged without rewriting the finding?\",\"Append a dispute to the count revision citing the later frame and state the occlusion alternative.\",\"An unresolved dispute entry on that immutable revision.\",\"The count is contested by evidence for a sixth person.\",\"Whether the torso is a different person, a reflection, or a duplicate.\"],[\"A loading-bay door was recorded closed; another angle shows a narrow gap.\",\"A closed-state revision, an angled frame, and a crop of the gap.\",\"Does the new angle contradict the closed state?\",\"Dispute the closed revision with the frame and crop; do not overwrite it.\",\"A competing 'ajar' interpretation on the same revision.\",\"Two evidence-backed readings conflict in the record.\",\"Whether the door was ajar or the gap is a shadow or edge artifact.\"],[\"A cyclist crossing and a car stopping have ambiguous order.\",\"Wide and close frames straddling the interval suggest opposite orders.\",\"Did the car stop before or after the crossing?\",\"Dispute the timing revision with both receipts and record the opposing readings.\",\"An explicit ordering conflict rather than an overwritten timeline.\",\"The sequence is contested on cited frames.\",\"True order and causality; no continuous synchronized view is available.\"],[\"One teammate prefers the label 'carton' and another 'crate', with no new evidence.\",\"A valid revision and two opinions.\",\"Can disputes decide which label is correct?\",\"Wrong: dispute logs evidence-backed challenges, not preferences or votes, and it cannot adjudicate labels.\",\"Several dispute entries that inflate conflict without resolving it.\",\"Only that preferences were recorded.\",\"What the object actually is.\"],[\"A draft presence claim was already marked unknown and must be replaced.\",\"A draft revision with no final status and fresh contrary evidence.\",\"Should I dispute the draft or revise it?\",\"Skip dispute: there is no frozen finding to contest, so replace or withdraw it through observation_record.\",\"A clean replacement or withdrawal rather than a parallel dispute.\",\"The record follows the correction path.\",\"Actual presence while the object was unobserved.\"]]],[3,\"claim_verify\",[\"Difficulty: trusting that cited media still decodes and belongs to the bound source after transfers or cropping.\",\"observation_review checks IDs and revision bookkeeping; claim_verify actually re-decodes the media and reports provenance roots.\",\"That eligible cited media decodes and matches its source and provenance record.\",\"No event proof, prose verification, or independence for a crop.\"],[[\"After a transfer, a final claim relies on an original that may be truncated.\",\"Exact evidence ID and expected source.\",\"Does the cited original still decode from this source?\",\"Call claim_verify with evidence_ids to force a fresh decode.\",\"Hash, size, source, and decode status.\",\"The cited media is intact and source-bound.\",\"Whether the claimed event occurred.\"],[\"A tight crop is cited as standalone evidence of a serial number.\",\"Crop evidence ID and its parent information.\",\"Is this crop an independent original?\",\"Verify the crop ID and inspect parent and derived scope.\",\"Derived classification plus parent re-decode.\",\"The crop's provenance boundary.\",\"What context the crop hides and whether it supports the full claim.\"],[\"A revision cites three originals and one derived crop, and eligibility is uncertain.\",\"The revision ID.\",\"Which cited media can be re-decoded?\",\"Call claim_verify with revision_id for a per-citation report.\",\"Eligibility and integrity per citation.\",\"Which citations have intact media backing.\",\"Whether the prose or any calculation is semantically adequate.\"],[\"An observer wants proof that a cyclist crossed a stop line, so verifies the revision asserting it.\",\"Revision ID and the assertion.\",\"Did the crossing occur?\",\"Wrong: verification re-decodes and reports provenance; it does not inspect trajectory or interpret the event.\",\"An intact-file report.\",\"Media integrity only.\",\"Whether and when the crossing happened.\"],[\"The only doubt is whether the final answer cites an old revision instead of the current one.\",\"Draft claim IDs and the revision ledger.\",\"Which revision is current?\",\"No; observation_review handles stale-citation bookkeeping, which decoding cannot determine.\",\"No new decode; review finds the stale citation.\",\"A citation-version audit.\",\"Media integrity if it is separately challenged.\"]]],[4,\"claim_verify\",[\"Guards against citations pointing at the wrong file, time, size, or parent; re-decoding is needed because a plausible-looking frame or reused ID can conceal a provenance error.\",\"observation_review audits claim and dependency consistency; claim_verify independently re-decodes cited originals or crop parents and compares SHA, PTS, and dimensions.\",\"A cited original or crop parent is the declared source with matching metadata and file identity.\",\"Passing parent provenance does not validate crop pixels, OCR, object identity, contact, or semantics.\"],[[\"A citation claims PTS 1840, but the frame may belong at 1812.\",\"An evidence ID, an asserted source time, and the open video.\",\"Does the evidence ID re-decode at the stated PTS and dimensions?\",\"Verify the evidence ID and compare returned PTS, dimensions, and SHA with the citation.\",\"An exact match or a PTS/dimension mismatch report.\",\"The citation resolves to a real source frame with checked metadata.\",\"Whether that frame shows the claimed action, and the actual event time.\"],[\"A crop of a license plate is offered as proof of a printed code.\",\"The crop evidence ID and a named parent original receipt.\",\"Is the declared parent genuine and consistently sized?\",\"Verify the crop's parent original and compare parent metadata; do not infer crop content from the parent.\",\"A parent match, with crop-pixel support explicitly unchecked.\",\"The named parent is a genuine receipt for the declared original.\",\"Whether the crop pixels match it or the plate text is correct.\"],[\"Two 'different camera' frames share the same visible scene.\",\"Two evidence IDs and claims of separate viewpoints.\",\"Are these independent source frames or a reused receipt?\",\"Verify both IDs and compare SHA, PTS, and dimensions.\",\"Identical hashes or PTS indicate reuse; distinct receipts indicate separate source frames.\",\"Whether the citations are file-level duplicates.\",\"If distinct, whether the cameras or views are semantically independent.\"],[\"A receipt passes parent verification; the observer concludes a package label is authentic.\",\"A verified parent original and a crop of the label.\",\"Does that prove label authenticity?\",\"Wrong: parent verification does not verify crop pixels, print authenticity, or meaning.\",\"A passing parent match misused as content proof.\",\"The parent source receipt is consistent.\",\"Crop fidelity, print authenticity, and label text.\"],[\"The observer needs to know whether a valve wheel turned between two frames.\",\"Two delivered originals at known PTS with stable framing.\",\"Did the wheel angle change?\",\"Skip claim_verify; visual_compare measures geometry, photometry, and registered residual.\",\"A local change comparison with phase or residual metrics.\",\"Whether a measurable 2D change exists.\",\"Physical turning cause, contact, or identity.\"]]],[5,\"evidence_crop\",[\"Inspect small details inside an already-delivered frame with traceable parentage and adjustable display scale.\",\"delivery_request fetches an exact source frame; evidence_crop derives a zoom from an already delivered original and adds no new frame or root.\",\"A localized derived view that still points to its original parent and exact native box.\",\"No extra resolution or hidden detail, no context outside the box, and no independent timestamp.\"],[[\"An engraved serial plate is only a few pixels wide in a delivered inspection shot.\",\"Delivered original evidence ID and an approximate native box around the plate.\",\"Do the last two characters read 47?\",\"Crop that native box at high display scale while keeping the parent link.\",\"Derived crop with parent ID and box.\",\"Whether visible glyphs are consistent with 47 as far as pixels allow.\",\"True digits if blur or resolution obscures them.\"],[\"A hand and latch meet near the frame edge, too small to judge in the full view.\",\"Delivered original and a tight box around hand and latch.\",\"Do the fingers overlap the latch in the image?\",\"Magnify that local box without presenting it as a new frame.\",\"Crop showing the hand-latch boundary.\",\"Visible gap or overlap in the image plane.\",\"Physical contact, pressure or action intent.\"],[\"A dark mark near a fabric seam could be a tear or a shadow fold.\",\"Delivered original and a tight box around the mark plus seam.\",\"Does the mark show a torn edge or only shading?\",\"Crop at moderate scale so seam context remains visible.\",\"Local crop preserving texture and seam relationship.\",\"What edge and texture evidence exists in this lighting.\",\"Actual material damage without another angle or physical check.\"],[\"A dark shape in a window reflection is cropped and described as a second view of a person inside.\",\"One delivered original and a box over the reflection.\",\"Does the crop prove someone was inside?\",\"Wrong: the crop is derived from the same single view, not an independent angle, and cannot add unseen detail.\",\"Enlarged reflection crop tied to the same parent.\",\"Only the reflected pixels present in that original.\",\"Whether a person was present, who, or the room layout.\"],[\"The question is whether a person stands left or right of a doorway in a wide shot.\",\"A delivered full-frame original already shows both.\",\"What is their image-plane relative position?\",\"A tight crop would remove the doorway reference; keep the full frame or measure the relation.\",\"Full original or relation_figure2 coordinates.\",\"Left or right placement in the image.\",\"Depth, physical distance or intent.\"]]],[6,\"observation_dispute\",[\"Difficulty: recording contrary material without destroying the original claim or pretending the conflict is settled.\",\"observation_review audits the whole package; observation_dispute targets one revision with concrete counter-evidence and no resolution.\",\"A documented same-source conflict attached to that revision.\",\"No adjudication, automatic revision, or validity for off-source assertions.\"],[[\"A revision says a barrier stayed closed for the whole clip, but a later original shows it raised.\",\"The immutable revision, its receipt, and the later original.\",\"Does the later frame contradict the earlier state?\",\"Add a dispute to the revision with the later original and reason; revise the record only if sustained.\",\"Linked counter-evidence; original revision preserved.\",\"A same-source temporal conflict requiring review.\",\"The exact change time and whether it is the same barrier.\"],[\"A revision describes a bay as empty throughout an interval, but a sampled midpoint shows a cart.\",\"Interval revision and midpoint original.\",\"Is the blanket claim overbroad?\",\"Dispute temporal scope with the midpoint, not the whole interval.\",\"A scope challenge attached to the revision.\",\"One sampled interior conflicts with the blanket claim.\",\"Occupancy elsewhere and the cart identity.\"],[\"A final package cites a revision after an earlier challenge, and its dispute status is unclear.\",\"Revision ID and final package.\",\"Is a counter-evidence entry already linked?\",\"Query observation_dispute with only revision_id before duplicating a challenge.\",\"Dispute list and status.\",\"Procedural awareness before further action.\",\"Whether the challenge is substantively correct.\"],[\"An observer rejects a claim because a different camera angle suggests otherwise.\",\"The revision and an off-source note.\",\"Can a dispute overturn the claim?\",\"Wrong: counter-evidence must be same-source; a dispute preserves a challenge and neither resolves nor revises it.\",\"At most an unsupported objection; no valid linked conflict.\",\"Dissent only.\",\"Which view is right and how the views relate.\"],[\"An early-frame claim and a later-interval claim seem inconsistent but concern different scopes.\",\"Two revisions with no same-time contradiction.\",\"Should a dispute be opened?\",\"No; this is a scope difference that can be compatible; link the records or review them instead.\",\"No dispute; both scopes remain.\",\"The claims can coexist.\",\"Behavior between the cited times.\"]]]]}"
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "e6417259-77e1-4f19-8e2e-8e76b662c097"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795796202614,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795796202615,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795796202641,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795796202643,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\dacf_round7\\grading-compact\\g10\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "58e15319-8afe-425f-b215-1b7cc4735e7a"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795796202644,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"claim_verify\":[\"Re-decode eligible cited original or crop parent to test media integrity Reports hashes/size/source, separates derived scope; pass evidence IDs or revision; can compute new decode Integrity is not proof the prose is true or a crop is an independent original\",{\"evidence_ids\":[\"$ev0\"]},{\"evidence_ids\":[\"$ev0\"]}],\"evidence_crop\":[\"Expose localized pixels of previously delivered original via native box/scale Fresh derived attachment preserves original parent and box; not a new PTS/independent root Use delivered evidence_id not frame ID; cropping doesn't regain hidden detail or change source resolution\",{\"evidence_id\":\"$ev0\",\"native_xywh\":\"$region\",\"scale\":2,\"reason\":\"Inspect local visible structure.\"},{\"evidence_id\":\"$ev0\",\"native_xywh\":\"$region\",\"scale\":2,\"reason\":\"Inspect local visible structure.\"}],\"observation_dispute\":[\"Register or inspect competing evidence against immutable revision Same-source counter evidence and reason for add; preserves earlier claims Does not revise or resolve automatically; follow with observation_record and observation_review if justified\",{\"revision_id\":\"$revision\"},{\"revision_id\":\"$revision\"}]},\"rows\":[[1,\"evidence_crop\",[\"Localized detail can be too small or ambiguous in a full delivered frame; this magnifies an in-bounds native rectangle and returns a derived image with its parent and coordinates.\",\"delivery_request returns new original frames at native resolution and can add times; evidence_crop only derives a crop from one existing parent and adds no new coverage.\",\"A magnified derived view of a known parent region, tied to the parent evidence ID and crop rectangle.\",\"Derived, not independent: no pixels beyond the parent, no new time, and high scale interpolates rather than creating real detail.\"],[[\"A tiny stamped code on a part is illegible in the full frame.\",\"Delivered original plus a native rectangle around the stamp.\",\"Is there a readable pattern, and does it match a reference?\",\"Crop and magnify the stamp, then OCR or cite the derived view.\",\"Derived crop ID with scaled pixels.\",\"Visible glyph structure within that parent region.\",\"True text if the parent lacks resolution; anything outside the rectangle.\"],[\"Hand and handle seem to touch at a narrow junction.\",\"Delivered frame covering the contact area.\",\"Gap or contact in this frame?\",\"Magnify only the junction; the full frame is too coarse to judge the boundary.\",\"Derived magnified junction view.\",\"Visible separation or contact at that instant.\",\"Force, grip, intent, or neighboring times.\"],[\"A bright streak might be codec artifact or overlay, contaminating a nomination.\",\"Delivered frame and the flagged region.\",\"Real content, or compression/overlay artifact?\",\"Crop the region to inspect blockiness or overlay edges, scaling carefully to avoid inventing structure.\",\"Derived crop showing local artifact form.\",\"Whether the streak has artifact-like local structure.\",\"Real-world cause and whether the nomination is otherwise valid.\"],[\"A blurry plate is magnified four times and a serial number is read off the crop.\",\"One low-resolution parent region.\",\"Does the serial match the manifest?\",\"Wrong: the crop is derived and scaling interpolates, so digits read from it are not independent evidence.\",\"A smooth but ambiguous magnified image.\",\"Only the parent's coarse pattern.\",\"The actual serial.\"],[\"An object moved between two times.\",\"Two delivered frames where the object is already easy to see.\",\"Did it shift left?\",\"No missing detail; cropping adds nothing and the question is cross-time comparison.\",\"compare_object_views on native ROIs.\",\"Measured 2D change for that ROI pair.\",\"Why it moved.\"]]],[2,\"observation_dispute\",[\"Keeps a live disagreement attached to the exact observation revision it challenges; silent edits otherwise make it impossible to tell whether evidence was contested or merely replaced.\",\"observation_record creates or supersedes the claim; dispute appends an alternative to a frozen revision and leaves the original unchanged.\",\"A documented, evidence-linked contest and its unresolved status.\",\"It does not adjudicate, prove the challenger, alter the original, or establish the event.\"],[[\"A five-person count at a doorway may omit someone behind a pillar.\",\"The final count revision says five; a later delivered frame shows a partially hidden sixth torso.\",\"How can the count be challenged without rewriting the finding?\",\"Append a dispute to the count revision citing the later frame and state the occlusion alternative.\",\"An unresolved dispute entry on that immutable revision.\",\"The count is contested by evidence for a sixth person.\",\"Whether the torso is a different person, a reflection, or a duplicate.\"],[\"A loading-bay door was recorded closed; another angle shows a narrow gap.\",\"A closed-state revision, an angled frame, and a crop of the gap.\",\"Does the new angle contradict the closed state?\",\"Dispute the closed revision with the frame and crop; do not overwrite it.\",\"A competing 'ajar' interpretation on the same revision.\",\"Two evidence-backed readings conflict in the record.\",\"Whether the door was ajar or the gap is a shadow or edge artifact.\"],[\"A cyclist crossing and a car stopping have ambiguous order.\",\"Wide and close frames straddling the interval suggest opposite orders.\",\"Did the car stop before or after the crossing?\",\"Dispute the timing revision with both receipts and record the opposing readings.\",\"An explicit ordering conflict rather than an overwritten timeline.\",\"The sequence is contested on cited frames.\",\"True order and causality; no continuous synchronized view is available.\"],[\"One teammate prefers the label 'carton' and another 'crate', with no new evidence.\",\"A valid revision and two opinions.\",\"Can disputes decide which label is correct?\",\"Wrong: dispute logs evidence-backed challenges, not preferences or votes, and it cannot adjudicate labels.\",\"Several dispute entries that inflate conflict without resolving it.\",\"Only that preferences were recorded.\",\"What the object actually is.\"],[\"A draft presence claim was already marked unknown and must be replaced.\",\"A draft revision with no final status and fresh contrary evidence.\",\"Should I dispute the draft or revise it?\",\"Skip dispute: there is no frozen finding to contest, so replace or withdraw it through observation_record.\",\"A clean replacement or withdrawal rather than a parallel dispute.\",\"The record follows the correction path.\",\"Actual presence while the object was unobserved.\"]]],[3,\"claim_verify\",[\"Difficulty: trusting that cited media still decodes and belongs to the bound source after transfers or cropping.\",\"observation_review checks IDs and revision bookkeeping; claim_verify actually re-decodes the media and reports provenance roots.\",\"That eligible cited media decodes and matches its source and provenance record.\",\"No event proof, prose verification, or independence for a crop.\"],[[\"After a transfer, a final claim relies on an original that may be truncated.\",\"Exact evidence ID and expected source.\",\"Does the cited original still decode from this source?\",\"Call claim_verify with evidence_ids to force a fresh decode.\",\"Hash, size, source, and decode status.\",\"The cited media is intact and source-bound.\",\"Whether the claimed event occurred.\"],[\"A tight crop is cited as standalone evidence of a serial number.\",\"Crop evidence ID and its parent information.\",\"Is this crop an independent original?\",\"Verify the crop ID and inspect parent and derived scope.\",\"Derived classification plus parent re-decode.\",\"The crop's provenance boundary.\",\"What context the crop hides and whether it supports the full claim.\"],[\"A revision cites three originals and one derived crop, and eligibility is uncertain.\",\"The revision ID.\",\"Which cited media can be re-decoded?\",\"Call claim_verify with revision_id for a per-citation report.\",\"Eligibility and integrity per citation.\",\"Which citations have intact media backing.\",\"Whether the prose or any calculation is semantically adequate.\"],[\"An observer wants proof that a cyclist crossed a stop line, so verifies the revision asserting it.\",\"Revision ID and the assertion.\",\"Did the crossing occur?\",\"Wrong: verification re-decodes and reports provenance; it does not inspect trajectory or interpret the event.\",\"An intact-file report.\",\"Media integrity only.\",\"Whether and when the crossing happened.\"],[\"The only doubt is whether the final answer cites an old revision instead of the current one.\",\"Draft claim IDs and the revision ledger.\",\"Which revision is current?\",\"No; observation_review handles stale-citation bookkeeping, which decoding cannot determine.\",\"No new decode; review finds the stale citation.\",\"A citation-version audit.\",\"Media integrity if it is separately challenged.\"]]],[4,\"claim_verify\",[\"Guards against citations pointing at the wrong file, time, size, or parent; re-decoding is needed because a plausible-looking frame or reused ID can conceal a provenance error.\",\"observation_review audits claim and dependency consistency; claim_verify independently re-decodes cited originals or crop parents and compares SHA, PTS, and dimensions.\",\"A cited original or crop parent is the declared source with matching metadata and file identity.\",\"Passing parent provenance does not validate crop pixels, OCR, object identity, contact, or semantics.\"],[[\"A citation claims PTS 1840, but the frame may belong at 1812.\",\"An evidence ID, an asserted source time, and the open video.\",\"Does the evidence ID re-decode at the stated PTS and dimensions?\",\"Verify the evidence ID and compare returned PTS, dimensions, and SHA with the citation.\",\"An exact match or a PTS/dimension mismatch report.\",\"The citation resolves to a real source frame with checked metadata.\",\"Whether that frame shows the claimed action, and the actual event time.\"],[\"A crop of a license plate is offered as proof of a printed code.\",\"The crop evidence ID and a named parent original receipt.\",\"Is the declared parent genuine and consistently sized?\",\"Verify the crop's parent original and compare parent metadata; do not infer crop content from the parent.\",\"A parent match, with crop-pixel support explicitly unchecked.\",\"The named parent is a genuine receipt for the declared original.\",\"Whether the crop pixels match it or the plate text is correct.\"],[\"Two 'different camera' frames share the same visible scene.\",\"Two evidence IDs and claims of separate viewpoints.\",\"Are these independent source frames or a reused receipt?\",\"Verify both IDs and compare SHA, PTS, and dimensions.\",\"Identical hashes or PTS indicate reuse; distinct receipts indicate separate source frames.\",\"Whether the citations are file-level duplicates.\",\"If distinct, whether the cameras or views are semantically independent.\"],[\"A receipt passes parent verification; the observer concludes a package label is authentic.\",\"A verified parent original and a crop of the label.\",\"Does that prove label authenticity?\",\"Wrong: parent verification does not verify crop pixels, print authenticity, or meaning.\",\"A passing parent match misused as content proof.\",\"The parent source receipt is consistent.\",\"Crop fidelity, print authenticity, and label text.\"],[\"The observer needs to know whether a valve wheel turned between two frames.\",\"Two delivered originals at known PTS with stable framing.\",\"Did the wheel angle change?\",\"Skip claim_verify; visual_compare measures geometry, photometry, and registered residual.\",\"A local change comparison with phase or residual metrics.\",\"Whether a measurable 2D change exists.\",\"Physical turning cause, contact, or identity.\"]]],[5,\"evidence_crop\",[\"Inspect small details inside an already-delivered frame with traceable parentage and adjustable display scale.\",\"delivery_request fetches an exact source frame; evidence_crop derives a zoom from an already delivered original and adds no new frame or root.\",\"A localized derived view that still points to its original parent and exact native box.\",\"No extra resolution or hidden detail, no context outside the box, and no independent timestamp.\"],[[\"An engraved serial plate is only a few pixels wide in a delivered inspection shot.\",\"Delivered original evidence ID and an approximate native box around the plate.\",\"Do the last two characters read 47?\",\"Crop that native box at high display scale while keeping the parent link.\",\"Derived crop with parent ID and box.\",\"Whether visible glyphs are consistent with 47 as far as pixels allow.\",\"True digits if blur or resolution obscures them.\"],[\"A hand and latch meet near the frame edge, too small to judge in the full view.\",\"Delivered original and a tight box around hand and latch.\",\"Do the fingers overlap the latch in the image?\",\"Magnify that local box without presenting it as a new frame.\",\"Crop showing the hand-latch boundary.\",\"Visible gap or overlap in the image plane.\",\"Physical contact, pressure or action intent.\"],[\"A dark mark near a fabric seam could be a tear or a shadow fold.\",\"Delivered original and a tight box around the mark plus seam.\",\"Does the mark show a torn edge or only shading?\",\"Crop at moderate scale so seam context remains visible.\",\"Local crop preserving texture and seam relationship.\",\"What edge and texture evidence exists in this lighting.\",\"Actual material damage without another angle or physical check.\"],[\"A dark shape in a window reflection is cropped and described as a second view of a person inside.\",\"One delivered original and a box over the reflection.\",\"Does the crop prove someone was inside?\",\"Wrong: the crop is derived from the same single view, not an independent angle, and cannot add unseen detail.\",\"Enlarged reflection crop tied to the same parent.\",\"Only the reflected pixels present in that original.\",\"Whether a person was present, who, or the room layout.\"],[\"The question is whether a person stands left or right of a doorway in a wide shot.\",\"A delivered full-frame original already shows both.\",\"What is their image-plane relative position?\",\"A tight crop would remove the doorway reference; keep the full frame or measure the relation.\",\"Full original or relation_figure2 coordinates.\",\"Left or right placement in the image.\",\"Depth, physical distance or intent.\"]]],[6,\"observation_dispute\",[\"Difficulty: recording contrary material without destroying the original claim or pretending the conflict is settled.\",\"observation_review audits the whole package; observation_dispute targets one revision with concrete counter-evidence and no resolution.\",\"A documented same-source conflict attached to that revision.\",\"No adjudication, automatic revision, or validity for off-source assertions.\"],[[\"A revision says a barrier stayed closed for the whole clip, but a later original shows it raised.\",\"The immutable revision, its receipt, and the later original.\",\"Does the later frame contradict the earlier state?\",\"Add a dispute to the revision with the later original and reason; revise the record only if sustained.\",\"Linked counter-evidence; original revision preserved.\",\"A same-source temporal conflict requiring review.\",\"The exact change time and whether it is the same barrier.\"],[\"A revision describes a bay as empty throughout an interval, but a sampled midpoint shows a cart.\",\"Interval revision and midpoint original.\",\"Is the blanket claim overbroad?\",\"Dispute temporal scope with the midpoint, not the whole interval.\",\"A scope challenge attached to the revision.\",\"One sampled interior conflicts with the blanket claim.\",\"Occupancy elsewhere and the cart identity.\"],[\"A final package cites a revision after an earlier challenge, and its dispute status is unclear.\",\"Revision ID and final package.\",\"Is a counter-evidence entry already linked?\",\"Query observation_dispute with only revision_id before duplicating a challenge.\",\"Dispute list and status.\",\"Procedural awareness before further action.\",\"Whether the challenge is substantively correct.\"],[\"An observer rejects a claim because a different camera angle suggests otherwise.\",\"The revision and an off-source note.\",\"Can a dispute overturn the claim?\",\"Wrong: counter-evidence must be same-source; a dispute preserves a challenge and neither resolves nor revises it.\",\"At most an unsupported objection; no valid linked conflict.\",\"Dissent only.\",\"Which view is right and how the views relate.\"],[\"An early-frame claim and a later-interval claim seem inconsistent but concern different scopes.\",\"Two revisions with no same-time contradiction.\",\"Should a dispute be opened?\",\"No; this is a scope difference that can be compatible; link the records or review them instead.\",\"No dispute; both scopes remain.\",\"The claims can coexist.\",\"Behavior between the cited times.\"]]]]}"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "e6417259-77e1-4f19-8e2e-8e76b662c097"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795796202645,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g10\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g10\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "6dbcee13-b7a8-434b-9c0a-507a6c9cc19b"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795796202645,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795796202646,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795796202648,
+    "data": {
+      "title": "Fast evidence grading. The input",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795796366331,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "2f6fac7e-21a8-434c-91b9-e1bd7474a7ff"
+              }
+            ]
+          }
+        },
+        "id": "5ddd8733-2c4d-4da0-aa14-12e884c43691"
+      },
+      "usage": {
+        "inputTokens": 4199,
+        "outputTokens": 32768,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 36967
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 14,
+    "time": 1795796366355,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 15,
+    "time": 1795796366356,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "max-tokens"
+      }
+    }
+  }
+]

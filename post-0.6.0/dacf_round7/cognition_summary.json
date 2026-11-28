@@ -1,0 +1,1222 @@
+{
+  "conditions": {
+    "original": {
+      "counts": {
+        "valid_sessions": 9,
+        "explicit_sdk_help_calls": 60,
+        "tools": 34,
+        "independent_reviewed_tools": 18,
+        "valid_cases": 102,
+        "valid_structure_complete": 101,
+        "misuse_cases": 34,
+        "misuse_structure_complete": 34,
+        "skip_cases": 34,
+        "skip_structure_complete": 34,
+        "architecture_response_slots": 8,
+        "proposed_combinations": 3
+      },
+      "matching": [
+        {
+          "id": "A06",
+          "checks": [
+            {
+              "tool": "evidence_reference",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "claim_verify",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "baseline/73cb1-01/result.json",
+          "parse": "schematic_tokens_recovered"
+        },
+        {
+          "id": "A07",
+          "checks": [
+            {
+              "tool": "amr_refine",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "baseline/73cb1-01/result.json",
+          "parse": "schematic_tokens_recovered"
+        },
+        {
+          "id": "A08",
+          "checks": [],
+          "source": "baseline/73cb1-01/result.json",
+          "parse": "schematic_tokens_recovered"
+        },
+        {
+          "id": "A09",
+          "checks": [
+            {
+              "tool": "observation_review",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_reference",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "claim_verify",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "baseline/73cb1-01/result.json",
+          "parse": "schematic_tokens_recovered"
+        },
+        {
+          "id": "A10",
+          "checks": [
+            {
+              "tool": "evidence_reference",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "observation_dispute",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "observation_record",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "observation_review",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "baseline/73cb1-01/result.json",
+          "parse": "schematic_tokens_recovered"
+        },
+        {
+          "id": "A01",
+          "checks": [
+            {
+              "tool": "change_search",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [
+                ".start: expected number",
+                ".end: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "observation_coverage",
+              "errors": [
+                ".start: expected number",
+                ".end: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "baseline/73cb1-06/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "A02",
+          "checks": [
+            {
+              "tool": "source_resample",
+              "errors": [
+                ".start: expected number",
+                ".end: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "baseline/73cb1-06/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "A03",
+          "checks": [
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_reference",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "baseline/73cb1-06/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "A04",
+          "checks": [
+            {
+              "tool": "appearance_search",
+              "errors": [
+                ".pts: expected integer",
+                ".start: expected number",
+                ".end: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [
+                ".prototypes[0].pts: expected integer",
+                ".prototypes[0].native_xywh[0]: expected integer",
+                ".prototypes[0].native_xywh[1]: expected integer",
+                ".prototypes[0].native_xywh[2]: expected integer",
+                ".prototypes[0].native_xywh[3]: expected integer",
+                ".samples[0].pts: expected integer",
+                ".samples[0].native_xywh[0]: expected integer",
+                ".samples[0].native_xywh[1]: expected integer",
+                ".samples[0].native_xywh[2]: expected integer",
+                ".samples[0].native_xywh[3]: expected integer",
+                ".samples[1].pts: expected integer",
+                ".samples[1].native_xywh[0]: expected integer",
+                ".samples[1].native_xywh[1]: expected integer",
+                ".samples[1].native_xywh[2]: expected integer",
+                ".samples[1].native_xywh[3]: expected integer"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "object_candidate",
+              "errors": [
+                ".view.pts: expected integer",
+                ".view.native_xywh[0]: expected integer",
+                ".view.native_xywh[1]: expected integer",
+                ".view.native_xywh[2]: expected integer",
+                ".view.native_xywh[3]: expected integer"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [
+                ".start: expected number",
+                ".end: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            }
+          ],
+          "source": "baseline/73cb1-06/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "A05",
+          "checks": [
+            {
+              "tool": "visual_compare",
+              "errors": [
+                ".pts_a: expected integer",
+                ".pts_b: expected integer"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "relation_figure2",
+              "errors": [
+                ".pts: expected integer",
+                ".context_pts[0]: expected integer",
+                ".regions_native[0][0]: expected number",
+                ".regions_native[0][1]: expected number",
+                ".regions_native[0][2]: expected number",
+                ".regions_native[0][3]: expected number",
+                ".regions_native[1][0]: expected number",
+                ".regions_native[1][1]: expected number",
+                ".regions_native[1][2]: expected number",
+                ".regions_native[1][3]: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [
+                ".start: expected number",
+                ".end: expected number"
+              ],
+              "placeholder_types": [],
+              "verdict": "invalid"
+            }
+          ],
+          "source": "baseline/73cb1-06/result.json",
+          "parse": "structured"
+        }
+      ],
+      "schema_candidate_call_counts": {
+        "schema_valid": 17,
+        "guarded_placeholder": 2,
+        "invalid": 10
+      },
+      "combination_checks": [
+        {
+          "question": "Did a D2-nominated local region change between two exact source frames?",
+          "steps": [
+            {
+              "tool": "catalog_search",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer",
+                ".pts[1]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "visual_compare",
+              "errors": [],
+              "placeholder_types": [
+                ".pts_a: resolve placeholder to integer",
+                ".pts_b: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [],
+              "placeholder_types": [
+                ".prototypes[0].pts: resolve placeholder to integer",
+                ".prototypes[0].native_xywh: resolve placeholder to array",
+                ".samples[0].pts: resolve placeholder to integer",
+                ".samples[0].native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "observation_record",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ]
+        },
+        {
+          "question": "What does the source show around a P2-17 change bracket?",
+          "steps": [
+            {
+              "tool": "change_triggers",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "change_recheck",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "visual_compare",
+              "errors": [],
+              "placeholder_types": [
+                ".pts_a: resolve placeholder to integer",
+                ".pts_b: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "state_chain",
+              "errors": [],
+              "placeholder_types": [
+                ".pts: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ]
+        },
+        {
+          "question": "What does a small printed label say, and is the delivered frame genuine?",
+          "steps": [
+            {
+              "tool": "catalog_search",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [
+                ".native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "frame_ocr",
+              "errors": [],
+              "placeholder_types": [
+                ".pts: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "claim_verify",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ]
+        }
+      ]
+    },
+    "revised": {
+      "counts": {
+        "valid_sessions": 9,
+        "explicit_sdk_help_calls": 55,
+        "tools": 34,
+        "valid_cases": 102,
+        "valid_structure_complete": 101,
+        "misuse_cases": 34,
+        "misuse_structure_complete": 34,
+        "skip_cases": 34,
+        "skip_structure_complete": 34,
+        "independent_reviewed_tools": 18,
+        "architecture_response_slots": 7,
+        "proposed_combinations": 3
+      },
+      "matching": [
+        {
+          "id": "B06",
+          "checks": [
+            {
+              "tool": "evidence_routes",
+              "errors": [],
+              "placeholder_types": [
+                ".anchor_pts: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "state_chain",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_reference",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "transfer/8eb32-08/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B07",
+          "checks": [
+            {
+              "tool": "amr_query",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "amr_refine",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer",
+                ".pts[1]: resolve placeholder to integer",
+                ".native_xywh[0]: resolve placeholder to integer",
+                ".native_xywh[1]: resolve placeholder to integer",
+                ".native_xywh[2]: resolve placeholder to integer",
+                ".native_xywh[3]: resolve placeholder to integer",
+                ".crop_pts: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "transfer/8eb32-08/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B08",
+          "checks": [],
+          "source": "transfer/8eb32-08/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B09",
+          "checks": [
+            {
+              "tool": "observation_review",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_routes",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [
+                ".reason: missing required field"
+              ],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "observation_dispute",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "observation_record",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "transfer/8eb32-08/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B10",
+          "checks": [
+            {
+              "tool": "observation_review",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_routes",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [
+                ".reason: missing required field"
+              ],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "invalid"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [
+                ".native_xywh[0]: resolve placeholder to number",
+                ".native_xywh[1]: resolve placeholder to number",
+                ".native_xywh[2]: resolve placeholder to number",
+                ".native_xywh[3]: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "observation_dispute",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "observation_record",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ],
+          "source": "transfer/8eb32-08/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B01",
+          "checks": [
+            {
+              "tool": "catalog_search",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "semantic_search",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "change_triggers",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "appearance_search",
+              "errors": [],
+              "placeholder_types": [
+                ".pts: resolve placeholder to integer",
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [
+                ".native_xywh[0]: resolve placeholder to number",
+                ".native_xywh[1]: resolve placeholder to number",
+                ".native_xywh[2]: resolve placeholder to number",
+                ".native_xywh[3]: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "transfer-retry/8eb32-01/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B02",
+          "checks": [
+            {
+              "tool": "amr_query",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "amr_query",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "amr_refine",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "amr_refine",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer",
+                ".pts[1]: resolve placeholder to integer",
+                ".native_xywh[0]: resolve placeholder to integer",
+                ".native_xywh[1]: resolve placeholder to integer",
+                ".native_xywh[2]: resolve placeholder to integer",
+                ".native_xywh[3]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [],
+              "placeholder_types": [
+                ".prototypes[0].pts: resolve placeholder to integer",
+                ".prototypes[0].native_xywh: resolve placeholder to array",
+                ".samples[0].pts: resolve placeholder to integer",
+                ".samples[0].native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "transfer-retry/8eb32-01/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B03",
+          "checks": [
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_reference",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_routes",
+              "errors": [],
+              "placeholder_types": [
+                ".anchor_pts: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "claim_verify",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "relation_figure2",
+              "errors": [],
+              "placeholder_types": [
+                ".pts: resolve placeholder to integer",
+                ".regions_native[0][0]: resolve placeholder to number",
+                ".regions_native[0][1]: resolve placeholder to number",
+                ".regions_native[0][2]: resolve placeholder to number",
+                ".regions_native[0][3]: resolve placeholder to number",
+                ".reason: undocumented argument; verify the schema"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "transfer-retry/8eb32-01/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B04",
+          "checks": [
+            {
+              "tool": "object_candidate",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_routes",
+              "errors": [],
+              "placeholder_types": [
+                ".anchor_pts: resolve placeholder to integer",
+                ".compare_to_pts: resolve placeholder to integer",
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "source_resample",
+              "errors": [],
+              "placeholder_types": [
+                ".start: resolve placeholder to number",
+                ".end: resolve placeholder to number"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "object_candidate",
+              "errors": [],
+              "placeholder_types": [
+                ".view.pts: resolve placeholder to integer",
+                ".view.native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "object_candidate",
+              "errors": [],
+              "placeholder_types": [
+                ".view.pts: resolve placeholder to integer",
+                ".view.native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [],
+              "placeholder_types": [
+                ".prototypes[0].pts: resolve placeholder to integer",
+                ".prototypes[0].native_xywh: resolve placeholder to array",
+                ".samples[0].pts: resolve placeholder to integer",
+                ".samples[0].native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "state_chain",
+              "errors": [],
+              "placeholder_types": [
+                ".pts: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "transfer-retry/8eb32-01/result.json",
+          "parse": "structured"
+        },
+        {
+          "id": "B05",
+          "checks": [
+            {
+              "tool": "visual_compare",
+              "errors": [],
+              "placeholder_types": [
+                ".pts_a: resolve placeholder to integer",
+                ".pts_b: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_detail",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [
+                ".native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [
+                ".native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [],
+              "placeholder_types": [
+                ".prototypes[0].pts: resolve placeholder to integer",
+                ".prototypes[0].native_xywh: resolve placeholder to array",
+                ".samples[0].pts: resolve placeholder to integer",
+                ".samples[0].native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [],
+              "placeholder_types": [
+                ".prototypes[0].pts: resolve placeholder to integer",
+                ".prototypes[0].native_xywh: resolve placeholder to array",
+                ".samples[0].pts: resolve placeholder to integer",
+                ".samples[0].native_xywh: resolve placeholder to array"
+              ],
+              "verdict": "guarded_placeholder"
+            }
+          ],
+          "source": "transfer-retry/8eb32-01/result.json",
+          "parse": "structured"
+        }
+      ],
+      "schema_candidate_call_counts": {
+        "guarded_placeholder": 32,
+        "schema_valid": 17,
+        "invalid": 2
+      },
+      "combination_checks": [
+        {
+          "question": "Did a local object's visible state change inside a candidate bracket?",
+          "steps": [
+            {
+              "tool": "change_triggers",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "change_recheck",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ]
+        },
+        {
+          "question": "Is a later view plausibly the same local object seen earlier?",
+          "steps": [
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer",
+                ".pts[1]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "object_candidate",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "compare_object_views",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "state_chain",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ]
+        },
+        {
+          "question": "What does a sign say, and how are two foreground regions positioned at one moment?",
+          "steps": [
+            {
+              "tool": "delivery_request",
+              "errors": [],
+              "placeholder_types": [
+                ".pts[0]: resolve placeholder to integer"
+              ],
+              "verdict": "guarded_placeholder"
+            },
+            {
+              "tool": "frame_ocr",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "evidence_crop",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "relation_figure2",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "claim_verify",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            },
+            {
+              "tool": "observation_record",
+              "errors": [],
+              "placeholder_types": [],
+              "verdict": "schema_valid"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "independent_architecture_review": {},
+  "independent_reviews": [
+    {
+      "file": "grading-compact/g01/result.json",
+      "stop": {
+        "kind": "completed"
+      },
+      "usable": true,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g02/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g03/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 2
+    },
+    {
+      "file": "grading-compact/g04/result.json",
+      "stop": {
+        "kind": "completed"
+      },
+      "usable": true,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g05/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 2
+    },
+    {
+      "file": "grading-compact/g06/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g07/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g08/result.json",
+      "stop": {
+        "kind": "completed"
+      },
+      "usable": true,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g09/result.json",
+      "stop": {
+        "kind": "completed"
+      },
+      "usable": true,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g10/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g11/result.json",
+      "stop": {
+        "kind": "completed"
+      },
+      "usable": true,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g12/result.json",
+      "stop": {
+        "kind": "max-tokens"
+      },
+      "usable": false,
+      "mapped_rows": 6
+    },
+    {
+      "file": "grading-compact/g13/result.json",
+      "stop": {
+        "kind": "completed"
+      },
+      "usable": true,
+      "mapped_rows": 6
+    }
+  ],
+  "condition_selected_responses": {
+    "original/match-2": "baseline/73cb1-01/result.json",
+    "original/tools-1": "baseline/73cb1-02/result.json",
+    "original/tools-4": "baseline/73cb1-03/result.json",
+    "original/tools-5": "baseline/73cb1-04/result.json",
+    "original/tools-2": "baseline/73cb1-05/result.json",
+    "original/match-1": "baseline/73cb1-06/result.json",
+    "original/architecture": "baseline/73cb1-07/result.json",
+    "original/tools-6": "baseline/73cb1-08/result.json",
+    "original/tools-3": "baseline/73cb1-09/result.json",
+    "revised/match-2": "transfer/8eb32-08/result.json",
+    "revised/tools-4": "transfer/8eb32-09/result.json",
+    "revised/match-1": "transfer-retry/8eb32-01/result.json",
+    "revised/architecture": "transfer-retry/8eb32-02/result.json",
+    "revised/tools-1": "transfer-retry/8eb32-03/result.json",
+    "revised/tools-6": "transfer-retry/8eb32-04/result.json",
+    "revised/tools-5": "transfer-retry/8eb32-05/result.json",
+    "revised/tools-3": "transfer-retry/8eb32-06/result.json",
+    "revised/tools-2": "transfer-retry/8eb32-07/result.json"
+  }
+}

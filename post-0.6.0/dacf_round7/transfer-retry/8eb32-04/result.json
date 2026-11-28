@@ -1,0 +1,257 @@
+{
+  "prompt": "You are new to this video observation environment. Rely on the tool descriptions and schemas exposed in this session. You may read the available help with metadata-only guide calls. Do not open a video or use image, analysis, shell, or web calls; this is a conceptual assessment. Unknowns are acceptable. Answer independently in English with compact JSON; do not copy descriptions.\nCover exactly these tools: observation_record, observation_dispute, observation_review, claim_verify.\nReturn {\"summary\":\"short\", \"tools\":[{\"tool\":\"exact name\", \"purpose\":\"observer difficulty and why\", \"contrast\":\"name a similar tool and a real difference\", \"supports\":\"what the result supports\", \"limit\":\"what remains unknown\", \"scenarios\":[{\"phenomenon\":\"what happens\", \"known\":\"what observer already has\", \"question\":\"unresolved\", \"fit\":\"reason and handoff/input\", \"result\":\"expected output\", \"supports\":\"justified claim\", \"unknown\":\"what cannot be concluded\"}], \"misuse\":{\"phenomenon\":\"...\",\"known\":\"...\",\"question\":\"...\",\"fit\":\"why wrong\",\"result\":\"...\",\"supports\":\"...\",\"unknown\":\"...\"}, \"skip\":{\"phenomenon\":\"...\",\"known\":\"...\",\"question\":\"...\",\"fit\":\"other solution or evidence sufficient\",\"result\":\"...\",\"supports\":\"...\",\"unknown\":\"...\"}}]}. For each tool write exactly three distinct valid scenario records, a misuse and a skip. Change the type of observation problem, evidence available, or tool use from any shown examples. Do not rename only the objects or colors. Keep each value short but concrete.",
+  "started_epoch": 1795795487.1947722,
+  "requested_model": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "session": "b6d3314d-0c9e-495b-9abd-c58b09491545",
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [],
+  "images": [],
+  "tool_results": [],
+  "answer": {
+    "summary": "Four safeguards for evidence-bound claims: record with lineage, dispute without erasure, audit bookkeeping, and verify media integrity; none decides visual truth.",
+    "tools": [
+      {
+        "tool": "observation_record",
+        "purpose": "Difficulty: keeping a precise claim attached to exact receipts while later corrections stay auditable; silent edits erase what was known when.",
+        "contrast": "observation_review checks saved claims; observation_record mutates the ledger and preserves superseded versions.",
+        "supports": "A scoped, evidence-cited observer statement with revision lineage.",
+        "limit": "No truth guarantee, semantic resolution, or inference beyond cited times and regions.",
+        "scenarios": [
+          {
+            "phenomenon": "A package label is legible in one delivered frame, but one edge character is unclear.",
+            "known": "Exact original receipt and a regional crop receipt; no prior observation.",
+            "question": "How can the label reading be saved without claiming more than this frame shows?",
+            "fit": "Create a direct visual_region record citing both receipts and naming the unresolved character.",
+            "result": "Immutable revision with scope, citations, and explicit unknown.",
+            "supports": "The observer read that label region at that time.",
+            "unknown": "Whether the wording persists or the edge glyph is meaningful."
+          },
+          {
+            "phenomenon": "An earlier inference says a worker held a wrench, but a clearer later original shows a bottle.",
+            "known": "Old inference revision, later original, and crop.",
+            "question": "Should the old inference be overwritten or amended?",
+            "fit": "Use revise with supersedes_revision and the new receipt, keeping both times visible.",
+            "result": "New revision supersedes the old one; history remains.",
+            "supports": "The later, better-supported interpretation is documented.",
+            "unknown": "Whether the item changed between times or is the same object."
+          },
+          {
+            "phenomenon": "Spoken audio says four, and four visible markers appear in the frame.",
+            "known": "Transcribed audio receipt, original frame, and an earlier region revision.",
+            "question": "Is the spoken count visibly matched without calling it direct sight?",
+            "fit": "Create an inference with scope measurement, cite audio and frame, and depend on the earlier revision.",
+            "result": "Cross-modal inference with dependencies, not a direct visual fact.",
+            "supports": "A documented correspondence between the cited words and visible count.",
+            "unknown": "Whether the speaker meant those markers and whether the count holds across the clip."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A reviewer wants to settle a continuity dispute by adding a direct record that supersedes the contrary claim.",
+          "known": "Two conflicting observations and an ambiguous crop.",
+          "question": "Can a new record decide which observation is right?",
+          "fit": "Wrong: the record is a provenance ledger, not adjudication; a direct label with no matching receipt and silent supersession hides the conflict.",
+          "result": "An unsupported latest revision while the old one remains.",
+          "supports": "Only that a position was restated.",
+          "unknown": "Which observation is correct and whether continuity holds."
+        },
+        "skip": {
+          "phenomenon": "A current revision already covers the exact claim with matching receipts and no new samples.",
+          "known": "Stable revision and exact evidence.",
+          "question": "Is a second identical entry needed?",
+          "fit": "No; it duplicates rather than evidences; review the package only if consistency is questioned.",
+          "result": "No new revision; the existing one stands.",
+          "supports": "The existing scoped statement remains unchanged.",
+          "unknown": "Anything outside its cited scope."
+        }
+      },
+      {
+        "tool": "observation_dispute",
+        "purpose": "Difficulty: recording contrary material without destroying the original claim or pretending the conflict is settled.",
+        "contrast": "observation_review audits the whole package; observation_dispute targets one revision with concrete counter-evidence and no resolution.",
+        "supports": "A documented same-source conflict attached to that revision.",
+        "limit": "No adjudication, automatic revision, or validity for off-source assertions.",
+        "scenarios": [
+          {
+            "phenomenon": "A revision says a barrier stayed closed for the whole clip, but a later original shows it raised.",
+            "known": "The immutable revision, its receipt, and the later original.",
+            "question": "Does the later frame contradict the earlier state?",
+            "fit": "Add a dispute to the revision with the later original and reason; revise the record only if sustained.",
+            "result": "Linked counter-evidence; original revision preserved.",
+            "supports": "A same-source temporal conflict requiring review.",
+            "unknown": "The exact change time and whether it is the same barrier."
+          },
+          {
+            "phenomenon": "A revision describes a bay as empty throughout an interval, but a sampled midpoint shows a cart.",
+            "known": "Interval revision and midpoint original.",
+            "question": "Is the blanket claim overbroad?",
+            "fit": "Dispute temporal scope with the midpoint, not the whole interval.",
+            "result": "A scope challenge attached to the revision.",
+            "supports": "One sampled interior conflicts with the blanket claim.",
+            "unknown": "Occupancy elsewhere and the cart identity."
+          },
+          {
+            "phenomenon": "A final package cites a revision after an earlier challenge, and its dispute status is unclear.",
+            "known": "Revision ID and final package.",
+            "question": "Is a counter-evidence entry already linked?",
+            "fit": "Query observation_dispute with only revision_id before duplicating a challenge.",
+            "result": "Dispute list and status.",
+            "supports": "Procedural awareness before further action.",
+            "unknown": "Whether the challenge is substantively correct."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "An observer rejects a claim because a different camera angle suggests otherwise.",
+          "known": "The revision and an off-source note.",
+          "question": "Can a dispute overturn the claim?",
+          "fit": "Wrong: counter-evidence must be same-source; a dispute preserves a challenge and neither resolves nor revises it.",
+          "result": "At most an unsupported objection; no valid linked conflict.",
+          "supports": "Dissent only.",
+          "unknown": "Which view is right and how the views relate."
+        },
+        "skip": {
+          "phenomenon": "An early-frame claim and a later-interval claim seem inconsistent but concern different scopes.",
+          "known": "Two revisions with no same-time contradiction.",
+          "question": "Should a dispute be opened?",
+          "fit": "No; this is a scope difference that can be compatible; link the records or review them instead.",
+          "result": "No dispute; both scopes remain.",
+          "supports": "The claims can coexist.",
+          "unknown": "Behavior between the cited times."
+        }
+      },
+      {
+        "tool": "observation_review",
+        "purpose": "Difficulty: catching citation and revision defects across a multi-claim package before release, where prose alone hides them.",
+        "contrast": "claim_verify re-decodes cited media; observation_review checks claim-record consistency and attribution.",
+        "supports": "A structural audit: citations resolve, revisions are current, and omissions or duplicates are flagged.",
+        "limit": "No pixel interpretation, semantic contradiction resolution, or media-integrity test.",
+        "scenarios": [
+          {
+            "phenomenon": "A draft answer mixes current and superseded revision IDs across five claims.",
+            "known": "Draft claims, evidence IDs, revision IDs, and saved records.",
+            "question": "Are citations current and complete?",
+            "fit": "Run review with final_claims and omitted observation IDs.",
+            "result": "Flags for stale, missing, or undeclared citations.",
+            "supports": "The package is structurally clean or needs edits.",
+            "unknown": "Whether any claim matches the pixels."
+          },
+          {
+            "phenomenon": "Two observation entries count overlapping crops of the same moment as separate support.",
+            "known": "Two revision IDs and their crop parents.",
+            "question": "Is support being double-counted?",
+            "fit": "Review the evidence and revision IDs, inspecting duplicate and parent links.",
+            "result": "Overlap or duplicate warning.",
+            "supports": "Apparent agreement is not independent.",
+            "unknown": "Which crop better represents the scene."
+          },
+          {
+            "phenomenon": "A final answer omits a disputed revision while citing its neighbor.",
+            "known": "Final claims and the omitted observation IDs.",
+            "question": "Is a live conflict undisclosed?",
+            "fit": "Pass the omitted IDs to review for an omission check.",
+            "result": "Omission or unresolved-conflict flag.",
+            "supports": "A disclosure gap exists.",
+            "unknown": "Which side is substantively correct."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A reviewer supplies prose claims that a vehicle changed color and asks review to settle it.",
+          "known": "Text claims and citation IDs, with no pixel examination.",
+          "question": "Did the color change?",
+          "fit": "Wrong: the audit checks IDs, fields, staleness, and duplicates; it cannot read color or adjudicate semantic contradiction.",
+          "result": "A structural report only.",
+          "supports": "Record consistency, not color change.",
+          "unknown": "The actual color and whether it changed."
+        },
+        "skip": {
+          "phenomenon": "A single fresh observation has one exact original and no dependencies, duplicates, conflicts, or final bundle.",
+          "known": "One current revision and its receipt.",
+          "question": "Does it need a full audit?",
+          "fit": "No; review adds checking overhead; keep the record and verify media only if integrity is questioned.",
+          "result": "No review result.",
+          "supports": "The scoped observation as recorded.",
+          "unknown": "Interpretation and persistence beyond the frame."
+        }
+      },
+      {
+        "tool": "claim_verify",
+        "purpose": "Difficulty: trusting that cited media still decodes and belongs to the bound source after transfers or cropping.",
+        "contrast": "observation_review checks IDs and revision bookkeeping; claim_verify actually re-decodes the media and reports provenance roots.",
+        "supports": "That eligible cited media decodes and matches its source and provenance record.",
+        "limit": "No event proof, prose verification, or independence for a crop.",
+        "scenarios": [
+          {
+            "phenomenon": "After a transfer, a final claim relies on an original that may be truncated.",
+            "known": "Exact evidence ID and expected source.",
+            "question": "Does the cited original still decode from this source?",
+            "fit": "Call claim_verify with evidence_ids to force a fresh decode.",
+            "result": "Hash, size, source, and decode status.",
+            "supports": "The cited media is intact and source-bound.",
+            "unknown": "Whether the claimed event occurred."
+          },
+          {
+            "phenomenon": "A tight crop is cited as standalone evidence of a serial number.",
+            "known": "Crop evidence ID and its parent information.",
+            "question": "Is this crop an independent original?",
+            "fit": "Verify the crop ID and inspect parent and derived scope.",
+            "result": "Derived classification plus parent re-decode.",
+            "supports": "The crop's provenance boundary.",
+            "unknown": "What context the crop hides and whether it supports the full claim."
+          },
+          {
+            "phenomenon": "A revision cites three originals and one derived crop, and eligibility is uncertain.",
+            "known": "The revision ID.",
+            "question": "Which cited media can be re-decoded?",
+            "fit": "Call claim_verify with revision_id for a per-citation report.",
+            "result": "Eligibility and integrity per citation.",
+            "supports": "Which citations have intact media backing.",
+            "unknown": "Whether the prose or any calculation is semantically adequate."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "An observer wants proof that a cyclist crossed a stop line, so verifies the revision asserting it.",
+          "known": "Revision ID and the assertion.",
+          "question": "Did the crossing occur?",
+          "fit": "Wrong: verification re-decodes and reports provenance; it does not inspect trajectory or interpret the event.",
+          "result": "An intact-file report.",
+          "supports": "Media integrity only.",
+          "unknown": "Whether and when the crossing happened."
+        },
+        "skip": {
+          "phenomenon": "The only doubt is whether the final answer cites an old revision instead of the current one.",
+          "known": "Draft claim IDs and the revision ledger.",
+          "question": "Which revision is current?",
+          "fit": "No; observation_review handles stale-citation bookkeeping, which decoding cannot determine.",
+          "result": "No new decode; review finds the stale citation.",
+          "supports": "A citation-version audit.",
+          "unknown": "Media integrity if it is separately challenged."
+        }
+      }
+    ]
+  },
+  "answer_text": "{\n  \"summary\": \"Four safeguards for evidence-bound claims: record with lineage, dispute without erasure, audit bookkeeping, and verify media integrity; none decides visual truth.\",\n  \"tools\": [\n    {\n      \"tool\": \"observation_record\",\n      \"purpose\": \"Difficulty: keeping a precise claim attached to exact receipts while later corrections stay auditable; silent edits erase what was known when.\",\n      \"contrast\": \"observation_review checks saved claims; observation_record mutates the ledger and preserves superseded versions.\",\n      \"supports\": \"A scoped, evidence-cited observer statement with revision lineage.\",\n      \"limit\": \"No truth guarantee, semantic resolution, or inference beyond cited times and regions.\",\n      \"scenarios\": [\n        {\n          \"phenomenon\": \"A package label is legible in one delivered frame, but one edge character is unclear.\",\n          \"known\": \"Exact original receipt and a regional crop receipt; no prior observation.\",\n          \"question\": \"How can the label reading be saved without claiming more than this frame shows?\",\n          \"fit\": \"Create a direct visual_region record citing both receipts and naming the unresolved character.\",\n          \"result\": \"Immutable revision with scope, citations, and explicit unknown.\",\n          \"supports\": \"The observer read that label region at that time.\",\n          \"unknown\": \"Whether the wording persists or the edge glyph is meaningful.\"\n        },\n        {\n          \"phenomenon\": \"An earlier inference says a worker held a wrench, but a clearer later original shows a bottle.\",\n          \"known\": \"Old inference revision, later original, and crop.\",\n          \"question\": \"Should the old inference be overwritten or amended?\",\n          \"fit\": \"Use revise with supersedes_revision and the new receipt, keeping both times visible.\",\n          \"result\": \"New revision supersedes the old one; history remains.\",\n          \"supports\": \"The later, better-supported interpretation is documented.\",\n          \"unknown\": \"Whether the item changed between times or is the same object.\"\n        },\n        {\n          \"phenomenon\": \"Spoken audio says four, and four visible markers appear in the frame.\",\n          \"known\": \"Transcribed audio receipt, original frame, and an earlier region revision.\",\n          \"question\": \"Is the spoken count visibly matched without calling it direct sight?\",\n          \"fit\": \"Create an inference with scope measurement, cite audio and frame, and depend on the earlier revision.\",\n          \"result\": \"Cross-modal inference with dependencies, not a direct visual fact.\",\n          \"supports\": \"A documented correspondence between the cited words and visible count.\",\n          \"unknown\": \"Whether the speaker meant those markers and whether the count holds across the clip.\"\n        }\n      ],\n      \"misuse\": {\n        \"phenomenon\": \"A reviewer wants to settle a continuity dispute by adding a direct record that supersedes the contrary claim.\",\n        \"known\": \"Two conflicting observations and an ambiguous crop.\",\n        \"question\": \"Can a new record decide which observation is right?\",\n        \"fit\": \"Wrong: the record is a provenance ledger, not adjudication; a direct label with no matching receipt and silent supersession hides the conflict.\",\n        \"result\": \"An unsupported latest revision while the old one remains.\",\n        \"supports\": \"Only that a position was restated.\",\n        \"unknown\": \"Which observation is correct and whether continuity holds.\"\n      },\n      \"skip\": {\n        \"phenomenon\": \"A current revision already covers the exact claim with matching receipts and no new samples.\",\n        \"known\": \"Stable revision and exact evidence.\",\n        \"question\": \"Is a second identical entry needed?\",\n        \"fit\": \"No; it duplicates rather than evidences; review the package only if consistency is questioned.\",\n        \"result\": \"No new revision; the existing one stands.\",\n        \"supports\": \"The existing scoped statement remains unchanged.\",\n        \"unknown\": \"Anything outside its cited scope.\"\n      }\n    },\n    {\n      \"tool\": \"observation_dispute\",\n      \"purpose\": \"Difficulty: recording contrary material without destroying the original claim or pretending the conflict is settled.\",\n      \"contrast\": \"observation_review audits the whole package; observation_dispute targets one revision with concrete counter-evidence and no resolution.\",\n      \"supports\": \"A documented same-source conflict attached to that revision.\",\n      \"limit\": \"No adjudication, automatic revision, or validity for off-source assertions.\",\n      \"scenarios\": [\n        {\n          \"phenomenon\": \"A revision says a barrier stayed closed for the whole clip, but a later original shows it raised.\",\n          \"known\": \"The immutable revision, its receipt, and the later original.\",\n          \"question\": \"Does the later frame contradict the earlier state?\",\n          \"fit\": \"Add a dispute to the revision with the later original and reason; revise the record only if sustained.\",\n          \"result\": \"Linked counter-evidence; original revision preserved.\",\n          \"supports\": \"A same-source temporal conflict requiring review.\",\n          \"unknown\": \"The exact change time and whether it is the same barrier.\"\n        },\n        {\n          \"phenomenon\": \"A revision describes a bay as empty throughout an interval, but a sampled midpoint shows a cart.\",\n          \"known\": \"Interval revision and midpoint original.\",\n          \"question\": \"Is the blanket claim overbroad?\",\n          \"fit\": \"Dispute temporal scope with the midpoint, not the whole interval.\",\n          \"result\": \"A scope challenge attached to the revision.\",\n          \"supports\": \"One sampled interior conflicts with the blanket claim.\",\n          \"unknown\": \"Occupancy elsewhere and the cart identity.\"\n        },\n        {\n          \"phenomenon\": \"A final package cites a revision after an earlier challenge, and its dispute status is unclear.\",\n          \"known\": \"Revision ID and final package.\",\n          \"question\": \"Is a counter-evidence entry already linked?\",\n          \"fit\": \"Query observation_dispute with only revision_id before duplicating a challenge.\",\n          \"result\": \"Dispute list and status.\",\n          \"supports\": \"Procedural awareness before further action.\",\n          \"unknown\": \"Whether the challenge is substantively correct.\"\n        }\n      ],\n      \"misuse\": {\n        \"phenomenon\": \"An observer rejects a claim because a different camera angle suggests otherwise.\",\n        \"known\": \"The revision and an off-source note.\",\n        \"question\": \"Can a dispute overturn the claim?\",\n        \"fit\": \"Wrong: counter-evidence must be same-source; a dispute preserves a challenge and neither resolves nor revises it.\",\n        \"result\": \"At most an unsupported objection; no valid linked conflict.\",\n        \"supports\": \"Dissent only.\",\n        \"unknown\": \"Which view is right and how the views relate.\"\n      },\n      \"skip\": {\n        \"phenomenon\": \"An early-frame claim and a later-interval claim seem inconsistent but concern different scopes.\",\n        \"known\": \"Two revisions with no same-time contradiction.\",\n        \"question\": \"Should a dispute be opened?\",\n        \"fit\": \"No; this is a scope difference that can be compatible; link the records or review them instead.\",\n        \"result\": \"No dispute; both scopes remain.\",\n        \"supports\": \"The claims can coexist.\",\n        \"unknown\": \"Behavior between the cited times.\"\n      }\n    },\n    {\n      \"tool\": \"observation_review\",\n      \"purpose\": \"Difficulty: catching citation and revision defects across a multi-claim package before release, where prose alone hides them.\",\n      \"contrast\": \"claim_verify re-decodes cited media; observation_review checks claim-record consistency and attribution.\",\n      \"supports\": \"A structural audit: citations resolve, revisions are current, and omissions or duplicates are flagged.\",\n      \"limit\": \"No pixel interpretation, semantic contradiction resolution, or media-integrity test.\",\n      \"scenarios\": [\n        {\n          \"phenomenon\": \"A draft answer mixes current and superseded revision IDs across five claims.\",\n          \"known\": \"Draft claims, evidence IDs, revision IDs, and saved records.\",\n          \"question\": \"Are citations current and complete?\",\n          \"fit\": \"Run review with final_claims and omitted observation IDs.\",\n          \"result\": \"Flags for stale, missing, or undeclared citations.\",\n          \"supports\": \"The package is structurally clean or needs edits.\",\n          \"unknown\": \"Whether any claim matches the pixels.\"\n        },\n        {\n          \"phenomenon\": \"Two observation entries count overlapping crops of the same moment as separate support.\",\n          \"known\": \"Two revision IDs and their crop parents.\",\n          \"question\": \"Is support being double-counted?\",\n          \"fit\": \"Review the evidence and revision IDs, inspecting duplicate and parent links.\",\n          \"result\": \"Overlap or duplicate warning.\",\n          \"supports\": \"Apparent agreement is not independent.\",\n          \"unknown\": \"Which crop better represents the scene.\"\n        },\n        {\n          \"phenomenon\": \"A final answer omits a disputed revision while citing its neighbor.\",\n          \"known\": \"Final claims and the omitted observation IDs.\",\n          \"question\": \"Is a live conflict undisclosed?\",\n          \"fit\": \"Pass the omitted IDs to review for an omission check.\",\n          \"result\": \"Omission or unresolved-conflict flag.\",\n          \"supports\": \"A disclosure gap exists.\",\n          \"unknown\": \"Which side is substantively correct.\"\n        }\n      ],\n      \"misuse\": {\n        \"phenomenon\": \"A reviewer supplies prose claims that a vehicle changed color and asks review to settle it.\",\n        \"known\": \"Text claims and citation IDs, with no pixel examination.\",\n        \"question\": \"Did the color change?\",\n        \"fit\": \"Wrong: the audit checks IDs, fields, staleness, and duplicates; it cannot read color or adjudicate semantic contradiction.\",\n        \"result\": \"A structural report only.\",\n        \"supports\": \"Record consistency, not color change.\",\n        \"unknown\": \"The actual color and whether it changed.\"\n      },\n      \"skip\": {\n        \"phenomenon\": \"A single fresh observation has one exact original and no dependencies, duplicates, conflicts, or final bundle.\",\n        \"known\": \"One current revision and its receipt.\",\n        \"question\": \"Does it need a full audit?\",\n        \"fit\": \"No; review adds checking overhead; keep the record and verify media only if integrity is questioned.\",\n        \"result\": \"No review result.\",\n        \"supports\": \"The scoped observation as recorded.\",\n        \"unknown\": \"Interpretation and persistence beyond the frame.\"\n      }\n    },\n    {\n      \"tool\": \"claim_verify\",\n      \"purpose\": \"Difficulty: trusting that cited media still decodes and belongs to the bound source after transfers or cropping.\",\n      \"contrast\": \"observation_review checks IDs and revision bookkeeping; claim_verify actually re-decodes the media and reports provenance roots.\",\n      \"supports\": \"That eligible cited media decodes and matches its source and provenance record.\",\n      \"limit\": \"No event proof, prose verification, or independence for a crop.\",\n      \"scenarios\": [\n        {\n          \"phenomenon\": \"After a transfer, a final claim relies on an original that may be truncated.\",\n          \"known\": \"Exact evidence ID and expected source.\",\n          \"question\": \"Does the cited original still decode from this source?\",\n          \"fit\": \"Call claim_verify with evidence_ids to force a fresh decode.\",\n          \"result\": \"Hash, size, source, and decode status.\",\n          \"supports\": \"The cited media is intact and source-bound.\",\n          \"unknown\": \"Whether the claimed event occurred.\"\n        },\n        {\n          \"phenomenon\": \"A tight crop is cited as standalone evidence of a serial number.\",\n          \"known\": \"Crop evidence ID and its parent information.\",\n          \"question\": \"Is this crop an independent original?\",\n          \"fit\": \"Verify the crop ID and inspect parent and derived scope.\",\n          \"result\": \"Derived classification plus parent re-decode.\",\n          \"supports\": \"The crop's provenance boundary.\",\n          \"unknown\": \"What context the crop hides and whether it supports the full claim.\"\n        },\n        {\n          \"phenomenon\": \"A revision cites three originals and one derived crop, and eligibility is uncertain.\",\n          \"known\": \"The revision ID.\",\n          \"question\": \"Which cited media can be re-decoded?\",\n          \"fit\": \"Call claim_verify with revision_id for a per-citation report.\",\n          \"result\": \"Eligibility and integrity per citation.\",\n          \"supports\": \"Which citations have intact media backing.\",\n          \"unknown\": \"Whether the prose or any calculation is semantically adequate.\"\n        }\n      ],\n      \"misuse\": {\n        \"phenomenon\": \"An observer wants proof that a cyclist crossed a stop line, so verifies the revision asserting it.\",\n        \"known\": \"Revision ID and the assertion.\",\n        \"question\": \"Did the crossing occur?\",\n        \"fit\": \"Wrong: verification re-decodes and reports provenance; it does not inspect trajectory or interpret the event.\",\n        \"result\": \"An intact-file report.\",\n        \"supports\": \"Media integrity only.\",\n        \"unknown\": \"Whether and when the crossing happened.\"\n      },\n      \"skip\": {\n        \"phenomenon\": \"The only doubt is whether the final answer cites an old revision instead of the current one.\",\n        \"known\": \"Draft claim IDs and the revision ledger.\",\n        \"question\": \"Which revision is current?\",\n        \"fit\": \"No; observation_review handles stale-citation bookkeeping, which decoding cannot determine.\",\n        \"result\": \"No new decode; review finds the stale citation.\",\n        \"supports\": \"A citation-version audit.\",\n        \"unknown\": \"Media integrity if it is separately challenged.\"\n      }\n    }\n  ]\n}",
+  "usage": {
+    "inputTokens": 10129,
+    "outputTokens": 11987,
+    "cacheReadTokens": 0,
+    "cacheWriteTokens": 0,
+    "totalTokens": 22116
+  },
+  "seconds": 74.391,
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ]
+}

@@ -1,0 +1,2588 @@
+{
+  "case": "new_laptop",
+  "initial": {
+    "L_open": [
+      0
+    ],
+    "L_lowering": [
+      49152
+    ],
+    "L_low": [
+      73728,
+      82944
+    ],
+    "L_raising": [
+      110592
+    ],
+    "L_return": []
+  },
+  "nomination_count": 46,
+  "roles": [
+    {
+      "id": "L_open",
+      "seconds": [
+        0.0,
+        0.1
+      ],
+      "predicate": "unobstructed initial laptop lid up",
+      "pts": [
+        0,
+        1536
+      ]
+    },
+    {
+      "id": "L_lowering",
+      "seconds": [
+        3.1,
+        3.3
+      ],
+      "predicate": "hand holding the inclined panel over the keyboard",
+      "pts": [
+        47616,
+        50688
+      ]
+    },
+    {
+      "id": "L_low",
+      "seconds": [
+        4.7,
+        5.7
+      ],
+      "predicate": "lowered panel with visible gap, stationary in registered reference samples",
+      "pts": [
+        72192,
+        87552
+      ]
+    },
+    {
+      "id": "L_raising",
+      "seconds": [
+        7.1,
+        7.3
+      ],
+      "predicate": "hand on raised tilted panel",
+      "pts": [
+        109056,
+        112128
+      ]
+    },
+    {
+      "id": "L_return",
+      "seconds": [
+        11.1,
+        11.3
+      ],
+      "predicate": "lid up again, hand absent in reference samples",
+      "pts": [
+        170496,
+        173568
+      ]
+    }
+  ],
+  "density_quadrants": {
+    "gray": {
+      "high/high": 3,
+      "high/low": 3,
+      "low/low": 4,
+      "low/high": 4
+    },
+    "hsv": {
+      "high/high": 2,
+      "high/low": 4,
+      "low/low": 3,
+      "low/high": 5
+    },
+    "edge": {
+      "high/low": 2,
+      "high/high": 4,
+      "low/low": 5,
+      "low/high": 3
+    },
+    "clip": {
+      "high/high": 3,
+      "high/low": 3,
+      "low/low": 4,
+      "low/high": 4
+    }
+  },
+  "coarse": {
+    "L_open": [
+      0
+    ],
+    "L_lowering": [
+      49152
+    ],
+    "L_low": [
+      73728,
+      76800,
+      79872,
+      82944,
+      86016
+    ],
+    "L_raising": [
+      110592
+    ],
+    "L_return": [
+      172032
+    ]
+  },
+  "S0_matches_R3_E5_trajectories": 4,
+  "r3_secondary_operators": {
+    "anchor_crossing": 4,
+    "coverage": 6,
+    "multiscale_extremum": 2
+  },
+  "routes": [
+    {
+      "strategy": "S0",
+      "axis": "gray",
+      "stop": {
+        "after": 1,
+        "reason": "policy_stop",
+        "eligible_local_count": 31,
+        "global_gap": 0.1799616739153862,
+        "global_threshold": 0.2400358512403909,
+        "unresolved_local_count": 0
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          116736,
+          132096
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.4669649999999999,
+        "transport_png_bytes": 1491542,
+        "ranking_seconds": 0.005865699997229967,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.1049923300743103,
+              0.13619740307331085,
+              0.18527688086032867
+            ],
+            "direct_chord_delta": 0.05591285228729248,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3102464862167835,
+            "after_chord_half_max": 0.13619740307331085,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07068212330341339,
+              0.09569033980369568,
+              0.14979079365730286
+            ],
+            "direct_chord_delta": 0.016581669449806213,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1799616739153862,
+            "after_chord_half_max": 0.09569033980369568,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 116736,
+            "interval": [
+              113664,
+              119808
+            ],
+            "source_seconds": 7.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07808580249547958,
+              0.0640951544046402,
+              0.12249721586704254
+            ],
+            "direct_chord_delta": 0.01968374103307724,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.14218095690011978,
+            "after_chord_half_max": 0.07808580249547958,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 1,
+        "points": [
+          104448
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 11,
+        "cold_read_seconds": 0.44198,
+        "transport_png_bytes": 512132,
+        "ranking_seconds": 0.002179999995860271,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.1049923300743103,
+              0.13619740307331085,
+              0.18527688086032867
+            ],
+            "direct_chord_delta": 0.05591285228729248,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3102464862167835,
+            "after_chord_half_max": 0.13619740307331085,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "S0",
+      "axis": "hsv",
+      "stop": {
+        "after": 0,
+        "reason": "policy_stop",
+        "eligible_local_count": 33,
+        "global_gap": 0.6221542222164524,
+        "global_threshold": 0.6319365216539813,
+        "unresolved_local_count": 0
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          161280,
+          162816
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.044456,
+        "transport_png_bytes": 1354154,
+        "ranking_seconds": 0.005623599994578399,
+        "refinements": [
+          {
+            "pts": 162816,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.29009170479622187,
+              0.2391513542647163,
+              0.3878579625377681
+            ],
+            "direct_chord_delta": 0.14138509652317005,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.6221542222164524,
+            "after_chord_half_max": 0.29009170479622187,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.2540202439908669,
+              0.24457032641605092,
+              0.4201875469912778
+            ],
+            "direct_chord_delta": 0.07840302341564004,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.60805196166943,
+            "after_chord_half_max": 0.2540202439908669,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 161280,
+            "interval": [
+              159744,
+              162816
+            ],
+            "source_seconds": 10.5,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15686779225366362,
+              0.23137510638130412,
+              0.29009170479622187
+            ],
+            "direct_chord_delta": 0.09815119383874588,
+            "new_sampling_path_delta": 0.09815119383874588,
+            "before_gap": 0.2900917047962217,
+            "after_chord_half_max": 0.23137510638130412,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": true
+          }
+        ]
+      },
+      "natural": {
+        "images": 0,
+        "points": [],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 0,
+        "cold_read_seconds": 0,
+        "transport_png_bytes": 0,
+        "ranking_seconds": 0,
+        "refinements": []
+      }
+    },
+    {
+      "strategy": "S0",
+      "axis": "edge",
+      "stop": {
+        "after": 1,
+        "reason": "policy_stop",
+        "eligible_local_count": 35,
+        "global_gap": 0.1470397627416521,
+        "global_threshold": 0.19947166080843584,
+        "unresolved_local_count": 0
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          107520,
+          135168
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.048982,
+        "transport_png_bytes": 1508595,
+        "ranking_seconds": 0.00856260000000475,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05015377855887522,
+              0.08091498242530756,
+              0.0788829086115993
+            ],
+            "direct_chord_delta": 0.0521858523725835,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2276307117750439,
+            "after_chord_half_max": 0.08091498242530756,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07183655536028119,
+              0.07520320738137083,
+              0.08091498242530756
+            ],
+            "direct_chord_delta": 0.06612478031634447,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1470397627416521,
+            "after_chord_half_max": 0.07520320738137083,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 135168,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05030206502636204,
+              0.04338752196836555,
+              0.057123242530755715
+            ],
+            "direct_chord_delta": 0.03656634446397188,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1303657732864676,
+            "after_chord_half_max": 0.05030206502636204,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 1,
+        "points": [
+          104448
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 11,
+        "cold_read_seconds": 0.44198,
+        "transport_png_bytes": 512132,
+        "ranking_seconds": 0.003390899997611996,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05015377855887522,
+              0.08091498242530756,
+              0.0788829086115993
+            ],
+            "direct_chord_delta": 0.0521858523725835,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2276307117750439,
+            "after_chord_half_max": 0.08091498242530756,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "S0",
+      "axis": "clip",
+      "stop": {
+        "after": 0,
+        "reason": "policy_stop",
+        "eligible_local_count": 34,
+        "global_gap": 0.5279679149389267,
+        "global_threshold": 0.7740090161561965,
+        "unresolved_local_count": 0
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          132096,
+          165888
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.216137,
+        "transport_png_bytes": 1369375,
+        "ranking_seconds": 0.005460499996843282,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.18466712534427643,
+              0.17968876659870148,
+              0.19771189987659454
+            ],
+            "direct_chord_delta": 0.16664399206638336,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.5279679149389267,
+            "after_chord_half_max": 0.18466712534427643,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 165888,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15087436139583588,
+              0.05957616865634918,
+              0.14655667543411255
+            ],
+            "direct_chord_delta": 0.06389385461807251,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4553226977586746,
+            "after_chord_half_max": 0.15087436139583588,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.14017604291439056,
+              0.14519581198692322,
+              0.12720806896686554
+            ],
+            "direct_chord_delta": 0.15816378593444824,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4155380502343178,
+            "after_chord_half_max": 0.14519581198692322,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 0,
+        "points": [],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 0,
+        "cold_read_seconds": 0,
+        "transport_png_bytes": 0,
+        "ranking_seconds": 0,
+        "refinements": []
+      }
+    },
+    {
+      "strategy": "S1",
+      "axis": "gray",
+      "stop": {
+        "after": 6,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          116736,
+          132096
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.4669649999999999,
+        "transport_png_bytes": 1491542,
+        "ranking_seconds": 0.005864300001121592,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.1049923300743103,
+              0.13619740307331085,
+              0.18527688086032867
+            ],
+            "direct_chord_delta": 0.05591285228729248,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3102464862167835,
+            "after_chord_half_max": 0.13619740307331085,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07068212330341339,
+              0.09569033980369568,
+              0.14979079365730286
+            ],
+            "direct_chord_delta": 0.016581669449806213,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1799616739153862,
+            "after_chord_half_max": 0.09569033980369568,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 116736,
+            "interval": [
+              113664,
+              119808
+            ],
+            "source_seconds": 7.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07808580249547958,
+              0.0640951544046402,
+              0.12249721586704254
+            ],
+            "direct_chord_delta": 0.01968374103307724,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.14218095690011978,
+            "after_chord_half_max": 0.07808580249547958,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 6,
+        "points": [
+          33792,
+          101376,
+          104448,
+          107520,
+          116736,
+          132096
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 66,
+        "cold_read_seconds": 2.62648,
+        "transport_png_bytes": 2952355,
+        "ranking_seconds": 0.011648300001979806,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.1049923300743103,
+              0.13619740307331085,
+              0.18527688086032867
+            ],
+            "direct_chord_delta": 0.05591285228729248,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3102464862167835,
+            "after_chord_half_max": 0.13619740307331085,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07068212330341339,
+              0.09569033980369568,
+              0.14979079365730286
+            ],
+            "direct_chord_delta": 0.016581669449806213,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1799616739153862,
+            "after_chord_half_max": 0.09569033980369568,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 116736,
+            "interval": [
+              113664,
+              119808
+            ],
+            "source_seconds": 7.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07808580249547958,
+              0.0640951544046402,
+              0.12249721586704254
+            ],
+            "direct_chord_delta": 0.01968374103307724,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.14218095690011978,
+            "after_chord_half_max": 0.07808580249547958,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.10459925979375839,
+              0.06198294460773468,
+              0.13619740307331085
+            ],
+            "direct_chord_delta": 0.03038480132818222,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.16658220440149307,
+            "after_chord_half_max": 0.10459925979375839,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 101376,
+            "interval": [
+              98304,
+              104448
+            ],
+            "source_seconds": 6.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.054789554327726364,
+              0.08887472748756409,
+              0.1049923300743103
+            ],
+            "direct_chord_delta": 0.03867195174098015,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.14366428181529045,
+            "after_chord_half_max": 0.08887472748756409,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 33792,
+            "interval": [
+              30720,
+              36864
+            ],
+            "source_seconds": 2.2,
+            "axis": "gray",
+            "region_class": [
+              "high",
+              "high"
+            ],
+            "chord_terms": [
+              0.05384252965450287,
+              0.06937829405069351,
+              0.09494921565055847
+            ],
+            "direct_chord_delta": 0.02827160805463791,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.12322082370519638,
+            "after_chord_half_max": 0.06937829405069351,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "S1",
+      "axis": "hsv",
+      "stop": {
+        "after": 6,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          161280,
+          162816
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.044456,
+        "transport_png_bytes": 1354154,
+        "ranking_seconds": 0.005460399996081833,
+        "refinements": [
+          {
+            "pts": 162816,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.29009170479622187,
+              0.2391513542647163,
+              0.3878579625377681
+            ],
+            "direct_chord_delta": 0.14138509652317005,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.6221542222164524,
+            "after_chord_half_max": 0.29009170479622187,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.2540202439908669,
+              0.24457032641605092,
+              0.4201875469912778
+            ],
+            "direct_chord_delta": 0.07840302341564004,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.60805196166943,
+            "after_chord_half_max": 0.2540202439908669,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 161280,
+            "interval": [
+              159744,
+              162816
+            ],
+            "source_seconds": 10.5,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15686779225366362,
+              0.23137510638130412,
+              0.29009170479622187
+            ],
+            "direct_chord_delta": 0.09815119383874588,
+            "new_sampling_path_delta": 0.09815119383874588,
+            "before_gap": 0.2900917047962217,
+            "after_chord_half_max": 0.23137510638130412,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": true
+          }
+        ]
+      },
+      "natural": {
+        "images": 6,
+        "points": [
+          101376,
+          104448,
+          132096,
+          161280,
+          162816,
+          168960
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 66,
+        "cold_read_seconds": 2.304342,
+        "transport_png_bytes": 2688966,
+        "ranking_seconds": 0.011641000004601665,
+        "refinements": [
+          {
+            "pts": 162816,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.29009170479622187,
+              0.2391513542647163,
+              0.3878579625377681
+            ],
+            "direct_chord_delta": 0.14138509652317005,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.6221542222164524,
+            "after_chord_half_max": 0.29009170479622187,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.2540202439908669,
+              0.24457032641605092,
+              0.4201875469912778
+            ],
+            "direct_chord_delta": 0.07840302341564004,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.60805196166943,
+            "after_chord_half_max": 0.2540202439908669,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 161280,
+            "interval": [
+              159744,
+              162816
+            ],
+            "source_seconds": 10.5,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15686779225366362,
+              0.23137510638130412,
+              0.29009170479622187
+            ],
+            "direct_chord_delta": 0.09815119383874588,
+            "new_sampling_path_delta": 0.09815119383874588,
+            "before_gap": 0.2900917047962217,
+            "after_chord_half_max": 0.23137510638130412,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": true
+          },
+          {
+            "pts": 101376,
+            "interval": [
+              98304,
+              104448
+            ],
+            "source_seconds": 6.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.14177345790022214,
+              0.17646640756019719,
+              0.2540202439908669
+            ],
+            "direct_chord_delta": 0.0642196214695524,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3182398654604195,
+            "after_chord_half_max": 0.17646640756019719,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 168960,
+            "interval": [
+              162816,
+              178176
+            ],
+            "source_seconds": 11.0,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.17167342639406805,
+              0.10487609464856686,
+              0.2391513542647163
+            ],
+            "direct_chord_delta": 0.03739816677791863,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.33206251742023074,
+            "after_chord_half_max": 0.17167342639406805,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.12434182335727276,
+              0.1635460071121076,
+              0.25203478225906645
+            ],
+            "direct_chord_delta": 0.03585304821031393,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3231226239643039,
+            "after_chord_half_max": 0.1635460071121076,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "S1",
+      "axis": "edge",
+      "stop": {
+        "after": 6,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          107520,
+          135168
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.048982,
+        "transport_png_bytes": 1508595,
+        "ranking_seconds": 0.005650600003718864,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05015377855887522,
+              0.08091498242530756,
+              0.0788829086115993
+            ],
+            "direct_chord_delta": 0.0521858523725835,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2276307117750439,
+            "after_chord_half_max": 0.08091498242530756,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07183655536028119,
+              0.07520320738137083,
+              0.08091498242530756
+            ],
+            "direct_chord_delta": 0.06612478031634447,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1470397627416521,
+            "after_chord_half_max": 0.07520320738137083,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 135168,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05030206502636204,
+              0.04338752196836555,
+              0.057123242530755715
+            ],
+            "direct_chord_delta": 0.03656634446397188,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1303657732864676,
+            "after_chord_half_max": 0.05030206502636204,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 6,
+        "points": [
+          33792,
+          104448,
+          107520,
+          109056,
+          132096,
+          135168
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 66,
+        "cold_read_seconds": 2.3169459999999997,
+        "transport_png_bytes": 2980691,
+        "ranking_seconds": 0.011883399994985666,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05015377855887522,
+              0.08091498242530756,
+              0.0788829086115993
+            ],
+            "direct_chord_delta": 0.0521858523725835,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2276307117750439,
+            "after_chord_half_max": 0.08091498242530756,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07183655536028119,
+              0.07520320738137083,
+              0.08091498242530756
+            ],
+            "direct_chord_delta": 0.06612478031634447,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1470397627416521,
+            "after_chord_half_max": 0.07520320738137083,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 135168,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05030206502636204,
+              0.04338752196836555,
+              0.057123242530755715
+            ],
+            "direct_chord_delta": 0.03656634446397188,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1303657732864676,
+            "after_chord_half_max": 0.05030206502636204,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              135168
+            ],
+            "source_seconds": 8.6,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.04164652899824253,
+              0.0453317223198594,
+              0.05030206502636204
+            ],
+            "direct_chord_delta": 0.0366761862917399,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.0869782513181021,
+            "after_chord_half_max": 0.0453317223198594,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 33792,
+            "interval": [
+              30720,
+              36864
+            ],
+            "source_seconds": 2.2,
+            "axis": "edge",
+            "region_class": [
+              "high",
+              "high"
+            ],
+            "chord_terms": [
+              0.040278998242530756,
+              0.04237697715289982,
+              0.048901581722319856
+            ],
+            "direct_chord_delta": 0.033754393673110714,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.08265597539543057,
+            "after_chord_half_max": 0.04237697715289982,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 109056,
+            "interval": [
+              107520,
+              110592
+            ],
+            "source_seconds": 7.1,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07175966608084358,
+              0.0554975834797891,
+              0.07520320738137083
+            ],
+            "direct_chord_delta": 0.052054042179261836,
+            "new_sampling_path_delta": 0.052054042179261836,
+            "before_gap": 0.07520320738137087,
+            "after_chord_half_max": 0.07175966608084358,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": true
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "S1",
+      "axis": "clip",
+      "stop": {
+        "after": 6,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          132096,
+          165888
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.216137,
+        "transport_png_bytes": 1369375,
+        "ranking_seconds": 0.005701200003386475,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.18466712534427643,
+              0.17968876659870148,
+              0.19771189987659454
+            ],
+            "direct_chord_delta": 0.16664399206638336,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.5279679149389267,
+            "after_chord_half_max": 0.18466712534427643,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 165888,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15087436139583588,
+              0.05957616865634918,
+              0.14655667543411255
+            ],
+            "direct_chord_delta": 0.06389385461807251,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4553226977586746,
+            "after_chord_half_max": 0.15087436139583588,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.14017604291439056,
+              0.14519581198692322,
+              0.12720806896686554
+            ],
+            "direct_chord_delta": 0.15816378593444824,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4155380502343178,
+            "after_chord_half_max": 0.14519581198692322,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 6,
+        "points": [
+          104448,
+          107520,
+          132096,
+          135168,
+          165888,
+          172032
+        ],
+        "new_roles": [
+          "L_return"
+        ],
+        "new_combinations": [
+          [
+            "L_open",
+            "L_lowering",
+            "L_low",
+            "L_raising",
+            "L_return"
+          ]
+        ],
+        "cold_filter_frames": 66,
+        "cold_read_seconds": 2.099266,
+        "transport_png_bytes": 2777488,
+        "ranking_seconds": 0.011791700002504513,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.18466712534427643,
+              0.17968876659870148,
+              0.19771189987659454
+            ],
+            "direct_chord_delta": 0.16664399206638336,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.5279679149389267,
+            "after_chord_half_max": 0.18466712534427643,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 165888,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15087436139583588,
+              0.05957616865634918,
+              0.14655667543411255
+            ],
+            "direct_chord_delta": 0.06389385461807251,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4553226977586746,
+            "after_chord_half_max": 0.15087436139583588,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.14017604291439056,
+              0.14519581198692322,
+              0.12720806896686554
+            ],
+            "direct_chord_delta": 0.15816378593444824,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4155380502343178,
+            "after_chord_half_max": 0.14519581198692322,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 172032,
+            "interval": [
+              165888,
+              178176
+            ],
+            "source_seconds": 11.2,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "low"
+            ],
+            "chord_terms": [
+              0.053651031106710434,
+              0.05437132343649864,
+              0.05957616865634918
+            ],
+            "direct_chord_delta": 0.048446185886859894,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.246682520955801,
+            "after_chord_half_max": 0.05437132343649864,
+            "new_registered_roles_at_this_image": [
+              "L_return"
+            ],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 135168,
+            "interval": [
+              132096,
+              138240
+            ],
+            "source_seconds": 8.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15714536607265472,
+              0.11821664124727249,
+              0.14519581198692322
+            ],
+            "direct_chord_delta": 0.130166195333004,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2753620073199272,
+            "after_chord_half_max": 0.15714536607265472,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.11631035804748535,
+              0.13697801530361176,
+              0.17968876659870148
+            ],
+            "direct_chord_delta": 0.07359960675239563,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2532883733510971,
+            "after_chord_half_max": 0.13697801530361176,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "endpoint_prior_control",
+      "axis": "gray",
+      "stop": {
+        "after": 3,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          116736,
+          132096
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.4669649999999999,
+        "transport_png_bytes": 1491542,
+        "ranking_seconds": 0.006151800007501151,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.1049923300743103,
+              0.13619740307331085,
+              0.18527688086032867
+            ],
+            "direct_chord_delta": 0.05591285228729248,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3102464862167835,
+            "after_chord_half_max": 0.13619740307331085,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07068212330341339,
+              0.09569033980369568,
+              0.14979079365730286
+            ],
+            "direct_chord_delta": 0.016581669449806213,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1799616739153862,
+            "after_chord_half_max": 0.09569033980369568,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 116736,
+            "interval": [
+              113664,
+              119808
+            ],
+            "source_seconds": 7.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07808580249547958,
+              0.0640951544046402,
+              0.12249721586704254
+            ],
+            "direct_chord_delta": 0.01968374103307724,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.14218095690011978,
+            "after_chord_half_max": 0.07808580249547958,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 3,
+        "points": [
+          104448,
+          116736,
+          132096
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.4669649999999999,
+        "transport_png_bytes": 1491542,
+        "ranking_seconds": 0.006151800007501151,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.1049923300743103,
+              0.13619740307331085,
+              0.18527688086032867
+            ],
+            "direct_chord_delta": 0.05591285228729248,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.3102464862167835,
+            "after_chord_half_max": 0.13619740307331085,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07068212330341339,
+              0.09569033980369568,
+              0.14979079365730286
+            ],
+            "direct_chord_delta": 0.016581669449806213,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1799616739153862,
+            "after_chord_half_max": 0.09569033980369568,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 116736,
+            "interval": [
+              113664,
+              119808
+            ],
+            "source_seconds": 7.6,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07808580249547958,
+              0.0640951544046402,
+              0.12249721586704254
+            ],
+            "direct_chord_delta": 0.01968374103307724,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.14218095690011978,
+            "after_chord_half_max": 0.07808580249547958,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "endpoint_prior_control",
+      "axis": "hsv",
+      "stop": {
+        "after": 3,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          161280,
+          162816
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.044456,
+        "transport_png_bytes": 1354154,
+        "ranking_seconds": 0.005474500001582783,
+        "refinements": [
+          {
+            "pts": 162816,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.29009170479622187,
+              0.2391513542647163,
+              0.3878579625377681
+            ],
+            "direct_chord_delta": 0.14138509652317005,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.6221542222164524,
+            "after_chord_half_max": 0.29009170479622187,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.2540202439908669,
+              0.24457032641605092,
+              0.4201875469912778
+            ],
+            "direct_chord_delta": 0.07840302341564004,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.60805196166943,
+            "after_chord_half_max": 0.2540202439908669,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 161280,
+            "interval": [
+              159744,
+              162816
+            ],
+            "source_seconds": 10.5,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15686779225366362,
+              0.23137510638130412,
+              0.29009170479622187
+            ],
+            "direct_chord_delta": 0.09815119383874588,
+            "new_sampling_path_delta": 0.09815119383874588,
+            "before_gap": 0.2900917047962217,
+            "after_chord_half_max": 0.23137510638130412,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": true
+          }
+        ]
+      },
+      "natural": {
+        "images": 3,
+        "points": [
+          104448,
+          161280,
+          162816
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.044456,
+        "transport_png_bytes": 1354154,
+        "ranking_seconds": 0.005474500001582783,
+        "refinements": [
+          {
+            "pts": 162816,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.6,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.29009170479622187,
+              0.2391513542647163,
+              0.3878579625377681
+            ],
+            "direct_chord_delta": 0.14138509652317005,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.6221542222164524,
+            "after_chord_half_max": 0.29009170479622187,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.2540202439908669,
+              0.24457032641605092,
+              0.4201875469912778
+            ],
+            "direct_chord_delta": 0.07840302341564004,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.60805196166943,
+            "after_chord_half_max": 0.2540202439908669,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 161280,
+            "interval": [
+              159744,
+              162816
+            ],
+            "source_seconds": 10.5,
+            "axis": "hsv",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15686779225366362,
+              0.23137510638130412,
+              0.29009170479622187
+            ],
+            "direct_chord_delta": 0.09815119383874588,
+            "new_sampling_path_delta": 0.09815119383874588,
+            "before_gap": 0.2900917047962217,
+            "after_chord_half_max": 0.23137510638130412,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": true
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "endpoint_prior_control",
+      "axis": "edge",
+      "stop": {
+        "after": 3,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          107520,
+          135168
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.048982,
+        "transport_png_bytes": 1508595,
+        "ranking_seconds": 0.005322299992258195,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05015377855887522,
+              0.08091498242530756,
+              0.0788829086115993
+            ],
+            "direct_chord_delta": 0.0521858523725835,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2276307117750439,
+            "after_chord_half_max": 0.08091498242530756,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07183655536028119,
+              0.07520320738137083,
+              0.08091498242530756
+            ],
+            "direct_chord_delta": 0.06612478031634447,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1470397627416521,
+            "after_chord_half_max": 0.07520320738137083,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 135168,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05030206502636204,
+              0.04338752196836555,
+              0.057123242530755715
+            ],
+            "direct_chord_delta": 0.03656634446397188,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1303657732864676,
+            "after_chord_half_max": 0.05030206502636204,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 3,
+        "points": [
+          104448,
+          107520,
+          135168
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.048982,
+        "transport_png_bytes": 1508595,
+        "ranking_seconds": 0.005322299992258195,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05015377855887522,
+              0.08091498242530756,
+              0.0788829086115993
+            ],
+            "direct_chord_delta": 0.0521858523725835,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.2276307117750439,
+            "after_chord_half_max": 0.08091498242530756,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 107520,
+            "interval": [
+              104448,
+              110592
+            ],
+            "source_seconds": 7.0,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.07183655536028119,
+              0.07520320738137083,
+              0.08091498242530756
+            ],
+            "direct_chord_delta": 0.06612478031634447,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1470397627416521,
+            "after_chord_half_max": 0.07520320738137083,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 135168,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.8,
+            "axis": "edge",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.05030206502636204,
+              0.04338752196836555,
+              0.057123242530755715
+            ],
+            "direct_chord_delta": 0.03656634446397188,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.1303657732864676,
+            "after_chord_half_max": 0.05030206502636204,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "endpoint_prior_control",
+      "axis": "clip",
+      "stop": {
+        "after": 3,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          132096,
+          165888
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.216137,
+        "transport_png_bytes": 1369375,
+        "ranking_seconds": 0.005189799994695932,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.18466712534427643,
+              0.17968876659870148,
+              0.19771189987659454
+            ],
+            "direct_chord_delta": 0.16664399206638336,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.5279679149389267,
+            "after_chord_half_max": 0.18466712534427643,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 165888,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15087436139583588,
+              0.05957616865634918,
+              0.14655667543411255
+            ],
+            "direct_chord_delta": 0.06389385461807251,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4553226977586746,
+            "after_chord_half_max": 0.15087436139583588,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.14017604291439056,
+              0.14519581198692322,
+              0.12720806896686554
+            ],
+            "direct_chord_delta": 0.15816378593444824,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4155380502343178,
+            "after_chord_half_max": 0.14519581198692322,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 3,
+        "points": [
+          104448,
+          132096,
+          165888
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 1.216137,
+        "transport_png_bytes": 1369375,
+        "ranking_seconds": 0.005189799994695932,
+        "refinements": [
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.18466712534427643,
+              0.17968876659870148,
+              0.19771189987659454
+            ],
+            "direct_chord_delta": 0.16664399206638336,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.5279679149389267,
+            "after_chord_half_max": 0.18466712534427643,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 165888,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 10.8,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.15087436139583588,
+              0.05957616865634918,
+              0.14655667543411255
+            ],
+            "direct_chord_delta": 0.06389385461807251,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4553226977586746,
+            "after_chord_half_max": 0.15087436139583588,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 132096,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.6,
+            "axis": "clip",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": [
+              0.14017604291439056,
+              0.14519581198692322,
+              0.12720806896686554
+            ],
+            "direct_chord_delta": 0.15816378593444824,
+            "new_sampling_path_delta": null,
+            "before_gap": 0.4155380502343178,
+            "after_chord_half_max": 0.14519581198692322,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    },
+    {
+      "strategy": "restricted_time",
+      "axis": null,
+      "stop": {
+        "after": 3,
+        "reason": "ceiling_or_exhaustion"
+      },
+      "equal": {
+        "images": 3,
+        "points": [
+          104448,
+          133632,
+          168960
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 0.87192,
+        "transport_png_bytes": 1405164,
+        "ranking_seconds": 0.004921899999317247,
+        "refinements": [
+          {
+            "pts": 168960,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 11.0,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "low"
+            ],
+            "chord_terms": null,
+            "direct_chord_delta": null,
+            "new_sampling_path_delta": null,
+            "before_gap": null,
+            "after_chord_half_max": null,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": null,
+            "direct_chord_delta": null,
+            "new_sampling_path_delta": null,
+            "before_gap": null,
+            "after_chord_half_max": null,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 133632,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.7,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": null,
+            "direct_chord_delta": null,
+            "new_sampling_path_delta": null,
+            "before_gap": null,
+            "after_chord_half_max": null,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      },
+      "natural": {
+        "images": 3,
+        "points": [
+          104448,
+          133632,
+          168960
+        ],
+        "new_roles": [],
+        "new_combinations": [],
+        "cold_filter_frames": 33,
+        "cold_read_seconds": 0.87192,
+        "transport_png_bytes": 1405164,
+        "ranking_seconds": 0.004921899999317247,
+        "refinements": [
+          {
+            "pts": 168960,
+            "interval": [
+              159744,
+              178176
+            ],
+            "source_seconds": 11.0,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "low"
+            ],
+            "chord_terms": null,
+            "direct_chord_delta": null,
+            "new_sampling_path_delta": null,
+            "before_gap": null,
+            "after_chord_half_max": null,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 104448,
+            "interval": [
+              98304,
+              110592
+            ],
+            "source_seconds": 6.8,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": null,
+            "direct_chord_delta": null,
+            "new_sampling_path_delta": null,
+            "before_gap": null,
+            "after_chord_half_max": null,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          },
+          {
+            "pts": 133632,
+            "interval": [
+              129024,
+              138240
+            ],
+            "source_seconds": 8.7,
+            "axis": "gray",
+            "region_class": [
+              "low",
+              "high"
+            ],
+            "chord_terms": null,
+            "direct_chord_delta": null,
+            "new_sampling_path_delta": null,
+            "before_gap": null,
+            "after_chord_half_max": null,
+            "new_registered_roles_at_this_image": [],
+            "is_probe_beyond_coarse_path": false
+          }
+        ]
+      }
+    }
+  ],
+  "physically_retrieved": 14,
+  "physical_filter_frames": 154,
+  "physically_retrieved_png_bytes": 6513613,
+  "physical_read_seconds": 4.822505,
+  "native_verification": {
+    "audited_native_frames": 408,
+    "rgb_verified": 14,
+    "seconds": 2.0434032999983174
+  }
+}

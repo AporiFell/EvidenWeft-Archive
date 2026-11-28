@@ -1,0 +1,653 @@
+{
+  "prompt": "Open the assigned source D:/codex/p1-transition/dacf_round6/independent/source.mp4. This is a short tool operation check. Find one catalogue entry from the interval 2.0 to 2.4 source seconds. Use its returned frame ID to retrieve its comparison neighbours. Obtain the exact source tick 25600 and a different valid sample in that seconds interval using suitable original-image calls. Derive a small in-bounds crop using the first original, recover its parent and scope without counting it twice, and run one paired geometric comparison. Use the joint evidence index to recover at least the original or crop there. Return JSON with summary, facts (claim, kind, evidence_ids), and recovered_errors. Keep point/plane fits, physical identity and contact distinct. Do not explore unrelated events.",
+  "started_epoch": 1795827846.0383322,
+  "requested_model": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "session": "b038ba15-8bc2-4f84-834b-190431dd12b5",
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [
+    {
+      "name": "video_open",
+      "callId": "call_00_Jz36Djfx7PzUMZDIy27V7469",
+      "arguments": "{\"path\": \"D:/codex/p1-transition/dacf_round6/independent/source.mp4\"}",
+      "step": 1
+    },
+    {
+      "name": "observation_goal",
+      "callId": "call_01_OzJ8xHln99r4DV3kVeJw7399",
+      "arguments": "{\"goal\": \"Tool-operation check: catalog a frame in 2.0–2.4 s, retrieve comparison neighbours, sample exact tick 25600 plus a distinct original in that interval, derive one small in-bounds crop, recover its parent/scope and paired geometric comparison, and recover evidence through the joint index. Keep point/plane fits, physical identity, and contact distinct.\"}",
+      "step": 1
+    },
+    {
+      "name": "catalog_search",
+      "callId": "call_00_jD9HhEdIR78zf6WzGz9w2713",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"mode\": \"overview\", \"page_size\": 20}",
+      "step": 2
+    },
+    {
+      "name": "evidence_graph",
+      "callId": "call_00_2toC7mSmk1mbrC2R3X2A6598",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}",
+      "step": 3
+    },
+    {
+      "name": "delivery_request",
+      "callId": "call_01_3NMp0i1BjzndmvogKCKQ0841",
+      "arguments": "{\"pts\": [25600, 28160], \"reason\": \"Read the exact 2.0 s tick and a distinct 2.2 s sample in the requested interval to support one localized crop and later paired geometry comparison.\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_jQfJOJ42xbZGPsDahCky8762",
+      "arguments": "{\"tool\": \"evidence_graph\"}",
+      "step": 4
+    },
+    {
+      "name": "evidence_graph",
+      "callId": "call_00_SjRntu3WrtAMp8LEwVck8327",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"cursor\": 0, \"page_size\": 8}",
+      "step": 5
+    },
+    {
+      "name": "evidence_routes",
+      "callId": "call_00_etWVWlRzkLZJy6aSLjIF2064",
+      "arguments": "{\"anchor_pts\": 25600, \"compare_to_pts\": 28160, \"hops\": 1, \"page_size\": 20}",
+      "step": 6
+    },
+    {
+      "name": "evidence_routes",
+      "callId": "call_00_H7olTrN2Izr3U9uHiBfe2868",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"channel\": \"catalogue\", \"page_size\": 20}",
+      "step": 7
+    },
+    {
+      "name": "evidence_crop",
+      "callId": "call_00_yLjzv4YDK2AxLK2wepla3692",
+      "arguments": "{\"evidence_id\": \"ev-726f73fe6e4e\", \"native_xywh\": [384, 184, 40, 40], \"scale\": 4, \"reason\": \"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\"}",
+      "step": 8
+    },
+    {
+      "name": "evidence_reference",
+      "callId": "call_00_rNNweNq0C4C6ezLttuVi4441",
+      "arguments": "{\"ids\": [\"ev-726f73fe6e4e\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"]}",
+      "step": 9
+    },
+    {
+      "name": "visual_compare",
+      "callId": "call_00_QkieR1FuvQiCw2VKyrZ70166",
+      "arguments": "{\"pts_a\": 25600, \"pts_b\": 28160, \"include_matches\": true}",
+      "step": 10
+    },
+    {
+      "name": "evidence_routes",
+      "callId": "call_00_Fbt7ASEjJlvMoim070SL9072",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"anchor_pts\": 25600, \"query\": \"crop\", \"page_size\": 20}",
+      "step": 11
+    },
+    {
+      "name": "evidence_graph",
+      "callId": "call_00_x3OfYnzRUQwrDrlNHWSH8020",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}",
+      "step": 12
+    },
+    {
+      "name": "evidence_graph",
+      "callId": "call_00_ctZ6DTreUvxe9lh0M6FI7098",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600\", \"page_size\": 20}",
+      "step": 13
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_6ZGm6nPgZDoLonUP2dkp4186",
+      "arguments": "{\"topic\": \"comparison\"}",
+      "step": 14
+    },
+    {
+      "name": "catalog_search",
+      "callId": "call_00_FceuiKy1446JaRiH8OVQ5305",
+      "arguments": "{\"end\": 2.6, \"mode\": \"overview\", \"page_size\": 20, \"start\": 1.8}",
+      "step": 15
+    },
+    {
+      "name": "evidence_graph",
+      "callId": "call_00_pfRlsbYuPeYlukToJbVl4885",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\", \"page_size\": 20}",
+      "step": 16
+    },
+    {
+      "name": "evidence_routes",
+      "callId": "call_00_uVeUqgYFb8ib4d4V2uJd2313",
+      "arguments": "{\"anchor_pts\": 25600, \"channel\": \"graph\", \"page_size\": 20}",
+      "step": 17
+    },
+    {
+      "name": "evidence_reference",
+      "callId": "call_00_rudsXY6MINS55NiNPYp84435",
+      "arguments": "{\"ids\": [\"pair-00a7c238f4d41ea7a61f\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\", \"ev-bd7d53dd35c8\"]}",
+      "step": 18
+    },
+    {
+      "name": "evidence_reference",
+      "callId": "call_00_rHNUJlHqUhUEUAiJxax52903",
+      "arguments": "{\"ids\": [\"pair-00a7c238f4d41ea7a61f\"]}",
+      "step": 19
+    },
+    {
+      "name": "evidence_list",
+      "callId": "call_00_L9lcBOEr54wyBRrefUPY4866",
+      "arguments": "{\"start\": 2, \"end\": 2.4}",
+      "step": 20
+    },
+    {
+      "name": "evidence_search",
+      "callId": "call_00_UDOZAgAffEX2df8hZ7Go1247",
+      "arguments": "{\"root\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}",
+      "step": 21
+    },
+    {
+      "name": "claim_verify",
+      "callId": "call_00_WWpmVt51KzTmdKg3klIQ7186",
+      "arguments": "{\"evidence_ids\": [\"ev-726f73fe6e4e\", \"ev-bd7d53dd35c8\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"]}",
+      "step": 22
+    },
+    {
+      "name": "evidence_detail",
+      "callId": "call_00_zPlqCb6AWYZaj7CUNV1J9098",
+      "arguments": "{\"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\", \"path\": [], \"page_size\": 50}",
+      "step": 23
+    },
+    {
+      "name": "evidence_detail",
+      "callId": "call_00_D6Dhh0flTJMgsXxLeNfX8286",
+      "arguments": "{\"path\": [\"channels\", \"sift\"], \"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\", \"page_size\": 50}",
+      "step": 24
+    },
+    {
+      "name": "evidence_detail",
+      "callId": "call_00_0LXhgGgYmmPlrVWkyrLz7451",
+      "arguments": "{\"page_size\": 50, \"path\": [\"channels\", \"sift\", \"homography\"], \"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\"}",
+      "step": 25
+    },
+    {
+      "name": "evidence_routes",
+      "callId": "call_00_cemMjhAkt21GoiAGUbz06414",
+      "arguments": "{\"anchor_pts\": 25600, \"channel\": \"original\", \"end\": 2.4, \"page_size\": 20, \"start\": 2}",
+      "step": 26
+    },
+    {
+      "name": "catalog_search",
+      "callId": "call_00_Hl6de2FCCiM4gkdaRyEU7713",
+      "arguments": "{\"dimension\": \"D6\", \"end\": 2.42, \"page_size\": 20, \"start\": 2}",
+      "step": 27
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_u70DoQBil34CH0FFlkI78409",
+      "arguments": "{\"tool\": \"catalog_search\"}",
+      "step": 28
+    },
+    {
+      "name": "amr_query",
+      "callId": "call_00_7Sx5qyTqG3iuqsBlcwJe8263",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"page_size\": 20}",
+      "step": 29
+    },
+    {
+      "name": "evidence_routes",
+      "callId": "call_00_0sfHqgAtjSXRrqJayvUk1764",
+      "arguments": "{\"channel\": \"graph\", \"page_size\": 20, \"query\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"}",
+      "step": 30
+    }
+  ],
+  "images": [
+    {
+      "ordinal": 1,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:86dd6c666b3f19a7ecf9bbfebcc65c67e1c84501a8ce1cbfffc4326f0afaf19e",
+        "mediaType": "image/png",
+        "bytes": 100975,
+        "width": 480,
+        "height": 272,
+        "name": "frame_50.png"
+      },
+      "evidence_id": "ev-726f73fe6e4e",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 2,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:86dd6c666b3f19a7ecf9bbfebcc65c67e1c84501a8ce1cbfffc4326f0afaf19e",
+        "mediaType": "image/png",
+        "bytes": 100975,
+        "width": 480,
+        "height": 272,
+        "name": "frame_55.png"
+      },
+      "evidence_id": "ev-bd7d53dd35c8",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 3,
+      "event_index": 54,
+      "attachment": {
+        "attachmentId": "sha256:5412ea96c6557fec1d81b455f84dc6507e4128c5fa4783d753c863427e394912",
+        "mediaType": "image/png",
+        "bytes": 22602,
+        "width": 160,
+        "height": 160,
+        "name": "crop_25600.png"
+      },
+      "evidence_id": null,
+      "followed_by_model_reply": true
+    }
+  ],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 732,
+      "text": "Video bound: 12s, 480x272, 300 source frames, 39 catalogued keyframes from 61 sampled at 5 fps, full density. Nominations D1:33 D2:58 D3:31 D5:6 D6:8. Times are source PTS seconds (time_base 1/12800). Built a new index.\nUse the catalogue, wave and unviewed axis to navigate. Figure 1 summarizes observed regions; Figure 2 measures projected relationships. Exact original reads can use any valid PTS or your chosen interval and density. Candidate views, state chains and revision review connect receipts without proving physical identity. Originals, crops, calculations and text clues have different support. Choose your own evidence, tools and stopping point. Call observer_guide with a tool name or topic for examples and recovery.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 17,
+      "metadata_bytes": 626,
+      "text": "Goal: Tool-operation check: catalog a frame in 2.0–2.4 s, retrieve comparison neighbours, sample exact tick 25600 plus a distinct original in that interval, derive one small in-bounds crop, recover its parent/scope and paired geometric comparison, and recover evidence through the joint index. Keep point/plane fits, physical identity, and contact distinct.\nOpened observation task task-mwzpje8g-nlwi. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 22,
+      "metadata_bytes": 678,
+      "text": "3 frame(s) in 2-2.4s.\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800 | 2s pts=25600 source_frame=50 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800 | 2.2s pts=28160 source_frame=55 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:60:30720:1/12800 | 2.4s pts=30720 source_frame=60 | sampled, not nominated\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 27,
+      "metadata_bytes": 203,
+      "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 29,
+      "metadata_bytes": 548,
+      "text": "Delivered 2 original frame(s) at native 480x272 from source fe1ad0f32d21db97.\n1. 2s pts=25600 source_frame=50 480x272 evidence_id=ev-726f73fe6e4e (off-index: sampled but never nominated)\n2. 2.2s pts=28160 source_frame=55 480x272 evidence_id=ev-bd7d53dd35c8 (off-index: sampled but never nominated)\nObservable need: Read the exact 2.0 s tick and a distinct 2.2 s sample in the requested interval to support one localized crop and later paired geometry comparison.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "error": false,
+      "images": 2,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 34,
+      "metadata_bytes": 535,
+      "text": "{\"tool\":\"evidence_graph\",\"when\":\"Follow direct comparison and common evidence-root links from a catalogue frame.\",\"example\":{\"frame_id\":\"$catalog_id\",\"page_size\":4},\"recovery\":\"Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts.\",\"related\":\"evidence_routes\",\"boundary\":\"Navigation edge provenance; common roots are dependent evidence.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 39,
+      "metadata_bytes": 203,
+      "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 44,
+      "metadata_bytes": 2496,
+      "text": "{\"items\":[{\"channel\":\"catalogue\",\"start\":0,\"end\":0,\"pts\":0,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:0:0:1/12800\",\"roots\":[\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:0:0:1/12800\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:0:0:1/12800\"],\"label\":\"endpoint\",\"relation\":null,\"analysis_window\":0,\"support\":\"nomination and image-plane measurement\"},{\"channel\":\"catalogue\",\"start\":1.8,\"end\":1.8,\"pts\":23040,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"roots\":[\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\"],\"label\":\"coverage_anchor\",\"relation\":null,\"analysis_window\":0,\"support\":\"nomination and image-plane measurement\"},{\"channel\":\"original\",\"start\":2,\"end\":2,\"pts\":25600,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"citation\":\"ev-726f73fe6e4e\",\"roots\":[\"ev-726f73fe6e4e\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"},{\"channel\":\"original\",\"start\":2.2,\"end\":2.2,\"pts\":28160,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\",\"citation\":\"ev-bd7d53dd35c8\",\"roots\":[\"ev-bd7d53dd35c8\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"}],\"cursor\":0,\"total\":138,\"next_cursor\":4,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"nomination_comparison\":{\"anchor_pts\":25600,\"comparison_pts\":28160,\"at_anchor\":[],\"at_comparison\":[],\"recorded_figures\":{\"at_anchor\":[],\"at_comparison\":[]},\"additional_roles_at_comparison\":[],\"scope\":\"Metadata comparison only. Identical roles or roots do not make distinct source times redundant. Unlisted roles are unassessed or unnominated.\"},\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-b067ba2e5309334e519dfdfdf0e677f0ea0361412cff3e68d4b77fe49e47d254\",\"returned_in_full_result\":20}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 49,
+      "metadata_bytes": 472,
+      "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-d3288793f77abd264221d4cb49b4431f1db6aa2ceeda062602eb9538a5f8ae2a\",\"returned_in_full_result\":0}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 54,
+      "metadata_bytes": 723,
+      "text": "{\"event\":\"derived_image\",\"derived_id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"parent_png_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"attachment_sha256\":\"5412ea96c6557fec1d81b455f84dc6507e4128c5fa4783d753c863427e394912\",\"video_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50,\"native_xywh\":[384,184,40,40],\"scale\":4,\"presentation\":\"derived_crop_png\",\"width\":160,\"height\":160,\"reason\":\"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\",\"at\":\"2026-11-28T01:04:43.793Z\"}",
+      "error": false,
+      "images": 1,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 59,
+      "metadata_bytes": 472,
+      "text": "{\"items\":[{\"id\":\"ev-726f73fe6e4e\",\"type\":\"original\",\"allowed_scopes\":[\"visual\",\"visual_region\"],\"pts\":25600,\"source_frame\":50,\"seconds\":2,\"time_base\":\"1/12800\",\"integrity\":\"source_receipt\"},{\"id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"type\":\"derived\",\"allowed_scopes\":[\"visual_region\"],\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"native_xywh\":[384,184,40,40],\"pts\":25600,\"source_frame\":50,\"seconds\":2,\"time_base\":\"1/12800\",\"integrity\":\"derived_receipt_with_parent\"}]}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 64,
+      "metadata_bytes": 1991,
+      "text": "{\"channels\":{\"sift\":{\"verified\":true,\"inlier_count\":23,\"reason\":\"geometrically_verified_local_correspondence\"},\"local\":{\"state\":\"unsupported\",\"region_count\":0},\"phase\":{\"registration_valid\":true,\"dx\":2.842170943040401e-14,\"dy\":-1.4210854715202004e-14,\"residual_mad\":0},\"photometry\":{\"supported\":false,\"reason\":\"no_meaningful_brightness_change\"},\"hsv_total_variation\":0,\"edge_xor_fraction_unregistered\":0},\"judgements\":[{\"claim\":\"direct_pair_local_appearance_correspondence\",\"state\":\"supported\",\"channel\":\"SIFT\",\"reason\":\"geometrically_verified_local_correspondence\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]},{\"claim\":\"2d_image_displacement\",\"state\":\"unsupported\",\"channel\":\"phase\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]},{\"claim\":\"locally_different_image_state_on_valid_overlap\",\"state\":\"unsupported\",\"channel\":\"aligned_residual\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]},{\"claim\":\"photometric_alternative\",\"state\":\"unsupported\",\"channel\":\"gain_offset\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]}],\"coordinate_space\":{\"analysis_width\":320,\"analysis_height\":181,\"native_width\":480,\"native_height\":272,\"mapping\":\"(analysis_pixel + 0.5) * native_extent / analysis_extent - 0.5\"},\"unsupported_claims\":{\"count\":5,\"preview\":[\"physical identity\",\"world pose\",\"continuous motion\",\"contact\"]},\"provenance\":\"computed metadata from exact original source frames; zero images\",\"root\":\"pair-00a7c238f4d41ea7a61f\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"original\":[{\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50,\"png_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\"},{\"pts\":28160,\"seconds\":2.2,\"time_base\":\"1/12800\",\"source_frame\":55,\"png_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\"}],\"status\":\"completed\",\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 69,
+      "metadata_bytes": 1007,
+      "text": "{\"items\":[{\"channel\":\"derived\",\"start\":2,\"end\":2,\"pts\":25600,\"label\":\"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\",\"citation\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"roots\":[\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"ev-726f73fe6e4e\",\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"],\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"native_xywh\":[384,184,40,40],\"support\":\"derived crop of one delivered original\"}],\"cursor\":0,\"total\":1,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-b3a1583e99791b1a10f69944da801d7732c3f22659d3d17009757e0878961717\",\"returned_in_full_result\":1}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 74,
+      "metadata_bytes": 203,
+      "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 79,
+      "metadata_bytes": 203,
+      "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 84,
+      "metadata_bytes": 291,
+      "text": "{\"topic\":\"comparison\",\"guide\":\"evidence_routes can compare nomination roles at two known PTS and show saved Figure 1/2 results. Distinct source times remain separately available. Use exact originals before deciding whether observations are complementary for the goal.\",\"workflow\":\"optional\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 89,
+      "metadata_bytes": 958,
+      "text": "5 frame(s) in 1.8-2.6s.\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800 | 1.8s pts=23040 source_frame=45 | [D6] coverage_anchor\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800 | 2s pts=25600 source_frame=50 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800 | 2.2s pts=28160 source_frame=55 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:60:30720:1/12800 | 2.4s pts=30720 source_frame=60 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:65:33280:1/12800 | 2.6s pts=33280 source_frame=65 | sampled, not nominated\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 94,
+      "metadata_bytes": 430,
+      "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"anchor\":{\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"pts\":23040,\"seconds\":1.8,\"time_base\":\"1/12800\",\"source_frame\":45},\"metadata_only\":true,\"scope\":\"Measured 2D comparisons and shared roots, no physical identity.\",\"result_ref\":\"vo-a506fc08afe10e49be30c5b4b22941838fb798c5d4ab81c6c62fd9ec63c5a6da\",\"returned_in_full_result\":0}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 99,
+      "metadata_bytes": 1881,
+      "text": "{\"items\":[{\"channel\":\"graph\",\"start\":1.8,\"end\":1.8,\"pts\":23040,\"label\":\"source_time_neighbor\",\"roots\":[],\"edge\":{\"from\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"to\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"kind\":\"source_time_neighbor\",\"roots\":[],\"cross_window\":false,\"depth\":1,\"endpoint\":{\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"pts\":23040,\"seconds\":1.8,\"in_catalog\":true}},\"support\":\"navigation only; relation unknown\"},{\"channel\":\"graph\",\"start\":3,\"end\":3,\"pts\":38400,\"label\":\"source_time_neighbor\",\"roots\":[],\"edge\":{\"from\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"to\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:75:38400:1/12800\",\"kind\":\"source_time_neighbor\",\"roots\":[],\"cross_window\":false,\"depth\":1,\"endpoint\":{\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:75:38400:1/12800\",\"pts\":38400,\"seconds\":3,\"in_catalog\":true}},\"support\":\"navigation only; relation unknown\"}],\"cursor\":0,\"total\":2,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-671ecab9cef83302fec3ec57e38ecb6a28a71dcc72aa38b8a83b936021b35ad9\",\"returned_in_full_result\":2,\"optional_related_evidence\":{\"node_id\":\"rg0001\",\"kind\":\"paired_investigation\",\"bounds_seconds\":[3,3.2],\"status\":{\"S0\":\"stopped\",\"scope\":\"whole_source_policy\"},\"provenance\":\"overlap with an exact result or requested source PTS\",\"query\":{\"tool\":\"amr_query\",\"arguments\":{\"node_id\":\"rg0001\",\"detail\":\"node\"}}}}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 104,
+      "metadata_bytes": 219,
+      "text": "Error: Use an existing same-session, same-source evidence ID. Recovery: Use exact same-source IDs. For a crop, follow parent_evidence_id to the original. For an example, call observer_guide with tool=evidence_reference.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 109,
+      "metadata_bytes": 219,
+      "text": "Error: Use an existing same-session, same-source evidence ID. Recovery: Use exact same-source IDs. For a crop, follow parent_evidence_id to the original. For an example, call observer_guide with tool=evidence_reference.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 114,
+      "metadata_bytes": 409,
+      "text": "2 evidence id(s) delivered in this session.\nev-726f73fe6e4e | 2s pts=25600 source_frame=50 via delivery_request\nev-bd7d53dd35c8 | 2.2s pts=28160 source_frame=55 via delivery_request\nAn evidence id proves that this exact frame was delivered to this session. It does not by itself prove that the frame shows what a claim says; that is a separate judgement. Frames never delivered have no id and cannot be cited.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 119,
+      "metadata_bytes": 418,
+      "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"coordinates\":{\"analysis_width\":320,\"analysis_height\":181,\"pixel_center_mapping\":\"native pixel = (analysis pixel + .5) * native extent / analysis extent - .5\"},\"metadata_only\":true,\"result_ref\":\"vo-5bd877d31ba5d4a57a0e19403eef49d3cce9f3df5c4929b56e41ccb1f1a7637e\",\"returned_in_full_result\":0,\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 124,
+      "metadata_bytes": 1853,
+      "text": "{\"event\":\"claim_verification\",\"revision_id\":null,\"items\":[{\"evidence_id\":\"ev-726f73fe6e4e\",\"frame\":{\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50},\"original_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"redecoded_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"width\":480,\"height\":272,\"integrity\":\"verified\"},{\"evidence_id\":\"ev-bd7d53dd35c8\",\"frame\":{\"pts\":28160,\"seconds\":2.2,\"time_base\":\"1/12800\",\"source_frame\":55},\"original_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"redecoded_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"width\":480,\"height\":272,\"integrity\":\"verified\"},{\"evidence_id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"type\":\"derived\",\"allowed_scopes\":[\"visual_region\"],\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"native_xywh\":[384,184,40,40],\"pts\":25600,\"source_frame\":50,\"seconds\":2,\"time_base\":\"1/12800\",\"integrity\":\"derived_receipt_with_parent\",\"original_verified\":false,\"parent_verification\":{\"evidence_id\":\"ev-726f73fe6e4e\",\"frame\":{\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50},\"original_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"redecoded_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"width\":480,\"height\":272,\"integrity\":\"verified\"},\"crop_pixels_recomputed\":false}],\"source_integrity\":\"mixed_evidence_scope\",\"semantic_support\":\"requires_independent_review\",\"video_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"at\":\"2026-11-28T01:05:49.280Z\",\"result_ref\":\"vo-57113ccd7db3f2112ab524b12129a98c62950101c332a809276072d0aedc95f1\",\"returned_in_full_result\":3,\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 129,
+      "metadata_bytes": 759,
+      "text": "{\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"channel\":\"computed\",\"path\":[],\"entries\":[{\"key\":\"channels\",\"type\":\"object\",\"size\":8},{\"key\":\"judgements\",\"type\":\"array\",\"size\":4},{\"key\":\"coordinate_space\",\"type\":\"object\",\"size\":5},{\"key\":\"unsupported_claims\",\"type\":\"array\",\"size\":5},{\"key\":\"provenance\",\"value\":\"computed metadata from exact original source frames; zero images\"},{\"key\":\"root\",\"value\":\"pair-00a7c238f4d41ea7a61f\"},{\"key\":\"source_sha256\",\"value\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"},{\"key\":\"original\",\"type\":\"array\",\"size\":2},{\"key\":\"status\",\"value\":\"completed\"}],\"total\":9,\"next_cursor\":null}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 134,
+      "metadata_bytes": 865,
+      "text": "{\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"channel\":\"computed\",\"path\":[\"channels\",\"sift\"],\"entries\":[{\"key\":\"distance\",\"value\":0},{\"key\":\"verified\",\"value\":true},{\"key\":\"query_keypoints\",\"value\":23},{\"key\":\"reference_keypoints\",\"value\":23},{\"key\":\"ratio_forward_count\",\"value\":23},{\"key\":\"ratio_backward_count\",\"value\":23},{\"key\":\"mutual_count\",\"value\":23},{\"key\":\"inlier_count\",\"value\":23},{\"key\":\"inlier_fraction\",\"value\":1},{\"key\":\"query_hull_coverage\",\"value\":0.3178751172871412},{\"key\":\"reference_hull_coverage\",\"value\":0.3178751172871412},{\"key\":\"reason\",\"value\":\"geometrically_verified_local_correspondence\"},{\"key\":\"homography\",\"type\":\"array\",\"size\":9},{\"key\":\"inlier_pairs\",\"type\":\"array\",\"size\":23}],\"total\":14,\"next_cursor\":null}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 139,
+      "metadata_bytes": 624,
+      "text": "{\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"channel\":\"computed\",\"path\":[\"channels\",\"sift\",\"homography\"],\"entries\":[{\"key\":\"0\",\"value\":1.0000000000000002},{\"key\":\"1\",\"value\":-7.559890881985505e-16},{\"key\":\"2\",\"value\":1.811143246887763e-14},{\"key\":\"3\",\"value\":1.332694980523768e-16},{\"key\":\"4\",\"value\":0.9999999999999998},{\"key\":\"5\",\"value\":1.046631742064932e-15},{\"key\":\"6\",\"value\":2.1809723348189584e-18},{\"key\":\"7\",\"value\":-3.630583726025042e-18},{\"key\":\"8\",\"value\":1}],\"total\":9,\"next_cursor\":null}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 144,
+      "metadata_bytes": 1293,
+      "text": "{\"items\":[{\"channel\":\"original\",\"start\":2,\"end\":2,\"pts\":25600,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"citation\":\"ev-726f73fe6e4e\",\"roots\":[\"ev-726f73fe6e4e\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"},{\"channel\":\"original\",\"start\":2.2,\"end\":2.2,\"pts\":28160,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\",\"citation\":\"ev-bd7d53dd35c8\",\"roots\":[\"ev-bd7d53dd35c8\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"}],\"cursor\":0,\"total\":2,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-ff6004cd6fb0a960b17f976044a35b7cb6284ef0f19503e3f757a93fbe8355a9\",\"returned_in_full_result\":2}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 149,
+      "metadata_bytes": 287,
+      "text": "0 frame(s) in 2-2.42s.\n(no frames in this range)\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 154,
+      "metadata_bytes": 557,
+      "text": "{\"tool\":\"catalog_search\",\"when\":\"Find real coarse frame IDs and PTS, then narrow by dimension, time or page.\",\"example\":{\"start\":0,\"end\":8,\"mode\":\"earliest\",\"page_size\":4},\"recovery\":\"Seconds are range inputs. Pass an actual frame ID or integer PTS to the delivery tool.\",\"related\":\"delivery_request\",\"boundary\":\"Nomination labels are measurements. Stale versions refer only to the prior source.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 159,
+      "metadata_bytes": 802,
+      "text": "{\"items\":[{\"id\":\"source\",\"start\":0,\"end\":11.96,\"bounds_pts\":[0,153088],\"kind\":\"source\",\"nomination_count\":39,\"known_original_address_count\":61,\"policy_hint\":{\"policy\":\"S0\",\"statuses\":{\"gray\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"},\"hsv\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"},\"edge\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"},\"clip\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"}}},\"can_request_time_refinement\":true,\"parent_id\":null,\"children\":[\"rg0001\",\"rg0002\",\"rg0003\",\"rg0004\",\"rg0005\",\"rg0006\",\"rg0007\",\"rg0008\",\"rg0009\",\"rg0010\",\"rg0011\",\"rg0012\",\"rg0013\",\"rg0014\",\"rg0015\",\"rg0016\",\"rg0017\",\"rg0018\",\"rg0019\",\"rg0020\",\"rg0021\",\"rg0022\",\"rg0023\",\"rg0024\",\"rg0025\",\"rg0026\",\"rg0027\",\"rg0028\",\"rg0029\"],\"physical_continuity\":\"unknown\"}],\"total\":1,\"next_cursor\":null}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 164,
+      "metadata_bytes": 472,
+      "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-d3288793f77abd264221d4cb49b4431f1db6aa2ceeda062602eb9538a5f8ae2a\",\"returned_in_full_result\":0}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    }
+  ],
+  "answer": {
+    "summary": "Opened source.mp4 (12 s, 300 source frames, 480x272). Selected the 2.0 s catalogue entry: source frame 50, PTS/tick 25600, frame ID fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800. Delivered exact PTS 25600 and a distinct 2.2 s sample at PTS 28160. Derived one 40x40 in-bounds crop from the 2.0 s original; parent and visual_region-only scope were recovered, and the crop was not counted as a second original. A paired visual comparison produced an identity 2D homography with 23/23 mutual SIFT inliers, near-zero displacement, and zero residual. Direct graph lookup by the returned frame ID was rejected, so navigation-only source-time neighbours were recovered through evidence_routes. The joint evidence index recovered both originals and the crop. The geometry is image-plane only: no physical identity, 3D plane/surface, world pose, continuity, or contact is established, and the 3.0 s neighbour was not visually explored.",
+    "facts": [
+      {
+        "claim": "Catalogue metadata reports a frame at 2.0 s: source frame 50, PTS 25600 (tick 25600, time base 1/12800), frame ID fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-726f73fe6e4e"
+        ]
+      },
+      {
+        "claim": "Exact tick 25600 and the distinct in-interval sample PTS 28160 (2.2 s) were delivered at native 480x272; independent re-decode gives both the same source PNG SHA-256 ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed and dimensions 480x272.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-726f73fe6e4e",
+          "ev-bd7d53dd35c8"
+        ]
+      },
+      {
+        "claim": "Graph fallback from the 2.0 s anchor recovered source-time neighbours at 1.8 s (PTS 23040, frame 45) and 3.0 s (PTS 38400, frame 75); both are navigation-only source_time_neighbor edges, not visual correspondences.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-726f73fe6e4e"
+        ]
+      },
+      {
+        "claim": "The crop is native [384,184,40,40] (40x40, scale 4) derived from ev-726f73fe6e4e; evidence_reference shows parent ev-726f73fe6e4e and allowed scope visual_region only. claim_verify verified the parent original but recorded crop_pixels_recomputed=false, so the crop is one derived view, not a second original.",
+        "kind": "direct",
+        "evidence_ids": [
+          "derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1",
+          "ev-726f73fe6e4e"
+        ]
+      },
+      {
+        "claim": "The joint evidence index recovered both originals at PTS 25600 and 28160 and the derived crop at PTS 25600; the crop shares the 2.0 s original's root and is not independent corroboration.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-726f73fe6e4e",
+          "ev-bd7d53dd35c8",
+          "derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1"
+        ]
+      },
+      {
+        "claim": "The paired visual comparison of PTS 25600 vs 28160 supports a 2D image-plane correspondence and identity homography: 23/23 mutual SIFT inliers, phase displacement approximately (0,0), residual MAD 0, and no meaningful brightness change.",
+        "kind": "inference",
+        "evidence_ids": [
+          "ev-726f73fe6e4e",
+          "ev-bd7d53dd35c8"
+        ]
+      },
+      {
+        "claim": "The 2D homography does not establish a physical 3D plane or surface, or a world pose.",
+        "kind": "unknown",
+        "evidence_ids": [
+          "ev-726f73fe6e4e",
+          "ev-bd7d53dd35c8"
+        ]
+      },
+      {
+        "claim": "The 2D homography does not establish physical identity or object continuity between the two sampled times.",
+        "kind": "unknown",
+        "evidence_ids": [
+          "ev-726f73fe6e4e",
+          "ev-bd7d53dd35c8"
+        ]
+      },
+      {
+        "claim": "The 2D homography does not establish contact, interaction, or intent.",
+        "kind": "unknown",
+        "evidence_ids": [
+          "ev-726f73fe6e4e",
+          "ev-bd7d53dd35c8"
+        ]
+      }
+    ],
+    "recovered_errors": [
+      {
+        "tool": "evidence_graph",
+        "input": "fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800",
+        "error": "frame_id is not in this catalogue",
+        "recovery": "Used evidence_routes with channel=graph and anchor_pts=25600, the PTS encoded in the returned catalogue ID. This recovered navigation-only source_time_neighbor edges to PTS 23040 (1.8 s) and PTS 38400 (3.0 s).",
+        "residual_limitation": "No direct graph comparison edges were available for the 2.0 s sampled entry, which was labelled sampled, not nominated."
+      },
+      {
+        "tool": "evidence_reference",
+        "input": "pair-00a7c238f4d41ea7a61f",
+        "error": "Use an existing same-session, same-source evidence ID.",
+        "recovery": "Kept the paired-comparison root as a computed result reference rather than a citable image, and cited the two delivered original evidence IDs instead.",
+        "residual_limitation": "The computed comparison has no independent image citation of its own."
+      }
+    ]
+  },
+  "answer_text": "{\n  \"summary\": \"Opened source.mp4 (12 s, 300 source frames, 480x272). Selected the 2.0 s catalogue entry: source frame 50, PTS/tick 25600, frame ID fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800. Delivered exact PTS 25600 and a distinct 2.2 s sample at PTS 28160. Derived one 40x40 in-bounds crop from the 2.0 s original; parent and visual_region-only scope were recovered, and the crop was not counted as a second original. A paired visual comparison produced an identity 2D homography with 23/23 mutual SIFT inliers, near-zero displacement, and zero residual. Direct graph lookup by the returned frame ID was rejected, so navigation-only source-time neighbours were recovered through evidence_routes. The joint evidence index recovered both originals and the crop. The geometry is image-plane only: no physical identity, 3D plane/surface, world pose, continuity, or contact is established, and the 3.0 s neighbour was not visually explored.\",\n  \"facts\": [\n    {\n      \"claim\": \"Catalogue metadata reports a frame at 2.0 s: source frame 50, PTS 25600 (tick 25600, time base 1/12800), frame ID fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\"\n      ]\n    },\n    {\n      \"claim\": \"Exact tick 25600 and the distinct in-interval sample PTS 28160 (2.2 s) were delivered at native 480x272; independent re-decode gives both the same source PNG SHA-256 ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed and dimensions 480x272.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"Graph fallback from the 2.0 s anchor recovered source-time neighbours at 1.8 s (PTS 23040, frame 45) and 3.0 s (PTS 38400, frame 75); both are navigation-only source_time_neighbor edges, not visual correspondences.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\"\n      ]\n    },\n    {\n      \"claim\": \"The crop is native [384,184,40,40] (40x40, scale 4) derived from ev-726f73fe6e4e; evidence_reference shows parent ev-726f73fe6e4e and allowed scope visual_region only. claim_verify verified the parent original but recorded crop_pixels_recomputed=false, so the crop is one derived view, not a second original.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\n        \"ev-726f73fe6e4e\"\n      ]\n    },\n    {\n      \"claim\": \"The joint evidence index recovered both originals at PTS 25600 and 28160 and the derived crop at PTS 25600; the crop shares the 2.0 s original's root and is not independent corroboration.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\",\n        \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"\n      ]\n    },\n    {\n      \"claim\": \"The paired visual comparison of PTS 25600 vs 28160 supports a 2D image-plane correspondence and identity homography: 23/23 mutual SIFT inliers, phase displacement approximately (0,0), residual MAD 0, and no meaningful brightness change.\",\n      \"kind\": \"inference\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"The 2D homography does not establish a physical 3D plane or surface, or a world pose.\",\n      \"kind\": \"unknown\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"The 2D homography does not establish physical identity or object continuity between the two sampled times.\",\n      \"kind\": \"unknown\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"The 2D homography does not establish contact, interaction, or intent.\",\n      \"kind\": \"unknown\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    }\n  ],\n  \"recovered_errors\": [\n    {\n      \"tool\": \"evidence_graph\",\n      \"input\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\n      \"error\": \"frame_id is not in this catalogue\",\n      \"recovery\": \"Used evidence_routes with channel=graph and anchor_pts=25600, the PTS encoded in the returned catalogue ID. This recovered navigation-only source_time_neighbor edges to PTS 23040 (1.8 s) and PTS 38400 (3.0 s).\",\n      \"residual_limitation\": \"No direct graph comparison edges were available for the 2.0 s sampled entry, which was labelled sampled, not nominated.\"\n    },\n    {\n      \"tool\": \"evidence_reference\",\n      \"input\": \"pair-00a7c238f4d41ea7a61f\",\n      \"error\": \"Use an existing same-session, same-source evidence ID.\",\n      \"recovery\": \"Kept the paired-comparison root as a computed result reference rather than a citable image, and cited the two delivered original evidence IDs instead.\",\n      \"residual_limitation\": \"The computed comparison has no independent image citation of its own.\"\n    }\n  ]\n}",
+  "usage": {
+    "inputTokens": 20010,
+    "outputTokens": 20684,
+    "cacheReadTokens": 572928,
+    "cacheWriteTokens": 0,
+    "totalTokens": 613622
+  },
+  "seconds": 187.047,
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ]
+}

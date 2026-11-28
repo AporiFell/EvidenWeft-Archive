@@ -1,0 +1,44 @@
+{
+  "case": "bench",
+  "arm": "A2",
+  "repetition": 2,
+  "blind_id": "S79c97a71e35c",
+  "attempt": 2,
+  "source_sha256": "b5b0822a291cb4758396446fa1d7d7b3dace42eeff71ac81aa494b083bc4242f",
+  "source": "D:\\codex\\p1-transition\\evidenweft_phase1\\prediction_inputs\\bench\\video-a.mp4",
+  "prompts": [
+    "Observe this local video: `D:/codex/p1-transition/evidenweft_phase1/prediction_inputs/bench/video-a.mp4`. Describe the visible sequence from the opening to the ending. Use actual original frames to check useful changes, what is visible together or at different times, and the relation to fixed features where relevant. Describe time as precisely as your evidence allows. Keep unobserved intervals, possible explanations, and established visual facts distinct.\nReturn one JSON object with facts (array of objects with claim, kind direct|inference, and evidence_ids using actual image citation IDs), open_questions (array of objects with stable id and question), and summary. You choose the tools, observation precision and stopping point.",
+    "Revisit any material unresolved questions or possible errors as you judge useful. Keep prior findings you still consider correct, and revise where the evidence warrants. Add prior_questions (array with the same prior id, state resolved|partial|open, answer, and actual evidence_ids). Give a final answer in the same format and label newly discovered questions separately by new IDs.\nReturn one JSON object with facts (array of objects with claim, kind direct|inference, and evidence_ids using actual image citation IDs), open_questions (array of objects with stable id and question), and summary. You choose the tools, observation precision and stopping point."
+  ],
+  "started_epoch": 1795690622.4902022,
+  "started": "2026-11-26T18:57:02.490202+08:00",
+  "rounds": [
+    {
+      "calls": [],
+      "images": [],
+      "tool_results": [],
+      "stop": {
+        "kind": "error",
+        "error": {
+          "message": "DeepSeek Messages transport failed",
+          "code": "TRANSPORT"
+        }
+      },
+      "model": [
+        {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "contextWindow": 1000000
+        }
+      ],
+      "reasoning": [
+        "max"
+      ],
+      "usage": {},
+      "answer": null,
+      "answer_text": "",
+      "seconds": 81.313
+    }
+  ],
+  "session_id": "21fd0ba7-0318-4500-8707-91cce2d6fb0a"
+}

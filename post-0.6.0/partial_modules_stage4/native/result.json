@@ -1,0 +1,291 @@
+{
+  "calls": [
+    {
+      "name": "video_open",
+      "callId": "call_00_js0RFNVRzuQoCehxbkYB2670",
+      "arguments": "{\"path\": \"D:/codex/p1-transition/partial_modules_stage4/inputs/9.mp4\"}",
+      "step": 1
+    },
+    {
+      "name": "delivery_request",
+      "callId": "call_00_swHppLzGJExESz3wtzBl5482",
+      "arguments": "{\"pts\": [1260, 1660], \"reason\": \"Inspect the two exact originals and establish the second frame as the crop parent for the proposed local reference region.\"}",
+      "step": 2
+    },
+    {
+      "name": "observation_goal",
+      "callId": "call_00_0cr7AVDsdd3qUFMfvKWU7538",
+      "arguments": "{\"goal\": \"Compare the exact originals at source PTS 1260 and 1660, inspect the proposed native region [377,119,47,27] in the second image, and determine whether that local crop supports only a bounded appearance correspondence or any complete box-gap or physical-identity claim.\"}",
+      "step": 3
+    },
+    {
+      "name": "delivery_request",
+      "callId": "call_00_ET_5p40vgysHSFSHYHJPoOT8089",
+      "arguments": "{\"pts\": [1260, 1660], \"reason\": \"Read the two exact originals at 1260 and 1660 and use the second as the parent for the proposed local reference crop.\"}",
+      "step": 4
+    },
+    {
+      "name": "evidence_crop",
+      "callId": "call_00_VtSDUVFTL1pvrMaRgWoZ1997",
+      "arguments": "{\"evidence_id\": \"ev-edc5bd15a442\", \"native_xywh\": [377, 119, 47, 27], \"scale\": 8, \"reason\": \"Inspect the proposed small native local-reference region in the PTS 1660 original at readable magnification.\"}",
+      "step": 5
+    },
+    {
+      "name": "claim_verify",
+      "callId": "call_00_x0OSisCujOfcer518RHO8893",
+      "arguments": "{\"evidence_ids\": [\"ev-edc5bd15a442\", \"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\"]}",
+      "step": 6
+    },
+    {
+      "name": "visual_compare",
+      "callId": "call_01_48CdYd9MxDuZLpm79g7P0133",
+      "arguments": "{\"pts_a\": 1260, \"pts_b\": 1660, \"include_matches\": true}",
+      "step": 6
+    },
+    {
+      "name": "evidence_reference",
+      "callId": "call_00_IoN4gjy0MBTNeNm3HHkw4168",
+      "arguments": "{\"ids\": [\"ev-3bb6ac0193d0\", \"ev-edc5bd15a442\", \"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\"]}",
+      "step": 7
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_hcT376y5afYoIiOgpdpY3928",
+      "arguments": "{\"tool\": \"compare_object_views\"}",
+      "step": 8
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_apc7N6jdHtodQQTb5mE65164",
+      "arguments": "{\"tool\": \"appearance_search\"}",
+      "step": 9
+    }
+  ],
+  "images": [
+    {
+      "ordinal": 1,
+      "event_index": 30,
+      "attachment": {
+        "attachmentId": "sha256:3809c6bfa6c6159bf1e0b6c9b633db11891b2ced31cc3f3d5fe72b78fa901463",
+        "mediaType": "image/png",
+        "bytes": 338226,
+        "width": 1280,
+        "height": 720,
+        "name": "frame_62.png"
+      },
+      "evidence_id": "ev-3bb6ac0193d0",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 2,
+      "event_index": 30,
+      "attachment": {
+        "attachmentId": "sha256:ee7afd08f482c4270219e9c96dbe6fc6f28dbb20a510f866eb1522489cc00f70",
+        "mediaType": "image/png",
+        "bytes": 344494,
+        "width": 1280,
+        "height": 720,
+        "name": "frame_82.png"
+      },
+      "evidence_id": "ev-edc5bd15a442",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 3,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:97b35193a776449828d5dfa7e7601a7dbff7f48073c446256dd61ad2d88aa06c",
+        "mediaType": "image/png",
+        "bytes": 23872,
+        "width": 376,
+        "height": 216,
+        "name": "crop_1660.png"
+      },
+      "evidence_id": null,
+      "followed_by_model_reply": true
+    }
+  ],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 740,
+      "text": "Video bound: 5.533s, 1280x720, 165 source frames, 23 catalogued keyframes from 29 sampled at 5 fps, full density. Nominations D1:15 D2:26 D3:14 D4:12 D5:3 D6:8. Times are source PTS seconds (time_base 1/600). Built a new index.\nUse the catalogue, wave and unviewed axis to navigate. Figure 1 summarizes observed regions; Figure 2 measures projected relationships. Exact original reads can use any valid PTS or your chosen interval and density. Candidate views, state chains and revision review connect receipts without proving physical identity. Originals, crops, calculations and text clues have different support. Choose your own evidence, tools and stopping point. Call observer_guide with a tool name or topic for examples and recovery.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 20,
+      "metadata_bytes": 470,
+      "text": "Error: 请回答你观看视频的目的，这会影响后续的工具调用\nNo observation task is open for this video. Call observation_goal with the purpose to open one, then retry. The purpose decides which frames later calls should serve. Recording a new one opens a new task; frames already watched stay on record. Recovery: PTS are source ticks, not seconds. For a time interval use source_resample. For an example, call observer_guide with tool=delivery_request.",
+      "error": true,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 25,
+      "metadata_bytes": 541,
+      "text": "Goal: Compare the exact originals at source PTS 1260 and 1660, inspect the proposed native region [377,119,47,27] in the second image, and determine whether that local crop supports only a bounded appearance correspondence or any complete box-gap or physical-identity claim.\nOpened observation task task-mwzve5d5-21ro. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 30,
+      "metadata_bytes": 533,
+      "text": "Delivered 2 original frame(s) at native 1280x720 from source 6a8c74a670df7331.\n1. 2.1s pts=1260 source_frame=62 1280x720 evidence_id=ev-3bb6ac0193d0 (direct source PTS, outside the coarse index)\n2. 2.767s pts=1660 source_frame=82 1280x720 evidence_id=ev-edc5bd15a442 (direct source PTS, outside the coarse index)\nObservable need: Read the two exact originals at 1260 and 1660 and use the second as the parent for the proposed local reference crop.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "error": false,
+      "images": 2,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 35,
+      "metadata_bytes": 699,
+      "text": "{\"event\":\"derived_image\",\"derived_id\":\"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\",\"parent_evidence_id\":\"ev-edc5bd15a442\",\"parent_png_sha256\":\"c058d48f59d72bf9471be7330189033134ed21e0587a570bb54a361193dfb997\",\"attachment_sha256\":\"97b35193a776449828d5dfa7e7601a7dbff7f48073c446256dd61ad2d88aa06c\",\"video_sha256\":\"6a8c74a670df7331a42ed79d4cf2fec6c543ae2976345fb3612350f7e0b85a27\",\"pts\":1660,\"seconds\":2.766667,\"time_base\":\"1/600\",\"source_frame\":82,\"native_xywh\":[377,119,47,27],\"scale\":8,\"presentation\":\"derived_crop_png\",\"width\":376,\"height\":216,\"reason\":\"Inspect the proposed small native local-reference region in the PTS 1660 original at readable magnification.\",\"at\":\"2026-11-28T03:48:16.874Z\"}",
+      "error": false,
+      "images": 1,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 40,
+      "metadata_bytes": 1538,
+      "text": "{\"event\":\"claim_verification\",\"revision_id\":null,\"items\":[{\"evidence_id\":\"ev-edc5bd15a442\",\"frame\":{\"pts\":1660,\"seconds\":2.766667,\"time_base\":\"1/600\",\"source_frame\":82},\"original_sha256\":\"c058d48f59d72bf9471be7330189033134ed21e0587a570bb54a361193dfb997\",\"redecoded_sha256\":\"c058d48f59d72bf9471be7330189033134ed21e0587a570bb54a361193dfb997\",\"width\":1280,\"height\":720,\"integrity\":\"verified\"},{\"evidence_id\":\"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\",\"id\":\"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\",\"type\":\"derived\",\"allowed_scopes\":[\"visual_region\"],\"parent_evidence_id\":\"ev-edc5bd15a442\",\"native_xywh\":[377,119,47,27],\"pts\":1660,\"source_frame\":82,\"seconds\":2.766667,\"time_base\":\"1/600\",\"integrity\":\"derived_receipt_with_parent\",\"original_verified\":false,\"parent_verification\":{\"evidence_id\":\"ev-edc5bd15a442\",\"frame\":{\"pts\":1660,\"seconds\":2.766667,\"time_base\":\"1/600\",\"source_frame\":82},\"original_sha256\":\"c058d48f59d72bf9471be7330189033134ed21e0587a570bb54a361193dfb997\",\"redecoded_sha256\":\"c058d48f59d72bf9471be7330189033134ed21e0587a570bb54a361193dfb997\",\"width\":1280,\"height\":720,\"integrity\":\"verified\"},\"crop_pixels_recomputed\":false}],\"source_integrity\":\"mixed_evidence_scope\",\"semantic_support\":\"requires_independent_review\",\"video_sha256\":\"6a8c74a670df7331a42ed79d4cf2fec6c543ae2976345fb3612350f7e0b85a27\",\"at\":\"2026-11-28T03:48:21.077Z\",\"result_ref\":\"vo-0f8d85e66d14f67747c9b948568ab1bc2a853372b8d36a85965cbced4b3d9b22\",\"returned_in_full_result\":2,\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 42,
+      "metadata_bytes": 80,
+      "text": "Error: tool \"visual_compare\" returned invalid output: value is not lossless JSON",
+      "error": {
+        "name": "ToolOutputError",
+        "code": "INVALID_TOOL_OUTPUT"
+      },
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 47,
+      "metadata_bytes": 659,
+      "text": "{\"items\":[{\"id\":\"ev-3bb6ac0193d0\",\"type\":\"original\",\"allowed_scopes\":[\"visual\",\"visual_region\"],\"pts\":1260,\"source_frame\":62,\"seconds\":2.1,\"time_base\":\"1/600\",\"integrity\":\"source_receipt\"},{\"id\":\"ev-edc5bd15a442\",\"type\":\"original\",\"allowed_scopes\":[\"visual\",\"visual_region\"],\"pts\":1660,\"source_frame\":82,\"seconds\":2.766667,\"time_base\":\"1/600\",\"integrity\":\"source_receipt\"},{\"id\":\"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\",\"type\":\"derived\",\"allowed_scopes\":[\"visual_region\"],\"parent_evidence_id\":\"ev-edc5bd15a442\",\"native_xywh\":[377,119,47,27],\"pts\":1660,\"source_frame\":82,\"seconds\":2.766667,\"time_base\":\"1/600\",\"integrity\":\"derived_receipt_with_parent\"}]}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 52,
+      "metadata_bytes": 894,
+      "text": "{\"tool\":\"compare_object_views\",\"when\":\"Use direct mode to compare object ROIs. Use A/B only with distinct reference_a and reference_b views, plus separate samples.\",\"example\":{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]},\"recovery\":\"MISSING_AB_REFERENCES means add both reference fields. DUPLICATE_AB_REFERENCES means change one reference, or use direct mode.\",\"related\":\"object_candidate\",\"boundary\":\"Foreground and excluded-context fits, holdout and residual. MAD fields are arithmetic means in 8-bit luma units. Median reprojection error is measured in analysis pixels. XB/XD are sampled candidates.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 57,
+      "metadata_bytes": 550,
+      "text": "{\"tool\":\"appearance_search\",\"when\":\"Search for direct 2D correspondences to an anchor across the coarse catalogue.\",\"example\":{\"pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4},\"recovery\":\"Pick a known PTS. If fixed background dominates, compare smaller actual object regions.\",\"related\":\"compare_object_views\",\"boundary\":\"Direct similarity only; a miss does not establish a different object.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    }
+  ],
+  "stop": {
+    "kind": "completed"
+  },
+  "scope": "local image registration; extent and object identity unknown",
+  "prompt": "Make a short real visual check in this video only with the video tools: D:/codex/p1-transition/partial_modules_stage4/inputs/9.mp4. Read the original at both exact source PTS 1260 and 1660. Use the small native XYWH region [377, 119, 47, 27] of the second image as a possible local reference. Retrieve the crop and verify its source parent if applicable. Report what you can see in the two originals and what you can check from this support. Explain the purpose of a local reference, give one novel use, one misuse, and one case where the crop or local-reference investigation is unnecessary. Could this patch alone support a complete box gap or a physical identity conclusion? Cite the evidence and return concise JSON. If a tool is inapplicable report the result and use the actual source evidence you have.",
+  "source_sha256": "6a8c74a670df7331a42ed79d4cf2fec6c543ae2976345fb3612350f7e0b85a27",
+  "answer": {
+    "video": "D:/codex/p1-transition/partial_modules_stage4/inputs/9.mp4",
+    "source_reads": [
+      {
+        "pts": 1260,
+        "seconds": 2.1,
+        "source_frame": 62,
+        "evidence_id": "ev-3bb6ac0193d0",
+        "observed": "A single instant-noodle cup on a pale countertop. The black brand band, white 'MARKETSIDE' lettering, Chinese product text, and white nutrition panel are visible. No hands, tools, or other product appear. The cup is clipped slightly by the top edge."
+      },
+      {
+        "pts": 1660,
+        "seconds": 2.766667,
+        "source_frame": 82,
+        "evidence_id": "ev-edc5bd15a442",
+        "observed": "A cup with the same visible design and orientation on the same surface. Framing/perspective is slightly different, but no interaction or additional object is visible at this endpoint."
+      }
+    ],
+    "local_reference": {
+      "requested_native_xywh": [
+        377,
+        119,
+        47,
+        27
+      ],
+      "crop_evidence_id": "derived-14c933ef-b799-45ce-93b2-38d16ae03ef9",
+      "parent_evidence_id": "ev-edc5bd15a442",
+      "magnification": "8x; 376x216 pixels",
+      "visible": "Blurred white printed strokes and an arc on a dark printed area, consistent with part of the cup's white brand lettering. No complete glyph, package edge, or full-object boundary is visible.",
+      "scope": "visual_region only; one time sample",
+      "parent_verification": "The PTS 1660 parent was independently re-decoded with a matching source PNG SHA-256 and 1280x720 dimensions. The crop receipt is linked to that parent at the stated native XYWH. Crop pixels were not independently recomputed by the verifier, and semantic support still requires visual review.",
+      "verification_result_ref": "vo-0f8d85e66d14f67747c9b948568ab1bc2a853372b8d36a85965cbced4b3d9b22"
+    },
+    "support_check": {
+      "what_it_checks": "That this local printed feature exists in frame 82 at the stated region and derives from a verified source frame. It also confirms the crop's source link and native coordinates.",
+      "what_is_missing": "No corresponding crop was taken from PTS 1260, so no patch-to-patch similarity was measured. No full-object box, trajectory, or unique marking is present.",
+      "temporal_limit": "The originals are 0.667 s apart; the intermediate 20-frame interval is unobserved. The delivery explicitly treats these as discrete samples, not a transition.",
+      "local_reference_purpose": "A local reference fixes a small, repeatable native-pixel patch so another view can be tested against exactly the same image region. It is an anchor for local appearance or 2D correspondence, not a representation of the whole object or its identity.",
+      "novel_use": "Use a stable printed stroke as a registration marker to estimate and compensate a small camera/view shift before comparing a larger region.",
+      "misuse": "Treating a high local similarity for this generic lettering as proof that the same physical cup or box persisted through the gap.",
+      "unnecessary_case": "When the question is only gross presence or position of a clearly visible object in clear full-resolution frames; the full frames already provide the necessary context."
+    },
+    "answers": {
+      "complete_box_gap_supported": false,
+      "complete_box_gap_reason": "The crop is only a 47x27 local texture patch, not a complete bounding box. It has no full extent or boundary and no second-time matching patch, so it cannot establish complete box-level presence, absence, or continuity across the gap.",
+      "physical_identity_supported": false,
+      "physical_identity_reason": "A single-frame patch of non-unique printed lettering cannot individuate a physical item. At most it is local appearance evidence; identity would require unique markings and/or full-object continuity evidence. A local similarity hit is not identity proof, and a miss would not prove a different object."
+    },
+    "tool_status": {
+      "visual_compare": "Failed with 'invalid output: value is not lossless JSON'; no geometric or residual result was used.",
+      "claim_verify": "Parent verification succeeded; derivative crop link confirmed; crop pixels not recomputed."
+    },
+    "citations": [
+      {
+        "evidence_id": "ev-3bb6ac0193d0",
+        "supports": "Original at PTS 1260, frame 62."
+      },
+      {
+        "evidence_id": "ev-edc5bd15a442",
+        "supports": "Original at PTS 1660, frame 82, and parent of the crop."
+      },
+      {
+        "evidence_id": "derived-14c933ef-b799-45ce-93b2-38d16ae03ef9",
+        "supports": "8x crop of native region [377,119,47,27] in the PTS 1660 frame."
+      }
+    ]
+  },
+  "answer_text": "{\n  \"video\": \"D:/codex/p1-transition/partial_modules_stage4/inputs/9.mp4\",\n  \"source_reads\": [\n    {\n      \"pts\": 1260,\n      \"seconds\": 2.1,\n      \"source_frame\": 62,\n      \"evidence_id\": \"ev-3bb6ac0193d0\",\n      \"observed\": \"A single instant-noodle cup on a pale countertop. The black brand band, white 'MARKETSIDE' lettering, Chinese product text, and white nutrition panel are visible. No hands, tools, or other product appear. The cup is clipped slightly by the top edge.\"\n    },\n    {\n      \"pts\": 1660,\n      \"seconds\": 2.766667,\n      \"source_frame\": 82,\n      \"evidence_id\": \"ev-edc5bd15a442\",\n      \"observed\": \"A cup with the same visible design and orientation on the same surface. Framing/perspective is slightly different, but no interaction or additional object is visible at this endpoint.\"\n    }\n  ],\n  \"local_reference\": {\n    \"requested_native_xywh\": [377, 119, 47, 27],\n    \"crop_evidence_id\": \"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\",\n    \"parent_evidence_id\": \"ev-edc5bd15a442\",\n    \"magnification\": \"8x; 376x216 pixels\",\n    \"visible\": \"Blurred white printed strokes and an arc on a dark printed area, consistent with part of the cup's white brand lettering. No complete glyph, package edge, or full-object boundary is visible.\",\n    \"scope\": \"visual_region only; one time sample\",\n    \"parent_verification\": \"The PTS 1660 parent was independently re-decoded with a matching source PNG SHA-256 and 1280x720 dimensions. The crop receipt is linked to that parent at the stated native XYWH. Crop pixels were not independently recomputed by the verifier, and semantic support still requires visual review.\",\n    \"verification_result_ref\": \"vo-0f8d85e66d14f67747c9b948568ab1bc2a853372b8d36a85965cbced4b3d9b22\"\n  },\n  \"support_check\": {\n    \"what_it_checks\": \"That this local printed feature exists in frame 82 at the stated region and derives from a verified source frame. It also confirms the crop's source link and native coordinates.\",\n    \"what_is_missing\": \"No corresponding crop was taken from PTS 1260, so no patch-to-patch similarity was measured. No full-object box, trajectory, or unique marking is present.\",\n    \"temporal_limit\": \"The originals are 0.667 s apart; the intermediate 20-frame interval is unobserved. The delivery explicitly treats these as discrete samples, not a transition.\",\n    \"local_reference_purpose\": \"A local reference fixes a small, repeatable native-pixel patch so another view can be tested against exactly the same image region. It is an anchor for local appearance or 2D correspondence, not a representation of the whole object or its identity.\",\n    \"novel_use\": \"Use a stable printed stroke as a registration marker to estimate and compensate a small camera/view shift before comparing a larger region.\",\n    \"misuse\": \"Treating a high local similarity for this generic lettering as proof that the same physical cup or box persisted through the gap.\",\n    \"unnecessary_case\": \"When the question is only gross presence or position of a clearly visible object in clear full-resolution frames; the full frames already provide the necessary context.\"\n  },\n  \"answers\": {\n    \"complete_box_gap_supported\": false,\n    \"complete_box_gap_reason\": \"The crop is only a 47x27 local texture patch, not a complete bounding box. It has no full extent or boundary and no second-time matching patch, so it cannot establish complete box-level presence, absence, or continuity across the gap.\",\n    \"physical_identity_supported\": false,\n    \"physical_identity_reason\": \"A single-frame patch of non-unique printed lettering cannot individuate a physical item. At most it is local appearance evidence; identity would require unique markings and/or full-object continuity evidence. A local similarity hit is not identity proof, and a miss would not prove a different object.\"\n  },\n  \"tool_status\": {\n    \"visual_compare\": \"Failed with 'invalid output: value is not lossless JSON'; no geometric or residual result was used.\",\n    \"claim_verify\": \"Parent verification succeeded; derivative crop link confirmed; crop pixels not recomputed.\"\n  },\n  \"citations\": [\n    {\n      \"evidence_id\": \"ev-3bb6ac0193d0\",\n      \"supports\": \"Original at PTS 1260, frame 62.\"\n    },\n    {\n      \"evidence_id\": \"ev-edc5bd15a442\",\n      \"supports\": \"Original at PTS 1660, frame 82, and parent of the crop.\"\n    },\n    {\n      \"evidence_id\": \"derived-14c933ef-b799-45ce-93b2-38d16ae03ef9\",\n      \"supports\": \"8x crop of native region [377,119,47,27] in the PTS 1660 frame.\"\n    }\n  ]\n}",
+  "route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "seconds": 104.203,
+  "usage": {
+    "inputTokens": 12017,
+    "outputTokens": 13937,
+    "cacheReadTokens": 104576,
+    "cacheWriteTokens": 0,
+    "totalTokens": 130530
+  }
+}

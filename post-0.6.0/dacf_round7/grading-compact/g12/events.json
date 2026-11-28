@@ -1,0 +1,273 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795796254182,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795796254184,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795796254184,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795796254186,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"appearance_search\":[\"Retrieve coarse direct correspondences from a known visual anchor PTS Searches candidate matches; broad image/background can dominate; new or cached comparisons, no images Does not identify objects, and a missed pair is support insufficiency; use local views to examine foreground\",{\"pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4},{\"pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4}],\"evidence_search\":[\"Find coarse nominations/evidence roots and indexed region/relation roles Read measured candidate metadata and analysis-pixel box; no original delivery Use evidence_routes for incremental/crops/records/text; don't send analysis coordinates as native\",{\"dimension\":\"D3\",\"start\":0,\"end\":18,\"page_size\":4},{\"dimension\":\"D3\",\"start\":0,\"end\":18,\"page_size\":4}],\"evidence_graph\":[\"Navigate stored direct map or shared-root links starting at exact catalog frame ID Edges preserve dependence; no transfer of physical identity For noncatalog exact PTS use evidence_routes; overlapping parents aren't independent support\",{\"frame_id\":\"$catalog_id\",\"page_size\":4},{\"frame_id\":\"$catalog_id\",\"page_size\":4}]},\"rows\":[[1,\"appearance_search\",[\"An observer has one glimpse of an appearance and no index of where it recurs; this scans a chosen range for whole-frame 2D correspondence and returns candidate times.\",\"compare_object_views measures caller-specified ROIs at chosen times and can abstain; appearance_search instead scans a span for frame-level correspondence and returns locations.\",\"Ranked candidate source times whose image content is directly similar to the anchor inside the searched range.\",\"No identity closure; a match is resemblance only, and a miss can come from view change, occlusion or small-region dilution, so absence is not shown.\"],[[\"Camera pans away and later returns to a fixed calibration board.\",\"An anchor PTS while the board fills the frame.\",\"In which later intervals does this view recur, to pair before/after reads?\",\"Whole-frame recurrence search over the later range from the board PTS, then inspect paired frames.\",\"Candidate PTS list with direct correspondence to the anchor.\",\"Those times merit inspection as near-repeat views.\",\"Whether anything on the board changed; the match is dominated by the board itself.\"],[\"A title slate or end-card pattern appears repeatedly.\",\"One PTS of the slate.\",\"Where else does this slate occur, to segment sections?\",\"Search the catalogue range for the slate's 2D pattern; this is not object tracking.\",\"Candidate slate times.\",\"Sections sharing a directly similar graphic.\",\"Whether footage was reused or a template re-rendered.\"],[\"A patterned wall texture marks a location and all views of it are wanted.\",\"One anchor frame with the wall clearly visible.\",\"Which parts of the video contain this wall view?\",\"Range search anchored on the wall frame; background may dominate, so results stay candidates.\",\"Candidate PTS list.\",\"Candidate location-recurrence frames.\",\"Whether it is the same room or position, since similar texture can exist elsewhere.\"],[\"Observer asks whether a small mug is still on a desk.\",\"Desk anchor PTS and a later range.\",\"Does the mug persist?\",\"Wrong: frame-level matching is dominated by the static desk and returns candidates regardless of the mug; no identity closure and no object-sized ROI.\",\"High-similarity frames even after the mug is gone.\",\"Only whole-frame resemblance.\",\"Mug presence or removal.\"],[\"Two PTS around a possible swap are already known.\",\"Delivered frames at both times plus a tight ROI.\",\"Did that ROI's appearance change?\",\"No search needed; a direct ROI measurement answers the localized question and can abstain.\",\"compare_object_views fit/residual or abstention.\",\"Local 2D change for that pair.\",\"Cause and object identity.\"]]],[2,\"appearance_search\",[\"Cheaply narrow a long interval when a remembered look is the only lead, before requesting full-resolution frames.\",\"semantic_search starts from a text query; appearance_search starts from a visual anchor PTS and returns coarse time correspondences.\",\"A shortlist of source times whose whole-frame appearance may correspond to the anchor.\",\"No object identification or identity; background can dominate, and a missed match is not evidence of absence.\"],[[\"A distinctive tool pouch is seen at the anchor, then a two-minute workshop tour begins.\",\"Exact anchor PTS and tour interval; no second timestamp.\",\"When, if ever, does a pouch-like shape recur?\",\"Sweep the interval coarsely, then request originals for the best candidates.\",\"Candidate source PTS ranked by whole-frame resemblance.\",\"Those times deserve local inspection as possible recurrences.\",\"Whether the pouch is the same object or a similar one.\"],[\"A station title card flashes at the anchor and may recur between interview segments.\",\"Anchor PTS and full program bounds; no recurrence index.\",\"Which later intervals contain the same-looking card?\",\"Search the repetitive program first; the card occupies much of the frame.\",\"Shortlist of candidate card intervals.\",\"Possible whole-frame recurrences of the card design.\",\"Whether it is the same edit/version or just a similar graphic.\"],[\"A dancer in a patterned jacket exits at the anchor, and the camera later covers the opposite stage side.\",\"Anchor view and later interval, but no exact return time.\",\"Is there a later view resembling that dancer?\",\"Use a coarse sweep, then inspect foreground because set or background may dominate.\",\"Candidate PTS, including background-driven false leads.\",\"A shortlist for local crop or comparison.\",\"Whether the same performer returned.\"],[\"After one clear badge shot, the observer queries the rest of the match to establish that the badge never appears again.\",\"One anchor PTS and full interval; no exhaustive scan.\",\"Does zero candidates prove absence elsewhere?\",\"Wrong: retrieval is coarse and missed pairs are support insufficiency, especially for small foreground marks.\",\"Empty or background-driven candidates.\",\"Only that no coarse match was returned.\",\"Whether the badge appears in unmatched frames.\"],[\"Two delivered originals show a gauge face before and after a vibration event.\",\"Exact PTS and frames for both views, with one fixed native ROI.\",\"Did the needle visibly shift?\",\"No long search is needed; compare the known views locally.\",\"visual_compare change result or paired crops.\",\"Whether a visible difference exists between those two views.\",\"When or why the needle moved.\"]]],[3,\"evidence_search\",[\"Finds candidate roots, regions, dimensions, or relations in a time range without opening frames; hard because long videos force triage on metadata that is only a lead.\",\"evidence_routes also navigates evidence but accumulates reread receipts, text, states, and revisions; search only returns range-scoped nomination metadata.\",\"That a nomination exists with a dimension, region, or image-space relation at some time.\",\"Whether the nominated pixels actually contain the object, change, or relation.\"],[[\"A 90-second range is too long to resample everywhere; the observer wants to find bracketed local-change nominations first.\",\"Only the approximate source range and a preference for D2.\",\"Which intervals hold measured local-change nominations worth rereading?\",\"Query by dimension D2 across the range and page results; then hand the returned roots/PTS to delivery_request.\",\"Ranked candidate roots with time spans and dimension tags.\",\"A prioritization decision about where to spend resamples.\",\"Whether any nominated interval is a genuine event.\"],[\"An observer suspects an object at the left edge of the analysis raster was nominated but has no time hint.\",\"An analysis-pixel rectangle covering that edge.\",\"Did any nomination overlap this rectangle, and at which times?\",\"Use xywh_analysis plus a broad range; then crop the returned regions only after framing originals.\",\"Nominations whose boxes overlap the rectangle.\",\"Where localized image measurements already exist.\",\"What the overlapping region depicts.\"],[\"A conclusion may hinge on ambiguous or conflicting nominations that were never examined.\",\"A time window and awareness of dimension D5.\",\"Which uncertainty or conflict nominations exist in this window?\",\"Filter dimension D5 in that window and inspect the roots; then evidence_routes for any saved records.\",\"A list of ambiguity/conflict candidate roots.\",\"An audit that some ambiguity was flagged, not resolved.\",\"Which interpretation is correct or how the conflict arose.\"],[\"A D3 relation hit is cited as proof that two views show the same physical item.\",\"One nomination record linking two regions with a relation label.\",\"Is this the same object?\",\"Wrong: search returns metadata nominations, and a relation nomination is not identity or a verified object.\",\"A relation-tagged candidate record.\",\"Only that a 2D relation was nominated in metadata.\",\"Physical identity, persistence, and whether pixels agree.\"],[\"The observer already has exact PTS values, a result_ref, and ROI numbers from earlier receipts.\",\"Time, IDs, and native rectangles are in hand.\",\"What does the frame or saved result contain?\",\"Search adds no information here; go straight to delivery_request or evidence_detail with the known identifiers.\",\"Not run; direct retrieval instead.\",\"Time saved and no risk of over-reading candidate lists.\",\"Nothing additional is learned from the index.\"]]],[4,\"evidence_graph\",[\"Walks recorded comparison and shared-root edges from one catalogue frame; hard because many links look like independent corroboration but share one source.\",\"evidence_routes accepts time windows, arbitrary PTS, text queries, and many channels; graph only traverses catalogue-frame links and needs a full frame ID.\",\"Which comparisons and roots are already linked to a frame, and which edges are dependent.\",\"Semantic meaning, physical identity, and whether the linked measurements are correct.\"],[[\"Two nearby frames were compared against a keyframe and both look like confirmation.\",\"One catalogue frame ID with outgoing comparison edges.\",\"Do the two comparisons rest on a common evidence root, making them non-independent?\",\"Follow graph edges from the keyframe and inspect shared roots; no images needed yet.\",\"Edges with scope plus common-root paths.\",\"A caution that the two confirmations are dependent evidence.\",\"Whether either comparison reflects a real scene change.\"],[\"Before scheduling a fresh pairwise comparison, the observer checks whether it was already recorded.\",\"The catalogue frame that would anchor the check.\",\"Has a direct comparison already been recorded from this frame to a later frame?\",\"Request graph links for the frame; hand any existing pair to evidence_detail.\",\"Recorded comparison neighbors and edge scopes.\",\"Avoiding a duplicate compute and knowing a prior measurement exists.\",\"Whether the prior measurement's registration was valid.\"],[\"A crop lineage is being audited for citation integrity across several nominated frames.\",\"A starting frame ID and two candidate evidence roots.\",\"Which candidate views descend from the same original root?\",\"Hop the graph from the start frame, collect shared roots, then evidence_reference each cited ID.\",\"A dependency map of linked roots.\",\"A duplicate-root warning before drafting a claim.\",\"Which root is the most faithful view of the scene.\"],[\"An edge joining frames is described as an object continuing across the cut.\",\"A recorded edge between two catalogue frames with a scope label.\",\"Is it the same physical item in both frames?\",\"Wrong: edges are navigation only, and shared roots are dependent evidence; neither establishes continuity.\",\"A path between frames.\",\"That a comparison route exists.\",\"Identity, occlusion, and semantic correspondence.\"],[\"The needed evidence spans reread-only PTS with OCR or subtitle clues and no catalogue frame ID.\",\"A time window and exact tick values, not a frame ID.\",\"What receipts and text exist around those ticks?\",\"Graph cannot start without a full frame ID; evidence_routes with anchor_pts is the direct route.\",\"Not run; routes query used.\",\"Correct entry point for reread evidence.\",\"Graph topology around those ticks.\"]]],[5,\"evidence_graph\",[\"Untangle whether saved views are independent or merely branches of one root; IDs alone hide dependence.\",\"evidence_routes covers text, revisions and noncatalog anchors, while graph traversal only follows stored links from an exact catalog frame.\",\"Provenance topology, parent-child paths and shared roots among stored evidence.\",\"Edges show dependence, not truth, identity or continuity; overlapping parents are not independent support.\"],[[\"Two crops look like corroborating sightings but may share one original.\",\"Two evidence IDs and one exact catalog frame ID.\",\"Do the crops share a root or parent?\",\"Traverse the graph from the catalog frame; no new image is needed.\",\"Parent-child edges and shared-root evidence IDs.\",\"The two items are dependent rather than independent.\",\"Whether either crop depicts the claimed object.\"],[\"A derived later node needs the stored ancestor that introduced its view.\",\"Exact catalog frame ID and no earlier route.\",\"Which ancestor and root paths are recorded?\",\"Graph traversal preserving edge direction and dependence.\",\"An ancestor map with frame and evidence node IDs.\",\"A navigable provenance chain exists.\",\"What action occurred between unrecorded samples.\"],[\"An analyst must know whether a crop has its own source root or is only derived.\",\"Frame ID and a derived crop receipt.\",\"Does lineage terminate at the source?\",\"Follow the graph to a root instead of inferring independence from an ID.\",\"Root path and dependency edges.\",\"The crop is derived, not an independent original.\",\"Semantic correctness of the crop label.\"],[\"Two graph branches are counted as two independent confirmations.\",\"Two evidence IDs on different branches at one catalog frame.\",\"Does topology confirm repeated sightings?\",\"Wrong: edges preserve dependence and shared roots; multiple IDs do not create independence.\",\"A topology showing a common ancestor or overlap.\",\"Dependence or shared provenance only.\",\"Independent physical occurrence or identity.\"],[\"Two noncatalog exact PTS need a linked range join and revision search.\",\"Exact PTS outside the catalogue and an approximate AMR node.\",\"Which saved evidence overlaps these times?\",\"Graph requires a catalog frame ID; evidence_routes supports arbitrary anchors and range joins.\",\"Route links with validated range joins.\",\"Linkage across saved layers.\",\"Physical continuity between the times.\"]]],[6,\"evidence_search\",[\"Convert a rough time, place or object memory into usable candidate addresses; without it the observer has no indexed entry point.\",\"evidence_routes follows saved links, revisions and joins, while search only exposes coarse nominations and analysis-pixel boxes.\",\"Candidate times, roles and analysis boxes that merit exact retrieval.\",\"No original pixels or native-coordinate proof; a miss is not evidence of absence.\"],[[\"Observer recalls a printed sign but not its second.\",\"Rough time range and sign description; no evidence IDs.\",\"Which indexed regions or roles might contain the sign?\",\"Search by interval and dimension; hand candidate times to delivery_request, not to crops.\",\"Ranked nominations with times, roles and analysis boxes.\",\"These are plausible places to retrieve originals.\",\"Whether the sign is present or readable at any candidate.\"],[\"An annotator needs existing doorway-relation nominations before choosing views.\",\"Interval and relationship or role terms; no frame IDs.\",\"What saved region or relation roles exist there?\",\"Filter indexed roots by region and relationship; use routes later for actual links.\",\"A metadata inventory of matching roles and boxes.\",\"A candidate inventory for subsequent retrieval.\",\"Whether any nomination depicts contact, crowding or the named people.\"],[\"A reviewer checks whether a result box is in original-pixel coordinates.\",\"One search result with an analysis-pixel box.\",\"Can this box be cropped directly as a native ROI?\",\"Search reveals analysis coordinates only; retrieve an original and convert before cropping.\",\"Metadata confirming the box is analysis-scoped.\",\"The box is a lead, not yet a native crop request.\",\"The exact native rectangle until an original is delivered.\"],[\"A tight search box is assumed to be a native ROI and sent straight to evidence_crop.\",\"A coarse nomination with an analysis-pixel box and approximate time.\",\"Can this box prove the object directly?\",\"Wrong: search does not deliver originals and its boxes are analysis coordinates, not native pixels.\",\"Candidate metadata only; a crop may fail or target the wrong region.\",\"At most a search lead.\",\"Object presence and the correct pixel region.\"],[\"Observer already has an exact original receipt and native ROI for a spot check.\",\"Evidence ID, exact PTS and native box.\",\"Is the object visible in that box?\",\"Search adds only coarse leads; the delivered original or a crop is sufficient.\",\"Existing pixels and box.\",\"A direct visual check at that sample.\",\"Presence outside the sampled region or time.\"]]]]}"
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "5480f5a0-37d8-4cb2-8349-510cfb8bb55f"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795796254188,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795796254189,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795796254216,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795796254218,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\dacf_round7\\grading-compact\\g12\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "47261401-7f0d-40aa-b3ab-f5116c2c4dc0"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795796254219,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"appearance_search\":[\"Retrieve coarse direct correspondences from a known visual anchor PTS Searches candidate matches; broad image/background can dominate; new or cached comparisons, no images Does not identify objects, and a missed pair is support insufficiency; use local views to examine foreground\",{\"pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4},{\"pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4}],\"evidence_search\":[\"Find coarse nominations/evidence roots and indexed region/relation roles Read measured candidate metadata and analysis-pixel box; no original delivery Use evidence_routes for incremental/crops/records/text; don't send analysis coordinates as native\",{\"dimension\":\"D3\",\"start\":0,\"end\":18,\"page_size\":4},{\"dimension\":\"D3\",\"start\":0,\"end\":18,\"page_size\":4}],\"evidence_graph\":[\"Navigate stored direct map or shared-root links starting at exact catalog frame ID Edges preserve dependence; no transfer of physical identity For noncatalog exact PTS use evidence_routes; overlapping parents aren't independent support\",{\"frame_id\":\"$catalog_id\",\"page_size\":4},{\"frame_id\":\"$catalog_id\",\"page_size\":4}]},\"rows\":[[1,\"appearance_search\",[\"An observer has one glimpse of an appearance and no index of where it recurs; this scans a chosen range for whole-frame 2D correspondence and returns candidate times.\",\"compare_object_views measures caller-specified ROIs at chosen times and can abstain; appearance_search instead scans a span for frame-level correspondence and returns locations.\",\"Ranked candidate source times whose image content is directly similar to the anchor inside the searched range.\",\"No identity closure; a match is resemblance only, and a miss can come from view change, occlusion or small-region dilution, so absence is not shown.\"],[[\"Camera pans away and later returns to a fixed calibration board.\",\"An anchor PTS while the board fills the frame.\",\"In which later intervals does this view recur, to pair before/after reads?\",\"Whole-frame recurrence search over the later range from the board PTS, then inspect paired frames.\",\"Candidate PTS list with direct correspondence to the anchor.\",\"Those times merit inspection as near-repeat views.\",\"Whether anything on the board changed; the match is dominated by the board itself.\"],[\"A title slate or end-card pattern appears repeatedly.\",\"One PTS of the slate.\",\"Where else does this slate occur, to segment sections?\",\"Search the catalogue range for the slate's 2D pattern; this is not object tracking.\",\"Candidate slate times.\",\"Sections sharing a directly similar graphic.\",\"Whether footage was reused or a template re-rendered.\"],[\"A patterned wall texture marks a location and all views of it are wanted.\",\"One anchor frame with the wall clearly visible.\",\"Which parts of the video contain this wall view?\",\"Range search anchored on the wall frame; background may dominate, so results stay candidates.\",\"Candidate PTS list.\",\"Candidate location-recurrence frames.\",\"Whether it is the same room or position, since similar texture can exist elsewhere.\"],[\"Observer asks whether a small mug is still on a desk.\",\"Desk anchor PTS and a later range.\",\"Does the mug persist?\",\"Wrong: frame-level matching is dominated by the static desk and returns candidates regardless of the mug; no identity closure and no object-sized ROI.\",\"High-similarity frames even after the mug is gone.\",\"Only whole-frame resemblance.\",\"Mug presence or removal.\"],[\"Two PTS around a possible swap are already known.\",\"Delivered frames at both times plus a tight ROI.\",\"Did that ROI's appearance change?\",\"No search needed; a direct ROI measurement answers the localized question and can abstain.\",\"compare_object_views fit/residual or abstention.\",\"Local 2D change for that pair.\",\"Cause and object identity.\"]]],[2,\"appearance_search\",[\"Cheaply narrow a long interval when a remembered look is the only lead, before requesting full-resolution frames.\",\"semantic_search starts from a text query; appearance_search starts from a visual anchor PTS and returns coarse time correspondences.\",\"A shortlist of source times whose whole-frame appearance may correspond to the anchor.\",\"No object identification or identity; background can dominate, and a missed match is not evidence of absence.\"],[[\"A distinctive tool pouch is seen at the anchor, then a two-minute workshop tour begins.\",\"Exact anchor PTS and tour interval; no second timestamp.\",\"When, if ever, does a pouch-like shape recur?\",\"Sweep the interval coarsely, then request originals for the best candidates.\",\"Candidate source PTS ranked by whole-frame resemblance.\",\"Those times deserve local inspection as possible recurrences.\",\"Whether the pouch is the same object or a similar one.\"],[\"A station title card flashes at the anchor and may recur between interview segments.\",\"Anchor PTS and full program bounds; no recurrence index.\",\"Which later intervals contain the same-looking card?\",\"Search the repetitive program first; the card occupies much of the frame.\",\"Shortlist of candidate card intervals.\",\"Possible whole-frame recurrences of the card design.\",\"Whether it is the same edit/version or just a similar graphic.\"],[\"A dancer in a patterned jacket exits at the anchor, and the camera later covers the opposite stage side.\",\"Anchor view and later interval, but no exact return time.\",\"Is there a later view resembling that dancer?\",\"Use a coarse sweep, then inspect foreground because set or background may dominate.\",\"Candidate PTS, including background-driven false leads.\",\"A shortlist for local crop or comparison.\",\"Whether the same performer returned.\"],[\"After one clear badge shot, the observer queries the rest of the match to establish that the badge never appears again.\",\"One anchor PTS and full interval; no exhaustive scan.\",\"Does zero candidates prove absence elsewhere?\",\"Wrong: retrieval is coarse and missed pairs are support insufficiency, especially for small foreground marks.\",\"Empty or background-driven candidates.\",\"Only that no coarse match was returned.\",\"Whether the badge appears in unmatched frames.\"],[\"Two delivered originals show a gauge face before and after a vibration event.\",\"Exact PTS and frames for both views, with one fixed native ROI.\",\"Did the needle visibly shift?\",\"No long search is needed; compare the known views locally.\",\"visual_compare change result or paired crops.\",\"Whether a visible difference exists between those two views.\",\"When or why the needle moved.\"]]],[3,\"evidence_search\",[\"Finds candidate roots, regions, dimensions, or relations in a time range without opening frames; hard because long videos force triage on metadata that is only a lead.\",\"evidence_routes also navigates evidence but accumulates reread receipts, text, states, and revisions; search only returns range-scoped nomination metadata.\",\"That a nomination exists with a dimension, region, or image-space relation at some time.\",\"Whether the nominated pixels actually contain the object, change, or relation.\"],[[\"A 90-second range is too long to resample everywhere; the observer wants to find bracketed local-change nominations first.\",\"Only the approximate source range and a preference for D2.\",\"Which intervals hold measured local-change nominations worth rereading?\",\"Query by dimension D2 across the range and page results; then hand the returned roots/PTS to delivery_request.\",\"Ranked candidate roots with time spans and dimension tags.\",\"A prioritization decision about where to spend resamples.\",\"Whether any nominated interval is a genuine event.\"],[\"An observer suspects an object at the left edge of the analysis raster was nominated but has no time hint.\",\"An analysis-pixel rectangle covering that edge.\",\"Did any nomination overlap this rectangle, and at which times?\",\"Use xywh_analysis plus a broad range; then crop the returned regions only after framing originals.\",\"Nominations whose boxes overlap the rectangle.\",\"Where localized image measurements already exist.\",\"What the overlapping region depicts.\"],[\"A conclusion may hinge on ambiguous or conflicting nominations that were never examined.\",\"A time window and awareness of dimension D5.\",\"Which uncertainty or conflict nominations exist in this window?\",\"Filter dimension D5 in that window and inspect the roots; then evidence_routes for any saved records.\",\"A list of ambiguity/conflict candidate roots.\",\"An audit that some ambiguity was flagged, not resolved.\",\"Which interpretation is correct or how the conflict arose.\"],[\"A D3 relation hit is cited as proof that two views show the same physical item.\",\"One nomination record linking two regions with a relation label.\",\"Is this the same object?\",\"Wrong: search returns metadata nominations, and a relation nomination is not identity or a verified object.\",\"A relation-tagged candidate record.\",\"Only that a 2D relation was nominated in metadata.\",\"Physical identity, persistence, and whether pixels agree.\"],[\"The observer already has exact PTS values, a result_ref, and ROI numbers from earlier receipts.\",\"Time, IDs, and native rectangles are in hand.\",\"What does the frame or saved result contain?\",\"Search adds no information here; go straight to delivery_request or evidence_detail with the known identifiers.\",\"Not run; direct retrieval instead.\",\"Time saved and no risk of over-reading candidate lists.\",\"Nothing additional is learned from the index.\"]]],[4,\"evidence_graph\",[\"Walks recorded comparison and shared-root edges from one catalogue frame; hard because many links look like independent corroboration but share one source.\",\"evidence_routes accepts time windows, arbitrary PTS, text queries, and many channels; graph only traverses catalogue-frame links and needs a full frame ID.\",\"Which comparisons and roots are already linked to a frame, and which edges are dependent.\",\"Semantic meaning, physical identity, and whether the linked measurements are correct.\"],[[\"Two nearby frames were compared against a keyframe and both look like confirmation.\",\"One catalogue frame ID with outgoing comparison edges.\",\"Do the two comparisons rest on a common evidence root, making them non-independent?\",\"Follow graph edges from the keyframe and inspect shared roots; no images needed yet.\",\"Edges with scope plus common-root paths.\",\"A caution that the two confirmations are dependent evidence.\",\"Whether either comparison reflects a real scene change.\"],[\"Before scheduling a fresh pairwise comparison, the observer checks whether it was already recorded.\",\"The catalogue frame that would anchor the check.\",\"Has a direct comparison already been recorded from this frame to a later frame?\",\"Request graph links for the frame; hand any existing pair to evidence_detail.\",\"Recorded comparison neighbors and edge scopes.\",\"Avoiding a duplicate compute and knowing a prior measurement exists.\",\"Whether the prior measurement's registration was valid.\"],[\"A crop lineage is being audited for citation integrity across several nominated frames.\",\"A starting frame ID and two candidate evidence roots.\",\"Which candidate views descend from the same original root?\",\"Hop the graph from the start frame, collect shared roots, then evidence_reference each cited ID.\",\"A dependency map of linked roots.\",\"A duplicate-root warning before drafting a claim.\",\"Which root is the most faithful view of the scene.\"],[\"An edge joining frames is described as an object continuing across the cut.\",\"A recorded edge between two catalogue frames with a scope label.\",\"Is it the same physical item in both frames?\",\"Wrong: edges are navigation only, and shared roots are dependent evidence; neither establishes continuity.\",\"A path between frames.\",\"That a comparison route exists.\",\"Identity, occlusion, and semantic correspondence.\"],[\"The needed evidence spans reread-only PTS with OCR or subtitle clues and no catalogue frame ID.\",\"A time window and exact tick values, not a frame ID.\",\"What receipts and text exist around those ticks?\",\"Graph cannot start without a full frame ID; evidence_routes with anchor_pts is the direct route.\",\"Not run; routes query used.\",\"Correct entry point for reread evidence.\",\"Graph topology around those ticks.\"]]],[5,\"evidence_graph\",[\"Untangle whether saved views are independent or merely branches of one root; IDs alone hide dependence.\",\"evidence_routes covers text, revisions and noncatalog anchors, while graph traversal only follows stored links from an exact catalog frame.\",\"Provenance topology, parent-child paths and shared roots among stored evidence.\",\"Edges show dependence, not truth, identity or continuity; overlapping parents are not independent support.\"],[[\"Two crops look like corroborating sightings but may share one original.\",\"Two evidence IDs and one exact catalog frame ID.\",\"Do the crops share a root or parent?\",\"Traverse the graph from the catalog frame; no new image is needed.\",\"Parent-child edges and shared-root evidence IDs.\",\"The two items are dependent rather than independent.\",\"Whether either crop depicts the claimed object.\"],[\"A derived later node needs the stored ancestor that introduced its view.\",\"Exact catalog frame ID and no earlier route.\",\"Which ancestor and root paths are recorded?\",\"Graph traversal preserving edge direction and dependence.\",\"An ancestor map with frame and evidence node IDs.\",\"A navigable provenance chain exists.\",\"What action occurred between unrecorded samples.\"],[\"An analyst must know whether a crop has its own source root or is only derived.\",\"Frame ID and a derived crop receipt.\",\"Does lineage terminate at the source?\",\"Follow the graph to a root instead of inferring independence from an ID.\",\"Root path and dependency edges.\",\"The crop is derived, not an independent original.\",\"Semantic correctness of the crop label.\"],[\"Two graph branches are counted as two independent confirmations.\",\"Two evidence IDs on different branches at one catalog frame.\",\"Does topology confirm repeated sightings?\",\"Wrong: edges preserve dependence and shared roots; multiple IDs do not create independence.\",\"A topology showing a common ancestor or overlap.\",\"Dependence or shared provenance only.\",\"Independent physical occurrence or identity.\"],[\"Two noncatalog exact PTS need a linked range join and revision search.\",\"Exact PTS outside the catalogue and an approximate AMR node.\",\"Which saved evidence overlaps these times?\",\"Graph requires a catalog frame ID; evidence_routes supports arbitrary anchors and range joins.\",\"Route links with validated range joins.\",\"Linkage across saved layers.\",\"Physical continuity between the times.\"]]],[6,\"evidence_search\",[\"Convert a rough time, place or object memory into usable candidate addresses; without it the observer has no indexed entry point.\",\"evidence_routes follows saved links, revisions and joins, while search only exposes coarse nominations and analysis-pixel boxes.\",\"Candidate times, roles and analysis boxes that merit exact retrieval.\",\"No original pixels or native-coordinate proof; a miss is not evidence of absence.\"],[[\"Observer recalls a printed sign but not its second.\",\"Rough time range and sign description; no evidence IDs.\",\"Which indexed regions or roles might contain the sign?\",\"Search by interval and dimension; hand candidate times to delivery_request, not to crops.\",\"Ranked nominations with times, roles and analysis boxes.\",\"These are plausible places to retrieve originals.\",\"Whether the sign is present or readable at any candidate.\"],[\"An annotator needs existing doorway-relation nominations before choosing views.\",\"Interval and relationship or role terms; no frame IDs.\",\"What saved region or relation roles exist there?\",\"Filter indexed roots by region and relationship; use routes later for actual links.\",\"A metadata inventory of matching roles and boxes.\",\"A candidate inventory for subsequent retrieval.\",\"Whether any nomination depicts contact, crowding or the named people.\"],[\"A reviewer checks whether a result box is in original-pixel coordinates.\",\"One search result with an analysis-pixel box.\",\"Can this box be cropped directly as a native ROI?\",\"Search reveals analysis coordinates only; retrieve an original and convert before cropping.\",\"Metadata confirming the box is analysis-scoped.\",\"The box is a lead, not yet a native crop request.\",\"The exact native rectangle until an original is delivered.\"],[\"A tight search box is assumed to be a native ROI and sent straight to evidence_crop.\",\"A coarse nomination with an analysis-pixel box and approximate time.\",\"Can this box prove the object directly?\",\"Wrong: search does not deliver originals and its boxes are analysis coordinates, not native pixels.\",\"Candidate metadata only; a crop may fail or target the wrong region.\",\"At most a search lead.\",\"Object presence and the correct pixel region.\"],[\"Observer already has an exact original receipt and native ROI for a spot check.\",\"Evidence ID, exact PTS and native box.\",\"Is the object visible in that box?\",\"Search adds only coarse leads; the delivered original or a crop is sufficient.\",\"Existing pixels and box.\",\"A direct visual check at that sample.\",\"Presence outside the sampled region or time.\"]]]]}"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "5480f5a0-37d8-4cb2-8349-510cfb8bb55f"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795796254220,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g12\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g12\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "bb9a9835-17f7-4018-b62b-274ade0c4156"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795796254221,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795796254221,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795796254223,
+    "data": {
+      "title": "Fast evidence grading. The input",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795796401799,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "bc8e5e5a-800f-406d-8a1f-6fab416ec9ba"
+              }
+            ]
+          }
+        },
+        "id": "17531bd8-0363-4995-8d6b-e9608c5dcf23"
+      },
+      "usage": {
+        "inputTokens": 4243,
+        "outputTokens": 32768,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 37011
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 14,
+    "time": 1795796401819,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 15,
+    "time": 1795796401820,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "max-tokens"
+      }
+    }
+  }
+]

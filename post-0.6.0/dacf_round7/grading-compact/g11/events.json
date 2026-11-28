@@ -1,0 +1,280 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795796235444,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795796235446,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795796235446,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795796235448,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"object_candidate\":[\"Record/query multiple explicit local views or conflict hypotheses Source receipt at exact delivered PTS for add; distinct view-related IDs support queries and comparison Same class, pose or label doesn't establish same physical object; state_chain for source-stamped states\",{\"action\":\"add\",\"label\":\"selected local marker\",\"role\":\"prototype\",\"view\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"evidence_ids\":[\"$ev0\"]},{\"action\":\"add\",\"label\":\"selected local marker\",\"role\":\"prototype\",\"view\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"evidence_ids\":[\"$ev0\"]}],\"compare_object_views\":[\"Compare local target and excluded context between known samples and references Direct supports candidate/prototypes or ROIs; A/B requires two distinct reference_a/reference_b plus samples; measured fit, residual, holdout and applicability Background fit does not determine object identity; luma MAD is mean, reprojection median in analysis pixels\",{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]},{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]}],\"state_chain\":[\"Read or append source-cited state/relationship hypotheses across time When adding visible state use received original at same PTS; carry candidate/identity/related or revision links and open gaps No automatic state recognition, interpolation, contact, or identity across occlusion\",{\"action\":\"add\",\"candidate_id\":\"$candidate\",\"identity_id\":\"$view_id\",\"phase\":\"initial\",\"pts\":\"$p0\",\"content\":\"Source-stamped initial view.\",\"evidence_ids\":[\"$ev0\"],\"revision_ids\":[\"$revision\"]},{\"action\":\"add\",\"candidate_id\":\"$candidate\",\"identity_id\":\"$view_id\",\"phase\":\"initial\",\"pts\":\"$p0\",\"content\":\"Source-stamped initial view.\",\"evidence_ids\":[\"$ev0\"],\"revision_ids\":[\"$revision\"]}]},\"rows\":[[1,\"compare_object_views\",[\"Two views of the same region can differ from scale, blur, lighting or a moved background; this measures 2D compatibility of exact native ROIs and reports whether it must abstain.\",\"visual_compare registers two whole frames; this confines measurement to caller-specified object ROIs with prototype or distinct A/B references and samples.\",\"Measured 2D agreement between each referenced ROI and each sample, including whether excluded-context or holdout regions disagree.\",\"Findings are 2D and may abstain; a good fit is not identity, contact or causation, and a bad fit may come from scale, blur or a misplaced box.\"],[[\"A seal is seen close-up, then at distance and angle.\",\"Prototype ROI of the seal plus wide and narrow sample ROIs.\",\"Is the distant seal still 2D-consistent with the prototype?\",\"Direct mode with one prototype and two samples; scale stresses registration and abstention is possible.\",\"Fit and residual per sample, possibly abstention.\",\"Whether scale and angle still permit 2D correspondence.\",\"That it is the same seal or that the seal is intact.\"],[\"A blurred object could match either of two similar containers.\",\"Two distinct reference views A and B plus one blurred sample.\",\"Which reference better explains the sample?\",\"A/B mode with distinct references and a separate sample; direct mode cannot express two competing hypotheses.\",\"Comparative fits, with possible abstention.\",\"Which fixed reference is 2D-closer to the sample.\",\"That either reference is the physical item.\"],[\"A mark appears near a panel edge; is it local or is the whole view shifted?\",\"Reference and later view, tight mark ROI plus surrounding holdout region.\",\"Is the difference confined to the mark area or view-wide?\",\"Compare the tight ROI and read holdout/excluded-context fits; good holdout with high ROI residual suggests a local difference.\",\"ROI versus holdout fit and residual.\",\"Local-only versus view-wide difference for that pair.\",\"Cause, timing, and whether the mark persisted.\"],[\"Two same-colored bottles on the same table are compared and declared the same bottle.\",\"Generous boxes covering bottle plus table at two PTS.\",\"Same bottle?\",\"Wrong: the shared table drives the fit; the tool reports 2D compatibility, never identity, and loose context inflates agreement.\",\"Good fit for different bottles on a common background.\",\"Only background-dominated 2D similarity.\",\"Bottle identity; tight ROIs and alternative references would be needed.\"],[\"Observer wants to know when the object disappeared.\",\"One confident view but no idea of the interval.\",\"When did it vanish?\",\"Pairwise comparison has no time search; first locate candidate times, then measure.\",\"appearance_search or source_resample candidate times.\",\"Where to look next.\",\"Presence until measured.\"]]],[2,\"compare_object_views\",[\"Decide which of two reference looks, or whether one prototype, better fits a known local target using measurements rather than impressions.\",\"appearance_search nominates coarse whole-frame times; compare_object_views measures specified local ROIs against references and reports fit, residual and applicability.\",\"A relative visual-fit result and diagnostics for the specified views and references.\",\"Fit is view- and model-dependent; shared background, lighting or repeated manufacture can fit, while identity, contact and continuity remain unproven.\"],[[\"Two crate variants, one with a corner brace, appear blurred in a new frame.\",\"Distinct reference views of each variant and a sample ROI.\",\"Which variant does the sample resemble?\",\"Run A/B mode with the two separate references and the sample; inspect applicability.\",\"Fit, residual, holdout and applicability favoring one reference.\",\"The sample is more consistent with that variant for this view.\",\"Unique crate identity; another unit of the same variant could match.\"],[\"A painted panel is viewed before and after maintenance from the same camera position.\",\"Prototype ROIs at both PTS and fixed image coordinates.\",\"Is there detectable local appearance change?\",\"Compare matched ROIs directly and use residual with similarity, not one score.\",\"Similarity, luma MAD and registered residual.\",\"Whether local pixels differ beyond the measured model.\",\"Whether a repaint, lighting change or viewpoint caused it.\"],[\"A bent packet shows a date-stamp area claimed to match a recall reference packet.\",\"Reference label ROI and sample ROI from a deformed packet.\",\"Does the stamp layout match despite bending?\",\"Direct comparison can measure fit but may show weak applicability under rigid registration.\",\"Poor fit with high residual and an applicability warning.\",\"The evidence is inconclusive under the assumed registration.\",\"Whether the packet truly matches the recall batch.\"],[\"Identical cups appear in successive conveyor shots, and a high ROI fit is presented as proof they are one cup.\",\"Reference and sample boxes and a high-fit comparison.\",\"Does high fit establish the same physical cup?\",\"Wrong: the tool measures view similarity; repeated manufacture and shared background can fit without identity.\",\"High fit and low residual for that view.\",\"Visual consistency between the two ROIs.\",\"Unique identity and what happened between shots.\"],[\"Only one blurred frame of a distant sign exists.\",\"One delivered original and a rough sign location; no second reference.\",\"Does the sign match a listed street name?\",\"A/B or prototype comparison lacks a valid reference; use a crop and OCR instead.\",\"Magnified sign crop and OCR candidates.\",\"What glyphs are visible in this single view.\",\"Whether the sign is that street.\"]]],[3,\"state_chain\",[\"Track how visible object states or relations change across observed times while preserving citations and gaps.\",\"object_candidate catalogs possible views; state_chain attaches temporal phase and relationship claims at cited PTS.\",\"An ordered, cited set of visible state or relationship hypotheses, including acknowledged unknowns.\",\"No automatic state recognition, no interpolation across occlusion or cuts, and no proof of contact or identity.\"],[[\"A hinged access door is shut at t1, its handle is angled differently at t2, and it stands open at t3; no frame shows the swing.\",\"Three delivered originals, exact PTS and one door candidate ID.\",\"Can the observations support an opening sequence?\",\"Add initial, change and final hypotheses at the cited PTS; mark the unobserved swing as a gap.\",\"Three-phase chain with evidence links and an explicit gap.\",\"Shut, then a visible handle change, then open, in that order.\",\"Who opened it, exact timing, or whether it was locked.\"],[\"Two workers stand apart; a pillar hides both hands, and later only one is visible with a coiled cable.\",\"Two candidate IDs, originals before and after, and an occluded midpoint.\",\"Was the cable handed from one worker to the other?\",\"Record pre/post relation hypotheses and an unknown interaction phase; do not assert contact through the pillar.\",\"Ordered relation entries with a gap at the occlusion.\",\"Co-presence before and one worker with the cable after; a handoff is possible.\",\"Whether any contact or transfer occurred.\"],[\"A parcel is on a loading dock at t1 and on a van shelf at t3; t2 shows only a blurred loading area.\",\"Clear endpoint originals, a weak t2 view and one parcel candidate.\",\"When and how did the parcel move?\",\"Chain initial and final location states plus an ambiguous observation; leave movement unobserved.\",\"Location-state chain with ordered citations and a gap.\",\"Only the observed endpoint states and their order.\",\"Mover, route and exact transfer time.\"],[\"A mug is on a desk in one shot and absent after a hard cut.\",\"Originals only before and after the cut; no intermediate frame.\",\"Did someone remove it during the cut?\",\"Wrong to imply an observed removal by chaining the endpoints; state_chain cannot interpolate across an edit.\",\"Two cited endpoint states and a gap, not a removal event.\",\"The visible before and after difference.\",\"Whether, when, how or by whom it moved.\"],[\"One delivered frame shows a valve handle in a single position.\",\"Exact PTS and original; no earlier or later state.\",\"Is the handle open or closed now?\",\"There is no sequence to chain; inspect the current view instead.\",\"Enlarged crop showing the handle position.\",\"The visible handle position in that frame.\",\"Whether or when it moved.\"]]],[4,\"object_candidate\",[\"Repeated similar-looking items make the observer unsure which views belong together; this saves source-stamped views under a local candidate with explicit roles instead of silently merging them.\",\"state_chain attaches states and relations to exact times with phases and gaps; object_candidate groups views by candidate/role and keeps provenance, without timing semantics.\",\"A reviewable, sourced hypothesis trail of which views were assigned to a candidate and which alternatives or conflicts were recorded.\",\"Bookkeeping only; it neither matches pixels nor proves continuity, and matching color or position is not identity.\"],[[\"Two similar crates sit on opposite sides of an aisle.\",\"Delivered views of each crate at different PTS and regions.\",\"One crate moved, or two distinct crates?\",\"Save one view as prototype and the other as recurrence_candidate under one candidate, flagging the alternative without merging.\",\"Candidate with role-tagged views and identity IDs.\",\"Two sourced hypotheses exist and can be tested.\",\"Physical continuity of either crate.\"],[\"A glove's color differs between passes, possibly a replacement.\",\"Earlier and later delivered views with evidence IDs.\",\"Same glove soiled, or a replacement?\",\"Add the later view as replacement_candidate instead of overwriting the prototype.\",\"Two branch views under one candidate.\",\"An explicit replacement alternative with sources.\",\"Which branch is real until measured or more frames are read.\"],[\"A new view contradicts the accepted prototype.\",\"The contradicting delivered frame and its evidence ID.\",\"How to preserve the disagreement for review?\",\"Save it as conflict and keep the prototype; identity_id only names that exact view.\",\"Conflict-tagged view beside the prototype.\",\"Conflicting visual evidence was observed at a stated PTS.\",\"Which observation is correct or what caused the discrepancy.\"],[\"Views from three times are added as prototype and reported as one bag tracked across the video.\",\"Three similar-looking delivered ROIs.\",\"Is it one bag?\",\"Wrong: roles are bookkeeping and the views are never compared, so the ledger cannot establish continuity.\",\"A candidate holding three tagged views.\",\"Only that three views were saved.\",\"Identity and whether any pair matches.\"],[\"One pair of ROIs needs a compatibility check.\",\"Reference and sample views with native rectangles.\",\"Do these two views align well enough?\",\"No multi-view trail is needed; measure the pair directly.\",\"compare_object_views fit/residual or abstention.\",\"2D compatibility of that pair.\",\"Identity beyond the pair.\"]]],[5,\"state_chain\",[\"Scattered observations and possible contradictions need an auditable timeline; this records source-cited states and relations at exact PTS with phases, revisions and visible gaps.\",\"object_candidate is a view-indexed hypothesis ledger without phases; state_chain is time-indexed with initial/change/final states and explicitly unresolved intervals.\",\"A cited timeline of what was observed when, including revision history and unresolved gaps.\",\"It does not interpolate or track; entries are claims, gaps stay unknown, and adjacent states do not establish contact or causation.\"],[[\"A lid is closed, later seen open, then the container leaves view.\",\"Sourced observations at three times with one unobserved stretch.\",\"What is documented, and where is the blind interval?\",\"Add initial/change/final states with PTS, then list the chain to expose the gap.\",\"Phased chain with revisions and a flagged gap.\",\"Which states are actually sourced.\",\"What happened during the gap and who opened it.\"],[\"Two reads disagree about a valve position at nearly the same time.\",\"Two delivered frames with conflicting readings.\",\"How to keep both readings without overwriting one?\",\"Record two observation states and revise later if a re-read resolves it; conflict is itself data.\",\"Coexisting cited states plus revision history.\",\"A documented disagreement exists.\",\"The true valve state until the originals are re-read.\"],[\"A cable rests on a bracket, then appears to hang beside it.\",\"Sourced relation reads at two PTS.\",\"Between which cited times did the recorded relation change?\",\"Add relation entries with an interaction phase linking the two candidates.\",\"Timed relation chain between the candidates.\",\"The relation label changed between cited times.\",\"Physical contact, cause, or the exact transition time.\"],[\"Cup present at the start, absent at the end, nothing observed between.\",\"Two cited endpoint states.\",\"Someone removed it mid-video?\",\"Wrong: the chain does not interpolate; missing middle states are a gap and endpoints say nothing about agency.\",\"Initial and final states with a gap.\",\"Only the two endpoint observations.\",\"Removal, remover, or timing.\"],[\"One frame's small label needs a closer look.\",\"A delivered frame and its native region.\",\"What does the tiny print say?\",\"No temporal history is involved; magnify or OCR the existing frame instead of adding states.\",\"evidence_crop or frame_ocr.\",\"Local visible structure or text.\",\"Meaning if the parent is too blurry.\"]]],[6,\"object_candidate\",[\"Keep rival local views and roles queryable so an unresolved object question is not collapsed into a premature label.\",\"state_chain records ordered state or relation claims; object_candidate stores the underlying candidate views and unresolved roles without asserting a sequence.\",\"Persistent candidate and view IDs with roles, boxes, PTS and evidence links for later query or comparison.\",\"No identity verdict, no similarity score, no sequence, and no automatic resolution of conflicts.\"],[[\"Two identical metal cases appear at a carousel, one before an unattended gap and one after.\",\"Separate delivered views, PTS and boxes for both; no continuous shot.\",\"Is the later case the original, a replacement, or unresolved?\",\"Record the views as separate recurrence and replacement candidates instead of merging them.\",\"Two candidate view IDs with roles and evidence links.\",\"Both alternatives remain queryable and auditable.\",\"Which case is physically the same.\"],[\"Two analysts propose different bounding boxes for the target person in the same crowded frame.\",\"Two delivered views at one PTS and each analyst's native box.\",\"Which proposal should anchor later views?\",\"Store both as conflict-role views under one candidate; list them rather than force a choice.\",\"Candidate with two conflict views and separate boxes.\",\"Both proposals remain traceable for review.\",\"Which box is correct.\"],[\"A clear view of a circuit-board component is needed as a reference for later board inspections.\",\"One delivered original, exact PTS and a tight native box.\",\"Which region should later comparisons use as the prototype?\",\"Add the view as a prototype candidate and cite the original.\",\"Prototype view ID with PTS, native box and evidence link.\",\"A stable, citable reference for later comparison.\",\"Whether other boards contain the same component.\"],[\"A bench vise is present, then a different-looking vise appears after a hard cut.\",\"Before and after views; no continuous shot.\",\"Was the vise replaced during the cut?\",\"Wrong to file a replacement_candidate and cite it as an observed replacement; the role is only a hypothesis.\",\"A replacement-candidate view with evidence.\",\"A recorded hypothesis for later testing.\",\"Whether replacement happened, or when.\"],[\"A single clear frame shows an equipment nameplate.\",\"Delivered original and tight ROI; no second view or rival interpretation.\",\"What serial code is printed?\",\"There is no view-set ambiguity to manage; use a crop and OCR instead.\",\"Enlarged plate crop and OCR attempt.\",\"Readable characters in that plate view.\",\"Whether it is the only unit or plate.\"]]]]}"
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "6bc991b2-b7a4-432a-b552-60716fd5e86a"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795796235449,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795796235450,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795796235477,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795796235479,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\dacf_round7\\grading-compact\\g11\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "c9f6d256-7bf3-4d25-9d48-1a864b80216a"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795796235479,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"object_candidate\":[\"Record/query multiple explicit local views or conflict hypotheses Source receipt at exact delivered PTS for add; distinct view-related IDs support queries and comparison Same class, pose or label doesn't establish same physical object; state_chain for source-stamped states\",{\"action\":\"add\",\"label\":\"selected local marker\",\"role\":\"prototype\",\"view\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"evidence_ids\":[\"$ev0\"]},{\"action\":\"add\",\"label\":\"selected local marker\",\"role\":\"prototype\",\"view\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"evidence_ids\":[\"$ev0\"]}],\"compare_object_views\":[\"Compare local target and excluded context between known samples and references Direct supports candidate/prototypes or ROIs; A/B requires two distinct reference_a/reference_b plus samples; measured fit, residual, holdout and applicability Background fit does not determine object identity; luma MAD is mean, reprojection median in analysis pixels\",{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]},{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]}],\"state_chain\":[\"Read or append source-cited state/relationship hypotheses across time When adding visible state use received original at same PTS; carry candidate/identity/related or revision links and open gaps No automatic state recognition, interpolation, contact, or identity across occlusion\",{\"action\":\"add\",\"candidate_id\":\"$candidate\",\"identity_id\":\"$view_id\",\"phase\":\"initial\",\"pts\":\"$p0\",\"content\":\"Source-stamped initial view.\",\"evidence_ids\":[\"$ev0\"],\"revision_ids\":[\"$revision\"]},{\"action\":\"add\",\"candidate_id\":\"$candidate\",\"identity_id\":\"$view_id\",\"phase\":\"initial\",\"pts\":\"$p0\",\"content\":\"Source-stamped initial view.\",\"evidence_ids\":[\"$ev0\"],\"revision_ids\":[\"$revision\"]}]},\"rows\":[[1,\"compare_object_views\",[\"Two views of the same region can differ from scale, blur, lighting or a moved background; this measures 2D compatibility of exact native ROIs and reports whether it must abstain.\",\"visual_compare registers two whole frames; this confines measurement to caller-specified object ROIs with prototype or distinct A/B references and samples.\",\"Measured 2D agreement between each referenced ROI and each sample, including whether excluded-context or holdout regions disagree.\",\"Findings are 2D and may abstain; a good fit is not identity, contact or causation, and a bad fit may come from scale, blur or a misplaced box.\"],[[\"A seal is seen close-up, then at distance and angle.\",\"Prototype ROI of the seal plus wide and narrow sample ROIs.\",\"Is the distant seal still 2D-consistent with the prototype?\",\"Direct mode with one prototype and two samples; scale stresses registration and abstention is possible.\",\"Fit and residual per sample, possibly abstention.\",\"Whether scale and angle still permit 2D correspondence.\",\"That it is the same seal or that the seal is intact.\"],[\"A blurred object could match either of two similar containers.\",\"Two distinct reference views A and B plus one blurred sample.\",\"Which reference better explains the sample?\",\"A/B mode with distinct references and a separate sample; direct mode cannot express two competing hypotheses.\",\"Comparative fits, with possible abstention.\",\"Which fixed reference is 2D-closer to the sample.\",\"That either reference is the physical item.\"],[\"A mark appears near a panel edge; is it local or is the whole view shifted?\",\"Reference and later view, tight mark ROI plus surrounding holdout region.\",\"Is the difference confined to the mark area or view-wide?\",\"Compare the tight ROI and read holdout/excluded-context fits; good holdout with high ROI residual suggests a local difference.\",\"ROI versus holdout fit and residual.\",\"Local-only versus view-wide difference for that pair.\",\"Cause, timing, and whether the mark persisted.\"],[\"Two same-colored bottles on the same table are compared and declared the same bottle.\",\"Generous boxes covering bottle plus table at two PTS.\",\"Same bottle?\",\"Wrong: the shared table drives the fit; the tool reports 2D compatibility, never identity, and loose context inflates agreement.\",\"Good fit for different bottles on a common background.\",\"Only background-dominated 2D similarity.\",\"Bottle identity; tight ROIs and alternative references would be needed.\"],[\"Observer wants to know when the object disappeared.\",\"One confident view but no idea of the interval.\",\"When did it vanish?\",\"Pairwise comparison has no time search; first locate candidate times, then measure.\",\"appearance_search or source_resample candidate times.\",\"Where to look next.\",\"Presence until measured.\"]]],[2,\"compare_object_views\",[\"Decide which of two reference looks, or whether one prototype, better fits a known local target using measurements rather than impressions.\",\"appearance_search nominates coarse whole-frame times; compare_object_views measures specified local ROIs against references and reports fit, residual and applicability.\",\"A relative visual-fit result and diagnostics for the specified views and references.\",\"Fit is view- and model-dependent; shared background, lighting or repeated manufacture can fit, while identity, contact and continuity remain unproven.\"],[[\"Two crate variants, one with a corner brace, appear blurred in a new frame.\",\"Distinct reference views of each variant and a sample ROI.\",\"Which variant does the sample resemble?\",\"Run A/B mode with the two separate references and the sample; inspect applicability.\",\"Fit, residual, holdout and applicability favoring one reference.\",\"The sample is more consistent with that variant for this view.\",\"Unique crate identity; another unit of the same variant could match.\"],[\"A painted panel is viewed before and after maintenance from the same camera position.\",\"Prototype ROIs at both PTS and fixed image coordinates.\",\"Is there detectable local appearance change?\",\"Compare matched ROIs directly and use residual with similarity, not one score.\",\"Similarity, luma MAD and registered residual.\",\"Whether local pixels differ beyond the measured model.\",\"Whether a repaint, lighting change or viewpoint caused it.\"],[\"A bent packet shows a date-stamp area claimed to match a recall reference packet.\",\"Reference label ROI and sample ROI from a deformed packet.\",\"Does the stamp layout match despite bending?\",\"Direct comparison can measure fit but may show weak applicability under rigid registration.\",\"Poor fit with high residual and an applicability warning.\",\"The evidence is inconclusive under the assumed registration.\",\"Whether the packet truly matches the recall batch.\"],[\"Identical cups appear in successive conveyor shots, and a high ROI fit is presented as proof they are one cup.\",\"Reference and sample boxes and a high-fit comparison.\",\"Does high fit establish the same physical cup?\",\"Wrong: the tool measures view similarity; repeated manufacture and shared background can fit without identity.\",\"High fit and low residual for that view.\",\"Visual consistency between the two ROIs.\",\"Unique identity and what happened between shots.\"],[\"Only one blurred frame of a distant sign exists.\",\"One delivered original and a rough sign location; no second reference.\",\"Does the sign match a listed street name?\",\"A/B or prototype comparison lacks a valid reference; use a crop and OCR instead.\",\"Magnified sign crop and OCR candidates.\",\"What glyphs are visible in this single view.\",\"Whether the sign is that street.\"]]],[3,\"state_chain\",[\"Track how visible object states or relations change across observed times while preserving citations and gaps.\",\"object_candidate catalogs possible views; state_chain attaches temporal phase and relationship claims at cited PTS.\",\"An ordered, cited set of visible state or relationship hypotheses, including acknowledged unknowns.\",\"No automatic state recognition, no interpolation across occlusion or cuts, and no proof of contact or identity.\"],[[\"A hinged access door is shut at t1, its handle is angled differently at t2, and it stands open at t3; no frame shows the swing.\",\"Three delivered originals, exact PTS and one door candidate ID.\",\"Can the observations support an opening sequence?\",\"Add initial, change and final hypotheses at the cited PTS; mark the unobserved swing as a gap.\",\"Three-phase chain with evidence links and an explicit gap.\",\"Shut, then a visible handle change, then open, in that order.\",\"Who opened it, exact timing, or whether it was locked.\"],[\"Two workers stand apart; a pillar hides both hands, and later only one is visible with a coiled cable.\",\"Two candidate IDs, originals before and after, and an occluded midpoint.\",\"Was the cable handed from one worker to the other?\",\"Record pre/post relation hypotheses and an unknown interaction phase; do not assert contact through the pillar.\",\"Ordered relation entries with a gap at the occlusion.\",\"Co-presence before and one worker with the cable after; a handoff is possible.\",\"Whether any contact or transfer occurred.\"],[\"A parcel is on a loading dock at t1 and on a van shelf at t3; t2 shows only a blurred loading area.\",\"Clear endpoint originals, a weak t2 view and one parcel candidate.\",\"When and how did the parcel move?\",\"Chain initial and final location states plus an ambiguous observation; leave movement unobserved.\",\"Location-state chain with ordered citations and a gap.\",\"Only the observed endpoint states and their order.\",\"Mover, route and exact transfer time.\"],[\"A mug is on a desk in one shot and absent after a hard cut.\",\"Originals only before and after the cut; no intermediate frame.\",\"Did someone remove it during the cut?\",\"Wrong to imply an observed removal by chaining the endpoints; state_chain cannot interpolate across an edit.\",\"Two cited endpoint states and a gap, not a removal event.\",\"The visible before and after difference.\",\"Whether, when, how or by whom it moved.\"],[\"One delivered frame shows a valve handle in a single position.\",\"Exact PTS and original; no earlier or later state.\",\"Is the handle open or closed now?\",\"There is no sequence to chain; inspect the current view instead.\",\"Enlarged crop showing the handle position.\",\"The visible handle position in that frame.\",\"Whether or when it moved.\"]]],[4,\"object_candidate\",[\"Repeated similar-looking items make the observer unsure which views belong together; this saves source-stamped views under a local candidate with explicit roles instead of silently merging them.\",\"state_chain attaches states and relations to exact times with phases and gaps; object_candidate groups views by candidate/role and keeps provenance, without timing semantics.\",\"A reviewable, sourced hypothesis trail of which views were assigned to a candidate and which alternatives or conflicts were recorded.\",\"Bookkeeping only; it neither matches pixels nor proves continuity, and matching color or position is not identity.\"],[[\"Two similar crates sit on opposite sides of an aisle.\",\"Delivered views of each crate at different PTS and regions.\",\"One crate moved, or two distinct crates?\",\"Save one view as prototype and the other as recurrence_candidate under one candidate, flagging the alternative without merging.\",\"Candidate with role-tagged views and identity IDs.\",\"Two sourced hypotheses exist and can be tested.\",\"Physical continuity of either crate.\"],[\"A glove's color differs between passes, possibly a replacement.\",\"Earlier and later delivered views with evidence IDs.\",\"Same glove soiled, or a replacement?\",\"Add the later view as replacement_candidate instead of overwriting the prototype.\",\"Two branch views under one candidate.\",\"An explicit replacement alternative with sources.\",\"Which branch is real until measured or more frames are read.\"],[\"A new view contradicts the accepted prototype.\",\"The contradicting delivered frame and its evidence ID.\",\"How to preserve the disagreement for review?\",\"Save it as conflict and keep the prototype; identity_id only names that exact view.\",\"Conflict-tagged view beside the prototype.\",\"Conflicting visual evidence was observed at a stated PTS.\",\"Which observation is correct or what caused the discrepancy.\"],[\"Views from three times are added as prototype and reported as one bag tracked across the video.\",\"Three similar-looking delivered ROIs.\",\"Is it one bag?\",\"Wrong: roles are bookkeeping and the views are never compared, so the ledger cannot establish continuity.\",\"A candidate holding three tagged views.\",\"Only that three views were saved.\",\"Identity and whether any pair matches.\"],[\"One pair of ROIs needs a compatibility check.\",\"Reference and sample views with native rectangles.\",\"Do these two views align well enough?\",\"No multi-view trail is needed; measure the pair directly.\",\"compare_object_views fit/residual or abstention.\",\"2D compatibility of that pair.\",\"Identity beyond the pair.\"]]],[5,\"state_chain\",[\"Scattered observations and possible contradictions need an auditable timeline; this records source-cited states and relations at exact PTS with phases, revisions and visible gaps.\",\"object_candidate is a view-indexed hypothesis ledger without phases; state_chain is time-indexed with initial/change/final states and explicitly unresolved intervals.\",\"A cited timeline of what was observed when, including revision history and unresolved gaps.\",\"It does not interpolate or track; entries are claims, gaps stay unknown, and adjacent states do not establish contact or causation.\"],[[\"A lid is closed, later seen open, then the container leaves view.\",\"Sourced observations at three times with one unobserved stretch.\",\"What is documented, and where is the blind interval?\",\"Add initial/change/final states with PTS, then list the chain to expose the gap.\",\"Phased chain with revisions and a flagged gap.\",\"Which states are actually sourced.\",\"What happened during the gap and who opened it.\"],[\"Two reads disagree about a valve position at nearly the same time.\",\"Two delivered frames with conflicting readings.\",\"How to keep both readings without overwriting one?\",\"Record two observation states and revise later if a re-read resolves it; conflict is itself data.\",\"Coexisting cited states plus revision history.\",\"A documented disagreement exists.\",\"The true valve state until the originals are re-read.\"],[\"A cable rests on a bracket, then appears to hang beside it.\",\"Sourced relation reads at two PTS.\",\"Between which cited times did the recorded relation change?\",\"Add relation entries with an interaction phase linking the two candidates.\",\"Timed relation chain between the candidates.\",\"The relation label changed between cited times.\",\"Physical contact, cause, or the exact transition time.\"],[\"Cup present at the start, absent at the end, nothing observed between.\",\"Two cited endpoint states.\",\"Someone removed it mid-video?\",\"Wrong: the chain does not interpolate; missing middle states are a gap and endpoints say nothing about agency.\",\"Initial and final states with a gap.\",\"Only the two endpoint observations.\",\"Removal, remover, or timing.\"],[\"One frame's small label needs a closer look.\",\"A delivered frame and its native region.\",\"What does the tiny print say?\",\"No temporal history is involved; magnify or OCR the existing frame instead of adding states.\",\"evidence_crop or frame_ocr.\",\"Local visible structure or text.\",\"Meaning if the parent is too blurry.\"]]],[6,\"object_candidate\",[\"Keep rival local views and roles queryable so an unresolved object question is not collapsed into a premature label.\",\"state_chain records ordered state or relation claims; object_candidate stores the underlying candidate views and unresolved roles without asserting a sequence.\",\"Persistent candidate and view IDs with roles, boxes, PTS and evidence links for later query or comparison.\",\"No identity verdict, no similarity score, no sequence, and no automatic resolution of conflicts.\"],[[\"Two identical metal cases appear at a carousel, one before an unattended gap and one after.\",\"Separate delivered views, PTS and boxes for both; no continuous shot.\",\"Is the later case the original, a replacement, or unresolved?\",\"Record the views as separate recurrence and replacement candidates instead of merging them.\",\"Two candidate view IDs with roles and evidence links.\",\"Both alternatives remain queryable and auditable.\",\"Which case is physically the same.\"],[\"Two analysts propose different bounding boxes for the target person in the same crowded frame.\",\"Two delivered views at one PTS and each analyst's native box.\",\"Which proposal should anchor later views?\",\"Store both as conflict-role views under one candidate; list them rather than force a choice.\",\"Candidate with two conflict views and separate boxes.\",\"Both proposals remain traceable for review.\",\"Which box is correct.\"],[\"A clear view of a circuit-board component is needed as a reference for later board inspections.\",\"One delivered original, exact PTS and a tight native box.\",\"Which region should later comparisons use as the prototype?\",\"Add the view as a prototype candidate and cite the original.\",\"Prototype view ID with PTS, native box and evidence link.\",\"A stable, citable reference for later comparison.\",\"Whether other boards contain the same component.\"],[\"A bench vise is present, then a different-looking vise appears after a hard cut.\",\"Before and after views; no continuous shot.\",\"Was the vise replaced during the cut?\",\"Wrong to file a replacement_candidate and cite it as an observed replacement; the role is only a hypothesis.\",\"A replacement-candidate view with evidence.\",\"A recorded hypothesis for later testing.\",\"Whether replacement happened, or when.\"],[\"A single clear frame shows an equipment nameplate.\",\"Delivered original and tight ROI; no second view or rival interpretation.\",\"What serial code is printed?\",\"There is no view-set ambiguity to manage; use a crop and OCR instead.\",\"Enlarged plate crop and OCR attempt.\",\"Readable characters in that plate view.\",\"Whether it is the only unit or plate.\"]]]]}"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "6bc991b2-b7a4-432a-b552-60716fd5e86a"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795796235481,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g11\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g11\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "99c04cbe-9a5b-4c9d-9213-ffd0c3de7b96"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795796235481,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795796235482,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795796235483,
+    "data": {
+      "title": "Fast evidence grading. The input",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795796377594,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "text",
+            "text": "{\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"2\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"3\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"4\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"5\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"6\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{}}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "5c3a9144-8afe-408d-a5f6-6983960b681e"
+              },
+              {
+                "type": "text"
+              }
+            ]
+          }
+        },
+        "id": "2621eb19-3f9d-4a2c-ad12-1bde2f3662ad"
+      },
+      "usage": {
+        "inputTokens": 4594,
+        "outputTokens": 29803,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 34397
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 14,
+    "time": 1795796377613,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 15,
+    "time": 1795796377613,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  }
+]

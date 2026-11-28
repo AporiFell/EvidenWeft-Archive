@@ -1,0 +1,40 @@
+{
+  "study": "Scoped Object Identity / partial modules stage 2",
+  "date_asia_taipei": "2026-11-28",
+  "reports": {
+    "summary": "STAGE2_REPORT.md",
+    "protocol": "PROTOCOL.md",
+    "reproduction": "RUN_NOTES.md",
+    "failures": "failures.json"
+  },
+  "locked": {
+    "historical_stage1_baseline_and_pre_prediction_inputs": "lock.json",
+    "sampling_arms_and_actual_common_initial_originals": "sampling/run_lock.json",
+    "frozen_original_index_and_stop_configuration": "plan/plan_receipt.json",
+    "sealed_source_roles": "inputs/sealed_roles.json"
+  },
+  "evidence": {
+    "scored_experiment": "evaluation/result.json",
+    "execution_storage_and_decode_costs": "evaluation/costs.json",
+    "reproduced_scope_and_relation_fields": "replay_verification/verification.json",
+    "equal_originals_chart": "evaluation/relationship_selection.png",
+    "scoped_state_grounded_with_control_images": "scope_run/control/result.json",
+    "same_source_append_only_log": "scope_run/paired/evidence.jsonl",
+    "known_roi_street": "scope_run/street/result.json",
+    "street_review": "real_frame_review.png",
+    "corrected_alternating_roi_perturbation": "roi_jitter_retry/comparison.json",
+    "time_separated_heldout": "evaluation/independent_time_holdout.json",
+    "automatic_control": "automatic/control/evaluation.json",
+    "automatic_street": "automatic/street/evaluation.json",
+    "amr_native_host_calls": "engineering/result.json",
+    "source_pixels_and_crop_rebuild": "engineering/transport_verified.json",
+    "new_scope_agent_first_raw": "agent/native/result.json",
+    "new_scope_agent_source_label_retry_raw": "agent_scope_retry/native/result.json"
+  },
+  "entry_points": {
+    "M2_and_M5": "scoped.py",
+    "M6_support_dependencies": "ledger.py",
+    "relation_and_original_sampling": "sampling.py",
+    "opt_in_AMR_node_joins": "amr_evidence.mjs"
+  }
+}

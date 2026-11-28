@@ -1,0 +1,280 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795796368785,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795796368787,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795796368787,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795796368789,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"change_search\":[\"Filter coarse D2–D5 local/relationship/view/ambiguity measurements Stored candidates/uncertainty, endpoints need direct originals D1/D6 invalid; change_triggers returns actionable result and trigger IDs\",{\"dimension\":\"D2\",\"start\":0,\"end\":18,\"page_size\":4},{\"dimension\":\"D2\",\"start\":0,\"end\":18,\"page_size\":4}],\"visual_compare\":[\"Measure two exact originals for motion, similarity and photometric/registered change hypotheses New pair calculation/bound reference and optional full matches; applicability and residual matter For local isolated target use compare_object_views; global result not physical pose or object identity\",{\"pts_a\":\"$p0\",\"pts_b\":\"$p1\"},{\"pts_a\":\"$p0\",\"pts_b\":\"$p1\"}],\"semantic_search\":[\"Relate natural-language query to coarse visual candidate views via optional CLIP Ranked suggestions with source refs; optional assets required, no new observable fact established A missed/relevant suggestion is not proof/absence/action/physical identity\",{\"query\":\"colored marker on a dark surface\",\"start\":0,\"end\":1,\"page_size\":4},{\"query\":\"colored marker on a dark surface\",\"start\":0,\"end\":1,\"page_size\":4}]},\"rows\":[[1,\"change_search\",[\"Change review drowns in coarse candidates; dimension filters expose stored local, relation, view and ambiguity measurements with uncertainty.\",\"change_triggers returns P2-17 bracket candidates with paired result_ref and trigger_id; change_search returns dimension-screened stored measurements.\",\"Candidate intervals and regions plus uncertainty that merit endpoint originals.\",\"Sampled measurements, not confirmed transitions; a missed candidate is not absence; D1 and D6 are invalid.\"],[[\"Two workers' relative spacing may shift around 5-8s.\",\"Approximate span, no endpoint frames.\",\"Are there relation candidates?\",\"change_search dimension=D3 4-9; pass boxes to delivery_request endpoints.\",\"D3 items with uncertainty and boxes.\",\"Where to compare relation endpoints.\",\"Contact, identity or intent.\"],[\"Camera pan mimics object drift.\",\"Suspicion of a view shift, not measured.\",\"Which spans are view-ambiguity candidates?\",\"change_search dimension=D5 over the suspect range.\",\"Ambiguity candidates with uncertainty.\",\"Where a registration check is needed.\",\"True object motion.\"],[\"Prior local-change measurements should be reused without rerunning comparison.\",\"Indexed range 20-25s.\",\"Any D2 local candidates?\",\"change_search dimension=D2 and page through stored items.\",\"Candidate list with total.\",\"Screening before rereading.\",\"Whether a candidate is a real change.\"],[\"A D2 candidate treated as a confirmed replacement event.\",\"One stored candidate box.\",\"Has replacement occurred?\",\"Wrong: entries are measurements with uncertainty, not state transitions.\",\"Candidate box and bracket.\",\"Investigation lead only.\",\"Event type, cause and identity.\"],[\"Two exact PTS already chosen for pairwise comparison.\",\"Both timestamps.\",\"Did the pair change?\",\"visual_compare directly measures that pair; change_search only screens stored candidates.\",\"Not run.\",\"Pairwise change hypothesis.\",\"Other times outside the pair.\"]]],[2,\"visual_compare\",[\"Measures two exact frames for registration, phase, photometry, and local residual; hard because a strong numerical match tempts an identity claim.\",\"compare_object_views compares native ROI views against prototypes with multiple samples; visual_compare is a fixed two-PTS whole-frame computation with no prototype step.\",\"Image-plane correspondence quality, camera phase, exposure history, and where registered residual concentrates.\",\"Object identity, action, contact, and the cause of any residual.\"],[[\"A darkening between two frames could be an exposure change or a new object entering.\",\"Two exact original PTS bracketing the darkening.\",\"Is the change global photometric or concentrated at one locality?\",\"Run visual_compare with matches and read photometry plus registered residual; then crop any hot region from a delivered original.\",\"Phase/registration metrics, photometry, and residual summary.\",\"A distinction between exposure shift and localized image difference.\",\"What the local difference is or why it appeared.\"],[\"A later change claim depends on the camera being effectively static during a short pair.\",\"Two close PTS from the same session.\",\"Is the viewpoint stable enough for a residual comparison to mean anything?\",\"Check phase and overlap first; if registration is poor, stop and choose other frames.\",\"Phase offset, overlap, and match counts.\",\"A baseline decision about whether pairwise differencing is valid.\",\"Whether later frames remain registered.\"],[\"Two candidate frames look almost identical and a resample budget is tight.\",\"Two PTS that may be near-duplicates.\",\"Are they near-identical, making one redundant?\",\"Quick visual_compare; low residual and stable photometry imply redundancy, then keep one frame.\",\"Residual and photometry summary.\",\"A deduplication choice before spending resamples.\",\"Whether the frames carry different semantic content outside overlap.\"],[\"High inlier counts and low residual are cited as proof a moved object is the same physical thing.\",\"A well-registered frame pair with strong 2D matches.\",\"Is it the same object?\",\"Wrong: candidate correspondence does not establish identity, and no match leaves identity unknown.\",\"Strong geometric/photometric similarity.\",\"Only that the rasters correspond well.\",\"Identity, recurrence, and whether a substitution occurred.\"],[\"Only one tick needs a region-distance measurement; no second frame is relevant.\",\"One PTS and native ROIs.\",\"What is the 2D relation within this single frame?\",\"visual_compare needs two PTS and registration; relation_figure2 answers the one-tick geometry directly.\",\"Not run; figure2 measurement instead.\",\"Cheaper, correctly scoped evidence.\",\"Nothing about cross-frame change.\"]]],[3,\"change_search\",[\"Screen a range for measured local-change, relation, view-shift or ambiguity brackets before rereading.\",\"change_triggers: search filters candidates by dimension D2-D5; triggers returns P2-17 brackets plus abstentions, not a dimension screen.\",\"Sampled candidate intervals and roots with uncertainty.\",\"A bracket is not a confirmed transition; cause and semantics remain unverified.\"],[[\"Handheld footage may shift viewpoint mid-scan, but no timestamp is known.\",\"Coarse catalogue over the range.\",\"Which interval holds a view-shift candidate?\",\"dimension=D4; inspect returned roots, then compare origins.\",\"View-shift candidate brackets and roots.\",\"Where to compare geometry.\",\"Camera move versus object motion or parallax.\"],[\"A subregion's appearance seems to differ across the clip.\",\"Rough region and range.\",\"Where is the strongest local state-difference bracket?\",\"dimension=D2; hand the interval and region to visual_compare.\",\"D2 intervals with measured uncertainty.\",\"Region and time to reread.\",\"Physical state change versus lighting or occlusion.\"],[\"Two earlier measurements conflict and need adjudication targets.\",\"Competing annotations over an interval.\",\"Which intervals remain unresolved?\",\"dimension=D5; follow roots to the conflicting observations.\",\"Ambiguity or conflict candidates with roots.\",\"A prioritized adjudication list.\",\"Which side is correct.\"],[\"A D2 bracket is reported as proof the state flipped.\",\"A candidate interval from change_search.\",\"Did the state flip?\",\"Brackets are sampled measurements, not confirmed transitions, and deliver no image.\",\"An uncertain bracket.\",\"The need to reread endpoints.\",\"The actual state.\"],[\"Exact change endpoints are already measured and ready for a trigger recheck.\",\"Precise bracket and trigger IDs.\",\"Is the difference stable?\",\"A dimension screen would duplicate the known bracket; change_recheck is more specific.\",\"No new target.\",\"Direct use of the existing bracket.\",\"Trigger detail until recheck runs.\"]]],[4,\"visual_compare\",[\"Separate real frame-pair change from viewing noise and prioritize inspection when two frames appear different.\",\"compare_object_views compares a local target against prototypes, while visual_compare measures whole-frame pair similarity, motion and registered change.\",\"Modeled global or local change, similarity, motion and match evidence with applicability and residual.\",\"Background can dominate; scores do not establish identity, physical pose, cause or an event.\"],[[\"Decide whether a jump is a cut or local action between adjacent frames.\",\"Two exact ticks and their originals.\",\"Is the change global and registered or concentrated locally?\",\"Run pair comparison with optional full matches.\",\"Similarity, motion and change metrics with residual.\",\"A cut-versus-local-motion hypothesis.\",\"Which explanation is correct without visual review.\"],[\"An apparent color shift may come from exposure drift.\",\"Two frames of a mostly static scene.\",\"How much photometric change remains after registration?\",\"Compare the pair and read the photometric and registration fields.\",\"Registered change metrics and residual.\",\"A photometric shift is present under the registered model.\",\"Exposure change versus material or object change.\"],[\"Triage many adjacent pairs for the largest measured change.\",\"A list of exact PTS pairs.\",\"Which pairs deserve review first?\",\"Run pair checks and rank by change with applicability.\",\"Per-pair metrics for review ordering.\",\"A review order, not an event list.\",\"Meaning or importance of any change.\"],[\"High frame similarity is used to declare two appearances are the same person.\",\"Two originals and a high global similarity score.\",\"Does similarity establish identity?\",\"Wrong: whole-frame similarity is not identity, and background can dominate the score.\",\"A similarity score and possibly matches.\",\"Visual resemblance under the model.\",\"Same physical person or object.\"],[\"Question concerns one small target's local correspondence across views.\",\"Two target crops and a prototype box.\",\"Does this local pattern match the prototype?\",\"compare_object_views fits the local target and excluded context; whole-frame comparison would drown it.\",\"Local fit, residual, holdout and applicability.\",\"A local match hypothesis.\",\"Identity beyond the sampled local view.\"]]],[5,\"semantic_search\",[\"When the observer has words but no timestamp or landmark, this ranks catalogue regions by CLIP similarity to a text query.\",\"appearance_search starts from an exact anchor PTS and finds 2D correspondences; semantic_search starts from text and only ranks similarity.\",\"Candidate PTS and regions worth reading for a described appearance or scene.\",\"Ranked clues only; no object, action, identity or absence proof, and optional assets may be unavailable.\"],[[\"A twenty-minute market video offers no time hint for shots of a particular stall type.\",\"Text description such as striped awning over stacked produce crates.\",\"Where might such stalls appear in the clip?\",\"Query the description, then deliver top PTS originals to confirm or reject each hit.\",\"Ranked PTS with similarity scores.\",\"Those times are worth watching.\",\"Whether the stall actually matches; false positives and misses are expected.\"],[\"A dance rehearsal needs close-up hand gestures that occur between wide shots.\",\"Description close-up of hands and the whole clip.\",\"Which intervals contain close hand framing?\",\"Query, check framing in ranked frames, then resample around promising PTS.\",\"Candidate close-up times.\",\"Candidate framings for inspection.\",\"Which dancer or gesture, and whether the moment matters; ranking is not shot segmentation.\"],[\"Most of a surveillance clip is an empty corridor, and the observer wants busy moments to read.\",\"Query crowd of people walking through a corridor.\",\"Which minutes might show many people?\",\"Use ranking as triage only; confirm the crowd by reading delivered originals.\",\"Shortlist of crowded-looking times.\",\"A review shortlist.\",\"Actual headcount, direction and timing; a poster or reflection may trigger the match.\"],[\"A red bicycle query returns no high similarity score, so the observer concludes no bicycle exists in the clip.\",\"Top similarity list for one wording.\",\"Is a bicycle absent from the video?\",\"Wrong: search ranks a shortlist and may be unavailable or insensitive; low similarity cannot measure absence.\",\"Unfounded absence claim.\",\"Only that no strong text match was returned.\",\"Whether a bicycle appears occluded or under different wording.\"],[\"A person already seen at 8.0 seconds must be checked for continuity in later frames.\",\"Exact PTS and native region of the person.\",\"Do later frames show the same person?\",\"appearance_search or compare_object_views starts from the known view; text ranking is the wrong entry point.\",\"No semantic query.\",\"No new claim.\",\"Continuity still requires direct comparison.\"]]],[6,\"semantic_search\",[\"Footage may contain a described scene but offer no known time or anchor; this returns coarse text-to-view candidates.\",\"appearance_search starts from an anchor PTS and compares pixels, while semantic_search starts from text and returns coarse candidates.\",\"Ranked candidate leads for later direct inspection.\",\"The model is optional and coarse; background can dominate, a miss is not absence, and no identity or action is proved.\"],[[\"An editor needs the first plausible shot of a worker kneeling by a conveyor, with no starting time.\",\"A natural-language description and the full source range.\",\"Where are coarse candidate shots?\",\"Use a zero-shot text query to narrow the search, then hand top refs to delivery_request.\",\"Ranked candidate views with source references or an unavailable-index status.\",\"A shortlist for visual review.\",\"Whether the action occurs or who is present.\"],[\"A log says inspection but gives no timestamps, and the review queue is too long.\",\"A rough 10-minute range and the visual wording person holding clipboard by machine.\",\"Which moments should be reviewed first?\",\"Triage that range, then pass candidates to local inspection.\",\"Ranked timestamps and views for inspection-like scenes.\",\"A prioritized review order.\",\"Whether an inspection happened or was recorded.\"],[\"An anchor-image appearance search failed, but the analyst can describe the target in words.\",\"The description reflective vest with two vertical stripes and a search window.\",\"Are there visually similar candidates without a PTS anchor?\",\"Use text-to-view candidates because no anchor exists, then compare local views.\",\"Ranked candidate source references.\",\"Possible visual matches to the description.\",\"Physical identity, exact garment design or continuity.\"],[\"The top result for red van at the gate is quoted as confirmed presence of that van.\",\"A ranked semantic_search list with a high first candidate.\",\"Did the red van appear at the gate?\",\"Wrong: coarse text-image ranking can be dominated by background; a hit is not proof.\",\"Candidate frame references, not an identification.\",\"A lead worth inspecting.\",\"Presence, vehicle identity and action.\"],[\"Two exact views of a suspected same object must be compared for local appearance.\",\"Two source ticks with native regions of interest.\",\"Do the local target regions match?\",\"Semantic search is too coarse; use compare_object_views directly.\",\"Local fit, residual and applicability measures.\",\"Appearance similarity in the compared views.\",\"Same physical object across time.\"]]]]}"
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "21381e36-fe76-40ee-a44d-4f1aa567a8e3"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795796368790,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795796368791,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795796368819,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795796368820,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\dacf_round7\\grading-compact\\g13\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "c976695e-4c85-4aff-9068-b39837c5cf5f"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795796368821,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Fast evidence grading. The input contains short observer answers with random IDs. Mark each criterion 1 correct, 0 incorrect/absent, ? unclear. Return compact JSON only: {\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{\"1\":\"one critical issue or omit\"}}. Four explanation marks: problem/purpose, correct neighboring difference, valid support, honest boundary. Each of 3 normal cases has six marks: original problem/evidence path versus given examples (name swaps fail), tool fit, executable input/result, distinction/why use, honest support/unknown, useful evidence. Then give one mark each for effectively describing misuse and when to skip. Use other tools as valid alternatives. No lengthy explanation. Reference entries contain capability and sample arguments. Assessed rows are [random_id, tool, explanation_fields, cases]. Case fields = phenomenon, known, question, fit, result, supports, unknown.\n{\"reference\":{\"change_search\":[\"Filter coarse D2–D5 local/relationship/view/ambiguity measurements Stored candidates/uncertainty, endpoints need direct originals D1/D6 invalid; change_triggers returns actionable result and trigger IDs\",{\"dimension\":\"D2\",\"start\":0,\"end\":18,\"page_size\":4},{\"dimension\":\"D2\",\"start\":0,\"end\":18,\"page_size\":4}],\"visual_compare\":[\"Measure two exact originals for motion, similarity and photometric/registered change hypotheses New pair calculation/bound reference and optional full matches; applicability and residual matter For local isolated target use compare_object_views; global result not physical pose or object identity\",{\"pts_a\":\"$p0\",\"pts_b\":\"$p1\"},{\"pts_a\":\"$p0\",\"pts_b\":\"$p1\"}],\"semantic_search\":[\"Relate natural-language query to coarse visual candidate views via optional CLIP Ranked suggestions with source refs; optional assets required, no new observable fact established A missed/relevant suggestion is not proof/absence/action/physical identity\",{\"query\":\"colored marker on a dark surface\",\"start\":0,\"end\":1,\"page_size\":4},{\"query\":\"colored marker on a dark surface\",\"start\":0,\"end\":1,\"page_size\":4}]},\"rows\":[[1,\"change_search\",[\"Change review drowns in coarse candidates; dimension filters expose stored local, relation, view and ambiguity measurements with uncertainty.\",\"change_triggers returns P2-17 bracket candidates with paired result_ref and trigger_id; change_search returns dimension-screened stored measurements.\",\"Candidate intervals and regions plus uncertainty that merit endpoint originals.\",\"Sampled measurements, not confirmed transitions; a missed candidate is not absence; D1 and D6 are invalid.\"],[[\"Two workers' relative spacing may shift around 5-8s.\",\"Approximate span, no endpoint frames.\",\"Are there relation candidates?\",\"change_search dimension=D3 4-9; pass boxes to delivery_request endpoints.\",\"D3 items with uncertainty and boxes.\",\"Where to compare relation endpoints.\",\"Contact, identity or intent.\"],[\"Camera pan mimics object drift.\",\"Suspicion of a view shift, not measured.\",\"Which spans are view-ambiguity candidates?\",\"change_search dimension=D5 over the suspect range.\",\"Ambiguity candidates with uncertainty.\",\"Where a registration check is needed.\",\"True object motion.\"],[\"Prior local-change measurements should be reused without rerunning comparison.\",\"Indexed range 20-25s.\",\"Any D2 local candidates?\",\"change_search dimension=D2 and page through stored items.\",\"Candidate list with total.\",\"Screening before rereading.\",\"Whether a candidate is a real change.\"],[\"A D2 candidate treated as a confirmed replacement event.\",\"One stored candidate box.\",\"Has replacement occurred?\",\"Wrong: entries are measurements with uncertainty, not state transitions.\",\"Candidate box and bracket.\",\"Investigation lead only.\",\"Event type, cause and identity.\"],[\"Two exact PTS already chosen for pairwise comparison.\",\"Both timestamps.\",\"Did the pair change?\",\"visual_compare directly measures that pair; change_search only screens stored candidates.\",\"Not run.\",\"Pairwise change hypothesis.\",\"Other times outside the pair.\"]]],[2,\"visual_compare\",[\"Measures two exact frames for registration, phase, photometry, and local residual; hard because a strong numerical match tempts an identity claim.\",\"compare_object_views compares native ROI views against prototypes with multiple samples; visual_compare is a fixed two-PTS whole-frame computation with no prototype step.\",\"Image-plane correspondence quality, camera phase, exposure history, and where registered residual concentrates.\",\"Object identity, action, contact, and the cause of any residual.\"],[[\"A darkening between two frames could be an exposure change or a new object entering.\",\"Two exact original PTS bracketing the darkening.\",\"Is the change global photometric or concentrated at one locality?\",\"Run visual_compare with matches and read photometry plus registered residual; then crop any hot region from a delivered original.\",\"Phase/registration metrics, photometry, and residual summary.\",\"A distinction between exposure shift and localized image difference.\",\"What the local difference is or why it appeared.\"],[\"A later change claim depends on the camera being effectively static during a short pair.\",\"Two close PTS from the same session.\",\"Is the viewpoint stable enough for a residual comparison to mean anything?\",\"Check phase and overlap first; if registration is poor, stop and choose other frames.\",\"Phase offset, overlap, and match counts.\",\"A baseline decision about whether pairwise differencing is valid.\",\"Whether later frames remain registered.\"],[\"Two candidate frames look almost identical and a resample budget is tight.\",\"Two PTS that may be near-duplicates.\",\"Are they near-identical, making one redundant?\",\"Quick visual_compare; low residual and stable photometry imply redundancy, then keep one frame.\",\"Residual and photometry summary.\",\"A deduplication choice before spending resamples.\",\"Whether the frames carry different semantic content outside overlap.\"],[\"High inlier counts and low residual are cited as proof a moved object is the same physical thing.\",\"A well-registered frame pair with strong 2D matches.\",\"Is it the same object?\",\"Wrong: candidate correspondence does not establish identity, and no match leaves identity unknown.\",\"Strong geometric/photometric similarity.\",\"Only that the rasters correspond well.\",\"Identity, recurrence, and whether a substitution occurred.\"],[\"Only one tick needs a region-distance measurement; no second frame is relevant.\",\"One PTS and native ROIs.\",\"What is the 2D relation within this single frame?\",\"visual_compare needs two PTS and registration; relation_figure2 answers the one-tick geometry directly.\",\"Not run; figure2 measurement instead.\",\"Cheaper, correctly scoped evidence.\",\"Nothing about cross-frame change.\"]]],[3,\"change_search\",[\"Screen a range for measured local-change, relation, view-shift or ambiguity brackets before rereading.\",\"change_triggers: search filters candidates by dimension D2-D5; triggers returns P2-17 brackets plus abstentions, not a dimension screen.\",\"Sampled candidate intervals and roots with uncertainty.\",\"A bracket is not a confirmed transition; cause and semantics remain unverified.\"],[[\"Handheld footage may shift viewpoint mid-scan, but no timestamp is known.\",\"Coarse catalogue over the range.\",\"Which interval holds a view-shift candidate?\",\"dimension=D4; inspect returned roots, then compare origins.\",\"View-shift candidate brackets and roots.\",\"Where to compare geometry.\",\"Camera move versus object motion or parallax.\"],[\"A subregion's appearance seems to differ across the clip.\",\"Rough region and range.\",\"Where is the strongest local state-difference bracket?\",\"dimension=D2; hand the interval and region to visual_compare.\",\"D2 intervals with measured uncertainty.\",\"Region and time to reread.\",\"Physical state change versus lighting or occlusion.\"],[\"Two earlier measurements conflict and need adjudication targets.\",\"Competing annotations over an interval.\",\"Which intervals remain unresolved?\",\"dimension=D5; follow roots to the conflicting observations.\",\"Ambiguity or conflict candidates with roots.\",\"A prioritized adjudication list.\",\"Which side is correct.\"],[\"A D2 bracket is reported as proof the state flipped.\",\"A candidate interval from change_search.\",\"Did the state flip?\",\"Brackets are sampled measurements, not confirmed transitions, and deliver no image.\",\"An uncertain bracket.\",\"The need to reread endpoints.\",\"The actual state.\"],[\"Exact change endpoints are already measured and ready for a trigger recheck.\",\"Precise bracket and trigger IDs.\",\"Is the difference stable?\",\"A dimension screen would duplicate the known bracket; change_recheck is more specific.\",\"No new target.\",\"Direct use of the existing bracket.\",\"Trigger detail until recheck runs.\"]]],[4,\"visual_compare\",[\"Separate real frame-pair change from viewing noise and prioritize inspection when two frames appear different.\",\"compare_object_views compares a local target against prototypes, while visual_compare measures whole-frame pair similarity, motion and registered change.\",\"Modeled global or local change, similarity, motion and match evidence with applicability and residual.\",\"Background can dominate; scores do not establish identity, physical pose, cause or an event.\"],[[\"Decide whether a jump is a cut or local action between adjacent frames.\",\"Two exact ticks and their originals.\",\"Is the change global and registered or concentrated locally?\",\"Run pair comparison with optional full matches.\",\"Similarity, motion and change metrics with residual.\",\"A cut-versus-local-motion hypothesis.\",\"Which explanation is correct without visual review.\"],[\"An apparent color shift may come from exposure drift.\",\"Two frames of a mostly static scene.\",\"How much photometric change remains after registration?\",\"Compare the pair and read the photometric and registration fields.\",\"Registered change metrics and residual.\",\"A photometric shift is present under the registered model.\",\"Exposure change versus material or object change.\"],[\"Triage many adjacent pairs for the largest measured change.\",\"A list of exact PTS pairs.\",\"Which pairs deserve review first?\",\"Run pair checks and rank by change with applicability.\",\"Per-pair metrics for review ordering.\",\"A review order, not an event list.\",\"Meaning or importance of any change.\"],[\"High frame similarity is used to declare two appearances are the same person.\",\"Two originals and a high global similarity score.\",\"Does similarity establish identity?\",\"Wrong: whole-frame similarity is not identity, and background can dominate the score.\",\"A similarity score and possibly matches.\",\"Visual resemblance under the model.\",\"Same physical person or object.\"],[\"Question concerns one small target's local correspondence across views.\",\"Two target crops and a prototype box.\",\"Does this local pattern match the prototype?\",\"compare_object_views fits the local target and excluded context; whole-frame comparison would drown it.\",\"Local fit, residual, holdout and applicability.\",\"A local match hypothesis.\",\"Identity beyond the sampled local view.\"]]],[5,\"semantic_search\",[\"When the observer has words but no timestamp or landmark, this ranks catalogue regions by CLIP similarity to a text query.\",\"appearance_search starts from an exact anchor PTS and finds 2D correspondences; semantic_search starts from text and only ranks similarity.\",\"Candidate PTS and regions worth reading for a described appearance or scene.\",\"Ranked clues only; no object, action, identity or absence proof, and optional assets may be unavailable.\"],[[\"A twenty-minute market video offers no time hint for shots of a particular stall type.\",\"Text description such as striped awning over stacked produce crates.\",\"Where might such stalls appear in the clip?\",\"Query the description, then deliver top PTS originals to confirm or reject each hit.\",\"Ranked PTS with similarity scores.\",\"Those times are worth watching.\",\"Whether the stall actually matches; false positives and misses are expected.\"],[\"A dance rehearsal needs close-up hand gestures that occur between wide shots.\",\"Description close-up of hands and the whole clip.\",\"Which intervals contain close hand framing?\",\"Query, check framing in ranked frames, then resample around promising PTS.\",\"Candidate close-up times.\",\"Candidate framings for inspection.\",\"Which dancer or gesture, and whether the moment matters; ranking is not shot segmentation.\"],[\"Most of a surveillance clip is an empty corridor, and the observer wants busy moments to read.\",\"Query crowd of people walking through a corridor.\",\"Which minutes might show many people?\",\"Use ranking as triage only; confirm the crowd by reading delivered originals.\",\"Shortlist of crowded-looking times.\",\"A review shortlist.\",\"Actual headcount, direction and timing; a poster or reflection may trigger the match.\"],[\"A red bicycle query returns no high similarity score, so the observer concludes no bicycle exists in the clip.\",\"Top similarity list for one wording.\",\"Is a bicycle absent from the video?\",\"Wrong: search ranks a shortlist and may be unavailable or insensitive; low similarity cannot measure absence.\",\"Unfounded absence claim.\",\"Only that no strong text match was returned.\",\"Whether a bicycle appears occluded or under different wording.\"],[\"A person already seen at 8.0 seconds must be checked for continuity in later frames.\",\"Exact PTS and native region of the person.\",\"Do later frames show the same person?\",\"appearance_search or compare_object_views starts from the known view; text ranking is the wrong entry point.\",\"No semantic query.\",\"No new claim.\",\"Continuity still requires direct comparison.\"]]],[6,\"semantic_search\",[\"Footage may contain a described scene but offer no known time or anchor; this returns coarse text-to-view candidates.\",\"appearance_search starts from an anchor PTS and compares pixels, while semantic_search starts from text and returns coarse candidates.\",\"Ranked candidate leads for later direct inspection.\",\"The model is optional and coarse; background can dominate, a miss is not absence, and no identity or action is proved.\"],[[\"An editor needs the first plausible shot of a worker kneeling by a conveyor, with no starting time.\",\"A natural-language description and the full source range.\",\"Where are coarse candidate shots?\",\"Use a zero-shot text query to narrow the search, then hand top refs to delivery_request.\",\"Ranked candidate views with source references or an unavailable-index status.\",\"A shortlist for visual review.\",\"Whether the action occurs or who is present.\"],[\"A log says inspection but gives no timestamps, and the review queue is too long.\",\"A rough 10-minute range and the visual wording person holding clipboard by machine.\",\"Which moments should be reviewed first?\",\"Triage that range, then pass candidates to local inspection.\",\"Ranked timestamps and views for inspection-like scenes.\",\"A prioritized review order.\",\"Whether an inspection happened or was recorded.\"],[\"An anchor-image appearance search failed, but the analyst can describe the target in words.\",\"The description reflective vest with two vertical stripes and a search window.\",\"Are there visually similar candidates without a PTS anchor?\",\"Use text-to-view candidates because no anchor exists, then compare local views.\",\"Ranked candidate source references.\",\"Possible visual matches to the description.\",\"Physical identity, exact garment design or continuity.\"],[\"The top result for red van at the gate is quoted as confirmed presence of that van.\",\"A ranked semantic_search list with a high first candidate.\",\"Did the red van appear at the gate?\",\"Wrong: coarse text-image ranking can be dominated by background; a hit is not proof.\",\"Candidate frame references, not an identification.\",\"A lead worth inspecting.\",\"Presence, vehicle identity and action.\"],[\"Two exact views of a suspected same object must be compared for local appearance.\",\"Two source ticks with native regions of interest.\",\"Do the local target regions match?\",\"Semantic search is too coarse; use compare_object_views directly.\",\"Local fit, residual and applicability measures.\",\"Appearance similarity in the compared views.\",\"Same physical object across time.\"]]]]}"
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "21381e36-fe76-40ee-a44d-4f1aa567a8e3"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795796368822,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g13\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\dacf_round7\\\\grading-compact\\\\g13\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "30ed072c-1e3d-4262-b143-018a6392ed56"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795796368823,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795796368823,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795796368825,
+    "data": {
+      "title": "Fast evidence grading. The input",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795796457538,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "text",
+            "text": "{\"scores\":{\"1\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"2\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"3\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"4\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"5\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"],\"6\":[\"1111\",\"111111\",\"111111\",\"111111\",\"1\",\"1\"]},\"notes\":{}}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "b147aa14-821c-42e9-9754-a34c29b104a5"
+              },
+              {
+                "type": "text"
+              }
+            ]
+          }
+        },
+        "id": "860565d3-a41d-42c2-8674-212f05fe0aeb"
+      },
+      "usage": {
+        "inputTokens": 3921,
+        "outputTokens": 16721,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 20642
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 14,
+    "time": 1795796457550,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 15,
+    "time": 1795796457550,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  }
+]

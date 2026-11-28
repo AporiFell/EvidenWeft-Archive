@@ -1,0 +1,593 @@
+{
+  "prompt": "You are new to this video observation environment. Rely on the tool descriptions and schemas exposed in this session. You may read the available help with metadata-only guide calls. Do not open a video or use image, analysis, shell, or web calls; this is a conceptual assessment. Unknowns are acceptable. Answer independently in English with compact JSON; do not copy descriptions.\nAnswer each numbered question with a short, concrete explanation. Return {\"summary\":\"short\",\"answers\":[{\"number\":1,\"text\":\"...\"}],\"combinations\":[{\"question\":\"...\",\"known\":\"...\",\"steps\":[{\"tool\":\"name\",\"arguments\":{},\"handoff\":\"next input\"}], \"optional\":\"...\", \"recover\":\"...\", \"stop\":\"...\"}]}.\n1. What has already been done before a video observation begins, and what still happens on open or on request?\n2. Which evidence can already be queried, and what requires new calculation or original images?\n3. What is different about the initial keyframe nominations and the later investigation of possible transitions?\n4. How do the keyframe catalogue, wave, Figure 1, Figure 2, change tree and original video relate? Explain cumulative change versus source seconds.\n5. How would you reuse a saved comparison or local result without rebuilding it? Give one data handoff.\n6. If automatic subdivision has stopped, what can an observer still do?\n7. Which statements can be checked mechanically, and which require seeing original pictures or remain unknown?\n8. Propose three original observations combining tools. For each specify a value passed between calls, optional/sufficient steps, failure recovery and a stopping point.",
+  "started_epoch": 1795795438.2832158,
+  "requested_model": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "session": "254abb2f-f64f-471e-b89d-1dc9ce8b3612",
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [
+    {
+      "name": "observer_guide",
+      "callId": "call_00_M9Cu41Lur8i7p7jPG1CC6965",
+      "arguments": "{}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_01_KuldSH3GvOaeZykrbd4g4200",
+      "arguments": "{\"tool\": \"video_open\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_02_piu7q6w7E9N9bWbiElLi1065",
+      "arguments": "{\"tool\": \"amr_query\"}",
+      "step": 1
+    },
+    {
+      "name": "amr_query",
+      "callId": "call_03_GfPIxdccwcZ7GxoGSxkn7981",
+      "arguments": "{\"detail\": \"guide\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_7ljebZ3glWmtJ7GqY4dD2411",
+      "arguments": "{\"tool\": \"catalog_search\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_01_GyrF4aB3faoV73k1mBeH7628",
+      "arguments": "{\"tool\": \"wave_query\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_02_FRRuYeomkWzHpWjIgyb02320",
+      "arguments": "{\"tool\": \"relation_figure2\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_03_g81PZD6OzKG8HmkoVQgO2429",
+      "arguments": "{\"tool\": \"change_triggers\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_04_WWN6S9FWpuYKYhx8FTwy9483",
+      "arguments": "{\"tool\": \"delivery_request\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_05_pAHoOr4uBpxcvD3W4BKh6107",
+      "arguments": "{\"tool\": \"source_resample\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_06_j42zwpZ0CcX4eyRlThC34411",
+      "arguments": "{\"tool\": \"evidence_detail\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_07_jSuQqYzaR716HuUDmBDn8688",
+      "arguments": "{\"tool\": \"amr_refine\"}",
+      "step": 2
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_00_v5S71Fc8GJpjPwmm80Z00824",
+      "arguments": "{\"tool\": \"observation_record\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_01_ybm6Jtk7L7G4g6zdTUqL8663",
+      "arguments": "{\"tool\": \"claim_verify\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_02_RQI4s2zAivY7F9PaBCaC9422",
+      "arguments": "{\"tool\": \"compare_object_views\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_03_Ftt8LJFSZbJLk1b0jHfI5142",
+      "arguments": "{\"tool\": \"object_candidate\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_04_CXIVZgX5XKVFofiLkh2W6476",
+      "arguments": "{\"tool\": \"state_chain\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_05_NuBTzTH0CZDlpGFMInbh9770",
+      "arguments": "{\"tool\": \"evidence_routes\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_06_Gb57IH1tfceQUIkatWa80106",
+      "arguments": "{\"tool\": \"change_recheck\"}",
+      "step": 3
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_07_LIfJI9lTY0yU9hVSOItv0244",
+      "arguments": "{\"tool\": \"observation_coverage\"}",
+      "step": 3
+    }
+  ],
+  "images": [],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 2331,
+      "text": "{\"overview\":\"The video has a map before you start watching. The prepared investigation plan and the coarse source index provide sample addresses and saved measurements. Opening binds the source and reuses the coarse cache, or builds it if needed. One sample may be nominated independently for several visual reasons. A separate later pass compares distinguishable earlier and later anchors and looks for gaps in measured-change coverage. Change-space spacing is per measurement channel and can differ from seconds. It gives possible time brackets and a tree of saved time and local-region work. The P2-17 trigger recheck is a separate way to investigate a comparison bracket. The catalogue finds source addresses, the wave and unviewed axis help navigate, Figure 1 describes regions, and Figure 2 measures projected relations. Saved result IDs let you inspect full fields and evidence roots. Node queries locate saved evidence, and optional node refinement returns real original samples and can add a derived crop and saved measurements. Automatic stopping never closes original access or a legal refinement. Read the exact source directly when you already know where to look. Local comparisons test image correspondence with stated applicability. Object candidates and state chains organize evidence across source times. Observation records, disputes and review preserve corrections, while citation verification checks the media. Images, derived crops, calculations and text leads have different scope. Unseen intervals, physical identity, contact and cause can remain unresolved. Choose tools, precision and stopping as the question warrants.\",\"available\":[\"observer_guide\",\"evidence_detail\",\"evidence_reference\",\"relation_figure2\",\"change_triggers\",\"change_recheck\",\"appearance_search\",\"evidence_search\",\"evidence_graph\",\"change_search\",\"visual_compare\",\"semantic_search\",\"frame_ocr\",\"video_text_search\",\"observation_record\",\"claim_verify\",\"evidence_crop\",\"observation_dispute\",\"object_candidate\",\"compare_object_views\",\"state_chain\",\"observation_review\",\"evidence_routes\",\"video_open\",\"catalog_search\",\"wave_query\",\"observation_goal\",\"observation_coverage\",\"evidence_list\",\"external_source\",\"delivery_request\",\"source_resample\"],\"topics\":[\"short_event\",\"recurrence\",\"motion\",\"state\",\"comparison\",\"contradiction\",\"final_check\"]}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 17,
+      "metadata_bytes": 1167,
+      "text": "{\"tool\":\"video_open\",\"when\":\"Bind a local source and construct or resume its source-versioned catalogue.\",\"example\":{\"path\":\"$video\"},\"recovery\":\"Check the path and decoder. If source bytes changed, open the source again.\",\"related\":\"catalog_search\",\"boundary\":\"Hash, PTS range, coarse sampling and candidate counts are metadata.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Bind authorized immutable source, obtain hash/clock/cache status. Reuse when source-versioned cache valid; index if missing; no picture attachment. Pass actual source path; a frame count doesn't mean received or understood. Optional example: observer_guide with tool=\\\"video_open\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"video_sha256\",\"duration_seconds\",\"source_frames\",\"sampled_frames\",\"catalog_frames\",\"width\",\"height\",\"time_base\",\"reused_index\",\"sampling\",\"nominations_by_dimension\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 19,
+      "metadata_bytes": 612,
+      "text": "{\"status\":\"unknown_tool\",\"available\":[\"observer_guide\",\"evidence_detail\",\"evidence_reference\",\"relation_figure2\",\"change_triggers\",\"change_recheck\",\"appearance_search\",\"evidence_search\",\"evidence_graph\",\"change_search\",\"visual_compare\",\"semantic_search\",\"frame_ocr\",\"video_text_search\",\"observation_record\",\"claim_verify\",\"evidence_crop\",\"observation_dispute\",\"object_candidate\",\"compare_object_views\",\"state_chain\",\"observation_review\",\"evidence_routes\",\"video_open\",\"catalog_search\",\"wave_query\",\"observation_goal\",\"observation_coverage\",\"evidence_list\",\"external_source\",\"delivery_request\",\"source_resample\"]}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 21,
+      "metadata_bytes": 537,
+      "text": "{\"purpose\":\"The tree indexes computed evidence and actual sample addresses. Stop hints describe the policy and scope only. Querying a node does not deliver an image. Use delivery_request or source_resample at any legal time; refinement is optional.\",\"examples\":[\"amr_query({start:0,end:2})\",\"amr_query({node_id:\\\"source\\\",detail:\\\"wave\\\"})\",\"amr_refine({node_id:\\\"source\\\",mode:\\\"time\\\",reason:\\\"check an uncertain interval\\\"})\"],\"recovery\":\"Use a found ID and actual integer PTS; image-space ROI is [x,y,width,height] in the original.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 26,
+      "metadata_bytes": 1176,
+      "text": "{\"tool\":\"catalog_search\",\"when\":\"Find real coarse frame IDs and PTS, then narrow by dimension, time or page.\",\"example\":{\"start\":0,\"end\":8,\"mode\":\"earliest\",\"page_size\":4},\"recovery\":\"Seconds are range inputs. Pass an actual frame ID or integer PTS to the delivery tool.\",\"related\":\"delivery_request\",\"boundary\":\"Nomination labels are measurements. Stale versions refer only to the prior source.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Choose addresses from the coarse first-pass catalogue. Each of the independent nomination measurements can nominate this same sample; no label is a confirmed event. For actual pixels pass the selected frame ID or exact tick to delivery_request. Optional example: observer_guide with tool=\\\"catalog_search\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"resolved_range\",\"clamped\",\"matched\",\"next_cursor\",\"frames\",\"source_version\",\"note\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 28,
+      "metadata_bytes": 1137,
+      "text": "{\"tool\":\"wave_query\",\"when\":\"Look for discrete changes or candidate gaps to decide where to inspect.\",\"example\":{\"start\":0,\"end\":12,\"signal\":\"all\",\"page_size\":4},\"recovery\":\"Use one of the listed signals. A missing cue does not exclude a change.\",\"related\":\"source_resample\",\"boundary\":\"Wave heights count region and relation tokens; cues do not gate original access.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Read measurements/cues to narrow possible investigation time. Source-time wave of region/relation token activity, saved brackets and omitted evidence caveats. A cue is not a confirmed event, empty is not absence, no gate on source reads. Optional example: observer_guide with tool=\\\"wave_query\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"resolved_range\",\"signal\",\"matched\",\"next_cursor\",\"cues\",\"unknown_intervals\",\"note\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 30,
+      "metadata_bytes": 1450,
+      "text": "{\"tool\":\"relation_figure2\",\"when\":\"Measure Figure 1 region information and Figure 2 2D relationships at a nominated or reread PTS.\",\"example\":{\"pts\":\"$reread_pts\",\"incremental\":true,\"context_pts\":[\"$p0\",\"$p1\"],\"regions_native\":[\"$region\"]},\"recovery\":\"For a new PTS read the original first; context_pts are exact ticks, regions are native x,y,width,height.\",\"related\":\"evidence_routes\",\"boundary\":\"Pixel regions, projected distances and evidence roots. User-chosen ROIs are labeled; contact and physical identity remain unknown.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Get measured image-plane regions and projected relations, or add a local measurement at a received original PTS. Catalogue rasters can be compared without delivering original images. Use the incremental path for a received native ROI; the output cannot establish contact or distance in physical space. Optional example: observer_guide with tool=\\\"relation_figure2\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"status\",\"index_layer\",\"pts\",\"seconds\",\"time_base\",\"frame_id\",\"evidence_id\",\"source_originals\",\"summary\",\"scope\",\"nomination_observations\",\"coordinates\",\"result_ref\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 32,
+      "metadata_bytes": 1257,
+      "text": "{\"tool\":\"change_triggers\",\"when\":\"Find P2-17 candidate brackets and abstentions for a local investigation.\",\"example\":{\"start\":0,\"end\":18,\"page_size\":4},\"recovery\":\"Use the full result_ref and the trigger_id on the chosen item. Empty results can be investigated directly.\",\"related\":\"change_recheck\",\"boundary\":\"A comparison trigger proposes a window; it does not assert an event.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Retrieve bracket candidates and abstentions from change comparison. Saved/current calculation refs plus trigger IDs; no images; brackets not events. Pair trigger_result_ref and trigger_id from same list before recheck; not pause/resume timestamps. Optional example: observer_guide with tool=\\\"change_triggers\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"status\",\"scope\",\"candidate_count\",\"supported_for_investigation\",\"items\",\"candidates\",\"outside_catalogue\",\"cursor\",\"total\",\"next_cursor\",\"result_ref\",\"returned_in_full_result\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 34,
+      "metadata_bytes": 1157,
+      "text": "{\"tool\":\"delivery_request\",\"when\":\"Inspect specific original frames when you already have exact PTS or known frame IDs.\",\"example\":{\"pts\":[\"$p0\",\"$p1\"],\"reason\":\"Inspect the selected source views.\"},\"recovery\":\"PTS are source ticks, not seconds. For a time interval use source_resample.\",\"related\":\"evidence_crop\",\"boundary\":\"Native image receipt IDs support the pixels of particular exact samples.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Receive specific exact originals from frame IDs or source-tick PTS. Existing materialized image reused or missing exact frame decoded; receipt covers single sample. source_resample generates interval addresses; no interpolation or nearest assumption for invalid exact PTS. Optional example: observer_guide with tool=\\\"delivery_request\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"delivered\",\"envelope\",\"images\"],\"attachment_count_in_reference_call\":2},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 36,
+      "metadata_bytes": 1194,
+      "text": "{\"tool\":\"source_resample\",\"when\":\"Reread the source at your chosen precision when coarse timing or coverage is insufficient.\",\"example\":{\"start\":1,\"end\":1.5,\"fps\":24,\"page_size\":4,\"reason\":\"Read local original frames to compare their order.\"},\"recovery\":\"Choose fps or count. Continue next_cursor with unchanged range and sampling fields.\",\"related\":\"relation_figure2\",\"boundary\":\"Originals attach at exact PTS; open intervals remain unobserved.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Select real addresses from a bounded interval at caller fps or count and deliver. Cursor uses unchanged sampling arguments; decode or reuse, images and receipts; no invented times. Use delivery_request for known PTS; missing history between samples stays unknown. Optional example: observer_guide with tool=\\\"source_resample\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"delivered\",\"envelope\",\"images\"],\"attachment_count_in_reference_call\":4},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 38,
+      "metadata_bytes": 1213,
+      "text": "{\"tool\":\"evidence_detail\",\"when\":\"Get saved full calculation data when a compact result omits coordinates or comparisons.\",\"example\":{\"result_ref\":\"$pair\",\"path\":[\"channels\",\"sift\",\"inlier_pairs\"],\"page_size\":4},\"recovery\":\"Use the complete vo- result_ref from the current source/session. Start with path=[] if lost.\",\"related\":\"observation_review\",\"boundary\":\"Reads stored fields, possibly in pages. Calculations remain distinct from originals.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Read the full saved calculation when the summary omits coordinates or diagnostics. Use its vo- result_ref and a field path. Start with an empty path if unknown. Reusing fields does not rerun the computation or produce an original image. Optional example: observer_guide with tool=\\\"evidence_detail\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"result_ref\",\"source_sha256\",\"channel\",\"path\",\"entries\",\"total\",\"next_cursor\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 40,
+      "metadata_bytes": 612,
+      "text": "{\"status\":\"unknown_tool\",\"available\":[\"observer_guide\",\"evidence_detail\",\"evidence_reference\",\"relation_figure2\",\"change_triggers\",\"change_recheck\",\"appearance_search\",\"evidence_search\",\"evidence_graph\",\"change_search\",\"visual_compare\",\"semantic_search\",\"frame_ocr\",\"video_text_search\",\"observation_record\",\"claim_verify\",\"evidence_crop\",\"observation_dispute\",\"object_candidate\",\"compare_object_views\",\"state_chain\",\"observation_review\",\"evidence_routes\",\"video_open\",\"catalog_search\",\"wave_query\",\"observation_goal\",\"observation_coverage\",\"evidence_list\",\"external_source\",\"delivery_request\",\"source_resample\"]}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 45,
+      "metadata_bytes": 1194,
+      "text": "{\"tool\":\"observation_record\",\"when\":\"Create, list or revise a typed observation; append revisions when a claim changes.\",\"example\":{\"action\":\"list\",\"page_size\":4},\"recovery\":\"A revise call needs observation_id, current supersedes_revision, and a reason. Use same-source evidence.\",\"related\":\"observation_review\",\"boundary\":\"Preserves links, alternatives and original revisions; truth still needs review.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Append, list, revise source-scoped statements and dependencies. Immutable old revisions, reason/current supersedes/ids; explicit semantics come from observer. Observation mutation not semantic adjudication; support exact receipts and keep unknowns. Optional example: observer_guide with tool=\\\"observation_record\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"items\",\"cursor\",\"total\",\"next_cursor\",\"result_ref\",\"returned_in_full_result\",\"scope\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 47,
+      "metadata_bytes": 1289,
+      "text": "{\"tool\":\"claim_verify\",\"when\":\"Independently re-decode original citations or crop parents to check source, dimensions and pixels.\",\"example\":{\"evidence_ids\":[\"$ev0\"]},\"recovery\":\"Pass an original or crop ID, or a revision with citations. Use evidence_reference to inspect mixed types.\",\"related\":\"observation_review\",\"boundary\":\"Reports original integrity and separately identifies crops. Crop pixels and semantic support need their own check.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Re-decode eligible cited original or crop parent to test media integrity. Reports hashes/size/source, separates derived scope; pass evidence IDs or revision; can compute new decode. Integrity is not proof the prose is true or a crop is an independent original. Optional example: observer_guide with tool=\\\"claim_verify\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"event\",\"revision_id\",\"items\",\"source_integrity\",\"semantic_support\",\"video_sha256\",\"at\",\"result_ref\",\"returned_in_full_result\",\"scope\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 49,
+      "metadata_bytes": 1698,
+      "text": "{\"tool\":\"compare_object_views\",\"when\":\"Use direct mode to compare object ROIs. Use A/B only with distinct reference_a and reference_b views, plus separate samples.\",\"example\":{\"mode\":\"ab\",\"reference_a\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"reference_b\":{\"pts\":\"$p1\",\"native_xywh\":\"$region\"},\"samples\":[{\"pts\":\"$reread_pts\",\"native_xywh\":\"$region\"}]},\"recovery\":\"MISSING_AB_REFERENCES means add both reference fields. DUPLICATE_AB_REFERENCES means change one reference, or use direct mode.\",\"related\":\"object_candidate\",\"boundary\":\"Foreground and excluded-context fits, holdout and residual. MAD fields are arithmetic means in 8-bit luma units. Median reprojection error is measured in analysis pixels. XB/XD are sampled candidates.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Compare local target and excluded context between known samples and references. Direct supports candidate/prototypes or ROIs; A/B requires two distinct reference_a/reference_b plus samples; measured fit, residual, holdout and applicability. Background fit does not determine object identity; luma MAD is mean, reprojection median in analysis pixels. Optional example: observer_guide with tool=\\\"compare_object_views\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"status\",\"mode\",\"candidate_id\",\"prototypes\",\"source_sha256\",\"source_originals\",\"sample_count\",\"rows\",\"markers\",\"measurement_definitions\",\"scope\",\"result_ref\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 51,
+      "metadata_bytes": 1504,
+      "text": "{\"tool\":\"object_candidate\",\"when\":\"Save source-stamped views, recurrence hypotheses or conflicting evidence under a local candidate.\",\"example\":{\"action\":\"add\",\"label\":\"selected local marker\",\"role\":\"prototype\",\"view\":{\"pts\":\"$p0\",\"native_xywh\":\"$region\"},\"evidence_ids\":[\"$ev0\"]},\"recovery\":\"A candidate view needs a delivered original at the same PTS. List by candidate_id or any saved view identity ID.\",\"related\":\"compare_object_views\",\"boundary\":\"Identity IDs name candidate views; never infer physical continuity from matching color or position.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Record/query multiple explicit local views or conflict hypotheses. Source receipt at exact delivered PTS for add; distinct view-related IDs support queries and comparison. Same class, pose or label doesn't establish same physical object; state_chain for source-stamped states. Optional example: observer_guide with tool=\\\"object_candidate\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"event\",\"video_sha256\",\"task_id\",\"candidate_id\",\"observation_id\",\"appearance_id\",\"slot_id\",\"context_id\",\"instance_candidate_id\",\"track_id\",\"role\",\"label\",\"view\",\"evidence_ids\",\"physical_instance\",\"at\",\"scope\",\"result_ref\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 53,
+      "metadata_bytes": 1455,
+      "text": "{\"tool\":\"state_chain\",\"when\":\"Record or find source-cited states and relations across a candidate history.\",\"example\":{\"action\":\"add\",\"candidate_id\":\"$candidate\",\"identity_id\":\"$view_id\",\"phase\":\"initial\",\"pts\":\"$p0\",\"content\":\"Source-stamped initial view.\",\"evidence_ids\":[\"$ev0\"],\"revision_ids\":[\"$revision\"]},\"recovery\":\"Adding a visible state requires an original at that PTS. Use identity_id only for its recorded exact view.\",\"related\":\"evidence_routes\",\"boundary\":\"Recorded claims and open gaps, not interpolation.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Read or append source-cited state/relationship hypotheses across time. When adding visible state use received original at same PTS; carry candidate/identity/related or revision links and open gaps. No automatic state recognition, interpolation, contact, or identity across occlusion. Optional example: observer_guide with tool=\\\"state_chain\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"event\",\"state_id\",\"video_sha256\",\"task_id\",\"candidate_id\",\"identity_id\",\"related_candidate_id\",\"relationship\",\"frame\",\"phase\",\"content\",\"roots\",\"evidence_ids\",\"revision_ids\",\"at\",\"result_ref\",\"scope\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 55,
+      "metadata_bytes": 1532,
+      "text": "{\"tool\":\"evidence_routes\",\"when\":\"Find original and crop receipts, candidate views, saved relations, states, observations and timed clues.\",\"example\":{\"anchor_pts\":\"$reread_pts\",\"compare_to_pts\":\"$p0\",\"start\":0,\"end\":18,\"page_size\":4},\"recovery\":\"Choose two different indexed or delivered PTS for a nomination comparison. Omit compare_to_pts for graph hops. Filter by candidate_id or revision_id where present; use result_ref for details.\",\"related\":\"relation_figure2\",\"boundary\":\"Nomination roles and shared roots help navigate. Same roles do not establish semantic redundancy or physical identity.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Discover saved evidence across original, derived, region/relation, state or text/revision views. Returns links and IDs, including validated range join with amr_node_id; comparison of nominations with two PTS. Distinct times can be complementary; neighbors neither independent by default nor interchangeable. Optional example: observer_guide with tool=\\\"evidence_routes\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"items\",\"cursor\",\"total\",\"next_cursor\",\"source_sha256\",\"unavailable_result_refs\",\"missing_endpoints\",\"nomination_comparison\",\"scope\",\"result_ref\",\"returned_in_full_result\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"Skip when the current source evidence already answers the question or use the narrower related operation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 57,
+      "metadata_bytes": 1375,
+      "text": "{\"tool\":\"change_recheck\",\"when\":\"Compare new source samples around a measured trigger at caller-chosen density.\",\"example\":{\"trigger_result_ref\":\"$triggers\",\"trigger_id\":\"$trigger\",\"start\":\"$change_start\",\"end\":\"$change_end\",\"fps\":24,\"page_size\":4},\"recovery\":\"Use one trigger and a positive interval. Match the two IDs to the same saved result.\",\"related\":\"source_resample\",\"boundary\":\"Measurement at actual samples. Use originals for the visual claim; unknown remains unknown.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Run a new P2-17 calculation on actual interior samples tied to a saved trigger. Pass the original trigger reference and its item ID, range and fps. Returns measured outputs and eligible sample counts without image attachments. Use source_resample or delivery_request to see originals. Optional example: observer_guide with tool=\\\"change_recheck\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"status\",\"trigger_id\",\"scope\",\"recheck\",\"actual_source_pts\",\"next_cursor\",\"eligible_sampled_frames\",\"requested_range\",\"requested_fps\",\"result_ref\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"If you only need to see an interval and already know its seconds, source_resample avoids trigger-specific computation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 59,
+      "metadata_bytes": 1098,
+      "text": "{\"tool\":\"observation_coverage\",\"when\":\"Distinguish sampled, nominated and actually delivered time for a question.\",\"example\":{\"zoom\":\"windows\",\"start\":0,\"end\":10},\"recovery\":\"Use zoom=frames to inspect exact receipts rather than interval summaries.\",\"related\":\"evidence_list\",\"boundary\":\"Coverage tracks receipt, not understanding or a prescribed target.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\",\"why\":\"Track sampled/nominated/actually delivered/unobserved geometry in time. Navigation only; frame mode for receipt granularity, window describes gaps. Does not measure attention, comprehension, value or required viewing quota. Optional example: observer_guide with tool=\\\"observation_coverage\\\".\",\"result_example\":{\"observed_status\":\"completed\",\"fields\":[\"range\",\"goal\",\"scanned\",\"nominated\",\"watched\",\"watched_detail\",\"note\"],\"attachment_count_in_reference_call\":0},\"skip_when\":\"If a sharp delivered original and its ID already answer the question, finish with that citation.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    }
+  ],
+  "answer": {
+    "summary": "Precomputed coarse index plus saved measurements; open binds/hashes the source and reuses the cache; new pixels and new comparisons need explicit requests. Nominations and brackets are leads, not events; reuse saved refs, and treat change-space as non-seconds.",
+    "answers": [
+      {
+        "number": 1,
+        "text": "Before observation: a coarse first-pass index (sampled frames, per-dimension nominations), a prepared investigation plan and saved measurements (wave, region/relation figures, change brackets, calculation refs) exist. On video_open the source is bound, hashed and checked (PTS range, time_base); the source-versioned cache is reused or built if missing. On request only: originals/crops, refinements, new comparisons or OCR, and records."
+      },
+      {
+        "number": 2,
+        "text": "Already queryable without new pixels: catalogue frame IDs/PTS/nominations, wave cues and gaps, change brackets/triggers, evidence routes/graph/receipts, saved result_refs via evidence_detail, observation revisions, coverage. Requires new calculation: change_recheck, visual_compare, compare_object_views, incremental relation_figure2, frame_ocr/ASR. Requires new original images: delivery_request, source_resample, evidence_crop (derived), and amr_refine sample delivery."
+      },
+      {
+        "number": 3,
+        "text": "Catalogue nominations are independent coarse measurements over already-sampled frames; several may nominate one frame and no label is a confirmed event. The later transition pass compares distinguishable earlier/later anchors, notes coverage gaps, and saves per-channel change-space brackets plus a tree. Those brackets are candidate windows, not pause/resume timestamps, and need recheck on real interior samples."
+      },
+      {
+        "number": 4,
+        "text": "Catalogue gives addresses; wave gives source-time token activity/cues; Figure 1 gives image-plane region information; Figure 2 gives projected 2D relations at a PTS; the change tree stores hierarchical comparisons and brackets; the original video supplies the exact pixels. All else is derived. Change-space accumulates per measurement channel, so spacing is not seconds and is not convertible to duration; brackets only point back to source-time ranges, while retrieval is always by exact source tick."
+      },
+      {
+        "number": 5,
+        "text": "Reuse the saved ref instead of recomputing: e.g. change_triggers returns result_ref plus trigger_id; pass both unchanged to change_recheck, which returns actual_source_pts and its own result_ref; pass those PTS to delivery_request. Saved fields are read with evidence_detail(result_ref, path), and existing work can be joined via evidence_routes(amr_node_id=...)."
+      },
+      {
+        "number": 6,
+        "text": "Automatic stopping constrains only the subdivision policy, not access. The observer can still request originals at any legal PTS, source_resample the gap at chosen fps/count, manually amr_refine an existing node in time or space, query saved evidence and coverage, and create or revise observations."
+      },
+      {
+        "number": 7,
+        "text": "Mechanical: citation IDs and provenance scope, source hash/size/dimensions on re-decode, PTS ranges and counts, revision supersession/staleness, missing endpoints, coverage. Needs original pixels: whether the claimed object, state, action, color, pose or exact glyph is actually visible. Unknown: unsampled intervals, identity across occlusion, physical contact/distance and cause."
+      }
+    ],
+    "combinations": [
+      {
+        "question": "Did a local object's visible state change inside a candidate bracket?",
+        "known": "A candidate interval in seconds (e.g. 6.2-7.8 s) and a trigger list from change_triggers.",
+        "steps": [
+          {
+            "tool": "change_triggers",
+            "arguments": {
+              "start": 6.2,
+              "end": 7.8,
+              "page_size": 4
+            },
+            "handoff": "trigger_id + result_ref"
+          },
+          {
+            "tool": "change_recheck",
+            "arguments": {
+              "trigger_result_ref": "$trig",
+              "trigger_id": "$id",
+              "start": 6.2,
+              "end": 7.8,
+              "fps": 24
+            },
+            "handoff": "actual_source_pts + new result_ref"
+          },
+          {
+            "tool": "delivery_request",
+            "arguments": {
+              "pts": [
+                "$mid_pts"
+              ],
+              "reason": "inspect bracket interior"
+            },
+            "handoff": "evidence_id"
+          },
+          {
+            "tool": "evidence_crop",
+            "arguments": {
+              "evidence_id": "$ev",
+              "native_xywh": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "scale": 3,
+              "reason": "local state check"
+            },
+            "handoff": "derived localized view"
+          }
+        ],
+        "optional": "source_resample at 12 fps if recheck density is low; visual_compare on the endpoints for a measured difference.",
+        "recover": "Empty triggers: sample the interval directly. Mismatched pair: refetch triggers and take ref+id from one list. Crop out of bounds: re-check native ROI and re-deliver the original.",
+        "stop": "When an interior original visibly confirms or excludes the change; otherwise refine once more, then record it as unresolved."
+      },
+      {
+        "question": "Is a later view plausibly the same local object seen earlier?",
+        "known": "Two exact times with a candidate object and a native ROI.",
+        "steps": [
+          {
+            "tool": "delivery_request",
+            "arguments": {
+              "pts": [
+                "$t0",
+                "$t1"
+              ],
+              "reason": "get candidate views"
+            },
+            "handoff": "evidence IDs ev0/ev1"
+          },
+          {
+            "tool": "object_candidate",
+            "arguments": {
+              "action": "add",
+              "label": "local object",
+              "role": "prototype",
+              "view": {
+                "pts": 0,
+                "native_xywh": [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              },
+              "evidence_ids": [
+                "$ev0"
+              ]
+            },
+            "handoff": "candidate_id"
+          },
+          {
+            "tool": "compare_object_views",
+            "arguments": {
+              "mode": "direct",
+              "candidate_id": "$cid",
+              "samples": [
+                {
+                  "pts": 0,
+                  "native_xywh": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ]
+                }
+              ]
+            },
+            "handoff": "fit, residual, applicability"
+          },
+          {
+            "tool": "state_chain",
+            "arguments": {
+              "action": "add",
+              "candidate_id": "$cid",
+              "identity_id": "$view",
+              "phase": "initial",
+              "pts": 0,
+              "content": "Source-stamped candidate view.",
+              "evidence_ids": [
+                "$ev0"
+              ]
+            },
+            "handoff": "recorded state + open identity gap"
+          }
+        ],
+        "optional": "appearance_search at t0 for other candidate times; frame_ocr if a label could discriminate.",
+        "recover": "No delivered original: delivery_request the exact PTS first. Weak fit: keep as candidate view, not identity. Missing later nomination: source_resample the interval.",
+        "stop": "When fit/residual is recorded with identity explicitly unproven, or after a bounded set of candidates."
+      },
+      {
+        "question": "What does a sign say, and how are two foreground regions positioned at one moment?",
+        "known": "One exact PTS with a sign and two native region boxes.",
+        "steps": [
+          {
+            "tool": "delivery_request",
+            "arguments": {
+              "pts": [
+                "$p"
+              ],
+              "reason": "source view for text and layout"
+            },
+            "handoff": "evidence_id"
+          },
+          {
+            "tool": "frame_ocr",
+            "arguments": {
+              "pts": 0,
+              "language": "en"
+            },
+            "handoff": "text + box clues"
+          },
+          {
+            "tool": "evidence_crop",
+            "arguments": {
+              "evidence_id": "$ev",
+              "native_xywh": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "scale": 4,
+              "reason": "verify glyphs"
+            },
+            "handoff": "crop receipt"
+          },
+          {
+            "tool": "relation_figure2",
+            "arguments": {
+              "pts": 0,
+              "incremental": true,
+              "context_pts": [
+                0
+              ],
+              "regions_native": [
+                [
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                [
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              ]
+            },
+            "handoff": "projected 2D relation"
+          },
+          {
+            "tool": "claim_verify",
+            "arguments": {
+              "evidence_ids": [
+                "$ev",
+                "$crop"
+              ]
+            },
+            "handoff": "integrity result"
+          },
+          {
+            "tool": "observation_record",
+            "arguments": {
+              "action": "create",
+              "kind": "direct",
+              "claim_scope": "ocr_text",
+              "content": "Sign text read from crop.",
+              "evidence_ids": [
+                "$ev",
+                "$crop"
+              ]
+            },
+            "handoff": "revision_id"
+          }
+        ],
+        "optional": "video_text_search on subtitle/asr to corroborate; second nearby PTS if one frame is blurred.",
+        "recover": "OCR unavailable: read the crop visually and mark exact characters unknown. Relation needs a received original first. Hash mismatch: reopen the source.",
+        "stop": "When the crop is legible and the relation measured, or when either stays uncertain, record unknown."
+      }
+    ]
+  },
+  "answer_text": "{\"summary\":\"Precomputed coarse index plus saved measurements; open binds/hashes the source and reuses the cache; new pixels and new comparisons need explicit requests. Nominations and brackets are leads, not events; reuse saved refs, and treat change-space as non-seconds.\",\"answers\":[{\"number\":1,\"text\":\"Before observation: a coarse first-pass index (sampled frames, per-dimension nominations), a prepared investigation plan and saved measurements (wave, region/relation figures, change brackets, calculation refs) exist. On video_open the source is bound, hashed and checked (PTS range, time_base); the source-versioned cache is reused or built if missing. On request only: originals/crops, refinements, new comparisons or OCR, and records.\"},{\"number\":2,\"text\":\"Already queryable without new pixels: catalogue frame IDs/PTS/nominations, wave cues and gaps, change brackets/triggers, evidence routes/graph/receipts, saved result_refs via evidence_detail, observation revisions, coverage. Requires new calculation: change_recheck, visual_compare, compare_object_views, incremental relation_figure2, frame_ocr/ASR. Requires new original images: delivery_request, source_resample, evidence_crop (derived), and amr_refine sample delivery.\"},{\"number\":3,\"text\":\"Catalogue nominations are independent coarse measurements over already-sampled frames; several may nominate one frame and no label is a confirmed event. The later transition pass compares distinguishable earlier/later anchors, notes coverage gaps, and saves per-channel change-space brackets plus a tree. Those brackets are candidate windows, not pause/resume timestamps, and need recheck on real interior samples.\"},{\"number\":4,\"text\":\"Catalogue gives addresses; wave gives source-time token activity/cues; Figure 1 gives image-plane region information; Figure 2 gives projected 2D relations at a PTS; the change tree stores hierarchical comparisons and brackets; the original video supplies the exact pixels. All else is derived. Change-space accumulates per measurement channel, so spacing is not seconds and is not convertible to duration; brackets only point back to source-time ranges, while retrieval is always by exact source tick.\"},{\"number\":5,\"text\":\"Reuse the saved ref instead of recomputing: e.g. change_triggers returns result_ref plus trigger_id; pass both unchanged to change_recheck, which returns actual_source_pts and its own result_ref; pass those PTS to delivery_request. Saved fields are read with evidence_detail(result_ref, path), and existing work can be joined via evidence_routes(amr_node_id=...).\"},{\"number\":6,\"text\":\"Automatic stopping constrains only the subdivision policy, not access. The observer can still request originals at any legal PTS, source_resample the gap at chosen fps/count, manually amr_refine an existing node in time or space, query saved evidence and coverage, and create or revise observations.\"},{\"number\":7,\"text\":\"Mechanical: citation IDs and provenance scope, source hash/size/dimensions on re-decode, PTS ranges and counts, revision supersession/staleness, missing endpoints, coverage. Needs original pixels: whether the claimed object, state, action, color, pose or exact glyph is actually visible. Unknown: unsampled intervals, identity across occlusion, physical contact/distance and cause.\"}],\"combinations\":[{\"question\":\"Did a local object's visible state change inside a candidate bracket?\",\"known\":\"A candidate interval in seconds (e.g. 6.2-7.8 s) and a trigger list from change_triggers.\",\"steps\":[{\"tool\":\"change_triggers\",\"arguments\":{\"start\":6.2,\"end\":7.8,\"page_size\":4},\"handoff\":\"trigger_id + result_ref\"},{\"tool\":\"change_recheck\",\"arguments\":{\"trigger_result_ref\":\"$trig\",\"trigger_id\":\"$id\",\"start\":6.2,\"end\":7.8,\"fps\":24},\"handoff\":\"actual_source_pts + new result_ref\"},{\"tool\":\"delivery_request\",\"arguments\":{\"pts\":[\"$mid_pts\"],\"reason\":\"inspect bracket interior\"},\"handoff\":\"evidence_id\"},{\"tool\":\"evidence_crop\",\"arguments\":{\"evidence_id\":\"$ev\",\"native_xywh\":[0,0,0,0],\"scale\":3,\"reason\":\"local state check\"},\"handoff\":\"derived localized view\"}],\"optional\":\"source_resample at 12 fps if recheck density is low; visual_compare on the endpoints for a measured difference.\",\"recover\":\"Empty triggers: sample the interval directly. Mismatched pair: refetch triggers and take ref+id from one list. Crop out of bounds: re-check native ROI and re-deliver the original.\",\"stop\":\"When an interior original visibly confirms or excludes the change; otherwise refine once more, then record it as unresolved.\"},{\"question\":\"Is a later view plausibly the same local object seen earlier?\",\"known\":\"Two exact times with a candidate object and a native ROI.\",\"steps\":[{\"tool\":\"delivery_request\",\"arguments\":{\"pts\":[\"$t0\",\"$t1\"],\"reason\":\"get candidate views\"},\"handoff\":\"evidence IDs ev0/ev1\"},{\"tool\":\"object_candidate\",\"arguments\":{\"action\":\"add\",\"label\":\"local object\",\"role\":\"prototype\",\"view\":{\"pts\":0,\"native_xywh\":[0,0,0,0]},\"evidence_ids\":[\"$ev0\"]},\"handoff\":\"candidate_id\"},{\"tool\":\"compare_object_views\",\"arguments\":{\"mode\":\"direct\",\"candidate_id\":\"$cid\",\"samples\":[{\"pts\":0,\"native_xywh\":[0,0,0,0]}]},\"handoff\":\"fit, residual, applicability\"},{\"tool\":\"state_chain\",\"arguments\":{\"action\":\"add\",\"candidate_id\":\"$cid\",\"identity_id\":\"$view\",\"phase\":\"initial\",\"pts\":0,\"content\":\"Source-stamped candidate view.\",\"evidence_ids\":[\"$ev0\"]},\"handoff\":\"recorded state + open identity gap\"}],\"optional\":\"appearance_search at t0 for other candidate times; frame_ocr if a label could discriminate.\",\"recover\":\"No delivered original: delivery_request the exact PTS first. Weak fit: keep as candidate view, not identity. Missing later nomination: source_resample the interval.\",\"stop\":\"When fit/residual is recorded with identity explicitly unproven, or after a bounded set of candidates.\"},{\"question\":\"What does a sign say, and how are two foreground regions positioned at one moment?\",\"known\":\"One exact PTS with a sign and two native region boxes.\",\"steps\":[{\"tool\":\"delivery_request\",\"arguments\":{\"pts\":[\"$p\"],\"reason\":\"source view for text and layout\"},\"handoff\":\"evidence_id\"},{\"tool\":\"frame_ocr\",\"arguments\":{\"pts\":0,\"language\":\"en\"},\"handoff\":\"text + box clues\"},{\"tool\":\"evidence_crop\",\"arguments\":{\"evidence_id\":\"$ev\",\"native_xywh\":[0,0,0,0],\"scale\":4,\"reason\":\"verify glyphs\"},\"handoff\":\"crop receipt\"},{\"tool\":\"relation_figure2\",\"arguments\":{\"pts\":0,\"incremental\":true,\"context_pts\":[0],\"regions_native\":[[0,0,0,0],[0,0,0,0]]},\"handoff\":\"projected 2D relation\"},{\"tool\":\"claim_verify\",\"arguments\":{\"evidence_ids\":[\"$ev\",\"$crop\"]},\"handoff\":\"integrity result\"},{\"tool\":\"observation_record\",\"arguments\":{\"action\":\"create\",\"kind\":\"direct\",\"claim_scope\":\"ocr_text\",\"content\":\"Sign text read from crop.\",\"evidence_ids\":[\"$ev\",\"$crop\"]},\"handoff\":\"revision_id\"}],\"optional\":\"video_text_search on subtitle/asr to corroborate; second nearby PTS if one frame is blurred.\",\"recover\":\"OCR unavailable: read the crop visually and mark exact characters unknown. Relation needs a received original first. Hash mismatch: reopen the source.\",\"stop\":\"When the crop is legible and the relation measured, or when either stays uncertain, record unknown.\"}]}",
+  "usage": {
+    "inputTokens": 15824,
+    "outputTokens": 7284,
+    "cacheReadTokens": 37760,
+    "cacheWriteTokens": 0,
+    "totalTokens": 60868
+  },
+  "seconds": 48.907,
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ]
+}

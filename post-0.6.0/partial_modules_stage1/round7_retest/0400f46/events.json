@@ -1,0 +1,5068 @@
+[
+  {
+    "type": "permission/preset",
+    "seq": 0,
+    "time": 1795827848606,
+    "data": {
+      "preset": "workspace-write"
+    }
+  },
+  {
+    "type": "sandbox/mode",
+    "seq": 1,
+    "time": 1795827848608,
+    "data": {
+      "mode": "workspace-write"
+    }
+  },
+  {
+    "type": "approval/policy",
+    "seq": 2,
+    "time": 1795827848609,
+    "data": {
+      "policy": "ask"
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 3,
+    "time": 1795827848611,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "inserted": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Open the assigned source D:/codex/p1-transition/dacf_round6/independent/source.mp4. This is a short tool operation check. Find one catalogue entry from the interval 2.0 to 2.4 source seconds. Use its returned frame ID to retrieve its comparison neighbours. Obtain the exact source tick 25600 and a different valid sample in that seconds interval using suitable original-image calls. Derive a small in-bounds crop using the first original, recover its parent and scope without counting it twice, and run one paired geometric comparison. Use the joint evidence index to recover at least the original or crop there. Return JSON with summary, facts (claim, kind, evidence_ids), and recovered_errors. Keep point/plane fits, physical identity and contact distinct. Do not explore unrelated events."
+            }
+          ],
+          "source": {
+            "kind": "user"
+          },
+          "role": "user",
+          "id": "d1f886b5-b8ba-4d7b-8d50-afd1d138c64a"
+        }
+      ]
+    }
+  },
+  {
+    "type": "turn/start",
+    "seq": 4,
+    "time": 1795827848612,
+    "data": {
+      "turn": 1
+    }
+  },
+  {
+    "type": "agent/inbox/spliced",
+    "seq": 5,
+    "time": 1795827848613,
+    "data": {
+      "target": "next-turn",
+      "start": 0,
+      "removedCount": 1,
+      "inserted": []
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 6,
+    "time": 1795827848644,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "system/message",
+    "seq": 7,
+    "time": 1795827848646,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "system",
+        "content": [
+          {
+            "type": "text",
+            "text": "You are an AI agent powered by DeepSeek Harness.\n\nYou are a coding agent powered by the deepseek-flash model.\n\nYour working directory is D:\\codex\\p1-transition\\partial_modules_stage1\\round7_retest\\0400f46\\workspace."
+          }
+        ],
+        "source": {
+          "kind": "system-prompt"
+        },
+        "id": "eaf39aaa-e27a-4621-9b23-cb7671d88668"
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 8,
+    "time": 1795827848647,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Open the assigned source D:/codex/p1-transition/dacf_round6/independent/source.mp4. This is a short tool operation check. Find one catalogue entry from the interval 2.0 to 2.4 source seconds. Use its returned frame ID to retrieve its comparison neighbours. Obtain the exact source tick 25600 and a different valid sample in that seconds interval using suitable original-image calls. Derive a small in-bounds crop using the first original, recover its parent and scope without counting it twice, and run one paired geometric comparison. Use the joint evidence index to recover at least the original or crop there. Return JSON with summary, facts (claim, kind, evidence_ids), and recovered_errors. Keep point/plane fits, physical identity and contact distinct. Do not explore unrelated events."
+        }
+      ],
+      "source": {
+        "kind": "user"
+      },
+      "role": "user",
+      "id": "d1f886b5-b8ba-4d7b-8d50-afd1d138c64a"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "user/message",
+    "seq": 9,
+    "time": 1795827848649,
+    "data": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Current runtime context. This snapshot supersedes earlier runtime-context snapshots.\n\nCurrent DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\partial_modules_stage1\\\\round7_retest\\\\0400f46\\\\workspace\". Some platform temporary areas may also be writable.\n\nApproval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+        }
+      ],
+      "source": {
+        "kind": "runtime-context",
+        "form": "snapshot",
+        "sections": [
+          {
+            "name": "sandbox:policy",
+            "text": "Current DSH file policy: workspace-write. Any available operation enforced by the DSH file sandbox may modify files under the session workspace: \"D:\\\\codex\\\\p1-transition\\\\partial_modules_stage1\\\\round7_retest\\\\0400f46\\\\workspace\". Some platform temporary areas may also be writable."
+          },
+          {
+            "name": "approval:policy",
+            "text": "Approval policy: ask. Operations that require approval may ask through the configured answerers; without an available answerer, the request fails closed."
+          }
+        ]
+      },
+      "role": "user",
+      "id": "d4463e44-d12d-4495-8cf2-2363fc20fcc6"
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "request/header",
+    "seq": 10,
+    "time": 1795827848652,
+    "data": {
+      "header": {
+        "config": {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "reasoningEffort": "max",
+          "maxTokens": 32768
+        },
+        "tools": [
+          {
+            "name": "amr_query",
+            "description": "Explore a source time range or exact node ID. Optional detail proof, wave, links, or guide. The tree indexes computed evidence and actual sample addresses. Stop hints describe the policy and scope only. Querying a node does not deliver an image. Use delivery_request or source_resample at any legal time; refinement is optional.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "node_id": {
+                  "type": "string"
+                },
+                "detail": {
+                  "type": "string",
+                  "enum": [
+                    "node",
+                    "proof",
+                    "wave",
+                    "links",
+                    "guide"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "name": "amr_refine",
+            "description": "Continue any node, including automatically stopped nodes. Time refinement uses an exact interior PTS or probes the nearest midpoint. Space refinement accepts existing exact PTS and native ROI; optional crop_pts requests a derived crop. Uses the shared original, Figure 1/2, and comparison chain. Choose scope and stop freely.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "node_id": {
+                  "type": "string"
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "time",
+                    "space"
+                  ]
+                },
+                "pts": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "native_xywh": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "crop_pts": {
+                  "type": "integer"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "node_id",
+                "mode",
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "appearance_search",
+            "description": "Compare one exact source anchor across the catalogue. Searches the whole requested source range by direct spatial correspondence, with no identity closure. Search for direct 2D correspondences to an anchor across the coarse catalogue. Recovery and example: observer_guide(appearance_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts": {
+                  "type": "integer"
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "pts"
+              ]
+            }
+          },
+          {
+            "name": "catalog_search",
+            "description": "Query catalogue metadata for the open video: frame identifiers, source times and nomination dimensions. Returns no images. Use it to decide which frames are worth reading; a nomination is a low-level image measurement, not a verified object or event. Find real coarse frame IDs and PTS, then narrow by dimension, time or page. Recovery and example: observer_guide(catalog_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                },
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "overview",
+                    "earliest",
+                    "latest"
+                  ],
+                  "description": "overview samples evenly across the range for a first look; earliest and latest page forward and backward from a cursor."
+                },
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "D1",
+                    "D2",
+                    "D3",
+                    "D4",
+                    "D5",
+                    "D6"
+                  ],
+                  "description": "Keep only frames nominated by this dimension. D1 local region, D2 local state difference, D3 image relation, D4 viewpoint, D5 unknown or conflict, D6 temporal coverage."
+                },
+                "cursor": {
+                  "type": "integer",
+                  "description": "Zero-based page offset. Defaults to 0."
+                },
+                "page_size": {
+                  "type": "integer",
+                  "description": "Frames per page, 1 to 30. Defaults to 12."
+                }
+              }
+            }
+          },
+          {
+            "name": "change_recheck",
+            "description": "Recheck one P2-17 trigger against actual original source frames at a range and density you choose. Returns local measurements; use source_resample independently for images. Compare new source samples around a measured trigger at caller-chosen density. Recovery and example: observer_guide(change_recheck).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "trigger_result_ref": {
+                  "type": "string"
+                },
+                "trigger_id": {
+                  "type": "string"
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "fps": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "trigger_result_ref",
+                "trigger_id",
+                "start",
+                "end",
+                "fps"
+              ]
+            }
+          },
+          {
+            "name": "change_search",
+            "description": "Find measured local changes, 2D relations/view shifts or unresolved evidence. Returns candidate intervals and roots for optional follow-up, without images. Screen local change, relation, view-shift or ambiguity candidates by dimension. Recovery and example: observer_guide(change_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "dimension": {
+                  "type": "string",
+                  "enum": [
+                    "D2",
+                    "D3",
+                    "D4",
+                    "D5"
+                  ]
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "change_triggers",
+            "description": "Find source-linked change prompts from the P2-17 comparison chain. Shows investigated time brackets and abstentions without delivering images. Find P2-17 candidate brackets and abstentions for a local investigation. Recovery and example: observer_guide(change_triggers).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "claim_verify",
+            "description": "Independently re-decode cited originals and crop parents, and compare source PNG SHA, PTS and dimensions. A verified parent does not verify crop pixels or semantic support. Independently re-decode original citations or crop parents to check source, dimensions and pixels. Recovery and example: observer_guide(claim_verify).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "revision_id": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "compare_object_views",
+            "description": "Compare exact native-pixel ROIs. In direct mode use one or more prototypes or saved reference IDs. In A/B mode set mode=ab and supply reference_a and reference_b separately; samples are only test views. Findings are 2D and may abstain. Use direct mode to compare object ROIs. Use A/B only with distinct reference_a and reference_b views, plus separate samples. Recovery and example: observer_guide(compare_object_views).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "mode": {
+                  "type": "string",
+                  "enum": [
+                    "direct",
+                    "ab"
+                  ]
+                },
+                "reference_a": {
+                  "type": "object",
+                  "properties": {
+                    "pts": {
+                      "type": "integer"
+                    },
+                    "native_xywh": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  },
+                  "required": [
+                    "pts",
+                    "native_xywh"
+                  ],
+                  "description": "Fixed A reference, not a sample."
+                },
+                "reference_b": {
+                  "type": "object",
+                  "properties": {
+                    "pts": {
+                      "type": "integer"
+                    },
+                    "native_xywh": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  },
+                  "required": [
+                    "pts",
+                    "native_xywh"
+                  ],
+                  "description": "Fixed B reference, not a sample."
+                },
+                "prototypes": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "pts": {
+                        "type": "integer"
+                      },
+                      "native_xywh": {
+                        "type": "array",
+                        "items": {
+                          "type": "integer"
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      }
+                    },
+                    "required": [
+                      "pts",
+                      "native_xywh"
+                    ]
+                  },
+                  "description": "Direct references, or legacy ordered A/B with ab_comparison."
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "reference_view_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "samples": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "pts": {
+                        "type": "integer"
+                      },
+                      "native_xywh": {
+                        "type": "array",
+                        "items": {
+                          "type": "integer"
+                        },
+                        "minItems": 4,
+                        "maxItems": 4
+                      }
+                    },
+                    "required": [
+                      "pts",
+                      "native_xywh"
+                    ]
+                  },
+                  "description": "Views to test against the fixed references; never used as references automatically."
+                },
+                "ab_comparison": {
+                  "type": "boolean",
+                  "description": "Legacy mode switch; prefer mode=ab."
+                }
+              },
+              "required": [
+                "samples"
+              ]
+            }
+          },
+          {
+            "name": "delivery_request",
+            "description": "Deliver exact original frames from the open video at native resolution. Identify frames by the frame_id or integer pts that catalog_search returned, and state the observable need the comparison serves. Each call returns the real PNG frames. Inspect specific original frames when you already have exact PTS or known frame IDs. Recovery and example: observer_guide(delivery_request).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "frame_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  },
+                  "description": "Frame identifiers from catalog_search. At most 8 per call."
+                },
+                "pts": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  },
+                  "description": "Integer source PTS values from catalog_search. At most 8 per call."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "What comparison or view this observation needs, for example \"compare cup presence before and after the pan\". A tool request alone is not an observable need."
+                }
+              },
+              "required": [
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "evidence_crop",
+            "description": "Crop or magnify a region of a previously received original. The derived PNG has a separate ID, coordinates and parent evidence ID. It is not a newly watched original. Magnify a native rectangle inside an already delivered original to check localized details. Recovery and example: observer_guide(evidence_crop).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "evidence_id": {
+                  "type": "string"
+                },
+                "native_xywh": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 4,
+                  "maxItems": 4
+                },
+                "scale": {
+                  "type": "number"
+                },
+                "reason": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "evidence_id",
+                "native_xywh",
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "evidence_detail",
+            "description": "Read any field of a saved tool result, losslessly and in pages. Start at path=[] and follow field names or array indices. No cumulative query limit. Get saved full calculation data when a compact result omits coordinates or comparisons. Recovery and example: observer_guide(evidence_detail).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "result_ref": {
+                  "type": "string"
+                },
+                "path": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "result_ref"
+              ]
+            }
+          },
+          {
+            "name": "evidence_graph",
+            "description": "Follow a catalogue frame through directly recorded comparisons and shared evidence roots. Edges carry scope and are only navigation. No images. Follow direct comparison and common evidence-root links from a catalogue frame. Recovery and example: observer_guide(evidence_graph).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "frame_id": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "frame_id"
+              ]
+            }
+          },
+          {
+            "name": "evidence_list",
+            "description": "List the evidence ids this session actually holds for the open video, one per delivered frame. Cite these in important visual claims. Re-citing an id costs nothing and does not re-deliver the image; only frames already delivered have an id. Recover IDs of actual original receipts before making a citation. Recovery and example: observer_guide(evidence_list).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                }
+              }
+            }
+          },
+          {
+            "name": "evidence_reference",
+            "description": "Inspect citation type, source time, parent original and allowed support scope. Citation membership alone does not establish any claim. Clarify original, derived, text, computed or external citation type and supported scope. Recovery and example: observer_guide(evidence_reference).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "ids"
+              ]
+            }
+          },
+          {
+            "name": "evidence_routes",
+            "description": "Find linked catalogue and local figure evidence, original and crop receipts, objects, states, revisions and text by source time. Filter by candidate, revision or root. Compare two times by nomination roles or follow graph neighbors. Results retain their support boundary. Find original and crop receipts, candidate views, saved relations, states, observations and timed clues. Recovery and example: observer_guide(evidence_routes). Use optional amr_node_id to focus on a known tree node.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "anchor_pts": {
+                  "type": "integer"
+                },
+                "hops": {
+                  "type": "integer"
+                },
+                "root": {
+                  "type": "string"
+                },
+                "relation": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "string"
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "revision_id": {
+                  "type": "string"
+                },
+                "compare_to_pts": {
+                  "type": "integer"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "channel": {
+                  "type": "string",
+                  "enum": [
+                    "catalogue",
+                    "original",
+                    "derived",
+                    "ocr",
+                    "asr",
+                    "subtitle",
+                    "semantic",
+                    "computed",
+                    "object",
+                    "state",
+                    "observation",
+                    "graph"
+                  ]
+                },
+                "amr_node_id": {
+                  "type": "string"
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "evidence_search",
+            "description": "Search nominated evidence by root, dimension, region, image-space relationship or role. A metadata match is not a verified object/action. Use delivery_request to see originals. Find nominated roots, regions, dimension roles or measurement relations in a range. Recovery and example: observer_guide(evidence_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "dimension": {
+                  "type": "string"
+                },
+                "root": {
+                  "type": "string"
+                },
+                "region": {
+                  "type": "string"
+                },
+                "relationship": {
+                  "type": "string"
+                },
+                "role": {
+                  "type": "string"
+                },
+                "xywh_analysis": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 4,
+                  "maxItems": 4,
+                  "description": "Region of interest in analysis image pixels, as x,y,width,height."
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "exit_plan_mode",
+            "description": "Use only in plan mode. Present your plan for the user's review and, on approval, leave plan mode. The user may approve (carry out the plan from your next step) or keep planning — their feedback comes back in the tool result; revise and present again.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "plan": {
+                  "type": "string",
+                  "description": "The complete plan, as markdown, starting with a # heading that names it."
+                }
+              },
+              "required": [
+                "plan"
+              ]
+            }
+          },
+          {
+            "name": "external_source",
+            "description": "Record that a conclusion came from a computation outside the image tools (shell, ffmpeg, hashing, diffing), and state what it can and cannot support. Pixel measurement can establish hashes, frame indices and brightness; it cannot establish object action, contact, intent or causality. Claims about those still need a delivered image. Preserve a declared measurement from another tool when it matters to a claim. Recovery and example: observer_guide(external_source).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "tool": {
+                  "type": "string",
+                  "description": "Tool used, for example ops_bash."
+                },
+                "purpose": {
+                  "type": "string",
+                  "description": "What the computation was for."
+                },
+                "supports": {
+                  "type": "string",
+                  "description": "What it actually establishes, for example \"frames 65-67 differ from frame 0\"."
+                }
+              },
+              "required": [
+                "tool",
+                "purpose",
+                "supports"
+              ]
+            }
+          },
+          {
+            "name": "frame_ocr",
+            "description": "Read printed text from one exact source frame. OCR output is timed metadata with native coordinates, and may be wrong. Use original images for visual claims. Read small printed labels at a particular original PTS; use a crop for visual validation. Recovery and example: observer_guide(frame_ocr).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts": {
+                  "type": "integer"
+                },
+                "language": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "pts"
+              ]
+            }
+          },
+          {
+            "name": "object_candidate",
+            "description": "Keep or list local object candidate views at exact PTS and native rectangles. A label may have multiple prototypes and recurrence, replacement or conflict hypotheses. This does not merge physical identities. Save source-stamped views, recurrence hypotheses or conflicting evidence under a local candidate. Recovery and example: observer_guide(object_candidate).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "add",
+                    "list"
+                  ]
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "identity_id": {
+                  "type": "string"
+                },
+                "label": {
+                  "type": "string"
+                },
+                "view": {
+                  "type": "object",
+                  "properties": {
+                    "pts": {
+                      "type": "integer"
+                    },
+                    "native_xywh": {
+                      "type": "array",
+                      "items": {
+                        "type": "integer"
+                      },
+                      "minItems": 4,
+                      "maxItems": 4
+                    }
+                  },
+                  "required": [
+                    "pts",
+                    "native_xywh"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "role": {
+                  "type": "string",
+                  "enum": [
+                    "prototype",
+                    "recurrence_candidate",
+                    "replacement_candidate",
+                    "conflict",
+                    "observed_view"
+                  ]
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          },
+          {
+            "name": "observation_coverage",
+            "description": "Report which source frames were actually delivered to this agent, from the delivery receipts rather than from intent. Distinguishes three states: the background was scanned, the catalogue nominated it, and this agent actually watched it. Query by time range and by zoom level. It never reports a whole-video unviewed ratio and never demands full coverage. Distinguish sampled, nominated and actually delivered time for a question. Recovery and example: observer_guide(observation_coverage).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                },
+                "zoom": {
+                  "type": "string",
+                  "enum": [
+                    "frames",
+                    "windows",
+                    "summary"
+                  ],
+                  "description": "frames lists each delivered source PTS; windows groups deliveries into contiguous passes; summary reports counts only. Defaults to windows."
+                },
+                "window_seconds": {
+                  "type": "number",
+                  "description": "Grouping width for the windows zoom, in seconds. Defaults to the sampling interval."
+                }
+              }
+            }
+          },
+          {
+            "name": "observation_dispute",
+            "description": "List or append a competing evidence interpretation on an immutable observation revision. It does not rewrite a finding. Use observation_record to revise after checking the alternatives. Read or register competing evidence for a particular immutable observation revision. Recovery and example: observer_guide(observation_dispute).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "revision_id": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "revision_id"
+              ]
+            }
+          },
+          {
+            "name": "observation_goal",
+            "description": "Record the observation goal for this session, or read the current ledger. A goal states what must be verified about the video; every later frame read and resample is filed against it, so an answer can show which evidence served which question. Name the evidence question or read the active purpose with empty arguments. Recovery and example: observer_guide(observation_goal).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "goal": {
+                  "type": "string",
+                  "description": "The observation goal to record. Omit to read the ledger instead of setting a goal."
+                }
+              }
+            }
+          },
+          {
+            "name": "observation_record",
+            "description": "List, create or revise an observation. Direct claims cite evidence IDs delivered in this session and video. Revisions preserve the old record and require its current revision ID. Add records when they help the task, with no fixed observation workflow. Create, list or revise a typed observation; append revisions when a claim changes. Recovery and example: observer_guide(observation_record).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "list",
+                    "create",
+                    "revise"
+                  ]
+                },
+                "observation_id": {
+                  "type": "string"
+                },
+                "supersedes_revision": {
+                  "type": "string"
+                },
+                "content": {
+                  "type": "string"
+                },
+                "kind": {
+                  "type": "string",
+                  "enum": [
+                    "direct",
+                    "inference",
+                    "unknown",
+                    "withdrawn"
+                  ]
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "claim_scope": {
+                  "type": "string",
+                  "enum": [
+                    "visual",
+                    "visual_region",
+                    "ocr_text",
+                    "transcribed_audio",
+                    "subtitle_text",
+                    "stream_metadata",
+                    "measurement",
+                    "external_statement"
+                  ]
+                },
+                "reason": {
+                  "type": "string"
+                },
+                "depends_on_revisions": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          },
+          {
+            "name": "observation_review",
+            "description": "Inspect revision histories, upstream dependencies, downstream affected revisions and conflicts. Optional final claims are checked for citation type, shared original roots, and stale revision links. Semantic contradiction requires review. Check a draft for stale revisions, open disputes, duplicated source roots and citation scopes. Recovery and example: observer_guide(observation_review).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "observation_id": {
+                  "type": "string"
+                },
+                "revision_id": {
+                  "type": "string"
+                },
+                "query": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "omitted_observation_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "final_claims": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "content": {
+                        "type": "string"
+                      },
+                      "evidence_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "revision_ids": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      },
+                      "claim_scope": {
+                        "type": "string"
+                      },
+                      "kind": {
+                        "type": "string",
+                        "enum": [
+                          "direct",
+                          "inference",
+                          "unknown"
+                        ]
+                      },
+                      "stated_details": {
+                        "type": "array",
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "required": [
+                      "content"
+                    ]
+                  }
+                }
+              },
+              "required": []
+            }
+          },
+          {
+            "name": "observer_guide",
+            "description": "Read the short observer overview, an optional workflow topic, or one tool example. No image or source access. Understand the whole system or a particular tool before unfamiliar work. Recovery and example: observer_guide(observer_guide).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "tool": {
+                  "type": "string"
+                },
+                "topic": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "name": "relation_figure2",
+            "description": "Inspect Figure 1 region information and Figure 2 measured image-plane relationships. Catalogue PTS use frozen analysis rasters and nomination evidence. At a reread PTS, use an original receipt and optionally supply comparison PTS or native regions. Measure Figure 1 region information and Figure 2 2D relationships at a nominated or reread PTS. Recovery and example: observer_guide(relation_figure2).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts": {
+                  "type": "integer"
+                },
+                "incremental": {
+                  "type": "boolean"
+                },
+                "context_pts": {
+                  "type": "array",
+                  "items": {
+                    "type": "integer"
+                  }
+                },
+                "regions_native": {
+                  "type": "array",
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 4,
+                    "maxItems": 4
+                  }
+                }
+              },
+              "required": [
+                "pts"
+              ]
+            }
+          },
+          {
+            "name": "semantic_search",
+            "description": "Search measured catalogue regions through the optional local CLIP model. Query in words. Returns text similarities and original PTS, without sending or changing the catalogue. Retrieve local CLIP suggestions from text when optional assets are configured. Recovery and example: observer_guide(semantic_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "query"
+              ]
+            }
+          },
+          {
+            "name": "source_resample",
+            "description": "Re-decode the original video over a chosen interval and deliver evenly spaced native frames. Use it where the index is too sparse or has no frame where the observation needs one. Frames come from the source file, never from earlier output. Reread the source at your chosen precision when coarse timing or coverage is insufficient. Recovery and example: observer_guide(source_resample).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Interval start in source seconds."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Interval end in source seconds; must be after start."
+                },
+                "count": {
+                  "type": "integer",
+                  "description": "Number of evenly spaced requests, paginated as needed. Defaults to 4."
+                },
+                "fps": {
+                  "type": "number",
+                  "description": "Requested sampling density in frames per second. Mutually exclusive with count."
+                },
+                "cursor": {
+                  "type": "integer",
+                  "description": "Use the returned next_cursor for the same range and sampling inputs."
+                },
+                "page_size": {
+                  "type": "integer",
+                  "description": "Transport page width of 1–8 originals. No cumulative limit."
+                },
+                "reason": {
+                  "type": "string",
+                  "description": "What this resample is meant to establish."
+                }
+              },
+              "required": [
+                "start",
+                "end",
+                "reason"
+              ]
+            }
+          },
+          {
+            "name": "state_chain",
+            "description": "Record or query timed candidate states and relationships, with source citations, earlier revisions and unknown gaps. Select by candidate, relationship, time or source root. No automatic object continuity between samples. Record or find source-cited states and relations across a candidate history. Recovery and example: observer_guide(state_chain).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "enum": [
+                    "add",
+                    "list"
+                  ]
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "related_candidate_id": {
+                  "type": "string"
+                },
+                "identity_id": {
+                  "type": "string"
+                },
+                "relationship": {
+                  "type": "string"
+                },
+                "phase": {
+                  "type": "string",
+                  "enum": [
+                    "initial",
+                    "change",
+                    "interaction",
+                    "final",
+                    "observation",
+                    "unknown"
+                  ]
+                },
+                "content": {
+                  "type": "string"
+                },
+                "pts": {
+                  "type": "integer"
+                },
+                "root": {
+                  "type": "string"
+                },
+                "evidence_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "revision_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "action"
+              ]
+            }
+          },
+          {
+            "name": "video_open",
+            "description": "Index a local video into a reusable keyframe catalogue and bind it to this session. Re-opening the same file reuses the cached index. Later frame arguments must use the frame_id or pts values that this session catalogue tools returned. Bind a local source and construct or resume its source-versioned catalogue. Recovery and example: observer_guide(video_open).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "description": "Absolute path to a local video file that ffmpeg can decode."
+                }
+              },
+              "required": [
+                "path"
+              ]
+            }
+          },
+          {
+            "name": "video_text_search",
+            "description": "Find embedded subtitle text or optional local ASR in the video time range. Source type is labelled separately from visual evidence. Search embedded subtitle or optional ASR tracks by source time and text. Recovery and example: observer_guide(video_text_search).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number"
+                },
+                "end": {
+                  "type": "number"
+                },
+                "cursor": {
+                  "type": "integer"
+                },
+                "page_size": {
+                  "type": "integer"
+                },
+                "channel": {
+                  "type": "string",
+                  "enum": [
+                    "subtitle",
+                    "asr"
+                  ]
+                },
+                "query": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "channel"
+              ]
+            }
+          },
+          {
+            "name": "visual_compare",
+            "description": "Compute independent 2D geometry, registered local residual, image quality and photometry for two exact PTS. Candidate correspondence does not establish identity, and no match leaves identity unknown. Compare two originals for concurrent hypotheses: phase, SIFT, photometry and registered residual. Recovery and example: observer_guide(visual_compare).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "pts_a": {
+                  "type": "integer"
+                },
+                "pts_b": {
+                  "type": "integer"
+                },
+                "include_matches": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "pts_a",
+                "pts_b"
+              ]
+            }
+          },
+          {
+            "name": "wave_query",
+            "description": "Query navigation cues derived from adjacent catalogued frames: where the measured counts rise, fall or plateau, where a relation signature changed, and which intervals were never observed. Returns no images and asserts no event. A cue is a reason to look at the original frames, never a finding. Look for discrete changes or candidate gaps to decide where to inspect. Recovery and example: observer_guide(wave_query).",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "start": {
+                  "type": "number",
+                  "description": "Earliest source second. Defaults to the video start."
+                },
+                "end": {
+                  "type": "number",
+                  "description": "Latest source second. Defaults to the video end."
+                },
+                "signal": {
+                  "type": "string",
+                  "enum": [
+                    "all",
+                    "rise",
+                    "fall",
+                    "plateau",
+                    "equal_height_change",
+                    "peak",
+                    "gap",
+                    "transition"
+                  ],
+                  "description": "all returns ranked cues; rise and fall select count changes on either axis; plateau selects an unchanged relation count; equal_height_change selects a signature change at an unchanged count; peak selects a local maximum; gap selects unobserved intervals; transition is accepted for compatibility and currently yields no cues."
+                },
+                "cursor": {
+                  "type": "integer",
+                  "description": "Zero-based page offset. Defaults to 0."
+                },
+                "page_size": {
+                  "type": "integer",
+                  "description": "Cues per page, 1 to 30. Defaults to 12."
+                }
+              }
+            }
+          }
+        ]
+      },
+      "reason": "initial"
+    }
+  },
+  {
+    "type": "request/context",
+    "seq": 11,
+    "time": 1795827848656,
+    "data": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000,
+      "systemPromptUpdate": "in-history"
+    }
+  },
+  {
+    "type": "session/title",
+    "seq": 12,
+    "time": 1795827848659,
+    "data": {
+      "title": "Open the assigned source D:/codex/p1-tra",
+      "messageSeqs": [
+        8
+      ],
+      "source": {
+        "kind": "fallback"
+      }
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 13,
+    "time": 1795827851678,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_Jz36Djfx7PzUMZDIy27V7469",
+            "name": "video_open",
+            "arguments": "{\"path\": \"D:/codex/p1-transition/dacf_round6/independent/source.mp4\"}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_01_OzJ8xHln99r4DV3kVeJw7399",
+            "name": "observation_goal",
+            "arguments": "{\"goal\": \"Tool-operation check: catalog a frame in 2.0–2.4 s, retrieve comparison neighbours, sample exact tick 25600 plus a distinct original in that interval, derive one small in-bounds crop, recover its parent/scope and paired geometric comparison, and recover evidence through the joint index. Keep point/plane fits, physical identity, and contact distinct.\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "6cee4a5b-9179-4795-bbbe-a9d687d321bb"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "f554405c-a11b-4f1e-97c0-949169d0f222"
+      },
+      "usage": {
+        "inputTokens": 7706,
+        "outputTokens": 277,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "totalTokens": 7983
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 14,
+    "time": 1795827851680,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_00_Jz36Djfx7PzUMZDIy27V7469",
+      "name": "video_open",
+      "arguments": "{\"path\": \"D:/codex/p1-transition/dacf_round6/independent/source.mp4\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 15,
+    "time": 1795827856331,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_Jz36Djfx7PzUMZDIy27V7469"
+        },
+        "toolCallId": "call_00_Jz36Djfx7PzUMZDIy27V7469",
+        "content": [
+          {
+            "type": "text",
+            "text": "Video bound: 12s, 480x272, 300 source frames, 39 catalogued keyframes from 61 sampled at 5 fps, full density. Nominations D1:33 D2:58 D3:31 D5:6 D6:8. Times are source PTS seconds (time_base 1/12800). Built a new index.\nUse the catalogue, wave and unviewed axis to navigate. Figure 1 summarizes observed regions; Figure 2 measures projected relationships. Exact original reads can use any valid PTS or your chosen interval and density. Candidate views, state chains and revision review connect receipts without proving physical identity. Originals, crops, calculations and text clues have different support. Choose your own evidence, tools and stopping point. Call observer_guide with a tool name or topic for examples and recovery."
+          }
+        ],
+        "isError": false,
+        "id": "22d3b072-5faf-4b60-a2e7-a82e3841c823"
+      }
+    },
+    "sourceEventSeqs": [
+      14
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 16,
+    "time": 1795827856331,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "callId": "call_01_OzJ8xHln99r4DV3kVeJw7399",
+      "name": "observation_goal",
+      "arguments": "{\"goal\": \"Tool-operation check: catalog a frame in 2.0–2.4 s, retrieve comparison neighbours, sample exact tick 25600 plus a distinct original in that interval, derive one small in-bounds crop, recover its parent/scope and paired geometric comparison, and recover evidence through the joint index. Keep point/plane fits, physical identity, and contact distinct.\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 17,
+    "time": 1795827856341,
+    "data": {
+      "turn": 1,
+      "step": 1,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_01_OzJ8xHln99r4DV3kVeJw7399"
+        },
+        "toolCallId": "call_01_OzJ8xHln99r4DV3kVeJw7399",
+        "content": [
+          {
+            "type": "text",
+            "text": "Goal: Tool-operation check: catalog a frame in 2.0–2.4 s, retrieve comparison neighbours, sample exact tick 25600 plus a distinct original in that interval, derive one small in-bounds crop, recover its parent/scope and paired geometric comparison, and recover evidence through the joint index. Keep point/plane fits, physical identity, and contact distinct.\nOpened observation task task-mwzpje8g-nlwi. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted."
+          }
+        ],
+        "isError": false,
+        "id": "0308f60d-610f-4119-9763-26108b5aa9c7"
+      }
+    },
+    "sourceEventSeqs": [
+      16
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 18,
+    "time": 1795827856342,
+    "data": {
+      "turn": 1,
+      "step": 1
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 19,
+    "time": 1795827856354,
+    "data": {
+      "turn": 1,
+      "step": 2
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 20,
+    "time": 1795827858362,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_jD9HhEdIR78zf6WzGz9w2713",
+            "name": "catalog_search",
+            "arguments": "{\"start\": 2, \"end\": 2.4, \"mode\": \"overview\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "21cedcd2-9158-4232-9969-74bd8c3efd0d"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "fcbb20e5-a49e-4542-bc32-663f14377327"
+      },
+      "usage": {
+        "inputTokens": 376,
+        "outputTokens": 103,
+        "cacheReadTokens": 7936,
+        "cacheWriteTokens": 0,
+        "totalTokens": 8415
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 21,
+    "time": 1795827858363,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "callId": "call_00_jD9HhEdIR78zf6WzGz9w2713",
+      "name": "catalog_search",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"mode\": \"overview\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 22,
+    "time": 1795827858370,
+    "data": {
+      "turn": 1,
+      "step": 2,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_jD9HhEdIR78zf6WzGz9w2713"
+        },
+        "toolCallId": "call_00_jD9HhEdIR78zf6WzGz9w2713",
+        "content": [
+          {
+            "type": "text",
+            "text": "3 frame(s) in 2-2.4s.\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800 | 2s pts=25600 source_frame=50 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800 | 2.2s pts=28160 source_frame=55 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:60:30720:1/12800 | 2.4s pts=30720 source_frame=60 | sampled, not nominated\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes."
+          }
+        ],
+        "isError": false,
+        "id": "22e815d1-e355-4d33-bf2c-91781e564445"
+      }
+    },
+    "sourceEventSeqs": [
+      21
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 23,
+    "time": 1795827858370,
+    "data": {
+      "turn": 1,
+      "step": 2
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 24,
+    "time": 1795827858379,
+    "data": {
+      "turn": 1,
+      "step": 3
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 25,
+    "time": 1795827861702,
+    "data": {
+      "turn": 1,
+      "step": 3,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_2toC7mSmk1mbrC2R3X2A6598",
+            "name": "evidence_graph",
+            "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_01_3NMp0i1BjzndmvogKCKQ0841",
+            "name": "delivery_request",
+            "arguments": "{\"pts\": [25600, 28160], \"reason\": \"Read the exact 2.0 s tick and a distinct 2.2 s sample in the requested interval to support one localized crop and later paired geometry comparison.\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "e0fe02d0-1a95-4d6f-bd01-ba6e37146ea9"
+              },
+              {
+                "type": "tool-call"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "f9982626-8dd4-4660-ad0f-1bdadd6152ac"
+      },
+      "usage": {
+        "inputTokens": 402,
+        "outputTokens": 322,
+        "cacheReadTokens": 8320,
+        "cacheWriteTokens": 0,
+        "totalTokens": 9044
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 26,
+    "time": 1795827861703,
+    "data": {
+      "turn": 1,
+      "step": 3,
+      "callId": "call_00_2toC7mSmk1mbrC2R3X2A6598",
+      "name": "evidence_graph",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 27,
+    "time": 1795827861711,
+    "data": {
+      "turn": 1,
+      "step": 3,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_2toC7mSmk1mbrC2R3X2A6598"
+        },
+        "toolCallId": "call_00_2toC7mSmk1mbrC2R3X2A6598",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph."
+          }
+        ],
+        "isError": true,
+        "id": "a05ddc6d-3d06-4d8a-a764-aff5324e52dc"
+      }
+    },
+    "sourceEventSeqs": [
+      26
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 28,
+    "time": 1795827861712,
+    "data": {
+      "turn": 1,
+      "step": 3,
+      "callId": "call_01_3NMp0i1BjzndmvogKCKQ0841",
+      "name": "delivery_request",
+      "arguments": "{\"pts\": [25600, 28160], \"reason\": \"Read the exact 2.0 s tick and a distinct 2.2 s sample in the requested interval to support one localized crop and later paired geometry comparison.\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 29,
+    "time": 1795827862671,
+    "data": {
+      "turn": 1,
+      "step": 3,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_01_3NMp0i1BjzndmvogKCKQ0841"
+        },
+        "toolCallId": "call_01_3NMp0i1BjzndmvogKCKQ0841",
+        "content": [
+          {
+            "type": "text",
+            "text": "Delivered 2 original frame(s) at native 480x272 from source fe1ad0f32d21db97.\n1. 2s pts=25600 source_frame=50 480x272 evidence_id=ev-726f73fe6e4e (off-index: sampled but never nominated)\n2. 2.2s pts=28160 source_frame=55 480x272 evidence_id=ev-bd7d53dd35c8 (off-index: sampled but never nominated)\nObservable need: Read the exact 2.0 s tick and a distinct 2.2 s sample in the requested interval to support one localized crop and later paired geometry comparison.\nThese are discrete samples; a gap between two frames is unobserved, not a transition."
+          },
+          {
+            "type": "image",
+            "attachment": {
+              "attachmentId": "sha256:86dd6c666b3f19a7ecf9bbfebcc65c67e1c84501a8ce1cbfffc4326f0afaf19e",
+              "mediaType": "image/png",
+              "bytes": 100975,
+              "width": 480,
+              "height": 272,
+              "name": "frame_50.png"
+            }
+          },
+          {
+            "type": "image",
+            "attachment": {
+              "attachmentId": "sha256:86dd6c666b3f19a7ecf9bbfebcc65c67e1c84501a8ce1cbfffc4326f0afaf19e",
+              "mediaType": "image/png",
+              "bytes": 100975,
+              "width": 480,
+              "height": 272,
+              "name": "frame_55.png"
+            }
+          }
+        ],
+        "isError": false,
+        "id": "8ffd4263-5baf-4148-8dbb-e29102a1431f"
+      }
+    },
+    "sourceEventSeqs": [
+      28
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 30,
+    "time": 1795827862672,
+    "data": {
+      "turn": 1,
+      "step": 3
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 31,
+    "time": 1795827862681,
+    "data": {
+      "turn": 1,
+      "step": 4
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 32,
+    "time": 1795827865530,
+    "data": {
+      "turn": 1,
+      "step": 4,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_jQfJOJ42xbZGPsDahCky8762",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"evidence_graph\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "000abf6b-e326-4982-9d75-71fff341d47d"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "6231336e-a0b7-43e9-9806-4b7e6d749540"
+      },
+      "usage": {
+        "inputTokens": 1049,
+        "outputTokens": 236,
+        "cacheReadTokens": 8960,
+        "cacheWriteTokens": 0,
+        "totalTokens": 10245
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 33,
+    "time": 1795827865531,
+    "data": {
+      "turn": 1,
+      "step": 4,
+      "callId": "call_00_jQfJOJ42xbZGPsDahCky8762",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"evidence_graph\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 34,
+    "time": 1795827865536,
+    "data": {
+      "turn": 1,
+      "step": 4,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_jQfJOJ42xbZGPsDahCky8762"
+        },
+        "toolCallId": "call_00_jQfJOJ42xbZGPsDahCky8762",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"evidence_graph\",\"when\":\"Follow direct comparison and common evidence-root links from a catalogue frame.\",\"example\":{\"frame_id\":\"$catalog_id\",\"page_size\":4},\"recovery\":\"Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts.\",\"related\":\"evidence_routes\",\"boundary\":\"Navigation edge provenance; common roots are dependent evidence.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "ce73aaf3-e399-4c2d-9c64-bc2b180ce403"
+      }
+    },
+    "sourceEventSeqs": [
+      33
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 35,
+    "time": 1795827865537,
+    "data": {
+      "turn": 1,
+      "step": 4
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 36,
+    "time": 1795827865545,
+    "data": {
+      "turn": 1,
+      "step": 5
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 37,
+    "time": 1795827868489,
+    "data": {
+      "turn": 1,
+      "step": 5,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_SjRntu3WrtAMp8LEwVck8327",
+            "name": "evidence_graph",
+            "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"cursor\": 0, \"page_size\": 8}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "34e4215d-2d1b-4992-af4d-d9ece6749318"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "d5fed30f-0ae4-45bb-a3fe-5f8a1f385ba2"
+      },
+      "usage": {
+        "inputTokens": 134,
+        "outputTokens": 217,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "totalTokens": 10591
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 38,
+    "time": 1795827868490,
+    "data": {
+      "turn": 1,
+      "step": 5,
+      "callId": "call_00_SjRntu3WrtAMp8LEwVck8327",
+      "name": "evidence_graph",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"cursor\": 0, \"page_size\": 8}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 39,
+    "time": 1795827868498,
+    "data": {
+      "turn": 1,
+      "step": 5,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_SjRntu3WrtAMp8LEwVck8327"
+        },
+        "toolCallId": "call_00_SjRntu3WrtAMp8LEwVck8327",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph."
+          }
+        ],
+        "isError": true,
+        "id": "f2fe940c-0ec4-4442-bcfc-1857c77adb93"
+      }
+    },
+    "sourceEventSeqs": [
+      38
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 40,
+    "time": 1795827868498,
+    "data": {
+      "turn": 1,
+      "step": 5
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 41,
+    "time": 1795827868506,
+    "data": {
+      "turn": 1,
+      "step": 6
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 42,
+    "time": 1795827872677,
+    "data": {
+      "turn": 1,
+      "step": 6,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_etWVWlRzkLZJy6aSLjIF2064",
+            "name": "evidence_routes",
+            "arguments": "{\"anchor_pts\": 25600, \"compare_to_pts\": 28160, \"hops\": 1, \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "354caa56-f48e-45a1-93b7-026b6e2ebe90"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "90b698b9-363a-4f79-8458-865d06490ec7"
+      },
+      "usage": {
+        "inputTokens": 155,
+        "outputTokens": 348,
+        "cacheReadTokens": 10496,
+        "cacheWriteTokens": 0,
+        "totalTokens": 10999
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 43,
+    "time": 1795827872677,
+    "data": {
+      "turn": 1,
+      "step": 6,
+      "callId": "call_00_etWVWlRzkLZJy6aSLjIF2064",
+      "name": "evidence_routes",
+      "arguments": "{\"anchor_pts\": 25600, \"compare_to_pts\": 28160, \"hops\": 1, \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 44,
+    "time": 1795827872690,
+    "data": {
+      "turn": 1,
+      "step": 6,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_etWVWlRzkLZJy6aSLjIF2064"
+        },
+        "toolCallId": "call_00_etWVWlRzkLZJy6aSLjIF2064",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[{\"channel\":\"catalogue\",\"start\":0,\"end\":0,\"pts\":0,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:0:0:1/12800\",\"roots\":[\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:0:0:1/12800\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:0:0:1/12800\"],\"label\":\"endpoint\",\"relation\":null,\"analysis_window\":0,\"support\":\"nomination and image-plane measurement\"},{\"channel\":\"catalogue\",\"start\":1.8,\"end\":1.8,\"pts\":23040,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"roots\":[\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\"],\"label\":\"coverage_anchor\",\"relation\":null,\"analysis_window\":0,\"support\":\"nomination and image-plane measurement\"},{\"channel\":\"original\",\"start\":2,\"end\":2,\"pts\":25600,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"citation\":\"ev-726f73fe6e4e\",\"roots\":[\"ev-726f73fe6e4e\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"},{\"channel\":\"original\",\"start\":2.2,\"end\":2.2,\"pts\":28160,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\",\"citation\":\"ev-bd7d53dd35c8\",\"roots\":[\"ev-bd7d53dd35c8\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"}],\"cursor\":0,\"total\":138,\"next_cursor\":4,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"nomination_comparison\":{\"anchor_pts\":25600,\"comparison_pts\":28160,\"at_anchor\":[],\"at_comparison\":[],\"recorded_figures\":{\"at_anchor\":[],\"at_comparison\":[]},\"additional_roles_at_comparison\":[],\"scope\":\"Metadata comparison only. Identical roles or roots do not make distinct source times redundant. Unlisted roles are unassessed or unnominated.\"},\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-b067ba2e5309334e519dfdfdf0e677f0ea0361412cff3e68d4b77fe49e47d254\",\"returned_in_full_result\":20}"
+          }
+        ],
+        "isError": false,
+        "id": "c10a8378-049b-42eb-ba99-11b1c6a9f4c8"
+      }
+    },
+    "sourceEventSeqs": [
+      43
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 45,
+    "time": 1795827872690,
+    "data": {
+      "turn": 1,
+      "step": 6
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 46,
+    "time": 1795827872700,
+    "data": {
+      "turn": 1,
+      "step": 7
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 47,
+    "time": 1795827877304,
+    "data": {
+      "turn": 1,
+      "step": 7,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_H7olTrN2Izr3U9uHiBfe2868",
+            "name": "evidence_routes",
+            "arguments": "{\"start\": 2, \"end\": 2.4, \"channel\": \"catalogue\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "e31f7b14-7762-46d6-ac9a-57945a04c34a"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "0debd171-4c7b-4d7a-9eaf-e6eff8127681"
+      },
+      "usage": {
+        "inputTokens": 1152,
+        "outputTokens": 608,
+        "cacheReadTokens": 10880,
+        "cacheWriteTokens": 0,
+        "totalTokens": 12640
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 48,
+    "time": 1795827877305,
+    "data": {
+      "turn": 1,
+      "step": 7,
+      "callId": "call_00_H7olTrN2Izr3U9uHiBfe2868",
+      "name": "evidence_routes",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"channel\": \"catalogue\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 49,
+    "time": 1795827877315,
+    "data": {
+      "turn": 1,
+      "step": 7,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_H7olTrN2Izr3U9uHiBfe2868"
+        },
+        "toolCallId": "call_00_H7olTrN2Izr3U9uHiBfe2868",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-d3288793f77abd264221d4cb49b4431f1db6aa2ceeda062602eb9538a5f8ae2a\",\"returned_in_full_result\":0}"
+          }
+        ],
+        "isError": false,
+        "id": "377bb55a-0030-4eef-aa6b-4e4205975669"
+      }
+    },
+    "sourceEventSeqs": [
+      48
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 50,
+    "time": 1795827877316,
+    "data": {
+      "turn": 1,
+      "step": 7
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 51,
+    "time": 1795827877325,
+    "data": {
+      "turn": 1,
+      "step": 8
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 52,
+    "time": 1795827883447,
+    "data": {
+      "turn": 1,
+      "step": 8,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_yLjzv4YDK2AxLK2wepla3692",
+            "name": "evidence_crop",
+            "arguments": "{\"evidence_id\": \"ev-726f73fe6e4e\", \"native_xywh\": [384, 184, 40, 40], \"scale\": 4, \"reason\": \"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "f614f864-cac4-407c-8474-a8efad70eafa"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "9617a322-cd80-4a52-b9f7-d594139c7f8a"
+      },
+      "usage": {
+        "inputTokens": 270,
+        "outputTokens": 899,
+        "cacheReadTokens": 12544,
+        "cacheWriteTokens": 0,
+        "totalTokens": 13713
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 53,
+    "time": 1795827883448,
+    "data": {
+      "turn": 1,
+      "step": 8,
+      "callId": "call_00_yLjzv4YDK2AxLK2wepla3692",
+      "name": "evidence_crop",
+      "arguments": "{\"evidence_id\": \"ev-726f73fe6e4e\", \"native_xywh\": [384, 184, 40, 40], \"scale\": 4, \"reason\": \"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 54,
+    "time": 1795827883807,
+    "data": {
+      "turn": 1,
+      "step": 8,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_yLjzv4YDK2AxLK2wepla3692"
+        },
+        "toolCallId": "call_00_yLjzv4YDK2AxLK2wepla3692",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"event\":\"derived_image\",\"derived_id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"parent_png_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"attachment_sha256\":\"5412ea96c6557fec1d81b455f84dc6507e4128c5fa4783d753c863427e394912\",\"video_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50,\"native_xywh\":[384,184,40,40],\"scale\":4,\"presentation\":\"derived_crop_png\",\"width\":160,\"height\":160,\"reason\":\"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\",\"at\":\"2026-11-28T01:04:43.793Z\"}"
+          },
+          {
+            "type": "image",
+            "attachment": {
+              "attachmentId": "sha256:5412ea96c6557fec1d81b455f84dc6507e4128c5fa4783d753c863427e394912",
+              "mediaType": "image/png",
+              "bytes": 22602,
+              "width": 160,
+              "height": 160,
+              "name": "crop_25600.png"
+            }
+          }
+        ],
+        "isError": false,
+        "id": "5dda4517-b014-41c9-846a-54182705ab16"
+      }
+    },
+    "sourceEventSeqs": [
+      53
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 55,
+    "time": 1795827883807,
+    "data": {
+      "turn": 1,
+      "step": 8
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 56,
+    "time": 1795827883817,
+    "data": {
+      "turn": 1,
+      "step": 9
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 57,
+    "time": 1795827887095,
+    "data": {
+      "turn": 1,
+      "step": 9,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_rNNweNq0C4C6ezLttuVi4441",
+            "name": "evidence_reference",
+            "arguments": "{\"ids\": [\"ev-726f73fe6e4e\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"]}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "e2eb8ffc-7bc1-4e77-9a97-967da7e00e60"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "40fbc491-9c2f-4dc9-989d-ee88628aa4a2"
+      },
+      "usage": {
+        "inputTokens": 676,
+        "outputTokens": 88,
+        "cacheReadTokens": 13696,
+        "cacheWriteTokens": 0,
+        "totalTokens": 14460
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 58,
+    "time": 1795827887096,
+    "data": {
+      "turn": 1,
+      "step": 9,
+      "callId": "call_00_rNNweNq0C4C6ezLttuVi4441",
+      "name": "evidence_reference",
+      "arguments": "{\"ids\": [\"ev-726f73fe6e4e\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"]}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 59,
+    "time": 1795827887105,
+    "data": {
+      "turn": 1,
+      "step": 9,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_rNNweNq0C4C6ezLttuVi4441"
+        },
+        "toolCallId": "call_00_rNNweNq0C4C6ezLttuVi4441",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[{\"id\":\"ev-726f73fe6e4e\",\"type\":\"original\",\"allowed_scopes\":[\"visual\",\"visual_region\"],\"pts\":25600,\"source_frame\":50,\"seconds\":2,\"time_base\":\"1/12800\",\"integrity\":\"source_receipt\"},{\"id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"type\":\"derived\",\"allowed_scopes\":[\"visual_region\"],\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"native_xywh\":[384,184,40,40],\"pts\":25600,\"source_frame\":50,\"seconds\":2,\"time_base\":\"1/12800\",\"integrity\":\"derived_receipt_with_parent\"}]}"
+          }
+        ],
+        "isError": false,
+        "id": "38c13ade-cc96-4226-aefa-9c4498562f44"
+      }
+    },
+    "sourceEventSeqs": [
+      58
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 60,
+    "time": 1795827887105,
+    "data": {
+      "turn": 1,
+      "step": 9
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 61,
+    "time": 1795827887114,
+    "data": {
+      "turn": 1,
+      "step": 10
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 62,
+    "time": 1795827890353,
+    "data": {
+      "turn": 1,
+      "step": 10,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_QkieR1FuvQiCw2VKyrZ70166",
+            "name": "visual_compare",
+            "arguments": "{\"pts_a\": 25600, \"pts_b\": 28160, \"include_matches\": true}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "a43b33ca-4fb5-4fb9-802e-655e1d67ce22"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "7485e0a4-0ac5-41eb-806e-a0d58d547fde"
+      },
+      "usage": {
+        "inputTokens": 308,
+        "outputTokens": 273,
+        "cacheReadTokens": 14336,
+        "cacheWriteTokens": 0,
+        "totalTokens": 14917
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 63,
+    "time": 1795827890354,
+    "data": {
+      "turn": 1,
+      "step": 10,
+      "callId": "call_00_QkieR1FuvQiCw2VKyrZ70166",
+      "name": "visual_compare",
+      "arguments": "{\"pts_a\": 25600, \"pts_b\": 28160, \"include_matches\": true}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 64,
+    "time": 1795827890764,
+    "data": {
+      "turn": 1,
+      "step": 10,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_QkieR1FuvQiCw2VKyrZ70166"
+        },
+        "toolCallId": "call_00_QkieR1FuvQiCw2VKyrZ70166",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"channels\":{\"sift\":{\"verified\":true,\"inlier_count\":23,\"reason\":\"geometrically_verified_local_correspondence\"},\"local\":{\"state\":\"unsupported\",\"region_count\":0},\"phase\":{\"registration_valid\":true,\"dx\":2.842170943040401e-14,\"dy\":-1.4210854715202004e-14,\"residual_mad\":0},\"photometry\":{\"supported\":false,\"reason\":\"no_meaningful_brightness_change\"},\"hsv_total_variation\":0,\"edge_xor_fraction_unregistered\":0},\"judgements\":[{\"claim\":\"direct_pair_local_appearance_correspondence\",\"state\":\"supported\",\"channel\":\"SIFT\",\"reason\":\"geometrically_verified_local_correspondence\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]},{\"claim\":\"2d_image_displacement\",\"state\":\"unsupported\",\"channel\":\"phase\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]},{\"claim\":\"locally_different_image_state_on_valid_overlap\",\"state\":\"unsupported\",\"channel\":\"aligned_residual\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]},{\"claim\":\"photometric_alternative\",\"state\":\"unsupported\",\"channel\":\"gain_offset\",\"evidence_roots\":[\"pair-00a7c238f4d41ea7a61f\"]}],\"coordinate_space\":{\"analysis_width\":320,\"analysis_height\":181,\"native_width\":480,\"native_height\":272,\"mapping\":\"(analysis_pixel + 0.5) * native_extent / analysis_extent - 0.5\"},\"unsupported_claims\":{\"count\":5,\"preview\":[\"physical identity\",\"world pose\",\"continuous motion\",\"contact\"]},\"provenance\":\"computed metadata from exact original source frames; zero images\",\"root\":\"pair-00a7c238f4d41ea7a61f\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"original\":[{\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50,\"png_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\"},{\"pts\":28160,\"seconds\":2.2,\"time_base\":\"1/12800\",\"source_frame\":55,\"png_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\"}],\"status\":\"completed\",\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "38b424a4-6628-4f50-ac06-fa55d0f85090"
+      }
+    },
+    "sourceEventSeqs": [
+      63
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 65,
+    "time": 1795827890765,
+    "data": {
+      "turn": 1,
+      "step": 10
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 66,
+    "time": 1795827890774,
+    "data": {
+      "turn": 1,
+      "step": 11
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 67,
+    "time": 1795827893198,
+    "data": {
+      "turn": 1,
+      "step": 11,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_Fbt7ASEjJlvMoim070SL9072",
+            "name": "evidence_routes",
+            "arguments": "{\"start\": 2, \"end\": 2.4, \"anchor_pts\": 25600, \"query\": \"crop\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "6b8e8055-3a24-4b1f-8f85-189a88eb84c3"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "cb284eba-507f-4c88-add4-9d23935b1229"
+      },
+      "usage": {
+        "inputTokens": 757,
+        "outputTokens": 200,
+        "cacheReadTokens": 14848,
+        "cacheWriteTokens": 0,
+        "totalTokens": 15805
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 68,
+    "time": 1795827893199,
+    "data": {
+      "turn": 1,
+      "step": 11,
+      "callId": "call_00_Fbt7ASEjJlvMoim070SL9072",
+      "name": "evidence_routes",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"anchor_pts\": 25600, \"query\": \"crop\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 69,
+    "time": 1795827893213,
+    "data": {
+      "turn": 1,
+      "step": 11,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_Fbt7ASEjJlvMoim070SL9072"
+        },
+        "toolCallId": "call_00_Fbt7ASEjJlvMoim070SL9072",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[{\"channel\":\"derived\",\"start\":2,\"end\":2,\"pts\":25600,\"label\":\"Derive one small in-bounds crop from the exact 2.0 s original around the red circular mark, for a localized view and parent/scope check.\",\"citation\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"roots\":[\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"ev-726f73fe6e4e\",\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"],\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"native_xywh\":[384,184,40,40],\"support\":\"derived crop of one delivered original\"}],\"cursor\":0,\"total\":1,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-b3a1583e99791b1a10f69944da801d7732c3f22659d3d17009757e0878961717\",\"returned_in_full_result\":1}"
+          }
+        ],
+        "isError": false,
+        "id": "eca94957-a449-42f5-b891-ac68230ec3bf"
+      }
+    },
+    "sourceEventSeqs": [
+      68
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 70,
+    "time": 1795827893213,
+    "data": {
+      "turn": 1,
+      "step": 11
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 71,
+    "time": 1795827893223,
+    "data": {
+      "turn": 1,
+      "step": 12
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 72,
+    "time": 1795827896995,
+    "data": {
+      "turn": 1,
+      "step": 12,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_x3OfYnzRUQwrDrlNHWSH8020",
+            "name": "evidence_graph",
+            "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "5d82996a-f3af-4306-8151-56a8852b49a5"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "b170ced7-ecf7-40e7-98b2-da02ab1663ac"
+      },
+      "usage": {
+        "inputTokens": 452,
+        "outputTokens": 370,
+        "cacheReadTokens": 15744,
+        "cacheWriteTokens": 0,
+        "totalTokens": 16566
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 73,
+    "time": 1795827896995,
+    "data": {
+      "turn": 1,
+      "step": 12,
+      "callId": "call_00_x3OfYnzRUQwrDrlNHWSH8020",
+      "name": "evidence_graph",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 74,
+    "time": 1795827897004,
+    "data": {
+      "turn": 1,
+      "step": 12,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_x3OfYnzRUQwrDrlNHWSH8020"
+        },
+        "toolCallId": "call_00_x3OfYnzRUQwrDrlNHWSH8020",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph."
+          }
+        ],
+        "isError": true,
+        "id": "e825ec9f-fbc0-4684-9229-92334fff29ea"
+      }
+    },
+    "sourceEventSeqs": [
+      73
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 75,
+    "time": 1795827897004,
+    "data": {
+      "turn": 1,
+      "step": 12
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 76,
+    "time": 1795827897012,
+    "data": {
+      "turn": 1,
+      "step": 13
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 77,
+    "time": 1795827900155,
+    "data": {
+      "turn": 1,
+      "step": 13,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_ctZ6DTreUvxe9lh0M6FI7098",
+            "name": "evidence_graph",
+            "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "cf44f8fa-b0eb-4d25-8439-48eb8f3a919f"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "be04539e-41f0-4127-aa55-7c10de936f96"
+      },
+      "usage": {
+        "inputTokens": 242,
+        "outputTokens": 235,
+        "cacheReadTokens": 16384,
+        "cacheWriteTokens": 0,
+        "totalTokens": 16861
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 78,
+    "time": 1795827900155,
+    "data": {
+      "turn": 1,
+      "step": 13,
+      "callId": "call_00_ctZ6DTreUvxe9lh0M6FI7098",
+      "name": "evidence_graph",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 79,
+    "time": 1795827900163,
+    "data": {
+      "turn": 1,
+      "step": 13,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_ctZ6DTreUvxe9lh0M6FI7098"
+        },
+        "toolCallId": "call_00_ctZ6DTreUvxe9lh0M6FI7098",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: frame_id is not in this catalogue Recovery: Use a full catalogue frame ID. For a reread-only PTS, use evidence_routes with anchor_pts. For an example, call observer_guide with tool=evidence_graph."
+          }
+        ],
+        "isError": true,
+        "id": "63fcda73-909c-474b-a70f-8586e557eb8f"
+      }
+    },
+    "sourceEventSeqs": [
+      78
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 80,
+    "time": 1795827900163,
+    "data": {
+      "turn": 1,
+      "step": 13
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 81,
+    "time": 1795827900171,
+    "data": {
+      "turn": 1,
+      "step": 14
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 82,
+    "time": 1795827903503,
+    "data": {
+      "turn": 1,
+      "step": 14,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_6ZGm6nPgZDoLonUP2dkp4186",
+            "name": "observer_guide",
+            "arguments": "{\"topic\": \"comparison\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "9f223f5f-9640-491b-a94a-bae5e4cef7fe"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "7ad67e03-bc4e-4cf5-91fc-1d148e8e7e2e"
+      },
+      "usage": {
+        "inputTokens": 153,
+        "outputTokens": 249,
+        "cacheReadTokens": 16768,
+        "cacheWriteTokens": 0,
+        "totalTokens": 17170
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 83,
+    "time": 1795827903503,
+    "data": {
+      "turn": 1,
+      "step": 14,
+      "callId": "call_00_6ZGm6nPgZDoLonUP2dkp4186",
+      "name": "observer_guide",
+      "arguments": "{\"topic\": \"comparison\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 84,
+    "time": 1795827903507,
+    "data": {
+      "turn": 1,
+      "step": 14,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_6ZGm6nPgZDoLonUP2dkp4186"
+        },
+        "toolCallId": "call_00_6ZGm6nPgZDoLonUP2dkp4186",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"topic\":\"comparison\",\"guide\":\"evidence_routes can compare nomination roles at two known PTS and show saved Figure 1/2 results. Distinct source times remain separately available. Use exact originals before deciding whether observations are complementary for the goal.\",\"workflow\":\"optional\"}"
+          }
+        ],
+        "isError": false,
+        "id": "87ff0a2b-c321-47cf-bd87-cdbcd0c887ee"
+      }
+    },
+    "sourceEventSeqs": [
+      83
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 85,
+    "time": 1795827903507,
+    "data": {
+      "turn": 1,
+      "step": 14
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 86,
+    "time": 1795827903515,
+    "data": {
+      "turn": 1,
+      "step": 15
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 87,
+    "time": 1795827907066,
+    "data": {
+      "turn": 1,
+      "step": 15,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_FceuiKy1446JaRiH8OVQ5305",
+            "name": "catalog_search",
+            "arguments": "{\"end\": 2.6, \"mode\": \"overview\", \"page_size\": 20, \"start\": 1.8}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "59457958-9235-4f05-b6ec-164ab41856b6"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "0009c2d1-5aa1-4844-bdc3-916bdb88e2ba"
+      },
+      "usage": {
+        "inputTokens": 215,
+        "outputTokens": 295,
+        "cacheReadTokens": 17024,
+        "cacheWriteTokens": 0,
+        "totalTokens": 17534
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 88,
+    "time": 1795827907066,
+    "data": {
+      "turn": 1,
+      "step": 15,
+      "callId": "call_00_FceuiKy1446JaRiH8OVQ5305",
+      "name": "catalog_search",
+      "arguments": "{\"end\": 2.6, \"mode\": \"overview\", \"page_size\": 20, \"start\": 1.8}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 89,
+    "time": 1795827907070,
+    "data": {
+      "turn": 1,
+      "step": 15,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_FceuiKy1446JaRiH8OVQ5305"
+        },
+        "toolCallId": "call_00_FceuiKy1446JaRiH8OVQ5305",
+        "content": [
+          {
+            "type": "text",
+            "text": "5 frame(s) in 1.8-2.6s.\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800 | 1.8s pts=23040 source_frame=45 | [D6] coverage_anchor\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800 | 2s pts=25600 source_frame=50 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800 | 2.2s pts=28160 source_frame=55 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:60:30720:1/12800 | 2.4s pts=30720 source_frame=60 | sampled, not nominated\nfe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:65:33280:1/12800 | 2.6s pts=33280 source_frame=65 | sampled, not nominated\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes."
+          }
+        ],
+        "isError": false,
+        "id": "da5dfbdc-0e38-4715-8c3f-a84cbb0390d2"
+      }
+    },
+    "sourceEventSeqs": [
+      88
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 90,
+    "time": 1795827907071,
+    "data": {
+      "turn": 1,
+      "step": 15
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 91,
+    "time": 1795827907078,
+    "data": {
+      "turn": 1,
+      "step": 16
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 92,
+    "time": 1795827911228,
+    "data": {
+      "turn": 1,
+      "step": 16,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_pfRlsbYuPeYlukToJbVl4885",
+            "name": "evidence_graph",
+            "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "31b30006-b7e4-4c7a-8ada-2965e6b987b1"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "4c9ca1f0-d019-4a61-a0cc-cf1b08ed8860"
+      },
+      "usage": {
+        "inputTokens": 578,
+        "outputTokens": 228,
+        "cacheReadTokens": 17408,
+        "cacheWriteTokens": 0,
+        "totalTokens": 18214
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 93,
+    "time": 1795827911228,
+    "data": {
+      "turn": 1,
+      "step": 16,
+      "callId": "call_00_pfRlsbYuPeYlukToJbVl4885",
+      "name": "evidence_graph",
+      "arguments": "{\"frame_id\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 94,
+    "time": 1795827911237,
+    "data": {
+      "turn": 1,
+      "step": 16,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_pfRlsbYuPeYlukToJbVl4885"
+        },
+        "toolCallId": "call_00_pfRlsbYuPeYlukToJbVl4885",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"anchor\":{\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"pts\":23040,\"seconds\":1.8,\"time_base\":\"1/12800\",\"source_frame\":45},\"metadata_only\":true,\"scope\":\"Measured 2D comparisons and shared roots, no physical identity.\",\"result_ref\":\"vo-a506fc08afe10e49be30c5b4b22941838fb798c5d4ab81c6c62fd9ec63c5a6da\",\"returned_in_full_result\":0}"
+          }
+        ],
+        "isError": false,
+        "id": "02f7b3ab-4d58-48a6-95ae-e27b01046dba"
+      }
+    },
+    "sourceEventSeqs": [
+      93
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 95,
+    "time": 1795827911237,
+    "data": {
+      "turn": 1,
+      "step": 16
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 96,
+    "time": 1795827911247,
+    "data": {
+      "turn": 1,
+      "step": 17
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 97,
+    "time": 1795827914772,
+    "data": {
+      "turn": 1,
+      "step": 17,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_uVeUqgYFb8ib4d4V2uJd2313",
+            "name": "evidence_routes",
+            "arguments": "{\"anchor_pts\": 25600, \"channel\": \"graph\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "8ae72ee7-917f-4567-9fdb-18dce0accf09"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "f94522cb-ad9f-4948-8201-a30f8cca9618"
+      },
+      "usage": {
+        "inputTokens": 223,
+        "outputTokens": 273,
+        "cacheReadTokens": 18176,
+        "cacheWriteTokens": 0,
+        "totalTokens": 18672
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 98,
+    "time": 1795827914773,
+    "data": {
+      "turn": 1,
+      "step": 17,
+      "callId": "call_00_uVeUqgYFb8ib4d4V2uJd2313",
+      "name": "evidence_routes",
+      "arguments": "{\"anchor_pts\": 25600, \"channel\": \"graph\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 99,
+    "time": 1795827914785,
+    "data": {
+      "turn": 1,
+      "step": 17,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_uVeUqgYFb8ib4d4V2uJd2313"
+        },
+        "toolCallId": "call_00_uVeUqgYFb8ib4d4V2uJd2313",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[{\"channel\":\"graph\",\"start\":1.8,\"end\":1.8,\"pts\":23040,\"label\":\"source_time_neighbor\",\"roots\":[],\"edge\":{\"from\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"to\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"kind\":\"source_time_neighbor\",\"roots\":[],\"cross_window\":false,\"depth\":1,\"endpoint\":{\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:45:23040:1/12800\",\"pts\":23040,\"seconds\":1.8,\"in_catalog\":true}},\"support\":\"navigation only; relation unknown\"},{\"channel\":\"graph\",\"start\":3,\"end\":3,\"pts\":38400,\"label\":\"source_time_neighbor\",\"roots\":[],\"edge\":{\"from\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"to\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:75:38400:1/12800\",\"kind\":\"source_time_neighbor\",\"roots\":[],\"cross_window\":false,\"depth\":1,\"endpoint\":{\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:75:38400:1/12800\",\"pts\":38400,\"seconds\":3,\"in_catalog\":true}},\"support\":\"navigation only; relation unknown\"}],\"cursor\":0,\"total\":2,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-671ecab9cef83302fec3ec57e38ecb6a28a71dcc72aa38b8a83b936021b35ad9\",\"returned_in_full_result\":2,\"optional_related_evidence\":{\"node_id\":\"rg0001\",\"kind\":\"paired_investigation\",\"bounds_seconds\":[3,3.2],\"status\":{\"S0\":\"stopped\",\"scope\":\"whole_source_policy\"},\"provenance\":\"overlap with an exact result or requested source PTS\",\"query\":{\"tool\":\"amr_query\",\"arguments\":{\"node_id\":\"rg0001\",\"detail\":\"node\"}}}}"
+          }
+        ],
+        "isError": false,
+        "id": "84ad3a49-4ba3-47e4-bd1b-d94168feaca3"
+      }
+    },
+    "sourceEventSeqs": [
+      98
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 100,
+    "time": 1795827914785,
+    "data": {
+      "turn": 1,
+      "step": 17
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 101,
+    "time": 1795827914793,
+    "data": {
+      "turn": 1,
+      "step": 18
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 102,
+    "time": 1795827922014,
+    "data": {
+      "turn": 1,
+      "step": 18,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_rudsXY6MINS55NiNPYp84435",
+            "name": "evidence_reference",
+            "arguments": "{\"ids\": [\"pair-00a7c238f4d41ea7a61f\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\", \"ev-bd7d53dd35c8\"]}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "06af0a79-366d-45b7-b13e-42b5be695553"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "647308cb-4a81-41ba-8508-4fc4e01acbce"
+      },
+      "usage": {
+        "inputTokens": 855,
+        "outputTokens": 979,
+        "cacheReadTokens": 18560,
+        "cacheWriteTokens": 0,
+        "totalTokens": 20394
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 103,
+    "time": 1795827922015,
+    "data": {
+      "turn": 1,
+      "step": 18,
+      "callId": "call_00_rudsXY6MINS55NiNPYp84435",
+      "name": "evidence_reference",
+      "arguments": "{\"ids\": [\"pair-00a7c238f4d41ea7a61f\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\", \"ev-bd7d53dd35c8\"]}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 104,
+    "time": 1795827922023,
+    "data": {
+      "turn": 1,
+      "step": 18,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_rudsXY6MINS55NiNPYp84435"
+        },
+        "toolCallId": "call_00_rudsXY6MINS55NiNPYp84435",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: Use an existing same-session, same-source evidence ID. Recovery: Use exact same-source IDs. For a crop, follow parent_evidence_id to the original. For an example, call observer_guide with tool=evidence_reference."
+          }
+        ],
+        "isError": true,
+        "id": "2fa4c39b-41b0-45af-9106-376dda2d9c8a"
+      }
+    },
+    "sourceEventSeqs": [
+      103
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 105,
+    "time": 1795827922024,
+    "data": {
+      "turn": 1,
+      "step": 18
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 106,
+    "time": 1795827922032,
+    "data": {
+      "turn": 1,
+      "step": 19
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 107,
+    "time": 1795827925412,
+    "data": {
+      "turn": 1,
+      "step": 19,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_rHNUJlHqUhUEUAiJxax52903",
+            "name": "evidence_reference",
+            "arguments": "{\"ids\": [\"pair-00a7c238f4d41ea7a61f\"]}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "70b932dc-1ca9-412d-8ff4-c4353469a626"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "fe3e8620-6c5c-4d99-978f-454dc5cf34a2"
+      },
+      "usage": {
+        "inputTokens": 231,
+        "outputTokens": 95,
+        "cacheReadTokens": 20224,
+        "cacheWriteTokens": 0,
+        "totalTokens": 20550
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 108,
+    "time": 1795827925413,
+    "data": {
+      "turn": 1,
+      "step": 19,
+      "callId": "call_00_rHNUJlHqUhUEUAiJxax52903",
+      "name": "evidence_reference",
+      "arguments": "{\"ids\": [\"pair-00a7c238f4d41ea7a61f\"]}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 109,
+    "time": 1795827925420,
+    "data": {
+      "turn": 1,
+      "step": 19,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_rHNUJlHqUhUEUAiJxax52903"
+        },
+        "toolCallId": "call_00_rHNUJlHqUhUEUAiJxax52903",
+        "content": [
+          {
+            "type": "text",
+            "text": "Error: Use an existing same-session, same-source evidence ID. Recovery: Use exact same-source IDs. For a crop, follow parent_evidence_id to the original. For an example, call observer_guide with tool=evidence_reference."
+          }
+        ],
+        "isError": true,
+        "id": "37e19eca-51ab-4ec9-b639-86aedce1b519"
+      }
+    },
+    "sourceEventSeqs": [
+      108
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 110,
+    "time": 1795827925421,
+    "data": {
+      "turn": 1,
+      "step": 19
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 111,
+    "time": 1795827925428,
+    "data": {
+      "turn": 1,
+      "step": 20
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 112,
+    "time": 1795827928756,
+    "data": {
+      "turn": 1,
+      "step": 20,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_L9lcBOEr54wyBRrefUPY4866",
+            "name": "evidence_list",
+            "arguments": "{\"start\": 2, \"end\": 2.4}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "ad5f0465-6c9b-4fd6-a6c2-6d9e73458d38"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "b03c29e6-83b7-44f4-8d1d-14a0e402e6c2"
+      },
+      "usage": {
+        "inputTokens": 259,
+        "outputTokens": 182,
+        "cacheReadTokens": 20352,
+        "cacheWriteTokens": 0,
+        "totalTokens": 20793
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 113,
+    "time": 1795827928757,
+    "data": {
+      "turn": 1,
+      "step": 20,
+      "callId": "call_00_L9lcBOEr54wyBRrefUPY4866",
+      "name": "evidence_list",
+      "arguments": "{\"start\": 2, \"end\": 2.4}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 114,
+    "time": 1795827928761,
+    "data": {
+      "turn": 1,
+      "step": 20,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_L9lcBOEr54wyBRrefUPY4866"
+        },
+        "toolCallId": "call_00_L9lcBOEr54wyBRrefUPY4866",
+        "content": [
+          {
+            "type": "text",
+            "text": "2 evidence id(s) delivered in this session.\nev-726f73fe6e4e | 2s pts=25600 source_frame=50 via delivery_request\nev-bd7d53dd35c8 | 2.2s pts=28160 source_frame=55 via delivery_request\nAn evidence id proves that this exact frame was delivered to this session. It does not by itself prove that the frame shows what a claim says; that is a separate judgement. Frames never delivered have no id and cannot be cited."
+          }
+        ],
+        "isError": false,
+        "id": "76dc30da-a61d-4db6-becf-d629fc8620b7"
+      }
+    },
+    "sourceEventSeqs": [
+      113
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 115,
+    "time": 1795827928761,
+    "data": {
+      "turn": 1,
+      "step": 20
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 116,
+    "time": 1795827928769,
+    "data": {
+      "turn": 1,
+      "step": 21
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 117,
+    "time": 1795827939934,
+    "data": {
+      "turn": 1,
+      "step": 21,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_UDOZAgAffEX2df8hZ7Go1247",
+            "name": "evidence_search",
+            "arguments": "{\"root\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "9dfce044-8145-4035-8e6c-59bc717cbf83"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "833d272b-904b-4d1c-b7f9-968bc948fb30"
+      },
+      "usage": {
+        "inputTokens": 179,
+        "outputTokens": 1444,
+        "cacheReadTokens": 20736,
+        "cacheWriteTokens": 0,
+        "totalTokens": 22359
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 118,
+    "time": 1795827939935,
+    "data": {
+      "turn": 1,
+      "step": 21,
+      "callId": "call_00_UDOZAgAffEX2df8hZ7Go1247",
+      "name": "evidence_search",
+      "arguments": "{\"root\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\", \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 119,
+    "time": 1795827939945,
+    "data": {
+      "turn": 1,
+      "step": 21,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_UDOZAgAffEX2df8hZ7Go1247"
+        },
+        "toolCallId": "call_00_UDOZAgAffEX2df8hZ7Go1247",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"coordinates\":{\"analysis_width\":320,\"analysis_height\":181,\"pixel_center_mapping\":\"native pixel = (analysis pixel + .5) * native extent / analysis extent - .5\"},\"metadata_only\":true,\"result_ref\":\"vo-5bd877d31ba5d4a57a0e19403eef49d3cce9f3df5c4929b56e41ccb1f1a7637e\",\"returned_in_full_result\":0,\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "9969bd7a-b901-477b-b99a-28c77f3ebf06"
+      }
+    },
+    "sourceEventSeqs": [
+      118
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 120,
+    "time": 1795827939946,
+    "data": {
+      "turn": 1,
+      "step": 21
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 121,
+    "time": 1795827939954,
+    "data": {
+      "turn": 1,
+      "step": 22
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 122,
+    "time": 1795827949137,
+    "data": {
+      "turn": 1,
+      "step": 22,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_WWpmVt51KzTmdKg3klIQ7186",
+            "name": "claim_verify",
+            "arguments": "{\"evidence_ids\": [\"ev-726f73fe6e4e\", \"ev-bd7d53dd35c8\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"]}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "31950c0c-7967-40bc-b160-ed210d83aea8"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "a024a99b-c5c2-4ca8-b771-ad826fff0509"
+      },
+      "usage": {
+        "inputTokens": 235,
+        "outputTokens": 1265,
+        "cacheReadTokens": 22272,
+        "cacheWriteTokens": 0,
+        "totalTokens": 23772
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 123,
+    "time": 1795827949138,
+    "data": {
+      "turn": 1,
+      "step": 22,
+      "callId": "call_00_WWpmVt51KzTmdKg3klIQ7186",
+      "name": "claim_verify",
+      "arguments": "{\"evidence_ids\": [\"ev-726f73fe6e4e\", \"ev-bd7d53dd35c8\", \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"]}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 124,
+    "time": 1795827949295,
+    "data": {
+      "turn": 1,
+      "step": 22,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_WWpmVt51KzTmdKg3klIQ7186"
+        },
+        "toolCallId": "call_00_WWpmVt51KzTmdKg3klIQ7186",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"event\":\"claim_verification\",\"revision_id\":null,\"items\":[{\"evidence_id\":\"ev-726f73fe6e4e\",\"frame\":{\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50},\"original_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"redecoded_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"width\":480,\"height\":272,\"integrity\":\"verified\"},{\"evidence_id\":\"ev-bd7d53dd35c8\",\"frame\":{\"pts\":28160,\"seconds\":2.2,\"time_base\":\"1/12800\",\"source_frame\":55},\"original_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"redecoded_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"width\":480,\"height\":272,\"integrity\":\"verified\"},{\"evidence_id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"id\":\"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\"type\":\"derived\",\"allowed_scopes\":[\"visual_region\"],\"parent_evidence_id\":\"ev-726f73fe6e4e\",\"native_xywh\":[384,184,40,40],\"pts\":25600,\"source_frame\":50,\"seconds\":2,\"time_base\":\"1/12800\",\"integrity\":\"derived_receipt_with_parent\",\"original_verified\":false,\"parent_verification\":{\"evidence_id\":\"ev-726f73fe6e4e\",\"frame\":{\"pts\":25600,\"seconds\":2,\"time_base\":\"1/12800\",\"source_frame\":50},\"original_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"redecoded_sha256\":\"ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed\",\"width\":480,\"height\":272,\"integrity\":\"verified\"},\"crop_pixels_recomputed\":false}],\"source_integrity\":\"mixed_evidence_scope\",\"semantic_support\":\"requires_independent_review\",\"video_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"at\":\"2026-11-28T01:05:49.280Z\",\"result_ref\":\"vo-57113ccd7db3f2112ab524b12129a98c62950101c332a809276072d0aedc95f1\",\"returned_in_full_result\":3,\"scope\":\"Source-bound tool result. Read full fields via evidence_detail.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "27700d60-25c8-463d-816e-d6ed23a9bcb7"
+      }
+    },
+    "sourceEventSeqs": [
+      123
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 125,
+    "time": 1795827949295,
+    "data": {
+      "turn": 1,
+      "step": 22
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 126,
+    "time": 1795827949303,
+    "data": {
+      "turn": 1,
+      "step": 23
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 127,
+    "time": 1795827953570,
+    "data": {
+      "turn": 1,
+      "step": 23,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_zPlqCb6AWYZaj7CUNV1J9098",
+            "name": "evidence_detail",
+            "arguments": "{\"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\", \"path\": [], \"page_size\": 50}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "a881d1c0-cd55-4e17-a964-6aa15e118cd2"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "7d20efea-f7ff-4345-b46d-61aaa2f0ed0a"
+      },
+      "usage": {
+        "inputTokens": 850,
+        "outputTokens": 384,
+        "cacheReadTokens": 23680,
+        "cacheWriteTokens": 0,
+        "totalTokens": 24914
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 128,
+    "time": 1795827953570,
+    "data": {
+      "turn": 1,
+      "step": 23,
+      "callId": "call_00_zPlqCb6AWYZaj7CUNV1J9098",
+      "name": "evidence_detail",
+      "arguments": "{\"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\", \"path\": [], \"page_size\": 50}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 129,
+    "time": 1795827953579,
+    "data": {
+      "turn": 1,
+      "step": 23,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_zPlqCb6AWYZaj7CUNV1J9098"
+        },
+        "toolCallId": "call_00_zPlqCb6AWYZaj7CUNV1J9098",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"channel\":\"computed\",\"path\":[],\"entries\":[{\"key\":\"channels\",\"type\":\"object\",\"size\":8},{\"key\":\"judgements\",\"type\":\"array\",\"size\":4},{\"key\":\"coordinate_space\",\"type\":\"object\",\"size\":5},{\"key\":\"unsupported_claims\",\"type\":\"array\",\"size\":5},{\"key\":\"provenance\",\"value\":\"computed metadata from exact original source frames; zero images\"},{\"key\":\"root\",\"value\":\"pair-00a7c238f4d41ea7a61f\"},{\"key\":\"source_sha256\",\"value\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"},{\"key\":\"original\",\"type\":\"array\",\"size\":2},{\"key\":\"status\",\"value\":\"completed\"}],\"total\":9,\"next_cursor\":null}"
+          }
+        ],
+        "isError": false,
+        "id": "e4241405-bcd8-44a2-9825-00789da4bd63"
+      }
+    },
+    "sourceEventSeqs": [
+      128
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 130,
+    "time": 1795827953579,
+    "data": {
+      "turn": 1,
+      "step": 23
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 131,
+    "time": 1795827953587,
+    "data": {
+      "turn": 1,
+      "step": 24
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 132,
+    "time": 1795827957198,
+    "data": {
+      "turn": 1,
+      "step": 24,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_D6Dhh0flTJMgsXxLeNfX8286",
+            "name": "evidence_detail",
+            "arguments": "{\"path\": [\"channels\", \"sift\"], \"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\", \"page_size\": 50}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "76bdfcb9-c7ca-4679-8077-95dcad16a3f5"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "b49b7fd8-a5ee-4aa9-9d3c-3cc05eefd6f4"
+      },
+      "usage": {
+        "inputTokens": 382,
+        "outputTokens": 143,
+        "cacheReadTokens": 24832,
+        "cacheWriteTokens": 0,
+        "totalTokens": 25357
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 133,
+    "time": 1795827957198,
+    "data": {
+      "turn": 1,
+      "step": 24,
+      "callId": "call_00_D6Dhh0flTJMgsXxLeNfX8286",
+      "name": "evidence_detail",
+      "arguments": "{\"path\": [\"channels\", \"sift\"], \"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\", \"page_size\": 50}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 134,
+    "time": 1795827957206,
+    "data": {
+      "turn": 1,
+      "step": 24,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_D6Dhh0flTJMgsXxLeNfX8286"
+        },
+        "toolCallId": "call_00_D6Dhh0flTJMgsXxLeNfX8286",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"channel\":\"computed\",\"path\":[\"channels\",\"sift\"],\"entries\":[{\"key\":\"distance\",\"value\":0},{\"key\":\"verified\",\"value\":true},{\"key\":\"query_keypoints\",\"value\":23},{\"key\":\"reference_keypoints\",\"value\":23},{\"key\":\"ratio_forward_count\",\"value\":23},{\"key\":\"ratio_backward_count\",\"value\":23},{\"key\":\"mutual_count\",\"value\":23},{\"key\":\"inlier_count\",\"value\":23},{\"key\":\"inlier_fraction\",\"value\":1},{\"key\":\"query_hull_coverage\",\"value\":0.3178751172871412},{\"key\":\"reference_hull_coverage\",\"value\":0.3178751172871412},{\"key\":\"reason\",\"value\":\"geometrically_verified_local_correspondence\"},{\"key\":\"homography\",\"type\":\"array\",\"size\":9},{\"key\":\"inlier_pairs\",\"type\":\"array\",\"size\":23}],\"total\":14,\"next_cursor\":null}"
+          }
+        ],
+        "isError": false,
+        "id": "cc6b66a6-9133-464f-9f90-88f6be33a949"
+      }
+    },
+    "sourceEventSeqs": [
+      133
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 135,
+    "time": 1795827957206,
+    "data": {
+      "turn": 1,
+      "step": 24
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 136,
+    "time": 1795827957215,
+    "data": {
+      "turn": 1,
+      "step": 25
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 137,
+    "time": 1795827960580,
+    "data": {
+      "turn": 1,
+      "step": 25,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_0LXhgGgYmmPlrVWkyrLz7451",
+            "name": "evidence_detail",
+            "arguments": "{\"page_size\": 50, \"path\": [\"channels\", \"sift\", \"homography\"], \"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "96909889-8458-46e8-9094-e268c76bcec9"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "5ecc541e-bb71-4a52-ad99-441e0c483fc5"
+      },
+      "usage": {
+        "inputTokens": 320,
+        "outputTokens": 201,
+        "cacheReadTokens": 25344,
+        "cacheWriteTokens": 0,
+        "totalTokens": 25865
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 138,
+    "time": 1795827960580,
+    "data": {
+      "turn": 1,
+      "step": 25,
+      "callId": "call_00_0LXhgGgYmmPlrVWkyrLz7451",
+      "name": "evidence_detail",
+      "arguments": "{\"page_size\": 50, \"path\": [\"channels\", \"sift\", \"homography\"], \"result_ref\": \"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 139,
+    "time": 1795827960588,
+    "data": {
+      "turn": 1,
+      "step": 25,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_0LXhgGgYmmPlrVWkyrLz7451"
+        },
+        "toolCallId": "call_00_0LXhgGgYmmPlrVWkyrLz7451",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"result_ref\":\"vo-b5e6f4e1428c8dc20816cf5f72c2e3744da24980a52a0ae8e2f326fb2db74ec2\",\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"channel\":\"computed\",\"path\":[\"channels\",\"sift\",\"homography\"],\"entries\":[{\"key\":\"0\",\"value\":1.0000000000000002},{\"key\":\"1\",\"value\":-7.559890881985505e-16},{\"key\":\"2\",\"value\":1.811143246887763e-14},{\"key\":\"3\",\"value\":1.332694980523768e-16},{\"key\":\"4\",\"value\":0.9999999999999998},{\"key\":\"5\",\"value\":1.046631742064932e-15},{\"key\":\"6\",\"value\":2.1809723348189584e-18},{\"key\":\"7\",\"value\":-3.630583726025042e-18},{\"key\":\"8\",\"value\":1}],\"total\":9,\"next_cursor\":null}"
+          }
+        ],
+        "isError": false,
+        "id": "20028d7e-5e5a-449a-be3b-a16c4f261fc2"
+      }
+    },
+    "sourceEventSeqs": [
+      138
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 140,
+    "time": 1795827960588,
+    "data": {
+      "turn": 1,
+      "step": 25
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 141,
+    "time": 1795827960596,
+    "data": {
+      "turn": 1,
+      "step": 26
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 142,
+    "time": 1795827980205,
+    "data": {
+      "turn": 1,
+      "step": 26,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_cemMjhAkt21GoiAGUbz06414",
+            "name": "evidence_routes",
+            "arguments": "{\"anchor_pts\": 25600, \"channel\": \"original\", \"end\": 2.4, \"page_size\": 20, \"start\": 2}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "df7470b5-8071-49bc-8fbc-db2144ef75f8"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "001bd444-bfd9-404d-bafb-52cac8aa65bf"
+      },
+      "usage": {
+        "inputTokens": 289,
+        "outputTokens": 2948,
+        "cacheReadTokens": 25856,
+        "cacheWriteTokens": 0,
+        "totalTokens": 29093
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 143,
+    "time": 1795827980207,
+    "data": {
+      "turn": 1,
+      "step": 26,
+      "callId": "call_00_cemMjhAkt21GoiAGUbz06414",
+      "name": "evidence_routes",
+      "arguments": "{\"anchor_pts\": 25600, \"channel\": \"original\", \"end\": 2.4, \"page_size\": 20, \"start\": 2}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 144,
+    "time": 1795827980219,
+    "data": {
+      "turn": 1,
+      "step": 26,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_cemMjhAkt21GoiAGUbz06414"
+        },
+        "toolCallId": "call_00_cemMjhAkt21GoiAGUbz06414",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[{\"channel\":\"original\",\"start\":2,\"end\":2,\"pts\":25600,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\"citation\":\"ev-726f73fe6e4e\",\"roots\":[\"ev-726f73fe6e4e\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"},{\"channel\":\"original\",\"start\":2.2,\"end\":2.2,\"pts\":28160,\"frame_id\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\",\"citation\":\"ev-bd7d53dd35c8\",\"roots\":[\"ev-bd7d53dd35c8\",\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:55:28160:1/12800\"],\"in_catalogue\":false,\"origin\":\"delivery_request\",\"label\":\"delivery_request\",\"support\":\"exact delivered original sample\"}],\"cursor\":0,\"total\":2,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-ff6004cd6fb0a960b17f976044a35b7cb6284ef0f19503e3f757a93fbe8355a9\",\"returned_in_full_result\":2}"
+          }
+        ],
+        "isError": false,
+        "id": "0613783e-50a7-4422-8b88-e17d85f49fe9"
+      }
+    },
+    "sourceEventSeqs": [
+      143
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 145,
+    "time": 1795827980219,
+    "data": {
+      "turn": 1,
+      "step": 26
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 146,
+    "time": 1795827980228,
+    "data": {
+      "turn": 1,
+      "step": 27
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 147,
+    "time": 1795827985444,
+    "data": {
+      "turn": 1,
+      "step": 27,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_Hl6de2FCCiM4gkdaRyEU7713",
+            "name": "catalog_search",
+            "arguments": "{\"dimension\": \"D6\", \"end\": 2.42, \"page_size\": 20, \"start\": 2}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "bf14ffd6-50e3-4300-a9ec-ea0c5d921e2e"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "5e8b6b78-8f71-47d8-bd8c-3468064a9f43"
+      },
+      "usage": {
+        "inputTokens": 571,
+        "outputTokens": 443,
+        "cacheReadTokens": 29056,
+        "cacheWriteTokens": 0,
+        "totalTokens": 30070
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 148,
+    "time": 1795827985444,
+    "data": {
+      "turn": 1,
+      "step": 27,
+      "callId": "call_00_Hl6de2FCCiM4gkdaRyEU7713",
+      "name": "catalog_search",
+      "arguments": "{\"dimension\": \"D6\", \"end\": 2.42, \"page_size\": 20, \"start\": 2}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 149,
+    "time": 1795827985448,
+    "data": {
+      "turn": 1,
+      "step": 27,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_Hl6de2FCCiM4gkdaRyEU7713"
+        },
+        "toolCallId": "call_00_Hl6de2FCCiM4gkdaRyEU7713",
+        "content": [
+          {
+            "type": "text",
+            "text": "0 frame(s) in 2-2.42s.\n(no frames in this range)\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\"} Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes."
+          }
+        ],
+        "isError": false,
+        "id": "4fe30d1f-b7a1-4c26-b84e-a789d7d8c1ea"
+      }
+    },
+    "sourceEventSeqs": [
+      148
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 150,
+    "time": 1795827985448,
+    "data": {
+      "turn": 1,
+      "step": 27
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 151,
+    "time": 1795827985456,
+    "data": {
+      "turn": 1,
+      "step": 28
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 152,
+    "time": 1795827998469,
+    "data": {
+      "turn": 1,
+      "step": 28,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_u70DoQBil34CH0FFlkI78409",
+            "name": "observer_guide",
+            "arguments": "{\"tool\": \"catalog_search\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "8707fe5c-c6d4-47cb-8ed9-11315a67bf3e"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "1010b315-a934-46b5-87f6-4df8ccddb000"
+      },
+      "usage": {
+        "inputTokens": 224,
+        "outputTokens": 1995,
+        "cacheReadTokens": 29952,
+        "cacheWriteTokens": 0,
+        "totalTokens": 32171
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 153,
+    "time": 1795827998471,
+    "data": {
+      "turn": 1,
+      "step": 28,
+      "callId": "call_00_u70DoQBil34CH0FFlkI78409",
+      "name": "observer_guide",
+      "arguments": "{\"tool\": \"catalog_search\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 154,
+    "time": 1795827998476,
+    "data": {
+      "turn": 1,
+      "step": 28,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_u70DoQBil34CH0FFlkI78409"
+        },
+        "toolCallId": "call_00_u70DoQBil34CH0FFlkI78409",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"tool\":\"catalog_search\",\"when\":\"Find real coarse frame IDs and PTS, then narrow by dimension, time or page.\",\"example\":{\"start\":0,\"end\":8,\"mode\":\"earliest\",\"page_size\":4},\"recovery\":\"Seconds are range inputs. Pass an actual frame ID or integer PTS to the delivery tool.\",\"related\":\"delivery_request\",\"boundary\":\"Nomination labels are measurements. Stale versions refer only to the prior source.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}"
+          }
+        ],
+        "isError": false,
+        "id": "00444c01-f346-45d7-a57e-8b788c93c302"
+      }
+    },
+    "sourceEventSeqs": [
+      153
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 155,
+    "time": 1795827998476,
+    "data": {
+      "turn": 1,
+      "step": 28
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 156,
+    "time": 1795827998484,
+    "data": {
+      "turn": 1,
+      "step": 29
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 157,
+    "time": 1795828003566,
+    "data": {
+      "turn": 1,
+      "step": 29,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_7Sx5qyTqG3iuqsBlcwJe8263",
+            "name": "amr_query",
+            "arguments": "{\"start\": 2, \"end\": 2.4, \"page_size\": 20}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "7525f191-76e2-4251-8db5-6a2910788086"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "cfa38cf0-44c4-41af-9a2e-197d26fcbeae"
+      },
+      "usage": {
+        "inputTokens": 184,
+        "outputTokens": 353,
+        "cacheReadTokens": 32128,
+        "cacheWriteTokens": 0,
+        "totalTokens": 32665
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 158,
+    "time": 1795828003567,
+    "data": {
+      "turn": 1,
+      "step": 29,
+      "callId": "call_00_7Sx5qyTqG3iuqsBlcwJe8263",
+      "name": "amr_query",
+      "arguments": "{\"start\": 2, \"end\": 2.4, \"page_size\": 20}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 159,
+    "time": 1795828003572,
+    "data": {
+      "turn": 1,
+      "step": 29,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_7Sx5qyTqG3iuqsBlcwJe8263"
+        },
+        "toolCallId": "call_00_7Sx5qyTqG3iuqsBlcwJe8263",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[{\"id\":\"source\",\"start\":0,\"end\":11.96,\"bounds_pts\":[0,153088],\"kind\":\"source\",\"nomination_count\":39,\"known_original_address_count\":61,\"policy_hint\":{\"policy\":\"S0\",\"statuses\":{\"gray\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"},\"hsv\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"},\"edge\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"},\"clip\":{\"state\":\"stopped\",\"scope\":\"whole_source_policy\"}}},\"can_request_time_refinement\":true,\"parent_id\":null,\"children\":[\"rg0001\",\"rg0002\",\"rg0003\",\"rg0004\",\"rg0005\",\"rg0006\",\"rg0007\",\"rg0008\",\"rg0009\",\"rg0010\",\"rg0011\",\"rg0012\",\"rg0013\",\"rg0014\",\"rg0015\",\"rg0016\",\"rg0017\",\"rg0018\",\"rg0019\",\"rg0020\",\"rg0021\",\"rg0022\",\"rg0023\",\"rg0024\",\"rg0025\",\"rg0026\",\"rg0027\",\"rg0028\",\"rg0029\"],\"physical_continuity\":\"unknown\"}],\"total\":1,\"next_cursor\":null}"
+          }
+        ],
+        "isError": false,
+        "id": "ec51d3e0-67bd-4ee0-911b-0dfdfbaf51e1"
+      }
+    },
+    "sourceEventSeqs": [
+      158
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 160,
+    "time": 1795828003572,
+    "data": {
+      "turn": 1,
+      "step": 29
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 161,
+    "time": 1795828003580,
+    "data": {
+      "turn": 1,
+      "step": 30
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 162,
+    "time": 1795828010272,
+    "data": {
+      "turn": 1,
+      "step": 30,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "tool-call",
+            "id": "call_00_0sfHqgAtjSXRrqJayvUk1764",
+            "name": "evidence_routes",
+            "arguments": "{\"channel\": \"graph\", \"page_size\": 20, \"query\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "ee98512d-1170-4b52-9932-496066f9c70b"
+              },
+              {
+                "type": "tool-call"
+              }
+            ]
+          }
+        },
+        "id": "51245f66-1300-48dc-84d5-a59e6d45d15c"
+      },
+      "usage": {
+        "inputTokens": 306,
+        "outputTokens": 693,
+        "cacheReadTokens": 32640,
+        "cacheWriteTokens": 0,
+        "totalTokens": 33639
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "tool/call",
+    "seq": 163,
+    "time": 1795828010273,
+    "data": {
+      "turn": 1,
+      "step": 30,
+      "callId": "call_00_0sfHqgAtjSXRrqJayvUk1764",
+      "name": "evidence_routes",
+      "arguments": "{\"channel\": \"graph\", \"page_size\": 20, \"query\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\"}"
+    }
+  },
+  {
+    "type": "tool/result",
+    "seq": 164,
+    "time": 1795828010284,
+    "data": {
+      "turn": 1,
+      "step": 30,
+      "message": {
+        "role": "tool",
+        "source": {
+          "kind": "tool",
+          "callId": "call_00_0sfHqgAtjSXRrqJayvUk1764"
+        },
+        "toolCallId": "call_00_0sfHqgAtjSXRrqJayvUk1764",
+        "content": [
+          {
+            "type": "text",
+            "text": "{\"items\":[],\"cursor\":0,\"total\":0,\"next_cursor\":null,\"source_sha256\":\"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990\",\"unavailable_result_refs\":[],\"missing_endpoints\":[],\"scope\":\"Union of existing metadata and receipts. Each unique time remains queryable. A neighbor, text hit or same root makes a route, not independent visual corroboration.\",\"result_ref\":\"vo-d3288793f77abd264221d4cb49b4431f1db6aa2ceeda062602eb9538a5f8ae2a\",\"returned_in_full_result\":0}"
+          }
+        ],
+        "isError": false,
+        "id": "ad28bb63-a799-488a-8b91-0145cc661589"
+      }
+    },
+    "sourceEventSeqs": [
+      163
+    ],
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 165,
+    "time": 1795828010285,
+    "data": {
+      "turn": 1,
+      "step": 30
+    }
+  },
+  {
+    "type": "step/start",
+    "seq": 166,
+    "time": 1795828010293,
+    "data": {
+      "turn": 1,
+      "step": 31
+    }
+  },
+  {
+    "type": "assistant/message",
+    "seq": 167,
+    "time": 1795828033033,
+    "data": {
+      "turn": 1,
+      "step": 31,
+      "message": {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "reasoning"
+          },
+          {
+            "type": "text",
+            "text": "{\n  \"summary\": \"Opened source.mp4 (12 s, 300 source frames, 480x272). Selected the 2.0 s catalogue entry: source frame 50, PTS/tick 25600, frame ID fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800. Delivered exact PTS 25600 and a distinct 2.2 s sample at PTS 28160. Derived one 40x40 in-bounds crop from the 2.0 s original; parent and visual_region-only scope were recovered, and the crop was not counted as a second original. A paired visual comparison produced an identity 2D homography with 23/23 mutual SIFT inliers, near-zero displacement, and zero residual. Direct graph lookup by the returned frame ID was rejected, so navigation-only source-time neighbours were recovered through evidence_routes. The joint evidence index recovered both originals and the crop. The geometry is image-plane only: no physical identity, 3D plane/surface, world pose, continuity, or contact is established, and the 3.0 s neighbour was not visually explored.\",\n  \"facts\": [\n    {\n      \"claim\": \"Catalogue metadata reports a frame at 2.0 s: source frame 50, PTS 25600 (tick 25600, time base 1/12800), frame ID fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\"\n      ]\n    },\n    {\n      \"claim\": \"Exact tick 25600 and the distinct in-interval sample PTS 28160 (2.2 s) were delivered at native 480x272; independent re-decode gives both the same source PNG SHA-256 ae8213b03f08e339e5f7fc6017aeec012c49b594ab1861aba2e1b77fbdc494ed and dimensions 480x272.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"Graph fallback from the 2.0 s anchor recovered source-time neighbours at 1.8 s (PTS 23040, frame 45) and 3.0 s (PTS 38400, frame 75); both are navigation-only source_time_neighbor edges, not visual correspondences.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\"\n      ]\n    },\n    {\n      \"claim\": \"The crop is native [384,184,40,40] (40x40, scale 4) derived from ev-726f73fe6e4e; evidence_reference shows parent ev-726f73fe6e4e and allowed scope visual_region only. claim_verify verified the parent original but recorded crop_pixels_recomputed=false, so the crop is one derived view, not a second original.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\",\n        \"ev-726f73fe6e4e\"\n      ]\n    },\n    {\n      \"claim\": \"The joint evidence index recovered both originals at PTS 25600 and 28160 and the derived crop at PTS 25600; the crop shares the 2.0 s original's root and is not independent corroboration.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\",\n        \"derived-51aae5b4-5327-4fc7-82ec-822bfa3bfcc1\"\n      ]\n    },\n    {\n      \"claim\": \"The paired visual comparison of PTS 25600 vs 28160 supports a 2D image-plane correspondence and identity homography: 23/23 mutual SIFT inliers, phase displacement approximately (0,0), residual MAD 0, and no meaningful brightness change.\",\n      \"kind\": \"inference\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"The 2D homography does not establish a physical 3D plane or surface, or a world pose.\",\n      \"kind\": \"unknown\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"The 2D homography does not establish physical identity or object continuity between the two sampled times.\",\n      \"kind\": \"unknown\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    },\n    {\n      \"claim\": \"The 2D homography does not establish contact, interaction, or intent.\",\n      \"kind\": \"unknown\",\n      \"evidence_ids\": [\n        \"ev-726f73fe6e4e\",\n        \"ev-bd7d53dd35c8\"\n      ]\n    }\n  ],\n  \"recovered_errors\": [\n    {\n      \"tool\": \"evidence_graph\",\n      \"input\": \"fe1ad0f32d21db9755b8ec34364daa5c2d527d5c35f46e87a3437b2e51489990:50:25600:1/12800\",\n      \"error\": \"frame_id is not in this catalogue\",\n      \"recovery\": \"Used evidence_routes with channel=graph and anchor_pts=25600, the PTS encoded in the returned catalogue ID. This recovered navigation-only source_time_neighbor edges to PTS 23040 (1.8 s) and PTS 38400 (3.0 s).\",\n      \"residual_limitation\": \"No direct graph comparison edges were available for the 2.0 s sampled entry, which was labelled sampled, not nominated.\"\n    },\n    {\n      \"tool\": \"evidence_reference\",\n      \"input\": \"pair-00a7c238f4d41ea7a61f\",\n      \"error\": \"Use an existing same-session, same-source evidence ID.\",\n      \"recovery\": \"Kept the paired-comparison root as a computed result reference rather than a citable image, and cited the two delivered original evidence IDs instead.\",\n      \"residual_limitation\": \"The computed comparison has no independent image citation of its own.\"\n    }\n  ]\n}"
+          }
+        ],
+        "source": {
+          "kind": "model",
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "replayState": {
+            "response": {
+              "kind": "deepseek-messages",
+              "version": 1,
+              "model": "deepseek-flash"
+            },
+            "blocks": [
+              {
+                "type": "reasoning",
+                "signature": "0f4af1c5-daaa-41ba-a155-f937b8942c44"
+              },
+              {
+                "type": "text"
+              }
+            ]
+          }
+        },
+        "id": "a5676154-9a31-4b7c-a899-2fe77afe9932"
+      },
+      "usage": {
+        "inputTokens": 277,
+        "outputTokens": 4338,
+        "cacheReadTokens": 33536,
+        "cacheWriteTokens": 0,
+        "totalTokens": 38151
+      }
+    },
+    "surfaceOp": "append"
+  },
+  {
+    "type": "step/end",
+    "seq": 168,
+    "time": 1795828033036,
+    "data": {
+      "turn": 1,
+      "step": 31
+    }
+  },
+  {
+    "type": "turn/end",
+    "seq": 169,
+    "time": 1795828033036,
+    "data": {
+      "turn": 1,
+      "reason": {
+        "kind": "completed"
+      }
+    }
+  }
+]

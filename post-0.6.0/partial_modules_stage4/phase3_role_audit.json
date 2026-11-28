@@ -1,0 +1,3406 @@
+{
+  "roles": {
+    "counts": {
+      "role_only_mismatch": 5,
+      "recovered": 18
+    },
+    "lost_by_compensation_applicability": {
+      "no_previous_sample": 1,
+      "measured_overlap": 4
+    },
+    "cases": [
+      {
+        "pts": 0,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          67,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-691f74fbaa21f0ba275dbfd33d6af478",
+            "xywh": [
+              67,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:0:0:1/1000"
+          }
+        ],
+        "registered_comparison": "no_previous_sample",
+        "best_any_A3": {
+          "iou": 1.0,
+          "id": "observation-691f74fbaa21f0ba275dbfd33d6af478",
+          "pts": 0,
+          "native_xywh": [
+            67,
+            164,
+            104,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:0:0:1/1000",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": null,
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 200,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          87,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-442e237857c3b3aef25340bbf6c8b530",
+            "xywh": [
+              87,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-24f14f5383e6fc17773ac5f3046a4f21",
+          "pts": 200,
+          "native_xywh": [
+            67,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                0,
+                200
+              ],
+              "calculation_root": "geometry-370f4c95193b4b62dffeb84127105f22",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:0:0:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000"
+              ],
+              "explicit_roi": [
+                67,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.80695343017578
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-24f14f5383e6fc17773ac5f3046a4f21",
+          "pts": 200,
+          "native_xywh": [
+            67,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                0,
+                200
+              ],
+              "calculation_root": "geometry-370f4c95193b4b62dffeb84127105f22",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:0:0:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000"
+              ],
+              "explicit_roi": [
+                67,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.80695343017578
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 400,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          107,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-0844195e0576ead2e4e0fe8d32e54380",
+            "xywh": [
+              107,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-6ad2ff403c9ddea272872781f2f4ee3c",
+          "pts": 400,
+          "native_xywh": [
+            87,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                200,
+                400
+              ],
+              "calculation_root": "geometry-8f25ea04e19954ada307656c10d9bc2f",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000"
+              ],
+              "explicit_roi": [
+                87,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.71272277832031
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-6ad2ff403c9ddea272872781f2f4ee3c",
+          "pts": 400,
+          "native_xywh": [
+            87,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                200,
+                400
+              ],
+              "calculation_root": "geometry-8f25ea04e19954ada307656c10d9bc2f",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:4:200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000"
+              ],
+              "explicit_roi": [
+                87,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.71272277832031
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 600,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          127,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-df34a02f1bce8cefe122aa98662a55ca",
+            "xywh": [
+              127,
+              164,
+              112,
+              84
+            ],
+            "old_iou": 0.9285714285714286,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-42b9a3b3a639c3caa5dbfa213689cbee",
+          "pts": 600,
+          "native_xywh": [
+            107,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                400,
+                600
+              ],
+              "calculation_root": "geometry-fa939e6e78ff0a64dcd21a1a385bfffc",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000"
+              ],
+              "explicit_roi": [
+                107,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.805419921875
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-42b9a3b3a639c3caa5dbfa213689cbee",
+          "pts": 600,
+          "native_xywh": [
+            107,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                400,
+                600
+              ],
+              "calculation_root": "geometry-fa939e6e78ff0a64dcd21a1a385bfffc",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:8:400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000"
+              ],
+              "explicit_roi": [
+                107,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.805419921875
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 800,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          147,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-aafd0795f79dc27791250c7f1bde373d",
+            "xywh": [
+              147,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-1a83aa7b6ab9f0514814334e20c93ded",
+          "pts": 800,
+          "native_xywh": [
+            127,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                600,
+                800
+              ],
+              "calculation_root": "geometry-2eb66c2f4349090a5a5429806788b600",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000"
+              ],
+              "explicit_roi": [
+                127,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.67399597167969
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-1a83aa7b6ab9f0514814334e20c93ded",
+          "pts": 800,
+          "native_xywh": [
+            127,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                600,
+                800
+              ],
+              "calculation_root": "geometry-2eb66c2f4349090a5a5429806788b600",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:12:600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000"
+              ],
+              "explicit_roi": [
+                127,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.67399597167969
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1000,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          167,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-0e832cdd3e2e43d9295a091834c96c5f",
+            "xywh": [
+              167,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-39e54f7bb86f60b4b3f4d3b5efc2308d",
+          "pts": 1000,
+          "native_xywh": [
+            147,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                800,
+                1000
+              ],
+              "calculation_root": "geometry-72173e69d4d3ca8aee6966c58d8e04f7",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000"
+              ],
+              "explicit_roi": [
+                147,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.80297088623047
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-39e54f7bb86f60b4b3f4d3b5efc2308d",
+          "pts": 1000,
+          "native_xywh": [
+            147,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                800,
+                1000
+              ],
+              "calculation_root": "geometry-72173e69d4d3ca8aee6966c58d8e04f7",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000"
+              ],
+              "explicit_roi": [
+                147,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.80297088623047
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1000,
+        "label": "copy",
+        "role": "independent_change",
+        "gold_xywh": [
+          599,
+          142,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-0ba5d71367f032b5bee2aa8d5aaf6571",
+            "xywh": [
+              599,
+              142,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [
+              "independent_change"
+            ],
+            "exact_A3_identity_eligible": true,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 1.0,
+          "id": "observation-0ba5d71367f032b5bee2aa8d5aaf6571",
+          "pts": 1000,
+          "native_xywh": [
+            599,
+            142,
+            104,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                800,
+                1000
+              ],
+              "calculation_root": "geometry-72173e69d4d3ca8aee6966c58d8e04f7",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000"
+              ],
+              "explicit_roi": [
+                599,
+                142,
+                104,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 121.6538314819336
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 1.0,
+          "id": "observation-0ba5d71367f032b5bee2aa8d5aaf6571",
+          "pts": 1000,
+          "native_xywh": [
+            599,
+            142,
+            104,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                800,
+                1000
+              ],
+              "calculation_root": "geometry-72173e69d4d3ca8aee6966c58d8e04f7",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:16:800:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000"
+              ],
+              "explicit_roi": [
+                599,
+                142,
+                104,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 121.6538314819336
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1200,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          187,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-1b1e4201bbfd1a17634afcd633b77d43",
+            "xywh": [
+              187,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-fb623c0c87ff80d4f4f28a9dab89ed7f",
+          "pts": 1200,
+          "native_xywh": [
+            167,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1000,
+                1200
+              ],
+              "calculation_root": "geometry-58e34e914fab9deef5e232789c976934",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000"
+              ],
+              "explicit_roi": [
+                167,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.81877899169922
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-fb623c0c87ff80d4f4f28a9dab89ed7f",
+          "pts": 1200,
+          "native_xywh": [
+            167,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1000,
+                1200
+              ],
+              "calculation_root": "geometry-58e34e914fab9deef5e232789c976934",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000"
+              ],
+              "explicit_roi": [
+                167,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.81877899169922
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1200,
+        "label": "copy",
+        "role": "independent_change",
+        "gold_xywh": [
+          571,
+          142,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-cf15b0dd14a8442bc1c814432a3c3855",
+            "xywh": [
+              571,
+              142,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.7878787878787878,
+          "id": "observation-3ed099b2c458aa3448a8b19fb66e1a76",
+          "pts": 1200,
+          "native_xywh": [
+            571,
+            142,
+            132,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1000,
+                1200
+              ],
+              "calculation_root": "geometry-58e34e914fab9deef5e232789c976934",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000"
+              ],
+              "explicit_roi": [
+                571,
+                142,
+                132,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 84.7191162109375
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.7878787878787878,
+          "id": "observation-3ed099b2c458aa3448a8b19fb66e1a76",
+          "pts": 1200,
+          "native_xywh": [
+            571,
+            142,
+            132,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1000,
+                1200
+              ],
+              "calculation_root": "geometry-58e34e914fab9deef5e232789c976934",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:20:1000:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000"
+              ],
+              "explicit_roi": [
+                571,
+                142,
+                132,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 84.7191162109375
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1400,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          207,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-e1d5c2640f69b4e8de04a214505d688b",
+            "xywh": [
+              207,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-086230b889df4a95c7e6332a46210838",
+          "pts": 1400,
+          "native_xywh": [
+            187,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1200,
+                1400
+              ],
+              "calculation_root": "geometry-7214a32ce4f6c7265f9a584f7a0834d2",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000"
+              ],
+              "explicit_roi": [
+                187,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.84590911865234
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-086230b889df4a95c7e6332a46210838",
+          "pts": 1400,
+          "native_xywh": [
+            187,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1200,
+                1400
+              ],
+              "calculation_root": "geometry-7214a32ce4f6c7265f9a584f7a0834d2",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000"
+              ],
+              "explicit_roi": [
+                187,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.84590911865234
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1400,
+        "label": "copy",
+        "role": "independent_change",
+        "gold_xywh": [
+          543,
+          142,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-9f707eeaeb267884ad6622be854beca2",
+            "xywh": [
+              543,
+              142,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.7878787878787878,
+          "id": "observation-27de6eb13605b7a646609cca43b7384e",
+          "pts": 1400,
+          "native_xywh": [
+            543,
+            142,
+            132,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1200,
+                1400
+              ],
+              "calculation_root": "geometry-7214a32ce4f6c7265f9a584f7a0834d2",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000"
+              ],
+              "explicit_roi": [
+                543,
+                142,
+                132,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 84.48005676269531
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.7878787878787878,
+          "id": "observation-27de6eb13605b7a646609cca43b7384e",
+          "pts": 1400,
+          "native_xywh": [
+            543,
+            142,
+            132,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1200,
+                1400
+              ],
+              "calculation_root": "geometry-7214a32ce4f6c7265f9a584f7a0834d2",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:24:1200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000"
+              ],
+              "explicit_roi": [
+                543,
+                142,
+                132,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 84.48005676269531
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1600,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          227,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-13e711baa49acb8377d709876e963afd",
+            "xywh": [
+              227,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-9ad0245f09f7b3e17068236a38279d14",
+          "pts": 1600,
+          "native_xywh": [
+            207,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1400,
+                1600
+              ],
+              "calculation_root": "geometry-796198f3eb5971f7478863e9fae73d08",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000"
+              ],
+              "explicit_roi": [
+                207,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.49980926513672
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8387096774193549,
+          "id": "observation-9ad0245f09f7b3e17068236a38279d14",
+          "pts": 1600,
+          "native_xywh": [
+            207,
+            164,
+            124,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1400,
+                1600
+              ],
+              "calculation_root": "geometry-796198f3eb5971f7478863e9fae73d08",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000"
+              ],
+              "explicit_roi": [
+                207,
+                164,
+                124,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.49980926513672
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1600,
+        "label": "copy",
+        "role": "independent_change",
+        "gold_xywh": [
+          515,
+          142,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-8a27f157a9e58f52b8ca4a5a0bb0543a",
+            "xywh": [
+              515,
+              142,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.7878787878787878,
+          "id": "observation-8772ba9447bee31b643802e7419d7939",
+          "pts": 1600,
+          "native_xywh": [
+            515,
+            142,
+            132,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1400,
+                1600
+              ],
+              "calculation_root": "geometry-796198f3eb5971f7478863e9fae73d08",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000"
+              ],
+              "explicit_roi": [
+                515,
+                142,
+                132,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 84.71031951904297
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.7878787878787878,
+          "id": "observation-8772ba9447bee31b643802e7419d7939",
+          "pts": 1600,
+          "native_xywh": [
+            515,
+            142,
+            132,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1400,
+                1600
+              ],
+              "calculation_root": "geometry-796198f3eb5971f7478863e9fae73d08",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:28:1400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000"
+              ],
+              "explicit_roi": [
+                515,
+                142,
+                132,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 84.71031951904297
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 1800,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          227,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-4086987b06c34dc5e25fdd003da918b8",
+            "xywh": [
+              227,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 1.0,
+          "id": "observation-4086987b06c34dc5e25fdd003da918b8",
+          "pts": 1800,
+          "native_xywh": [
+            227,
+            164,
+            104,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.0,
+          "id": "observation-f9ed08c9322c23bbb30880983ce0a1fe",
+          "pts": 1800,
+          "native_xywh": [
+            494,
+            142,
+            125,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1600,
+                1800
+              ],
+              "calculation_root": "geometry-dbc0d86a0267c37bf418bdd0395e25ef",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000"
+              ],
+              "explicit_roi": [
+                494,
+                142,
+                125,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.95712280273438
+            }
+          ]
+        },
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 1800,
+        "label": "copy",
+        "role": "independent_change",
+        "gold_xywh": [
+          494,
+          142,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-36fc7599b5b7a875921a24c836940494",
+            "xywh": [
+              494,
+              142,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.832,
+          "id": "observation-f9ed08c9322c23bbb30880983ce0a1fe",
+          "pts": 1800,
+          "native_xywh": [
+            494,
+            142,
+            125,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1600,
+                1800
+              ],
+              "calculation_root": "geometry-dbc0d86a0267c37bf418bdd0395e25ef",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000"
+              ],
+              "explicit_roi": [
+                494,
+                142,
+                125,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.95712280273438
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.832,
+          "id": "observation-f9ed08c9322c23bbb30880983ce0a1fe",
+          "pts": 1800,
+          "native_xywh": [
+            494,
+            142,
+            125,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                1600,
+                1800
+              ],
+              "calculation_root": "geometry-dbc0d86a0267c37bf418bdd0395e25ef",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:32:1600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:36:1800:1/1000"
+              ],
+              "explicit_roi": [
+                494,
+                142,
+                125,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 79.95712280273438
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 2000,
+        "label": "target_before",
+        "role": "independent_change",
+        "gold_xywh": [
+          227,
+          164,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-0d35be94c26b8399a2e1eac2b9babc6e",
+            "xywh": [
+              227,
+              164,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:40:2000:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 1.0,
+          "id": "observation-0d35be94c26b8399a2e1eac2b9babc6e",
+          "pts": 2000,
+          "native_xywh": [
+            227,
+            164,
+            104,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:40:2000:1/1000",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": null,
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 2000,
+        "label": "copy",
+        "role": "independent_change",
+        "gold_xywh": [
+          494,
+          142,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-ef0a8dd26695dea5f026bc4e89842fbb",
+            "xywh": [
+              494,
+              142,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:40:2000:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 1.0,
+          "id": "observation-ef0a8dd26695dea5f026bc4e89842fbb",
+          "pts": 2000,
+          "native_xywh": [
+            494,
+            142,
+            104,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:40:2000:1/1000",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": null,
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 2800,
+        "label": "target_after",
+        "role": "independent_change",
+        "gold_xywh": [
+          171,
+          165,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-fadb243bf86e9277b09f0c309562aa3c",
+            "xywh": [
+              171,
+              165,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.9767441860465116,
+          "id": "observation-2fe55038772ae13fc5019abd1a578b2b",
+          "pts": 2800,
+          "native_xywh": [
+            171,
+            165,
+            104,
+            86
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                2600,
+                2800
+              ],
+              "calculation_root": "geometry-45381fce6dab369d6d5a1c9d37bdb199",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:52:2600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000"
+              ],
+              "explicit_roi": [
+                171,
+                165,
+                104,
+                86
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 120.79817199707031
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.9767441860465116,
+          "id": "observation-2fe55038772ae13fc5019abd1a578b2b",
+          "pts": 2800,
+          "native_xywh": [
+            171,
+            165,
+            104,
+            86
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                2600,
+                2800
+              ],
+              "calculation_root": "geometry-45381fce6dab369d6d5a1c9d37bdb199",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:52:2600:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000"
+              ],
+              "explicit_roi": [
+                171,
+                165,
+                104,
+                86
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 120.79817199707031
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 3000,
+        "label": "target_after",
+        "role": "independent_change",
+        "gold_xywh": [
+          187,
+          165,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-abf7c889b3680e9072d91a58ac90560d",
+            "xywh": [
+              187,
+              165,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8666666666666667,
+          "id": "observation-a719b350d8113e9f32e59a9d31a33cf3",
+          "pts": 3000,
+          "native_xywh": [
+            171,
+            165,
+            120,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                2800,
+                3000
+              ],
+              "calculation_root": "geometry-708dfe274654dacd6bf6d34505c9f3d6",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000"
+              ],
+              "explicit_roi": [
+                171,
+                165,
+                120,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 76.44087219238281
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8666666666666667,
+          "id": "observation-a719b350d8113e9f32e59a9d31a33cf3",
+          "pts": 3000,
+          "native_xywh": [
+            171,
+            165,
+            120,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                2800,
+                3000
+              ],
+              "calculation_root": "geometry-708dfe274654dacd6bf6d34505c9f3d6",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:56:2800:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000"
+              ],
+              "explicit_roi": [
+                171,
+                165,
+                120,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 76.44087219238281
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 3200,
+        "label": "target_after",
+        "role": "independent_change",
+        "gold_xywh": [
+          203,
+          165,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-9e865cc081cce142b4c0c5c39c281543",
+            "xywh": [
+              203,
+              165,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8666666666666667,
+          "id": "observation-284f8a6c37d8f4e2a2160c14f8b9ffae",
+          "pts": 3200,
+          "native_xywh": [
+            187,
+            165,
+            120,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                3000,
+                3200
+              ],
+              "calculation_root": "geometry-fbb52227301653b33744e4ee36edc6bd",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000"
+              ],
+              "explicit_roi": [
+                187,
+                165,
+                120,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 76.46904754638672
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8666666666666667,
+          "id": "observation-284f8a6c37d8f4e2a2160c14f8b9ffae",
+          "pts": 3200,
+          "native_xywh": [
+            187,
+            165,
+            120,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                3000,
+                3200
+              ],
+              "calculation_root": "geometry-fbb52227301653b33744e4ee36edc6bd",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:60:3000:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000"
+              ],
+              "explicit_roi": [
+                187,
+                165,
+                120,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 76.46904754638672
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 3400,
+        "label": "target_after",
+        "role": "independent_change",
+        "gold_xywh": [
+          219,
+          165,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-ad4ee28b271634787d902b05306e7d5a",
+            "xywh": [
+              219,
+              165,
+              104,
+              84
+            ],
+            "old_iou": 1.0,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8666666666666667,
+          "id": "observation-fdb8f26f60e2aba4c119f762dd3f1d60",
+          "pts": 3400,
+          "native_xywh": [
+            203,
+            165,
+            120,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                3200,
+                3400
+              ],
+              "calculation_root": "geometry-c3ed505413531cd350687028d0911e9a",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000"
+              ],
+              "explicit_roi": [
+                203,
+                165,
+                120,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 76.37187957763672
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8666666666666667,
+          "id": "observation-fdb8f26f60e2aba4c119f762dd3f1d60",
+          "pts": 3400,
+          "native_xywh": [
+            203,
+            165,
+            120,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                3200,
+                3400
+              ],
+              "calculation_root": "geometry-c3ed505413531cd350687028d0911e9a",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:64:3200:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000"
+              ],
+              "explicit_roi": [
+                203,
+                165,
+                120,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 76.37187957763672
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 3600,
+        "label": "target_after",
+        "role": "independent_change",
+        "gold_xywh": [
+          234,
+          165,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-c7716a48b5d3168b73ebde797e0d76fc",
+            "xywh": [
+              228,
+              165,
+              110,
+              84
+            ],
+            "old_iou": 0.9454545454545454,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:72:3600:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.8739495798319328,
+          "id": "observation-dfc5a0a559c56c9250f6ad8a0d435b95",
+          "pts": 3600,
+          "native_xywh": [
+            219,
+            165,
+            119,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:72:3600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                3400,
+                3600
+              ],
+              "calculation_root": "geometry-83c3b567e8afbe24b4244340f133d0ac",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:72:3600:1/1000"
+              ],
+              "explicit_roi": [
+                219,
+                165,
+                119,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 74.47008514404297
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.8739495798319328,
+          "id": "observation-dfc5a0a559c56c9250f6ad8a0d435b95",
+          "pts": 3600,
+          "native_xywh": [
+            219,
+            165,
+            119,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:72:3600:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                3400,
+                3600
+              ],
+              "calculation_root": "geometry-83c3b567e8afbe24b4244340f133d0ac",
+              "source_roots": [
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:68:3400:1/1000",
+                "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:72:3600:1/1000"
+              ],
+              "explicit_roi": [
+                219,
+                165,
+                119,
+                84
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 74.47008514404297
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 3800,
+        "label": "target_after",
+        "role": "independent_change",
+        "gold_xywh": [
+          234,
+          165,
+          104,
+          84
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-148d6af3492c01508b8222a527a9097b",
+            "xywh": [
+              228,
+              165,
+              110,
+              84
+            ],
+            "old_iou": 0.9454545454545454,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:76:3800:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.9454545454545454,
+          "id": "observation-148d6af3492c01508b8222a527a9097b",
+          "pts": 3800,
+          "native_xywh": [
+            228,
+            165,
+            110,
+            84
+          ],
+          "source_sha256": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629",
+          "source_root": "f5d6a1e6c9a2d5695168b41ccd13095d3d6b2c27393a7bb5de2bc45196ab4629:76:3800:1/1000",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": null,
+        "diagnosis": "role_only_mismatch"
+      }
+    ]
+  },
+  "camera": {
+    "counts": {},
+    "lost_by_compensation_applicability": {},
+    "cases": []
+  },
+  "street-repeat": {
+    "counts": {
+      "role_only_mismatch": 5,
+      "exact_old_proposal_removed_no_other_valid_geometry": 4,
+      "recovered": 1
+    },
+    "lost_by_compensation_applicability": {
+      "no_previous_sample": 1,
+      "measured_overlap": 8
+    },
+    "cases": [
+      {
+        "pts": 14,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          715,
+          286,
+          48,
+          113
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-0d655c6c48f7a9dc826e219a7b039f23",
+            "xywh": [
+              715,
+              291,
+              53,
+              116
+            ],
+            "old_iou": 0.8115216030056356,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:14:14:1/10"
+          }
+        ],
+        "registered_comparison": "no_previous_sample",
+        "best_any_A3": {
+          "iou": 0.8115216030056356,
+          "id": "observation-0d655c6c48f7a9dc826e219a7b039f23",
+          "pts": 14,
+          "native_xywh": [
+            715,
+            291,
+            53,
+            116
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:14:14:1/10",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": null,
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 18,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          700,
+          279,
+          43,
+          101
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-ad66bbea2c4f94b72dcb86b29955b881",
+            "xywh": [
+              695,
+              277,
+              73,
+              114
+            ],
+            "old_iou": 0.5218697428502764,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:18:18:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.4787234042553192,
+          "id": "observation-7af192ec896243bb946723b61d20ba2a",
+          "pts": 18,
+          "native_xywh": [
+            708,
+            281,
+            60,
+            106
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:18:18:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                14,
+                18
+              ],
+              "calculation_root": "geometry-7e3b04439ca19099e7204638e687f7f2",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:14:14:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:18:18:1/10"
+              ],
+              "explicit_roi": [
+                695,
+                276,
+                73,
+                131
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 86.08345031738281
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.4787234042553192,
+          "id": "observation-7af192ec896243bb946723b61d20ba2a",
+          "pts": 18,
+          "native_xywh": [
+            708,
+            281,
+            60,
+            106
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:18:18:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                14,
+                18
+              ],
+              "calculation_root": "geometry-7e3b04439ca19099e7204638e687f7f2",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:14:14:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:18:18:1/10"
+              ],
+              "explicit_roi": [
+                695,
+                276,
+                73,
+                131
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 86.08345031738281
+            }
+          ]
+        },
+        "diagnosis": "exact_old_proposal_removed_no_other_valid_geometry"
+      },
+      {
+        "pts": 26,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          651,
+          260,
+          44,
+          98
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-f818bb9662f9b5c4c62e50f8bc3d36ac",
+            "xywh": [
+              652,
+              257,
+              75,
+              107
+            ],
+            "old_iou": 0.5187738520251138,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:26:26:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.5187738520251138,
+          "id": "observation-f818bb9662f9b5c4c62e50f8bc3d36ac",
+          "pts": 26,
+          "native_xywh": [
+            652,
+            257,
+            75,
+            107
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:26:26:1/10",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.09843849876723587,
+          "id": "observation-b45ed81feb6e2068ab1bd1ca199485ce",
+          "pts": 26,
+          "native_xywh": [
+            580,
+            136,
+            188,
+            233
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:26:26:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                22,
+                26
+              ],
+              "calculation_root": "geometry-ef3beee6c41aef63b8628b2049b71d58",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:22:22:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:26:26:1/10"
+              ],
+              "explicit_roi": [
+                652,
+                257,
+                99,
+                121
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 21.629253387451172
+            }
+          ]
+        },
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 30,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          630,
+          249,
+          43,
+          104
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-b3b6ba170a803e10cd230fcc48337143",
+            "xywh": [
+              622,
+              251,
+              75,
+              103
+            ],
+            "old_iou": 0.5615158110357189,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:30:30:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.5615158110357189,
+          "id": "observation-b3b6ba170a803e10cd230fcc48337143",
+          "pts": 30,
+          "native_xywh": [
+            622,
+            251,
+            75,
+            103
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:30:30:1/10",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.10861750704362187,
+          "id": "observation-abb3090762fc0c1ee54f59a81ce1822e",
+          "pts": 30,
+          "native_xywh": [
+            580,
+            136,
+            188,
+            219
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:30:30:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                26,
+                30
+              ],
+              "calculation_root": "geometry-e6f52a0295f1260e8686de0f24c24f46",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:26:26:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:30:30:1/10"
+              ],
+              "explicit_roi": [
+                622,
+                250,
+                105,
+                114
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 24.142152786254883
+            }
+          ]
+        },
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 34,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          604,
+          244,
+          45,
+          102
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-ede71cdc8a896368a45895226a3a2b22",
+            "xywh": [
+              600,
+              241,
+              70,
+              106
+            ],
+            "old_iou": 0.6185983827493261,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.38189533239038187,
+          "id": "observation-c8bde93232e8a93cb26411b6450958b2",
+          "pts": 34,
+          "native_xywh": [
+            580,
+            232,
+            101,
+            119
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                30,
+                34
+              ],
+              "calculation_root": "geometry-0d7f13525ff450d50d124220e25c463e",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:30:30:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10"
+              ],
+              "explicit_roi": [
+                600,
+                241,
+                98,
+                113
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 56.77437973022461
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.38189533239038187,
+          "id": "observation-c8bde93232e8a93cb26411b6450958b2",
+          "pts": 34,
+          "native_xywh": [
+            580,
+            232,
+            101,
+            119
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                30,
+                34
+              ],
+              "calculation_root": "geometry-0d7f13525ff450d50d124220e25c463e",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:30:30:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10"
+              ],
+              "explicit_roi": [
+                600,
+                241,
+                98,
+                113
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 56.77437973022461
+            }
+          ]
+        },
+        "diagnosis": "exact_old_proposal_removed_no_other_valid_geometry"
+      },
+      {
+        "pts": 38,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          588,
+          235,
+          43,
+          95
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-74b01e258428b764c04e1bbdae565af1",
+            "xywh": [
+              582,
+              238,
+              63,
+              96
+            ],
+            "old_iou": 0.6404403432086774,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.7491005491384207,
+          "id": "observation-455ed02e245f77fd2bef1a43a83c64c9",
+          "pts": 38,
+          "native_xywh": [
+            588,
+            238,
+            56,
+            92
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                34,
+                38
+              ],
+              "calculation_root": "geometry-2dc98e595a68e853b7d19c6cbb9a43f9",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10"
+              ],
+              "explicit_roi": [
+                582,
+                237,
+                88,
+                110
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 94.2765884399414
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.7491005491384207,
+          "id": "observation-455ed02e245f77fd2bef1a43a83c64c9",
+          "pts": 38,
+          "native_xywh": [
+            588,
+            238,
+            56,
+            92
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                34,
+                38
+              ],
+              "calculation_root": "geometry-2dc98e595a68e853b7d19c6cbb9a43f9",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:34:34:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10"
+              ],
+              "explicit_roi": [
+                582,
+                237,
+                88,
+                110
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 94.2765884399414
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      },
+      {
+        "pts": 42,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          559,
+          227,
+          47,
+          91
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-f971d79be80bab3fc71d72132601388a",
+            "xywh": [
+              556,
+              229,
+              66,
+              103
+            ],
+            "old_iou": 0.6069355774811376,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.360016835016835,
+          "id": "observation-aee07744a9e45fcb95403bc55b5b426d",
+          "pts": 42,
+          "native_xywh": [
+            520,
+            224,
+            110,
+            108
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+          "roles": [
+            "environment",
+            "independent_change",
+            "relation_participant"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                38,
+                42
+              ],
+              "calculation_root": "geometry-71bb9aa56ef58b06e5a9503220ad8e5b",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10"
+              ],
+              "explicit_roi": [
+                556,
+                229,
+                89,
+                106
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 56.34203338623047
+            },
+            {
+              "kind": "previous_static_endpoint",
+              "referent_successor": "observation-bde20f0ac397ef21521df68c2066c715",
+              "old": [
+                520,
+                224,
+                110,
+                108
+              ],
+              "current": [
+                516,
+                225,
+                62,
+                99
+              ],
+              "warped_old": [
+                520,
+                223,
+                110,
+                108
+              ],
+              "pts": [
+                42,
+                46
+              ],
+              "reference_chart": "geometry-36454f156fc31a111228b0cd9d928b7b",
+              "reference_source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10"
+              ]
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.360016835016835,
+          "id": "observation-aee07744a9e45fcb95403bc55b5b426d",
+          "pts": 42,
+          "native_xywh": [
+            520,
+            224,
+            110,
+            108
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+          "roles": [
+            "environment",
+            "independent_change",
+            "relation_participant"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                38,
+                42
+              ],
+              "calculation_root": "geometry-71bb9aa56ef58b06e5a9503220ad8e5b",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:38:38:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10"
+              ],
+              "explicit_roi": [
+                556,
+                229,
+                89,
+                106
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 56.34203338623047
+            },
+            {
+              "kind": "previous_static_endpoint",
+              "referent_successor": "observation-bde20f0ac397ef21521df68c2066c715",
+              "old": [
+                520,
+                224,
+                110,
+                108
+              ],
+              "current": [
+                516,
+                225,
+                62,
+                99
+              ],
+              "warped_old": [
+                520,
+                223,
+                110,
+                108
+              ],
+              "pts": [
+                42,
+                46
+              ],
+              "reference_chart": "geometry-36454f156fc31a111228b0cd9d928b7b",
+              "reference_source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10"
+              ]
+            }
+          ]
+        },
+        "diagnosis": "exact_old_proposal_removed_no_other_valid_geometry"
+      },
+      {
+        "pts": 46,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          531,
+          226,
+          43,
+          88
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-8ee2684dd944107416c353fede7d1c3d",
+            "xywh": [
+              532,
+              223,
+              76,
+              96
+            ],
+            "old_iou": 0.5005417118093174,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.6164874551971327,
+          "id": "observation-bde20f0ac397ef21521df68c2066c715",
+          "pts": 46,
+          "native_xywh": [
+            516,
+            225,
+            62,
+            99
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10",
+          "roles": [
+            "environment",
+            "relation_participant"
+          ],
+          "basis": [
+            {
+              "kind": "conditional_region_gap_change",
+              "current_moving_view": "observation-c204b2348bd9f3db743338eb92fdbfc1",
+              "previous_roi": [
+                433,
+                188,
+                31,
+                88
+              ],
+              "delta_projected_native_gap": -9.0,
+              "identity_assumption": "unconfirmed",
+              "old": [
+                520,
+                224,
+                110,
+                108
+              ],
+              "current": [
+                516,
+                225,
+                62,
+                99
+              ],
+              "warped_old": [
+                520,
+                223,
+                110,
+                108
+              ],
+              "pts": [
+                42,
+                46
+              ],
+              "reference_chart": "geometry-36454f156fc31a111228b0cd9d928b7b",
+              "reference_source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10"
+              ]
+            },
+            {
+              "kind": "registered_stable_structure",
+              "old": [
+                520,
+                224,
+                110,
+                108
+              ],
+              "current": [
+                516,
+                225,
+                62,
+                99
+              ],
+              "warped_old": [
+                520,
+                223,
+                110,
+                108
+              ],
+              "pts": [
+                42,
+                46
+              ],
+              "reference_chart": "geometry-36454f156fc31a111228b0cd9d928b7b",
+              "reference_source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10"
+              ]
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.37134623301770275,
+          "id": "observation-40a91c855d2644c0dd887a7e3d115c08",
+          "pts": 46,
+          "native_xywh": [
+            533,
+            223,
+            90,
+            106
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                42,
+                46
+              ],
+              "calculation_root": "geometry-36454f156fc31a111228b0cd9d928b7b",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:42:42:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10"
+              ],
+              "explicit_roi": [
+                533,
+                223,
+                90,
+                106
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 89.82151794433594
+            }
+          ]
+        },
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 50,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          501,
+          217,
+          46,
+          89
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-251927a320b9240f637c80eb3c1492ca",
+            "xywh": [
+              500,
+              217,
+              41,
+              95
+            ],
+            "old_iou": 0.803793181305035,
+            "exact_A3_roles": [
+              "unexplained"
+            ],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:50:50:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.803793181305035,
+          "id": "observation-251927a320b9240f637c80eb3c1492ca",
+          "pts": 50,
+          "native_xywh": [
+            500,
+            217,
+            41,
+            95
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:50:50:1/10",
+          "roles": [
+            "unexplained"
+          ],
+          "basis": [
+            {
+              "kind": "legacy_temporal_median_difference"
+            },
+            {
+              "kind": "no_separate_registered_change_support"
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.22744444444444445,
+          "id": "observation-ea480ad895c7d76e38e36f70b0f8d6fd",
+          "pts": 50,
+          "native_xywh": [
+            495,
+            211,
+            180,
+            100
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:50:50:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                46,
+                50
+              ],
+              "calculation_root": "geometry-a58f2a1ac334666e998cb7eca76f2025",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:46:46:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:50:50:1/10"
+              ],
+              "explicit_roi": [
+                500,
+                216,
+                108,
+                103
+              ],
+              "roi_scope": "contrast_connected_structure",
+              "target_abs_rgb_mean": 55.06862258911133
+            }
+          ]
+        },
+        "diagnosis": "role_only_mismatch"
+      },
+      {
+        "pts": 58,
+        "label": "g0",
+        "role": "independent_change",
+        "gold_xywh": [
+          468,
+          209,
+          46,
+          88
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-1450601522564d8d8fc401c784914955",
+            "xywh": [
+              465,
+              208,
+              83,
+              89
+            ],
+            "old_iou": 0.5479897116556112,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:58:58:1/10"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.42592592592592593,
+          "id": "observation-27bc345e400a24fc726310b2cc06dd27",
+          "pts": 58,
+          "native_xywh": [
+            465,
+            208,
+            99,
+            96
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:58:58:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                54,
+                58
+              ],
+              "calculation_root": "geometry-7d244a571919f6999c3a6b6d4ae9275a",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:54:54:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:58:58:1/10"
+              ],
+              "explicit_roi": [
+                465,
+                208,
+                99,
+                96
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 85.56623077392578
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.42592592592592593,
+          "id": "observation-27bc345e400a24fc726310b2cc06dd27",
+          "pts": 58,
+          "native_xywh": [
+            465,
+            208,
+            99,
+            96
+          ],
+          "source_sha256": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf",
+          "source_root": "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:58:58:1/10",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                54,
+                58
+              ],
+              "calculation_root": "geometry-7d244a571919f6999c3a6b6d4ae9275a",
+              "source_roots": [
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:54:54:1/10",
+                "45cddc9490be69345cbdab64ca583be65987e864ca408038e648db99e10516cf:58:58:1/10"
+              ],
+              "explicit_roi": [
+                465,
+                208,
+                99,
+                96
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 85.56623077392578
+            }
+          ]
+        },
+        "diagnosis": "exact_old_proposal_removed_no_other_valid_geometry"
+      }
+    ]
+  },
+  "external-1": {
+    "counts": {},
+    "lost_by_compensation_applicability": {},
+    "cases": []
+  },
+  "external-2": {
+    "counts": {
+      "recovered": 1
+    },
+    "lost_by_compensation_applicability": {},
+    "cases": [
+      {
+        "pts": 1120,
+        "label": "visible_reference_region",
+        "role": "independent_change",
+        "gold_xywh": [
+          120,
+          53,
+          72,
+          101
+        ],
+        "original_candidates": [
+          {
+            "id": "observation-015d31a8d92d62676bb91e5a0e533658",
+            "xywh": [
+              122,
+              67,
+              73,
+              84
+            ],
+            "old_iou": 0.7814992025518341,
+            "exact_A3_roles": [],
+            "exact_A3_identity_eligible": false,
+            "source_root": "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:28:1120:1/1000"
+          }
+        ],
+        "registered_comparison": "measured_overlap",
+        "best_any_A3": {
+          "iou": 0.5945172824791418,
+          "id": "observation-9598d3f1b55f2b8cd35efe25d2d34264",
+          "pts": 1120,
+          "native_xywh": [
+            134,
+            66,
+            71,
+            86
+          ],
+          "source_sha256": "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5",
+          "source_root": "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:28:1120:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                960,
+                1120
+              ],
+              "calculation_root": "geometry-e72cd6c2b6a53b5225fcc79be7bd5454",
+              "source_roots": [
+                "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:24:960:1/1000",
+                "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:28:1120:1/1000"
+              ],
+              "explicit_roi": [
+                134,
+                66,
+                71,
+                86
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 24.294275283813477
+            }
+          ]
+        },
+        "best_correct_role_A3": {
+          "iou": 0.5945172824791418,
+          "id": "observation-9598d3f1b55f2b8cd35efe25d2d34264",
+          "pts": 1120,
+          "native_xywh": [
+            134,
+            66,
+            71,
+            86
+          ],
+          "source_sha256": "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5",
+          "source_root": "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:28:1120:1/1000",
+          "roles": [
+            "independent_change"
+          ],
+          "basis": [
+            {
+              "kind": "compensated_local_difference",
+              "pts": [
+                960,
+                1120
+              ],
+              "calculation_root": "geometry-e72cd6c2b6a53b5225fcc79be7bd5454",
+              "source_roots": [
+                "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:24:960:1/1000",
+                "5ffedeca4fb3acfd65e6f6aa71f016f748628727be1e24914fde2198b42089c5:28:1120:1/1000"
+              ],
+              "explicit_roi": [
+                134,
+                66,
+                71,
+                86
+              ],
+              "roi_scope": "difference_region_boundary_unresolved",
+              "target_abs_rgb_mean": 24.294275283813477
+            }
+          ]
+        },
+        "diagnosis": "recovered"
+      }
+    ]
+  }
+}

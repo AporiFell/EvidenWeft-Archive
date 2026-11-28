@@ -1,0 +1,53 @@
+{
+  "stage": "DACF-AMR Round 6",
+  "date_local": "2026-11-27",
+  "scope": "Optional offline research configuration. No change to default VisuReach, D1-D6, refinement rules, S0/S1 thresholds, or historical material.",
+  "baseline": "../dacf_round5/release-fixed/local-visureach-amr-research-0.6.0-r5.1.tgz",
+  "baseline_and_inputs_sha256": "lock-retry.json",
+  "kept_stop_scale_diagnostic": "../dacf_round5/append/diagnostic.json",
+  "source": "independent/source.mp4",
+  "source_sample_witnesses": "source-review/independent.png",
+  "independent_evaluation_roles": "references.json",
+  "report": "ROUND6_REPORT.md",
+  "reproduction": "RUN_NOTES.md",
+  "runtime": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoning": "max"
+  },
+  "prompt_only": {
+    "entry": "measure.mjs",
+    "guide": "guide.json",
+    "injection_audit": "PROMPT_AUDIT.md",
+    "wire_example": "wire/P3-wire/request-audit.jsonl.effective",
+    "design": "prompt-retry/design.json",
+    "valid_receipts_and_costs": "prompt-retry/summary-with-costs.json",
+    "window_scores": "prompt-retry/window_scores.json",
+    "startup_failures": "prompt/summary.json"
+  },
+  "engineering": {
+    "journal": "journal.mjs",
+    "research_entry": "persistent.mjs",
+    "discovery_entry": "discovery_corrected.mjs",
+    "recovery_and_rejection": "engineering-regression/result.json",
+    "interrupted_transaction": "engineering/recovery.json",
+    "common_tool_regression": "guide-acceptance-Evn26L/result.json",
+    "rendered_hints": "discovery-engineering/result.json",
+    "matched_snapshot_index_comparison": "index-compare/result.json",
+    "incremental_source_and_dependencies": "dynamic-gain/result.json",
+    "directed_dsh_capability": "capability/summary.json"
+  },
+  "autonomous_discovery": {
+    "design": "discovery/design.json",
+    "corrected_and_repeated_design": "discovery-corrected/design.json",
+    "raw_attempts_with_pre_fix_A3": "discovery/summary.json",
+    "corrected_attempts": "discovery-corrected/summary.json",
+    "comparison_and_all_attempt_costs": "comparison.json"
+  },
+  "remaining_limits": [
+    "No observed autonomous AMR use in the valid trials. Shortage of completed hard trials prevents an understanding comparison.",
+    "One unseen synthetic video and one historical simple control. No generalization claim for independent live-action footage.",
+    "Provider-side exact system tokenization and invoiced cost were unavailable.",
+    "Concurrent writers with one stable agent ID, storage corruption repair, and dynamic link suggestions across a restart were not evaluated. Persisted nodes remain directly queryable."
+  ]
+}

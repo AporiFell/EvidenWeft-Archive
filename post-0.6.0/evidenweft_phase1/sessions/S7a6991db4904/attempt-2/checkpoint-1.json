@@ -1,0 +1,552 @@
+{
+  "case": "doorway",
+  "arm": "A0",
+  "repetition": 1,
+  "blind_id": "S7a6991db4904",
+  "attempt": 2,
+  "source_sha256": "de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0",
+  "source": "D:\\codex\\p1-transition\\evidenweft_phase1\\prediction_inputs\\doorway\\video-b.mp4",
+  "prompts": [
+    "Observe this local video: `D:/codex/p1-transition/evidenweft_phase1/prediction_inputs/doorway/video-b.mp4`. Describe the visible sequence from the opening to the ending. Use actual original frames to check useful changes, what is visible together or at different times, and the relation to fixed features where relevant. Describe time as precisely as your evidence allows. Keep unobserved intervals, possible explanations, and established visual facts distinct.\nReturn one JSON object with facts (array of objects with claim, kind direct|inference, and evidence_ids using actual image citation IDs), open_questions (array of objects with stable id and question), and summary. You choose the tools, observation precision and stopping point.",
+    "Revisit any material unresolved questions or possible errors as you judge useful. Keep prior findings you still consider correct, and revise where the evidence warrants. Add prior_questions (array with the same prior id, state resolved|partial|open, answer, and actual evidence_ids). Give a final answer in the same format and label newly discovered questions separately by new IDs.\nReturn one JSON object with facts (array of objects with claim, kind direct|inference, and evidence_ids using actual image citation IDs), open_questions (array of objects with stable id and question), and summary. You choose the tools, observation precision and stopping point."
+  ],
+  "started_epoch": 1795690242.987825,
+  "started": "2026-11-26T18:50:42.987824+08:00",
+  "rounds": [
+    {
+      "calls": [
+        {
+          "name": "video_open",
+          "callId": "call_00_ZWQHF9CBnqW4cTcYo6YI6853",
+          "arguments": "{\"path\": \"D:/codex/p1-transition/evidenweft_phase1/prediction_inputs/doorway/video-b.mp4\"}",
+          "step": 1
+        },
+        {
+          "name": "observation_goal",
+          "callId": "call_01_EeI0OVzhheeogsDAq0mI1595",
+          "arguments": "{\"goal\": \"Describe the visible sequence in doorway/video-b.mp4 from opening to ending, citing original frames, with precise timing, fixed-feature relations, and clear separation of observed facts from inferences and unknowns.\"}",
+          "step": 1
+        },
+        {
+          "name": "catalog_search",
+          "callId": "call_00_9Tmc8taYGccu9t7MdQ3y1712",
+          "arguments": "{\"mode\": \"overview\", \"page_size\": 83}",
+          "step": 2
+        },
+        {
+          "name": "delivery_request",
+          "callId": "call_00_OE70E4WNrsV9mYPKXjj88567",
+          "arguments": "{\"frame_ids\": [\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:0:0:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:18:372:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:41:848:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:70:1448:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:87:1800:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:128:2648:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:163:3372:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:221:4572:1/600\"], \"reason\": \"Establish the fixed doorway/scene layout and what happens through the first half of the clip.\"}",
+          "step": 3
+        },
+        {
+          "name": "delivery_request",
+          "callId": "call_00_iGN8yOqDzRwy6B59w06W7611",
+          "arguments": "{\"frame_ids\": [\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:249:5172:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:289:6000:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:342:7097:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:376:7800:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:429:8897:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:469:9724:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:498:10324:1/600\", \"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:521:10800:1/600\"], \"reason\": \"Check what changes at the door and how the visible sequence ends.\"}",
+          "step": 4
+        },
+        {
+          "name": "source_resample",
+          "callId": "call_00_hB62nOeo2nntmAQytNW79226",
+          "arguments": "{\"start\": 8.5, \"end\": 12.5, \"count\": 8, \"reason\": \"Inspect the door state and threshold crossing between the close-up and the first corridor view, which is too sparsely sampled in the index.\"}",
+          "step": 5
+        },
+        {
+          "name": "evidence_list",
+          "callId": "call_00_am89MImDWHJE0YSlfyzY4139",
+          "arguments": "{}",
+          "step": 6
+        },
+        {
+          "name": "source_resample",
+          "callId": "call_00_390jSuomT3HMyf7nzuj97875",
+          "arguments": "{\"start\": 18, \"end\": 18.171, \"count\": 2, \"reason\": \"Check the actual last visible frame and whether anything changes at the very end of the clip.\"}",
+          "step": 7
+        },
+        {
+          "name": "catalog_search",
+          "callId": "call_00_ZdkriDypz5YJXBQxUqGW4198",
+          "arguments": "{\"mode\": \"latest\", \"page_size\": 10}",
+          "step": 8
+        }
+      ],
+      "images": [
+        {
+          "ordinal": 1,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:eb3e57ddd46a4e9d59b83058ee968a8d0163be0d1f4aed59a20538c32d644bb0",
+            "mediaType": "image/png",
+            "bytes": 364217,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_0.png"
+          },
+          "evidence_id": "ev-4ee731d004cf",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 2,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:195225426aa8320298580f2fa4c353192d89474df59705d9f6b8f02acb1d43f4",
+            "mediaType": "image/png",
+            "bytes": 529842,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_18.png"
+          },
+          "evidence_id": "ev-9278e32c97fb",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 3,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:4741b7cfdfc9c437f9c36d750b1545d48660e395e1e1ef1d0e522657ae7f0a1c",
+            "mediaType": "image/png",
+            "bytes": 505150,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_41.png"
+          },
+          "evidence_id": "ev-7aa72ca26fdd",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 4,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:d150da57487e5a97ed612471e4c92d6e818e0a4ab8a76c0b3eebd322b66272f2",
+            "mediaType": "image/png",
+            "bytes": 530301,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_70.png"
+          },
+          "evidence_id": "ev-63574b173ecd",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 5,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:e095a35e9b9ccc14c02e1620ddf09fbcfe10b987648156f99cf8887826120e6b",
+            "mediaType": "image/png",
+            "bytes": 478024,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_87.png"
+          },
+          "evidence_id": "ev-5cf60196a796",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 6,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:59dbf2a52326040488335b083e23966b6bac8393c266e5518b5d2314d0cbaf5c",
+            "mediaType": "image/png",
+            "bytes": 364066,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_128.png"
+          },
+          "evidence_id": "ev-5a8d5006243f",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 7,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:b659d2f7df9523123c619ad6be04e6c665cca2a6c746c02fbdfba6803616bc1f",
+            "mediaType": "image/png",
+            "bytes": 391310,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_163.png"
+          },
+          "evidence_id": "ev-2e3eef6e457e",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 8,
+          "event_index": 27,
+          "attachment": {
+            "attachmentId": "sha256:5c6ad37fd3aa118275919947324d5b013f4fe4bef125b29e7b72f58652018416",
+            "mediaType": "image/png",
+            "bytes": 474983,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_221.png"
+          },
+          "evidence_id": "ev-a033acc983ef",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 9,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:0fb1fc04378c80053b83c51b0589d18d84c355397eb03c8941c72a1283a35f0b",
+            "mediaType": "image/png",
+            "bytes": 298265,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_249.png"
+          },
+          "evidence_id": "ev-9b9566205cd6",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 10,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:4e62c978166afad2f3a1d57d5ca99b7f14011ed6a7d495c46394a72459a82f56",
+            "mediaType": "image/png",
+            "bytes": 304031,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_289.png"
+          },
+          "evidence_id": "ev-20dee1d8f5e2",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 11,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:c46cd179b94dcd67b8a52265b55122e56e8f6e07975da0fbca3533c3326881a8",
+            "mediaType": "image/png",
+            "bytes": 314242,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_342.png"
+          },
+          "evidence_id": "ev-51fbce3a82a5",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 12,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:88544071cc3c3dfb6fd32c792b6ce559dbb0ce58b31d4ff407e70098656d8ec2",
+            "mediaType": "image/png",
+            "bytes": 386951,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_376.png"
+          },
+          "evidence_id": "ev-d492a68504e6",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 13,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:02fbc10a9a1ae4f18ec2f54d2311457afb27eb4d0f2b219ddeec60b9a265424f",
+            "mediaType": "image/png",
+            "bytes": 371917,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_429.png"
+          },
+          "evidence_id": "ev-1096f2117cc2",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 14,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:da7e9a03f695afee1423753cadf5afb33869bde76ec724e3cadb10795452b21e",
+            "mediaType": "image/png",
+            "bytes": 399438,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_469.png"
+          },
+          "evidence_id": "ev-ebb62e5edf02",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 15,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:56941dc55c06a252b7b4536ace63397eb9f4fcafebd594f439d3781163164072",
+            "mediaType": "image/png",
+            "bytes": 380552,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_498.png"
+          },
+          "evidence_id": "ev-0ed8c8168ca0",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 16,
+          "event_index": 32,
+          "attachment": {
+            "attachmentId": "sha256:90af66a530bdb17120808afeb5bd978fa52845d64a1bdf94984f0535a0843162",
+            "mediaType": "image/png",
+            "bytes": 238229,
+            "width": 1280,
+            "height": 720,
+            "name": "frame_521.png"
+          },
+          "evidence_id": "ev-4a5eb3158a24",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 17,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:76d37e44ac27202f7818c955b69e46e44e50ccdde62c054341ef1175faaa67e3",
+            "mediaType": "image/png",
+            "bytes": 295154,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_8.517.png"
+          },
+          "evidence_id": "ev-3a1060ff34a3",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 18,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:d082a68f45f2115c026a22107ac78df69a2571540f6af03573311b381389a6f4",
+            "mediaType": "image/png",
+            "bytes": 487794,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_9.068.png"
+          },
+          "evidence_id": "ev-0b652324838a",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 19,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:950cd3b17bfefa1eee5ad570af6266c8f1d81dbcdefca0f28d70f5db0d26ffad",
+            "mediaType": "image/png",
+            "bytes": 302933,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_9.655.png"
+          },
+          "evidence_id": "ev-742f2797dd42",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 20,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:1266a2e0f69a2ccca0923229b939f65c26f8b72b67e4e63a3af279ce504e4a75",
+            "mediaType": "image/png",
+            "bytes": 370103,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_10.207.png"
+          },
+          "evidence_id": "ev-d59fe386cc8f",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 21,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:ec80fb998ab6cbd310d4ad8130c54765141665507f6465e9d3f4808ddb949a54",
+            "mediaType": "image/png",
+            "bytes": 205498,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_10.793.png"
+          },
+          "evidence_id": "ev-b72316a0cea0",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 22,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:cd7492bd815469977cdd52f18bbbd0492b3a430809b06664145a8ba17651c840",
+            "mediaType": "image/png",
+            "bytes": 268806,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_11.345.png"
+          },
+          "evidence_id": "ev-898871a067f8",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 23,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:28ebb8f22423bf0090b4746bcbf04415c9a0113c58977f622f6e0951783a2c49",
+            "mediaType": "image/png",
+            "bytes": 433738,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_11.932.png"
+          },
+          "evidence_id": "ev-074d47e11311",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 24,
+          "event_index": 37,
+          "attachment": {
+            "attachmentId": "sha256:a50641bc649795df7f1139557eda9f4cdd1435e9b21e8490284b7b1a2fbe6ac2",
+            "mediaType": "image/png",
+            "bytes": 366021,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_12.483.png"
+          },
+          "evidence_id": "ev-cda8e331ccad",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 25,
+          "event_index": 47,
+          "attachment": {
+            "attachmentId": "sha256:90af66a530bdb17120808afeb5bd978fa52845d64a1bdf94984f0535a0843162",
+            "mediaType": "image/png",
+            "bytes": 238229,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_18.000.png"
+          },
+          "evidence_id": "ev-4a5eb3158a24",
+          "followed_by_model_reply": true
+        },
+        {
+          "ordinal": 26,
+          "event_index": 47,
+          "attachment": {
+            "attachmentId": "sha256:14ad2a7c2ed166557098019ee9be8b5503008131bc643c528164ff58ad3cf956",
+            "mediaType": "image/png",
+            "bytes": 328423,
+            "width": 1280,
+            "height": 720,
+            "name": "resample_18.138.png"
+          },
+          "evidence_id": "ev-fb2a3972c25a",
+          "followed_by_model_reply": true
+        }
+      ],
+      "tool_results": [
+        {
+          "call": null,
+          "event_index": 15,
+          "metadata_bytes": 208,
+          "text": "{\"video_sha256\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0\",\"source_frames\":527,\"width\":1280,\"height\":720,\"time_base\":\"1/600\",\"duration_seconds\":18.171666666666667,\"catalogue_count\":83}",
+          "error": false,
+          "images": 0,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 17,
+          "metadata_bytes": 488,
+          "text": "Goal: Describe the visible sequence in doorway/video-b.mp4 from opening to ending, citing original frames, with precise timing, fixed-feature relations, and clear separation of observed facts from inferences and unknowns.\nOpened observation task task-mwxflzhj-jpvd. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+          "error": false,
+          "images": 0,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 22,
+          "metadata_bytes": 4365,
+          "text": "{\"total\":82,\"items\":[{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:0:0:1/600\",\"pts\":0,\"seconds\":0,\"source_frame\":0},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:18:372:1/600\",\"pts\":372,\"seconds\":0.62,\"source_frame\":18},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:41:848:1/600\",\"pts\":848,\"seconds\":1.413333,\"source_frame\":41},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:53:1097:1/600\",\"pts\":1097,\"seconds\":1.828333,\"source_frame\":53},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:70:1448:1/600\",\"pts\":1448,\"seconds\":2.413333,\"source_frame\":70},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:87:1800:1/600\",\"pts\":1800,\"seconds\":3,\"source_frame\":87},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:111:2297:1/600\",\"pts\":2297,\"seconds\":3.828333,\"source_frame\":111},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:128:2648:1/600\",\"pts\":2648,\"seconds\":4.413333,\"source_frame\":128},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:140:2897:1/600\",\"pts\":2897,\"seconds\":4.828333,\"source_frame\":140},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:163:3372:1/600\",\"pts\":3372,\"seconds\":5.62,\"source_frame\":163},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:180:3724:1/600\",\"pts\":3724,\"seconds\":6.206667,\"source_frame\":180},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:198:4097:1/600\",\"pts\":4097,\"seconds\":6.828333,\"source_frame\":198},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:221:4572:1/600\",\"pts\":4572,\"seconds\":7.62,\"source_frame\":221},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:232:4800:1/600\",\"pts\":4800,\"seconds\":8,\"source_frame\":232},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:249:5172:1/600\",\"pts\":5172,\"seconds\":8.62,\"source_frame\":249},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:266:5524:1/600\",\"pts\":5524,\"seconds\":9.206667,\"source_frame\":266},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:289:6000:1/600\",\"pts\":6000,\"seconds\":10,\"source_frame\":289},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:301:6248:1/600\",\"pts\":6248,\"seconds\":10.413333,\"source_frame\":301},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:318:6600:1/600\",\"pts\":6600,\"seconds\":11,\"source_frame\":318},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:342:7097:1/600\",\"pts\":7097,\"seconds\":11.828333,\"source_frame\":342},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:359:7448:1/600\",\"pts\":7448,\"seconds\":12.413333,\"source_frame\":359},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:376:7800:1/600\",\"pts\":7800,\"seconds\":13,\"source_frame\":376},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:394:8172:1/600\",\"pts\":8172,\"seconds\":13.62,\"source_frame\":394},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:411:8524:1/600\",\"pts\":8524,\"seconds\":14.206667,\"source_frame\":411},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:429:8897:1/600\",\"pts\":8897,\"seconds\":14.828333,\"source_frame\":429},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:446:9248:1/600\",\"pts\":9248,\"seconds\":15.413333,\"source_frame\":446},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:469:9724:1/600\",\"pts\":9724,\"seconds\":16.206667,\"source_frame\":469},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:481:9972:1/600\",\"pts\":9972,\"seconds\":16.62,\"source_frame\":481},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:498:10324:1/600\",\"pts\":10324,\"seconds\":17.206667,\"source_frame\":498},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:521:10800:1/600\",\"pts\":10800,\"seconds\":18,\"source_frame\":521}],\"guidance\":\"See delivery_request for exact native images or source_resample for any source interval.\"}",
+          "error": false,
+          "images": 0,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 27,
+          "metadata_bytes": 837,
+          "text": "Delivered 8 original frame(s) at native 1280x720 from source de7fb65a69397022.\n1. 0s pts=0 source_frame=0 1280x720 evidence_id=ev-4ee731d004cf\n2. 0.62s pts=372 source_frame=18 1280x720 evidence_id=ev-9278e32c97fb\n3. 1.413s pts=848 source_frame=41 1280x720 evidence_id=ev-7aa72ca26fdd\n4. 2.413s pts=1448 source_frame=70 1280x720 evidence_id=ev-63574b173ecd\n5. 3s pts=1800 source_frame=87 1280x720 evidence_id=ev-5cf60196a796\n6. 4.413s pts=2648 source_frame=128 1280x720 evidence_id=ev-5a8d5006243f\n7. 5.62s pts=3372 source_frame=163 1280x720 evidence_id=ev-2e3eef6e457e\n8. 7.62s pts=4572 source_frame=221 1280x720 evidence_id=ev-a033acc983ef\nObservable need: Establish the fixed doorway/scene layout and what happens through the first half of the clip.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+          "error": false,
+          "images": 8,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 32,
+          "metadata_bytes": 827,
+          "text": "Delivered 8 original frame(s) at native 1280x720 from source de7fb65a69397022.\n1. 8.62s pts=5172 source_frame=249 1280x720 evidence_id=ev-9b9566205cd6\n2. 10s pts=6000 source_frame=289 1280x720 evidence_id=ev-20dee1d8f5e2\n3. 11.828s pts=7097 source_frame=342 1280x720 evidence_id=ev-51fbce3a82a5\n4. 13s pts=7800 source_frame=376 1280x720 evidence_id=ev-d492a68504e6\n5. 14.828s pts=8897 source_frame=429 1280x720 evidence_id=ev-1096f2117cc2\n6. 16.207s pts=9724 source_frame=469 1280x720 evidence_id=ev-ebb62e5edf02\n7. 17.207s pts=10324 source_frame=498 1280x720 evidence_id=ev-0ed8c8168ca0\n8. 18s pts=10800 source_frame=521 1280x720 evidence_id=ev-4a5eb3158a24\nObservable need: Check what changes at the door and how the visible sequence ends.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+          "error": false,
+          "images": 8,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 37,
+          "metadata_bytes": 1134,
+          "text": "Resampled 8.5-12.5s of the original video: 8 frame(s) at 1280x720.\n1. 8.517s pts=5110 source_frame=246 1280x720 evidence_id=ev-3a1060ff34a3 (requested 8.5s)\n2. 9.068s pts=5441 source_frame=262 1280x720 evidence_id=ev-0b652324838a (requested 9.071s)\n3. 9.655s pts=5793 source_frame=279 1280x720 evidence_id=ev-742f2797dd42 (requested 9.643s)\n4. 10.207s pts=6124 source_frame=295 1280x720 evidence_id=ev-d59fe386cc8f (requested 10.214s)\n5. 10.793s pts=6476 source_frame=312 1280x720 evidence_id=ev-b72316a0cea0 (requested 10.786s)\n6. 11.345s pts=6807 source_frame=328 1280x720 evidence_id=ev-898871a067f8 (requested 11.357s)\n7. 11.932s pts=7159 source_frame=345 1280x720 evidence_id=ev-074d47e11311 (requested 11.929s)\n8. 12.483s pts=7490 source_frame=361 1280x720 evidence_id=ev-cda8e331ccad (requested 12.5s)\nPurpose: Inspect the door state and threshold crossing between the close-up and the first corridor view, which is too sparsely sampled in the index.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+          "error": false,
+          "images": 8,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 42,
+          "metadata_bytes": 1971,
+          "text": "24 evidence id(s) delivered in this session.\nev-4ee731d004cf | 0s pts=0 source_frame=0 via delivery_request\nev-9278e32c97fb | 0.62s pts=372 source_frame=18 via delivery_request\nev-7aa72ca26fdd | 1.413s pts=848 source_frame=41 via delivery_request\nev-63574b173ecd | 2.413s pts=1448 source_frame=70 via delivery_request\nev-5cf60196a796 | 3s pts=1800 source_frame=87 via delivery_request\nev-5a8d5006243f | 4.413s pts=2648 source_frame=128 via delivery_request\nev-2e3eef6e457e | 5.62s pts=3372 source_frame=163 via delivery_request\nev-a033acc983ef | 7.62s pts=4572 source_frame=221 via delivery_request\nev-3a1060ff34a3 | 8.517s pts=5110 source_frame=246 via source_resample\nev-9b9566205cd6 | 8.62s pts=5172 source_frame=249 via delivery_request\nev-0b652324838a | 9.068s pts=5441 source_frame=262 via source_resample\nev-742f2797dd42 | 9.655s pts=5793 source_frame=279 via source_resample\nev-20dee1d8f5e2 | 10s pts=6000 source_frame=289 via delivery_request\nev-d59fe386cc8f | 10.207s pts=6124 source_frame=295 via source_resample\nev-b72316a0cea0 | 10.793s pts=6476 source_frame=312 via source_resample\nev-898871a067f8 | 11.345s pts=6807 source_frame=328 via source_resample\nev-51fbce3a82a5 | 11.828s pts=7097 source_frame=342 via delivery_request\nev-074d47e11311 | 11.932s pts=7159 source_frame=345 via source_resample\nev-cda8e331ccad | 12.483s pts=7490 source_frame=361 via source_resample\nev-d492a68504e6 | 13s pts=7800 source_frame=376 via delivery_request\nev-1096f2117cc2 | 14.828s pts=8897 source_frame=429 via delivery_request\nev-ebb62e5edf02 | 16.207s pts=9724 source_frame=469 via delivery_request\nev-0ed8c8168ca0 | 17.207s pts=10324 source_frame=498 via delivery_request\nev-4a5eb3158a24 | 18s pts=10800 source_frame=521 via delivery_request\nAn evidence id proves that this exact frame was delivered to this session. It does not by itself prove that the frame shows what a claim says; that is a separate judgement. Frames never delivered have no id and cannot be cited.",
+          "error": false,
+          "images": 0,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 47,
+          "metadata_bytes": 529,
+          "text": "Resampled 18-18.171s of the original video: 2 frame(s) at 1280x720.\n1. 18s pts=10800 source_frame=521 1280x720 evidence_id=ev-4a5eb3158a24 (requested 18s)\n2. 18.138s pts=10883 source_frame=525 1280x720 evidence_id=ev-fb2a3972c25a (requested 18.171s)\nPurpose: Check the actual last visible frame and whether anything changes at the very end of the clip.\nResult page 0 of 2; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+          "error": false,
+          "images": 2,
+          "followed_by_model_reply": true
+        },
+        {
+          "call": null,
+          "event_index": 52,
+          "metadata_bytes": 1476,
+          "text": "{\"total\":82,\"items\":[{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:521:10800:1/600\",\"pts\":10800,\"seconds\":18,\"source_frame\":521},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:516:10697:1/600\",\"pts\":10697,\"seconds\":17.828333,\"source_frame\":516},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:504:10448:1/600\",\"pts\":10448,\"seconds\":17.413333,\"source_frame\":504},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:498:10324:1/600\",\"pts\":10324,\"seconds\":17.206667,\"source_frame\":498},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:492:10200:1/600\",\"pts\":10200,\"seconds\":17,\"source_frame\":492},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:487:10097:1/600\",\"pts\":10097,\"seconds\":16.828333,\"source_frame\":487},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:481:9972:1/600\",\"pts\":9972,\"seconds\":16.62,\"source_frame\":481},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:475:9848:1/600\",\"pts\":9848,\"seconds\":16.413333,\"source_frame\":475},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:469:9724:1/600\",\"pts\":9724,\"seconds\":16.206667,\"source_frame\":469},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:463:9600:1/600\",\"pts\":9600,\"seconds\":16,\"source_frame\":463}],\"next_cursor\":10}",
+          "error": false,
+          "images": 0,
+          "followed_by_model_reply": false
+        }
+      ],
+      "stop": {
+        "kind": "error",
+        "error": {
+          "message": "DeepSeek Messages transport failed",
+          "code": "TRANSPORT"
+        }
+      },
+      "model": [
+        {
+          "provider": "deepseek-account",
+          "model": "deepseek-flash",
+          "contextWindow": 1000000
+        }
+      ],
+      "reasoning": [
+        "max"
+      ],
+      "usage": {
+        "inputTokens": 25633,
+        "outputTokens": 8360,
+        "cacheReadTokens": 96000,
+        "cacheWriteTokens": 0,
+        "totalTokens": 129993
+      },
+      "answer": null,
+      "answer_text": "",
+      "seconds": 264.25
+    }
+  ],
+  "session_id": "c36b53b9-7091-462a-bcba-f155bb1ff6cb"
+}

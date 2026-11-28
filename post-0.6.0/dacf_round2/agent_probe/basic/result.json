@@ -1,0 +1,1286 @@
+{
+  "condition": "basic",
+  "source_sha256": "de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0",
+  "model_route_requested": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "prompt": "Observe this local video: `D:/codex/p1-transition/dacf_round2/agent_probe/public/video.mp4`. Describe the visible sequence from the opening to the ending. Use actual original frames to check useful changes, what is visible together or at different times, and the relation to fixed features where relevant. Describe time as precisely as your evidence allows. Keep unobserved intervals, possible explanations, and established visual facts distinct.\nReturn one JSON object with facts (array of objects with claim, kind direct|inference, and evidence_ids using actual image citation IDs), open_questions (array of objects with stable id and question), and summary. You choose the tools, observation precision and stopping point.",
+  "sdk_session": "ece7b4a9-cd56-42a1-9231-4bb16d6923c3",
+  "registered": [
+    "video_open",
+    "catalog_search",
+    "observation_goal",
+    "evidence_list",
+    "delivery_request",
+    "source_resample"
+  ],
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [
+    {
+      "name": "video_open",
+      "callId": "call_00_0cMe3IaT3gVNacMMes833357",
+      "arguments": "{\"path\": \"D:/codex/p1-transition/dacf_round2/agent_probe/public/video.mp4\"}",
+      "step": 1
+    },
+    {
+      "name": "observation_goal",
+      "callId": "call_01_9GwWH0sZWUxE1mCFVkpV4863",
+      "arguments": "{\"goal\": \"Describe the full visible sequence from opening to ending, using original frames to distinguish what is visible together, what changes across time, and the relation of moving elements to fixed features.\"}",
+      "step": 1
+    },
+    {
+      "name": "catalog_search",
+      "callId": "call_00_PTOrqkzsJghLFQRNjwZX4837",
+      "arguments": "{\"start\": 0, \"end\": 18.1717, \"mode\": \"overview\", \"page_size\": 100}",
+      "step": 2
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_01_8tIhSwU6WRGvyIH3qng58099",
+      "arguments": "{\"start\": 0, \"end\": 4, \"count\": 8, \"reason\": \"Establish the opening setup and initial visible objects and activity at half-second resolution.\"}",
+      "step": 2
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_00_4aiZcADoOw43rhj1bBXX2126",
+      "arguments": "{\"start\": 4, \"end\": 8, \"count\": 8, \"reason\": \"Trace camera motion and scene changes after the opening, checking whether the room layout or clutter moves.\"}",
+      "step": 3
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_01_EwgGrBNFoosCUx1rRFEB8215",
+      "arguments": "{\"start\": 8, \"end\": 12, \"reason\": \"Observe the middle interval and any new objects or areas entering view.\", \"count\": 8}",
+      "step": 3
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_02_2eqRHTkKRAPwtuhz8xNq2214",
+      "arguments": "{\"start\": 12, \"end\": 16, \"reason\": \"Observe the later sequence and changes approaching the ending.\", \"count\": 8}",
+      "step": 3
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_03_WptmCc23JJh8sEFjStPj7020",
+      "arguments": "{\"start\": 16, \"end\": 18.1717, \"reason\": \"Establish the final visible configuration and camera position at the end.\", \"count\": 8}",
+      "step": 3
+    },
+    {
+      "name": "evidence_list",
+      "callId": "call_00_5WjXp4OQWXx6xaZQk3ke8493",
+      "arguments": "{}",
+      "step": 4
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_00_c4peINutQUY99vlEbmBB7469",
+      "arguments": "{\"start\": 9.8, \"end\": 11.2, \"count\": 8, \"reason\": \"Pin down the moment the view passes the door edge and the corridor-side wall first fills the frame.\"}",
+      "step": 5
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_01_9fDKaOG0jJfjXRFRr0FF6293",
+      "arguments": "{\"start\": 11.8, \"end\": 13.2, \"count\": 8, \"reason\": \"Establish how the blank wall resolves into the long corridor and when the corridor first becomes clearly visible.\"}",
+      "step": 5
+    },
+    {
+      "name": "source_resample",
+      "callId": "call_02_pFANTvg0QSAe33BYyAvo4587",
+      "arguments": "{\"start\": 15.3, \"end\": 16.3, \"count\": 8, \"reason\": \"Check whether the abrupt change in corridor framing is a cut, a rapid pan, or forward movement.\"}",
+      "step": 5
+    }
+  ],
+  "images": [
+    {
+      "ordinal": 1,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:eb3e57ddd46a4e9d59b83058ee968a8d0163be0d1f4aed59a20538c32d644bb0",
+        "mediaType": "image/png",
+        "bytes": 364217,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_0.000.png"
+      },
+      "evidence_id": "ev-9bc8c01e8475",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 2,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:ce60a9dc4d1d0a1b362f765e0ad54463ce81d90251f5be74547069aa976436df",
+        "mediaType": "image/png",
+        "bytes": 511308,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_0.587.png"
+      },
+      "evidence_id": "ev-f8c891dcd336",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 3,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:8a5a8dd8dfaecf1a3562b15024607a9756bdfeddeb23b0db2aa99fd2c8cd1bf3",
+        "mediaType": "image/png",
+        "bytes": 474926,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_1.138.png"
+      },
+      "evidence_id": "ev-6a888f0becfb",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 4,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:e8882f8ca3802c7e797cfd90f70bf33fb4459eee3d54815dc69c83358a5ef1f9",
+        "mediaType": "image/png",
+        "bytes": 556112,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_1.723.png"
+      },
+      "evidence_id": "ev-cab09be8285b",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 5,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:5522c50b3770d7075447959e8aecee421861e2a4c2823311a9572235ce41a7fb",
+        "mediaType": "image/png",
+        "bytes": 528014,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_2.277.png"
+      },
+      "evidence_id": "ev-a55ad602799e",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 6,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:1fda20a4d477fc8399a6843489cba2c6824b2be4f72130f3c4668b44046f064b",
+        "mediaType": "image/png",
+        "bytes": 478900,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_2.862.png"
+      },
+      "evidence_id": "ev-6516e8d0fc8f",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 7,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:d12e50c44887d91f566d86fc97697d3835fc5039944fcf5c00cf9597ccb1bef0",
+        "mediaType": "image/png",
+        "bytes": 442985,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_3.413.png"
+      },
+      "evidence_id": "ev-8d4818af8506",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 8,
+      "event_index": 24,
+      "attachment": {
+        "attachmentId": "sha256:add410f2138e747609d1b81ed974242e84a40b0b3a58589133bd0553387801af",
+        "mediaType": "image/png",
+        "bytes": 436625,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_4.000.png"
+      },
+      "evidence_id": "ev-b1ba724b16fa",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 9,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:add410f2138e747609d1b81ed974242e84a40b0b3a58589133bd0553387801af",
+        "mediaType": "image/png",
+        "bytes": 436625,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_4.000.png"
+      },
+      "evidence_id": "ev-b1ba724b16fa",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 10,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:50712c1b2d435cce74509c43073cdb2d43224820e60826ad8328d8c37fb3ed91",
+        "mediaType": "image/png",
+        "bytes": 356533,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_4.587.png"
+      },
+      "evidence_id": "ev-2bab6d44305c",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 11,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:12054e765ddbd98f9b6d8b4e89b69872701fce938aca58650a53ead87259c3d4",
+        "mediaType": "image/png",
+        "bytes": 278853,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_5.138.png"
+      },
+      "evidence_id": "ev-096b93ccb0eb",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 12,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:b4b680139f4c67cba5cb04481b7660e4c9b70242182c331506447cfc5313d668",
+        "mediaType": "image/png",
+        "bytes": 380743,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_5.723.png"
+      },
+      "evidence_id": "ev-c22dcd06156c",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 13,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:1428adb4d2f956556e16535a6c6c76c97801a42d52ca0798c5f5dd64ade63567",
+        "mediaType": "image/png",
+        "bytes": 296341,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_6.277.png"
+      },
+      "evidence_id": "ev-84dc53e5b0dd",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 14,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:595a71082862676c7baed5d572930cfe1fd09c620e9e435e9e911c41e5184773",
+        "mediaType": "image/png",
+        "bytes": 368493,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_6.862.png"
+      },
+      "evidence_id": "ev-35d55b6f358c",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 15,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:5f75008e75196fc87bd3e22a5894c4867fc93f9928fdcff3554c34177c9f177c",
+        "mediaType": "image/png",
+        "bytes": 250044,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_7.413.png"
+      },
+      "evidence_id": "ev-ea157e85c50d",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 16,
+      "event_index": 29,
+      "attachment": {
+        "attachmentId": "sha256:f0adee9d6d185126794926dcc9655b3fb501a8a906ee661c73e3265a5ba5b58b",
+        "mediaType": "image/png",
+        "bytes": 591520,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_8.000.png"
+      },
+      "evidence_id": "ev-85fc2da8f107",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 17,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:f0adee9d6d185126794926dcc9655b3fb501a8a906ee661c73e3265a5ba5b58b",
+        "mediaType": "image/png",
+        "bytes": 591520,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_8.000.png"
+      },
+      "evidence_id": "ev-85fc2da8f107",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 18,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:ec511c7cf136ff9375f0b54c5e164be6cf2c8f6e68d55c8a77c8edd6d2b2015b",
+        "mediaType": "image/png",
+        "bytes": 301842,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_8.587.png"
+      },
+      "evidence_id": "ev-d8e39c7c0bfa",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 19,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:74ef6f627457994e10043af8cf0e17c4c97f8423ce8d76e1ca3d177a538b1c70",
+        "mediaType": "image/png",
+        "bytes": 395167,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_9.138.png"
+      },
+      "evidence_id": "ev-20971913ede7",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 20,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:0be3aa8a00a982d5dcb09087edaa86a938376207d47b745ef797e3398015e6e6",
+        "mediaType": "image/png",
+        "bytes": 348976,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_9.723.png"
+      },
+      "evidence_id": "ev-1180cccdc4c3",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 21,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:147601fb8eb0c283185f31b09f72a118fd821fbabc64ca5d382772fb5234204a",
+        "mediaType": "image/png",
+        "bytes": 332607,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.277.png"
+      },
+      "evidence_id": "ev-b7b8d7e570db",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 22,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:4e22a854a46a5f2bb1c85666a05da022d62221bc5e9ccff1977c60158a05a9d0",
+        "mediaType": "image/png",
+        "bytes": 217094,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.862.png"
+      },
+      "evidence_id": "ev-312f574060af",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 23,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:32d7f7a5b0265d89bbb4977d4b288b086dc1808ccf422f06053b23b9720e262f",
+        "mediaType": "image/png",
+        "bytes": 278541,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_11.413.png"
+      },
+      "evidence_id": "ev-a0a4f5d65418",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 24,
+      "event_index": 31,
+      "attachment": {
+        "attachmentId": "sha256:78cd7edc14e21e68a61f23698d2c685b086c1509f9fab6870367f29b841eaeee",
+        "mediaType": "image/png",
+        "bytes": 382255,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.000.png"
+      },
+      "evidence_id": "ev-352c12f55af9",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 25,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:78cd7edc14e21e68a61f23698d2c685b086c1509f9fab6870367f29b841eaeee",
+        "mediaType": "image/png",
+        "bytes": 382255,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.000.png"
+      },
+      "evidence_id": "ev-352c12f55af9",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 26,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:a29f1d25d43c7a86f0eff1069ef035d1030c85badcac529d3f6b66ab6bfd1955",
+        "mediaType": "image/png",
+        "bytes": 442309,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.587.png"
+      },
+      "evidence_id": "ev-af55f3b099c2",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 27,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:44fd542f25b95350e9c043a8e745d1a99074508290f2f158d59c9a8b70c1917d",
+        "mediaType": "image/png",
+        "bytes": 486018,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_13.138.png"
+      },
+      "evidence_id": "ev-7683a759dcac",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 28,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:b55a2777f37d5fda8bb11251eb6487b47fb467495428505d0f4e0a1cf8fa75b3",
+        "mediaType": "image/png",
+        "bytes": 425021,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_13.723.png"
+      },
+      "evidence_id": "ev-cf1bee59ece3",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 29,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:9eae3513dc63dd09322dfa3e21d247b9f12bf9b050fa0d304f3e83d037ef6fd8",
+        "mediaType": "image/png",
+        "bytes": 341865,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_14.277.png"
+      },
+      "evidence_id": "ev-63d6382c5d70",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 30,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:09e618fb26439c84e729ea5efe6d6662def37fdda992b074ce07b07053d5a7f0",
+        "mediaType": "image/png",
+        "bytes": 381090,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_14.862.png"
+      },
+      "evidence_id": "ev-74f1bba71230",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 31,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:e062c9ba2ab04ceba33c650fcc73615961502044bba06e2dab2111710bf91b7f",
+        "mediaType": "image/png",
+        "bytes": 312527,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_15.413.png"
+      },
+      "evidence_id": "ev-0c0bc5fba5d7",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 32,
+      "event_index": 33,
+      "attachment": {
+        "attachmentId": "sha256:5d9cd0fca33cd2cc0090feff04c83dc3121bd3814be725b5014f27d5d9a1ac34",
+        "mediaType": "image/png",
+        "bytes": 360525,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.000.png"
+      },
+      "evidence_id": "ev-af7c20da95d1",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 33,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:5d9cd0fca33cd2cc0090feff04c83dc3121bd3814be725b5014f27d5d9a1ac34",
+        "mediaType": "image/png",
+        "bytes": 360525,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.000.png"
+      },
+      "evidence_id": "ev-af7c20da95d1",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 34,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:41d4f71dc3354f89054f2ded4aa8773f8f06ac6c1e370f6c0df72413a5eb0c20",
+        "mediaType": "image/png",
+        "bytes": 270218,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.310.png"
+      },
+      "evidence_id": "ev-accec8855d6c",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 35,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:f621dae74ba52fa8eb7216317c98afeb04299299811aadba1f1bae43ccc60cca",
+        "mediaType": "image/png",
+        "bytes": 378426,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.620.png"
+      },
+      "evidence_id": "ev-149d1a27ac58",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 36,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:9de144b0a33ae28dfe4e5bdc10552ceda09c9715f20fce332eff1c6f908d96ef",
+        "mediaType": "image/png",
+        "bytes": 390067,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.932.png"
+      },
+      "evidence_id": "ev-00c9953f6461",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 37,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:44fefe46653e5a2d4ada8e0f182010001afa4545b36fb2848899c9eb40809b56",
+        "mediaType": "image/png",
+        "bytes": 445185,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_17.242.png"
+      },
+      "evidence_id": "ev-1f186a888713",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 38,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:fcf3ef533061add1785a5087ccd4ece7cb5e5e5748903a248c07b05f8768587c",
+        "mediaType": "image/png",
+        "bytes": 359971,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_17.552.png"
+      },
+      "evidence_id": "ev-5c68530631d9",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 39,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:3e0f9b788fd29e1ec80d5a9d3938e01105f4c6d5a2a0a29110a0f3733daab696",
+        "mediaType": "image/png",
+        "bytes": 252036,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_17.862.png"
+      },
+      "evidence_id": "ev-bf236518a39b",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 40,
+      "event_index": 35,
+      "attachment": {
+        "attachmentId": "sha256:5d2f002aa44f931cd721eaf5692ce4d04bdf18245d3daa746d9d9462281610ea",
+        "mediaType": "image/png",
+        "bytes": 467733,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_18.172.png"
+      },
+      "evidence_id": "ev-ab832ab7808a",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 41,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:c7ebbffc176df1b1595f5d1ff1f212d6c037ac462eb1a23c87f1b8ce5f59680e",
+        "mediaType": "image/png",
+        "bytes": 326040,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_9.828.png"
+      },
+      "evidence_id": "ev-268ce781f421",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 42,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:4e62c978166afad2f3a1d57d5ca99b7f14011ed6a7d495c46394a72459a82f56",
+        "mediaType": "image/png",
+        "bytes": 304031,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.000.png"
+      },
+      "evidence_id": "ev-30ed0b75d706",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 43,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:1266a2e0f69a2ccca0923229b939f65c26f8b72b67e4e63a3af279ce504e4a75",
+        "mediaType": "image/png",
+        "bytes": 370103,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.207.png"
+      },
+      "evidence_id": "ev-8d5d528abeed",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 44,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:fa397a1c6597c26dc7b55ade8ea9639e30728c02e8e1a6eb5afbba8c8ab5e51b",
+        "mediaType": "image/png",
+        "bytes": 234580,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.413.png"
+      },
+      "evidence_id": "ev-6f16968fda9a",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 45,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:c2cf8d0174ec196092ecb8bbb5f81fc292d046a447ae287fe0a85ddef37ae28c",
+        "mediaType": "image/png",
+        "bytes": 238720,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.587.png"
+      },
+      "evidence_id": "ev-d5a07cf18172",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 46,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:ec80fb998ab6cbd310d4ad8130c54765141665507f6465e9d3f4808ddb949a54",
+        "mediaType": "image/png",
+        "bytes": 205498,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_10.793.png"
+      },
+      "evidence_id": "ev-a28d657f56c9",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 47,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:cb700678d7fa5667d9b14d7ec142bee2da4c162cc8f8353a78b3b1ac7227d2c5",
+        "mediaType": "image/png",
+        "bytes": 236156,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_11.000.png"
+      },
+      "evidence_id": "ev-3f4742e0ff01",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 48,
+      "event_index": 45,
+      "attachment": {
+        "attachmentId": "sha256:41c8499de1f7c72d58d416b7f609786d6f55f5474fa2f5dea447ac10ea759217",
+        "mediaType": "image/png",
+        "bytes": 279180,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_11.172.png"
+      },
+      "evidence_id": "ev-4d5e581eb51e",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 49,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:c46cd179b94dcd67b8a52265b55122e56e8f6e07975da0fbca3533c3326881a8",
+        "mediaType": "image/png",
+        "bytes": 314242,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_11.828.png"
+      },
+      "evidence_id": "ev-2971be38b3d8",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 50,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:78cd7edc14e21e68a61f23698d2c685b086c1509f9fab6870367f29b841eaeee",
+        "mediaType": "image/png",
+        "bytes": 382255,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.000.png"
+      },
+      "evidence_id": "ev-352c12f55af9",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 51,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:0a036abfdb67c79c8be223dbc58b2733509fa8cd75b051e7931c52c3cf56f6b4",
+        "mediaType": "image/png",
+        "bytes": 363539,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.207.png"
+      },
+      "evidence_id": "ev-e3ccefb23201",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 52,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:9b57fd8efc498df8d1b3730120fb16e28f6ad7e044ffd89beaf6144ce5bedbc7",
+        "mediaType": "image/png",
+        "bytes": 337829,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.413.png"
+      },
+      "evidence_id": "ev-6af141eb229f",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 53,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:a29f1d25d43c7a86f0eff1069ef035d1030c85badcac529d3f6b66ab6bfd1955",
+        "mediaType": "image/png",
+        "bytes": 442309,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.587.png"
+      },
+      "evidence_id": "ev-af55f3b099c2",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 54,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:02bf5d92906aae6a70b12acc0ef2837c251ff841c3f7b97b7f55441f9d8b6360",
+        "mediaType": "image/png",
+        "bytes": 397196,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_12.793.png"
+      },
+      "evidence_id": "ev-bdb92bc8a936",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 55,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:88544071cc3c3dfb6fd32c792b6ce559dbb0ce58b31d4ff407e70098656d8ec2",
+        "mediaType": "image/png",
+        "bytes": 386951,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_13.000.png"
+      },
+      "evidence_id": "ev-46497804f82e",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 56,
+      "event_index": 47,
+      "attachment": {
+        "attachmentId": "sha256:31f8d0e8c4181167fd77bb753906158c3975df6caa513a9d7971aae2631d9012",
+        "mediaType": "image/png",
+        "bytes": 564277,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_13.172.png"
+      },
+      "evidence_id": "ev-5d16834d227f",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 57,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:cb51f9cfda3591d32c62ea5d401b29f27bd110404cc503c3fcce8fd5194ac8df",
+        "mediaType": "image/png",
+        "bytes": 342170,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_15.310.png"
+      },
+      "evidence_id": "ev-68ace8328215",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 58,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:6b5fcdcaf5dfc5b42f2cf6d80517c8cc6602b16a1891bf9212dde1e996008770",
+        "mediaType": "image/png",
+        "bytes": 282901,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_15.448.png"
+      },
+      "evidence_id": "ev-b4e1247e6412",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 59,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:eccf3b63248cd6ee56b2fe2f85782e9e0d156aad1d2bb83cb07f358bb986e9bc",
+        "mediaType": "image/png",
+        "bytes": 244619,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_15.587.png"
+      },
+      "evidence_id": "ev-4b226d530a6f",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 60,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:a5240b58b6cea0a38ead0b0843d5baf4abb2d8a1f5ed3931c3bf9373a66b1985",
+        "mediaType": "image/png",
+        "bytes": 365909,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_15.723.png"
+      },
+      "evidence_id": "ev-7940b6992feb",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 61,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:42315e4b573a0f704125b5242b5fc9cbcc7953dfd9cae29cd08e4a4db00e53f8",
+        "mediaType": "image/png",
+        "bytes": 380723,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_15.862.png"
+      },
+      "evidence_id": "ev-e1a237e86767",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 62,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:5d9cd0fca33cd2cc0090feff04c83dc3121bd3814be725b5014f27d5d9a1ac34",
+        "mediaType": "image/png",
+        "bytes": 360525,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.000.png"
+      },
+      "evidence_id": "ev-af7c20da95d1",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 63,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:f15f608724356a67d5067c59fc89290c37c26d5d183ac18235d8654ae31cffe5",
+        "mediaType": "image/png",
+        "bytes": 484099,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.172.png"
+      },
+      "evidence_id": "ev-1baad26dcab2",
+      "followed_by_model_reply": true
+    },
+    {
+      "ordinal": 64,
+      "event_index": 49,
+      "attachment": {
+        "attachmentId": "sha256:f40285bb03d05783d3a5574a946b959a44218820089f52b7f47b2ccc0bff6479",
+        "mediaType": "image/png",
+        "bytes": 320243,
+        "width": 1280,
+        "height": 720,
+        "name": "resample_16.277.png"
+      },
+      "evidence_id": "ev-40e8c40acaa8",
+      "followed_by_model_reply": true
+    }
+  ],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 208,
+      "text": "{\"video_sha256\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0\",\"source_frames\":527,\"width\":1280,\"height\":720,\"time_base\":\"1/600\",\"duration_seconds\":18.171666666666667,\"catalogue_count\":83}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 17,
+      "metadata_bytes": 475,
+      "text": "Goal: Describe the full visible sequence from opening to ending, using original frames to distinguish what is visible together, what changes across time, and the relation of moving elements to fixed features.\nOpened observation task task-mwxl4i5u-lels. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 22,
+      "metadata_bytes": 4357,
+      "text": "{\"total\":83,\"items\":[{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:0:0:1/600\",\"pts\":0,\"seconds\":0,\"source_frame\":0},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:18:372:1/600\",\"pts\":372,\"seconds\":0.62,\"source_frame\":18},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:35:724:1/600\",\"pts\":724,\"seconds\":1.206667,\"source_frame\":35},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:47:972:1/600\",\"pts\":972,\"seconds\":1.62,\"source_frame\":47},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:64:1324:1/600\",\"pts\":1324,\"seconds\":2.206667,\"source_frame\":64},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:82:1697:1/600\",\"pts\":1697,\"seconds\":2.828333,\"source_frame\":82},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:99:2048:1/600\",\"pts\":2048,\"seconds\":3.413333,\"source_frame\":99},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:116:2400:1/600\",\"pts\":2400,\"seconds\":4,\"source_frame\":116},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:134:2772:1/600\",\"pts\":2772,\"seconds\":4.62,\"source_frame\":134},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:145:3000:1/600\",\"pts\":3000,\"seconds\":5,\"source_frame\":145},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:163:3372:1/600\",\"pts\":3372,\"seconds\":5.62,\"source_frame\":163},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:180:3724:1/600\",\"pts\":3724,\"seconds\":6.206667,\"source_frame\":180},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:198:4097:1/600\",\"pts\":4097,\"seconds\":6.828333,\"source_frame\":198},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:215:4448:1/600\",\"pts\":4448,\"seconds\":7.413333,\"source_frame\":215},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:232:4800:1/600\",\"pts\":4800,\"seconds\":8,\"source_frame\":232},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:249:5172:1/600\",\"pts\":5172,\"seconds\":8.62,\"source_frame\":249},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:272:5648:1/600\",\"pts\":5648,\"seconds\":9.413333,\"source_frame\":272},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:295:6124:1/600\",\"pts\":6124,\"seconds\":10.206667,\"source_frame\":295},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:342:7097:1/600\",\"pts\":7097,\"seconds\":11.828333,\"source_frame\":342},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:365:7572:1/600\",\"pts\":7572,\"seconds\":12.62,\"source_frame\":365},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:382:7924:1/600\",\"pts\":7924,\"seconds\":13.206667,\"source_frame\":382},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:394:8172:1/600\",\"pts\":8172,\"seconds\":13.62,\"source_frame\":394},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:411:8524:1/600\",\"pts\":8524,\"seconds\":14.206667,\"source_frame\":411},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:429:8897:1/600\",\"pts\":8897,\"seconds\":14.828333,\"source_frame\":429},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:446:9248:1/600\",\"pts\":9248,\"seconds\":15.413333,\"source_frame\":446},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:463:9600:1/600\",\"pts\":9600,\"seconds\":16,\"source_frame\":463},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:481:9972:1/600\",\"pts\":9972,\"seconds\":16.62,\"source_frame\":481},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:492:10200:1/600\",\"pts\":10200,\"seconds\":17,\"source_frame\":492},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:510:10572:1/600\",\"pts\":10572,\"seconds\":17.62,\"source_frame\":510},{\"frame_id\":\"de7fb65a6939702221871f6e879c98fd040f159db25bdda53c8df3be90536ba0:526:10903:1/600\",\"pts\":10903,\"seconds\":18.171667,\"source_frame\":526}],\"guidance\":\"See delivery_request for exact native images or source_resample for any source interval.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 24,
+      "metadata_bytes": 1050,
+      "text": "Resampled 0-4s of the original video: 8 frame(s) at 1280x720.\n1. 0s pts=0 source_frame=0 1280x720 evidence_id=ev-9bc8c01e8475 (requested 0s)\n2. 0.587s pts=352 source_frame=17 1280x720 evidence_id=ev-f8c891dcd336 (requested 0.571s)\n3. 1.138s pts=683 source_frame=33 1280x720 evidence_id=ev-6a888f0becfb (requested 1.143s)\n4. 1.723s pts=1034 source_frame=50 1280x720 evidence_id=ev-cab09be8285b (requested 1.714s)\n5. 2.277s pts=1366 source_frame=66 1280x720 evidence_id=ev-a55ad602799e (requested 2.286s)\n6. 2.862s pts=1717 source_frame=83 1280x720 evidence_id=ev-6516e8d0fc8f (requested 2.857s)\n7. 3.413s pts=2048 source_frame=99 1280x720 evidence_id=ev-8d4818af8506 (requested 3.429s)\n8. 4s pts=2400 source_frame=116 1280x720 evidence_id=ev-b1ba724b16fa (requested 4s)\nPurpose: Establish the opening setup and initial visible objects and activity at half-second resolution.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 29,
+      "metadata_bytes": 1075,
+      "text": "Resampled 4-8s of the original video: 8 frame(s) at 1280x720.\n1. 4s pts=2400 source_frame=116 1280x720 evidence_id=ev-b1ba724b16fa (requested 4s)\n2. 4.587s pts=2752 source_frame=133 1280x720 evidence_id=ev-2bab6d44305c (requested 4.571s)\n3. 5.138s pts=3083 source_frame=149 1280x720 evidence_id=ev-096b93ccb0eb (requested 5.143s)\n4. 5.723s pts=3434 source_frame=166 1280x720 evidence_id=ev-c22dcd06156c (requested 5.714s)\n5. 6.277s pts=3766 source_frame=182 1280x720 evidence_id=ev-84dc53e5b0dd (requested 6.286s)\n6. 6.862s pts=4117 source_frame=199 1280x720 evidence_id=ev-35d55b6f358c (requested 6.857s)\n7. 7.413s pts=4448 source_frame=215 1280x720 evidence_id=ev-ea157e85c50d (requested 7.429s)\n8. 8s pts=4800 source_frame=232 1280x720 evidence_id=ev-85fc2da8f107 (requested 8s)\nPurpose: Trace camera motion and scene changes after the opening, checking whether the room layout or clutter moves.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 31,
+      "metadata_bytes": 1048,
+      "text": "Resampled 8-12s of the original video: 8 frame(s) at 1280x720.\n1. 8s pts=4800 source_frame=232 1280x720 evidence_id=ev-85fc2da8f107 (requested 8s)\n2. 8.587s pts=5152 source_frame=248 1280x720 evidence_id=ev-d8e39c7c0bfa (requested 8.571s)\n3. 9.138s pts=5483 source_frame=264 1280x720 evidence_id=ev-20971913ede7 (requested 9.143s)\n4. 9.723s pts=5834 source_frame=281 1280x720 evidence_id=ev-1180cccdc4c3 (requested 9.714s)\n5. 10.277s pts=6166 source_frame=297 1280x720 evidence_id=ev-b7b8d7e570db (requested 10.286s)\n6. 10.862s pts=6517 source_frame=314 1280x720 evidence_id=ev-312f574060af (requested 10.857s)\n7. 11.413s pts=6848 source_frame=330 1280x720 evidence_id=ev-a0a4f5d65418 (requested 11.429s)\n8. 12s pts=7200 source_frame=347 1280x720 evidence_id=ev-352c12f55af9 (requested 12s)\nPurpose: Observe the middle interval and any new objects or areas entering view.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 33,
+      "metadata_bytes": 1048,
+      "text": "Resampled 12-16s of the original video: 8 frame(s) at 1280x720.\n1. 12s pts=7200 source_frame=347 1280x720 evidence_id=ev-352c12f55af9 (requested 12s)\n2. 12.587s pts=7552 source_frame=364 1280x720 evidence_id=ev-af55f3b099c2 (requested 12.571s)\n3. 13.138s pts=7883 source_frame=380 1280x720 evidence_id=ev-7683a759dcac (requested 13.143s)\n4. 13.723s pts=8234 source_frame=397 1280x720 evidence_id=ev-cf1bee59ece3 (requested 13.714s)\n5. 14.277s pts=8566 source_frame=413 1280x720 evidence_id=ev-63d6382c5d70 (requested 14.286s)\n6. 14.862s pts=8917 source_frame=430 1280x720 evidence_id=ev-74f1bba71230 (requested 14.857s)\n7. 15.413s pts=9248 source_frame=446 1280x720 evidence_id=ev-0c0bc5fba5d7 (requested 15.429s)\n8. 16s pts=9600 source_frame=463 1280x720 evidence_id=ev-af7c20da95d1 (requested 16s)\nPurpose: Observe the later sequence and changes approaching the ending.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 35,
+      "metadata_bytes": 1072,
+      "text": "Resampled 16-18.172s of the original video: 8 frame(s) at 1280x720.\n1. 16s pts=9600 source_frame=463 1280x720 evidence_id=ev-af7c20da95d1 (requested 16s)\n2. 16.31s pts=9786 source_frame=472 1280x720 evidence_id=ev-accec8855d6c (requested 16.31s)\n3. 16.62s pts=9972 source_frame=481 1280x720 evidence_id=ev-149d1a27ac58 (requested 16.62s)\n4. 16.932s pts=10159 source_frame=490 1280x720 evidence_id=ev-00c9953f6461 (requested 16.931s)\n5. 17.242s pts=10345 source_frame=499 1280x720 evidence_id=ev-1f186a888713 (requested 17.241s)\n6. 17.552s pts=10531 source_frame=508 1280x720 evidence_id=ev-5c68530631d9 (requested 17.551s)\n7. 17.862s pts=10717 source_frame=517 1280x720 evidence_id=ev-bf236518a39b (requested 17.861s)\n8. 18.172s pts=10903 source_frame=526 1280x720 evidence_id=ev-ab832ab7808a (requested 18.172s)\nPurpose: Establish the final visible configuration and camera position at the end.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 40,
+      "metadata_bytes": 2816,
+      "text": "36 evidence id(s) delivered in this session.\nev-9bc8c01e8475 | 0s pts=0 source_frame=0 via source_resample\nev-f8c891dcd336 | 0.587s pts=352 source_frame=17 via source_resample\nev-6a888f0becfb | 1.138s pts=683 source_frame=33 via source_resample\nev-cab09be8285b | 1.723s pts=1034 source_frame=50 via source_resample\nev-a55ad602799e | 2.277s pts=1366 source_frame=66 via source_resample\nev-6516e8d0fc8f | 2.862s pts=1717 source_frame=83 via source_resample\nev-8d4818af8506 | 3.413s pts=2048 source_frame=99 via source_resample\nev-b1ba724b16fa | 4s pts=2400 source_frame=116 via source_resample\nev-2bab6d44305c | 4.587s pts=2752 source_frame=133 via source_resample\nev-096b93ccb0eb | 5.138s pts=3083 source_frame=149 via source_resample\nev-c22dcd06156c | 5.723s pts=3434 source_frame=166 via source_resample\nev-84dc53e5b0dd | 6.277s pts=3766 source_frame=182 via source_resample\nev-35d55b6f358c | 6.862s pts=4117 source_frame=199 via source_resample\nev-ea157e85c50d | 7.413s pts=4448 source_frame=215 via source_resample\nev-85fc2da8f107 | 8s pts=4800 source_frame=232 via source_resample\nev-d8e39c7c0bfa | 8.587s pts=5152 source_frame=248 via source_resample\nev-20971913ede7 | 9.138s pts=5483 source_frame=264 via source_resample\nev-1180cccdc4c3 | 9.723s pts=5834 source_frame=281 via source_resample\nev-b7b8d7e570db | 10.277s pts=6166 source_frame=297 via source_resample\nev-312f574060af | 10.862s pts=6517 source_frame=314 via source_resample\nev-a0a4f5d65418 | 11.413s pts=6848 source_frame=330 via source_resample\nev-352c12f55af9 | 12s pts=7200 source_frame=347 via source_resample\nev-af55f3b099c2 | 12.587s pts=7552 source_frame=364 via source_resample\nev-7683a759dcac | 13.138s pts=7883 source_frame=380 via source_resample\nev-cf1bee59ece3 | 13.723s pts=8234 source_frame=397 via source_resample\nev-63d6382c5d70 | 14.277s pts=8566 source_frame=413 via source_resample\nev-74f1bba71230 | 14.862s pts=8917 source_frame=430 via source_resample\nev-0c0bc5fba5d7 | 15.413s pts=9248 source_frame=446 via source_resample\nev-af7c20da95d1 | 16s pts=9600 source_frame=463 via source_resample\nev-accec8855d6c | 16.31s pts=9786 source_frame=472 via source_resample\nev-149d1a27ac58 | 16.62s pts=9972 source_frame=481 via source_resample\nev-00c9953f6461 | 16.932s pts=10159 source_frame=490 via source_resample\nev-1f186a888713 | 17.242s pts=10345 source_frame=499 via source_resample\nev-5c68530631d9 | 17.552s pts=10531 source_frame=508 via source_resample\nev-bf236518a39b | 17.862s pts=10717 source_frame=517 via source_resample\nev-ab832ab7808a | 18.172s pts=10903 source_frame=526 via source_resample\nAn evidence id proves that this exact frame was delivered to this session. It does not by itself prove that the frame shows what a claim says; that is a separate judgement. Frames never delivered have no id and cannot be cited.",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 45,
+      "metadata_bytes": 1074,
+      "text": "Resampled 9.8-11.2s of the original video: 8 frame(s) at 1280x720.\n1. 9.828s pts=5897 source_frame=284 1280x720 evidence_id=ev-268ce781f421 (requested 9.8s)\n2. 10s pts=6000 source_frame=289 1280x720 evidence_id=ev-30ed0b75d706 (requested 10s)\n3. 10.207s pts=6124 source_frame=295 1280x720 evidence_id=ev-8d5d528abeed (requested 10.2s)\n4. 10.413s pts=6248 source_frame=301 1280x720 evidence_id=ev-6f16968fda9a (requested 10.4s)\n5. 10.587s pts=6352 source_frame=306 1280x720 evidence_id=ev-d5a07cf18172 (requested 10.6s)\n6. 10.793s pts=6476 source_frame=312 1280x720 evidence_id=ev-a28d657f56c9 (requested 10.8s)\n7. 11s pts=6600 source_frame=318 1280x720 evidence_id=ev-3f4742e0ff01 (requested 11s)\n8. 11.172s pts=6703 source_frame=323 1280x720 evidence_id=ev-4d5e581eb51e (requested 11.2s)\nPurpose: Pin down the moment the view passes the door edge and the corridor-side wall first fills the frame.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 47,
+      "metadata_bytes": 1091,
+      "text": "Resampled 11.8-13.2s of the original video: 8 frame(s) at 1280x720.\n1. 11.828s pts=7097 source_frame=342 1280x720 evidence_id=ev-2971be38b3d8 (requested 11.8s)\n2. 12s pts=7200 source_frame=347 1280x720 evidence_id=ev-352c12f55af9 (requested 12s)\n3. 12.207s pts=7324 source_frame=353 1280x720 evidence_id=ev-e3ccefb23201 (requested 12.2s)\n4. 12.413s pts=7448 source_frame=359 1280x720 evidence_id=ev-6af141eb229f (requested 12.4s)\n5. 12.587s pts=7552 source_frame=364 1280x720 evidence_id=ev-af55f3b099c2 (requested 12.6s)\n6. 12.793s pts=7676 source_frame=370 1280x720 evidence_id=ev-bdb92bc8a936 (requested 12.8s)\n7. 13s pts=7800 source_frame=376 1280x720 evidence_id=ev-46497804f82e (requested 13s)\n8. 13.172s pts=7903 source_frame=381 1280x720 evidence_id=ev-5d16834d227f (requested 13.2s)\nPurpose: Establish how the blank wall resolves into the long corridor and when the corridor first becomes clearly visible.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 49,
+      "metadata_bytes": 1092,
+      "text": "Resampled 15.3-16.3s of the original video: 8 frame(s) at 1280x720.\n1. 15.31s pts=9186 source_frame=443 1280x720 evidence_id=ev-68ace8328215 (requested 15.3s)\n2. 15.448s pts=9269 source_frame=447 1280x720 evidence_id=ev-b4e1247e6412 (requested 15.443s)\n3. 15.587s pts=9352 source_frame=451 1280x720 evidence_id=ev-4b226d530a6f (requested 15.586s)\n4. 15.723s pts=9434 source_frame=455 1280x720 evidence_id=ev-7940b6992feb (requested 15.729s)\n5. 15.862s pts=9517 source_frame=459 1280x720 evidence_id=ev-e1a237e86767 (requested 15.871s)\n6. 16s pts=9600 source_frame=463 1280x720 evidence_id=ev-af7c20da95d1 (requested 16.014s)\n7. 16.172s pts=9703 source_frame=468 1280x720 evidence_id=ev-1baad26dcab2 (requested 16.157s)\n8. 16.277s pts=9766 source_frame=471 1280x720 evidence_id=ev-40e8c40acaa8 (requested 16.3s)\nPurpose: Check whether the abrupt change in corridor framing is a cut, a rapid pan, or forward movement.\nResult page 0 of 8; next_cursor=none. Each line gives the exact source frame delivered and the second that was requested; the interval between returned frames was not observed.",
+      "error": false,
+      "images": 8,
+      "followed_by_model_reply": true
+    }
+  ],
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ],
+  "usage": {
+    "inputTokens": 56472,
+    "outputTokens": 26665,
+    "cacheReadTokens": 97664,
+    "cacheWriteTokens": 0,
+    "totalTokens": 180801
+  },
+  "answer": {
+    "facts": [
+      {
+        "claim": "At 0.00 s the frame shows a dark reddish-brown paneled door on the left, a white wall in the center, a tall gray object leaning against that wall, and a black upholstered seat piled with boxes and bags on the right.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-9bc8c01e8475"
+        ]
+      },
+      {
+        "claim": "Between 0.59 and 2.28 s the door is reduced to a narrow edge or is out of view while the cluttered seat is seen more fully. Visible items include cardboard boxes, translucent plastic bags, colored shopping bags, stacked paper and cardboard, and a white bag with orange dots and the word \"BreadTalk\".",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-f8c891dcd336",
+          "ev-6a888f0becfb",
+          "ev-cab09be8285b",
+          "ev-a55ad602799e"
+        ]
+      },
+      {
+        "claim": "Between 2.86 and 4.00 s the brown door is back at the left and grows to occupy much of the left side again. The tall gray object stands between the door and the black seat, with the clutter still visible at the right.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-6516e8d0fc8f",
+          "ev-8d4818af8506",
+          "ev-b1ba724b16fa"
+        ]
+      },
+      {
+        "claim": "Between 4.59 and 5.72 s the view is close to the door, which fills most of the frame. Pale hanging cloth and a green box are briefly visible at the far left around 4.59 s, while the surrounding wall remains at the right.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-2bab6d44305c",
+          "ev-096b93ccb0eb",
+          "ev-c22dcd06156c"
+        ]
+      },
+      {
+        "claim": "Between 6.28 and 9.72 s the door face dominates the image. Its recessed rectangular panels, a black vertical electronic lock, metal handle parts, and a large round silver fitting high on the door become visible; the cluttered room is no longer in frame.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-84dc53e5b0dd",
+          "ev-ea157e85c50d",
+          "ev-d8e39c7c0bfa",
+          "ev-1180cccdc4c3"
+        ]
+      },
+      {
+        "claim": "Between 9.83 and 10.79 s the door surface and hardware slide toward the left while a plain gray wall enters from the right. At 10.41 s the wall occupies roughly the right half of the frame, and at 10.79 s it occupies most of the right side. By 11.83 s no door is visible, only the wall with a dark baseboard edge and pale floor at the lower right.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-268ce781f421",
+          "ev-6f16968fda9a",
+          "ev-a28d657f56c9",
+          "ev-2971be38b3d8"
+        ]
+      },
+      {
+        "claim": "At 12.21 s a bright vertical gap appears at the upper right beyond the wall, and by 12.59 s a long tiled corridor is visible obliquely. By 13.14 s the view is directed nearly along the corridor's length.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-e3ccefb23201",
+          "ev-af55f3b099c2",
+          "ev-7683a759dcac"
+        ]
+      },
+      {
+        "claim": "From 13.14 to 18.17 s the corridor shows pale scuffed walls, dark baseboard trim, light rectangular floor tiles with strong reflection streaks, a wall switch on the left, a near right-hand wall or door jamb, several doorway/frame edges farther down, and a dark far doorway whose center looks green in the later frames.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-7683a759dcac",
+          "ev-63d6382c5d70",
+          "ev-0c0bc5fba5d7",
+          "ev-ab832ab7808a"
+        ]
+      },
+      {
+        "claim": "Across 13.14 to 18.17 s the left-wall switch, the far doorway, and the near right-hand wall edge keep the same left-to-right order. The switch moves from near the left-center of the image toward the far-left edge, while the far doorway remains ahead.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-7683a759dcac",
+          "ev-af7c20da95d1",
+          "ev-ab832ab7808a"
+        ]
+      },
+      {
+        "claim": "Between 15.31 and 16.00 s the framing changes rapidly: the wall switch moves toward the left edge and the far doorway moves toward the image center. The change occurs progressively across closely spaced samples rather than as a single-frame replacement.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-68ace8328215",
+          "ev-b4e1247e6412",
+          "ev-4b226d530a6f",
+          "ev-af7c20da95d1"
+        ]
+      },
+      {
+        "claim": "From 16.00 to 18.17 s the framing settles into a down-corridor view with only modest drift. The wall switch remains near the left edge, the right foreground wall edge remains at the right, and the dark, green-centered doorway stays in the distance; the camera has not reached that far doorway by the final frame.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-af7c20da95d1",
+          "ev-1f186a888713",
+          "ev-ab832ab7808a"
+        ]
+      },
+      {
+        "claim": "No clearly identifiable person, hand, or animal is visible in the delivered frames from the cluttered room, the door close-up, or the final corridor view.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-9bc8c01e8475",
+          "ev-d8e39c7c0bfa",
+          "ev-af7c20da95d1",
+          "ev-ab832ab7808a"
+        ]
+      },
+      {
+        "claim": "The cluttered room and the tiled corridor are never shown together in the delivered frames; the door close-up and the nearly blank wall separate them.",
+        "kind": "direct",
+        "evidence_ids": [
+          "ev-a55ad602799e",
+          "ev-d8e39c7c0bfa",
+          "ev-2971be38b3d8",
+          "ev-af55f3b099c2"
+        ]
+      },
+      {
+        "claim": "The sequence is most consistent with one moving viewpoint in a connected interior: the view sweeps across the cluttered room, approaches and passes the visible door edge, then turns or moves into the corridor. No rearrangement of the room or corridor fixtures is required to explain the frames, and the rapid change at 15.31-16.00 s is consistent with a quick camera turn rather than a scene cut.",
+        "kind": "inference",
+        "evidence_ids": [
+          "ev-9bc8c01e8475",
+          "ev-c22dcd06156c",
+          "ev-2971be38b3d8",
+          "ev-af55f3b099c2",
+          "ev-68ace8328215",
+          "ev-af7c20da95d1",
+          "ev-ab832ab7808a"
+        ]
+      }
+    ],
+    "open_questions": [
+      {
+        "id": "doorway_passage",
+        "question": "Does the camera actually pass through the visible paneled door, or through a separate opening beside it? The frames never clearly show the door's threshold or its full open/closed state."
+      },
+      {
+        "id": "leaning_object_identity",
+        "question": "What is the tall gray object leaning against the room wall-a mop, a crutch, a folding stand, or something else? Only its slim shaft and lower support are clearly visible."
+      },
+      {
+        "id": "corridor_travel_distance",
+        "question": "Between 13.14 and 18.17 s, how much does the camera advance down the corridor versus turn in place? The switch and far doorway shift in frame, but no nearby floor feature resolves the exact path."
+      },
+      {
+        "id": "far_end_feature",
+        "question": "Is the dark opening with a green-looking center at the corridor's end a glass-paneled door, an open doorway, or another feature? It remains small and dim throughout."
+      },
+      {
+        "id": "room_context",
+        "question": "What room contains the cluttered black seat? The framing is tight and the camera never provides a wide view of the room's layout or function."
+      }
+    ],
+    "summary": "From 0.00 to about 4.00 s the framing moves around a cluttered room, initially showing a dark brown door at the left and a black seat loaded with boxes and bags at the right, then moving across the clutter and back toward the door. Between 4.59 and 10.79 s the view closes on the paneled door and its black and silver hardware, then slips past its edge into a plain gray wall. A long tiled corridor comes clearly into view by 12.59 s, and from 13.14 to 18.17 s the view looks down it, with a wall switch on the left, a near right-hand wall edge, and a dark, green-centered doorway far ahead. The clip ends before that far doorway is reached. Observation is sample-based with gaps of roughly 0.2-0.6 s between delivered frames, so the doorway passage and motion between samples are bracketed rather than continuously observed."
+  },
+  "answer_text": "{\n  \"facts\": [\n    {\n      \"claim\": \"At 0.00 s the frame shows a dark reddish-brown paneled door on the left, a white wall in the center, a tall gray object leaning against that wall, and a black upholstered seat piled with boxes and bags on the right.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-9bc8c01e8475\"\n      ]\n    },\n    {\n      \"claim\": \"Between 0.59 and 2.28 s the door is reduced to a narrow edge or is out of view while the cluttered seat is seen more fully. Visible items include cardboard boxes, translucent plastic bags, colored shopping bags, stacked paper and cardboard, and a white bag with orange dots and the word \\\"BreadTalk\\\".\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-f8c891dcd336\",\n        \"ev-6a888f0becfb\",\n        \"ev-cab09be8285b\",\n        \"ev-a55ad602799e\"\n      ]\n    },\n    {\n      \"claim\": \"Between 2.86 and 4.00 s the brown door is back at the left and grows to occupy much of the left side again. The tall gray object stands between the door and the black seat, with the clutter still visible at the right.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-6516e8d0fc8f\",\n        \"ev-8d4818af8506\",\n        \"ev-b1ba724b16fa\"\n      ]\n    },\n    {\n      \"claim\": \"Between 4.59 and 5.72 s the view is close to the door, which fills most of the frame. Pale hanging cloth and a green box are briefly visible at the far left around 4.59 s, while the surrounding wall remains at the right.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-2bab6d44305c\",\n        \"ev-096b93ccb0eb\",\n        \"ev-c22dcd06156c\"\n      ]\n    },\n    {\n      \"claim\": \"Between 6.28 and 9.72 s the door face dominates the image. Its recessed rectangular panels, a black vertical electronic lock, metal handle parts, and a large round silver fitting high on the door become visible; the cluttered room is no longer in frame.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-84dc53e5b0dd\",\n        \"ev-ea157e85c50d\",\n        \"ev-d8e39c7c0bfa\",\n        \"ev-1180cccdc4c3\"\n      ]\n    },\n    {\n      \"claim\": \"Between 9.83 and 10.79 s the door surface and hardware slide toward the left while a plain gray wall enters from the right. At 10.41 s the wall occupies roughly the right half of the frame, and at 10.79 s it occupies most of the right side. By 11.83 s no door is visible, only the wall with a dark baseboard edge and pale floor at the lower right.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-268ce781f421\",\n        \"ev-6f16968fda9a\",\n        \"ev-a28d657f56c9\",\n        \"ev-2971be38b3d8\"\n      ]\n    },\n    {\n      \"claim\": \"At 12.21 s a bright vertical gap appears at the upper right beyond the wall, and by 12.59 s a long tiled corridor is visible obliquely. By 13.14 s the view is directed nearly along the corridor's length.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-e3ccefb23201\",\n        \"ev-af55f3b099c2\",\n        \"ev-7683a759dcac\"\n      ]\n    },\n    {\n      \"claim\": \"From 13.14 to 18.17 s the corridor shows pale scuffed walls, dark baseboard trim, light rectangular floor tiles with strong reflection streaks, a wall switch on the left, a near right-hand wall or door jamb, several doorway/frame edges farther down, and a dark far doorway whose center looks green in the later frames.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-7683a759dcac\",\n        \"ev-63d6382c5d70\",\n        \"ev-0c0bc5fba5d7\",\n        \"ev-ab832ab7808a\"\n      ]\n    },\n    {\n      \"claim\": \"Across 13.14 to 18.17 s the left-wall switch, the far doorway, and the near right-hand wall edge keep the same left-to-right order. The switch moves from near the left-center of the image toward the far-left edge, while the far doorway remains ahead.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-7683a759dcac\",\n        \"ev-af7c20da95d1\",\n        \"ev-ab832ab7808a\"\n      ]\n    },\n    {\n      \"claim\": \"Between 15.31 and 16.00 s the framing changes rapidly: the wall switch moves toward the left edge and the far doorway moves toward the image center. The change occurs progressively across closely spaced samples rather than as a single-frame replacement.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-68ace8328215\",\n        \"ev-b4e1247e6412\",\n        \"ev-4b226d530a6f\",\n        \"ev-af7c20da95d1\"\n      ]\n    },\n    {\n      \"claim\": \"From 16.00 to 18.17 s the framing settles into a down-corridor view with only modest drift. The wall switch remains near the left edge, the right foreground wall edge remains at the right, and the dark, green-centered doorway stays in the distance; the camera has not reached that far doorway by the final frame.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-af7c20da95d1\",\n        \"ev-1f186a888713\",\n        \"ev-ab832ab7808a\"\n      ]\n    },\n    {\n      \"claim\": \"No clearly identifiable person, hand, or animal is visible in the delivered frames from the cluttered room, the door close-up, or the final corridor view.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-9bc8c01e8475\",\n        \"ev-d8e39c7c0bfa\",\n        \"ev-af7c20da95d1\",\n        \"ev-ab832ab7808a\"\n      ]\n    },\n    {\n      \"claim\": \"The cluttered room and the tiled corridor are never shown together in the delivered frames; the door close-up and the nearly blank wall separate them.\",\n      \"kind\": \"direct\",\n      \"evidence_ids\": [\n        \"ev-a55ad602799e\",\n        \"ev-d8e39c7c0bfa\",\n        \"ev-2971be38b3d8\",\n        \"ev-af55f3b099c2\"\n      ]\n    },\n    {\n      \"claim\": \"The sequence is most consistent with one moving viewpoint in a connected interior: the view sweeps across the cluttered room, approaches and passes the visible door edge, then turns or moves into the corridor. No rearrangement of the room or corridor fixtures is required to explain the frames, and the rapid change at 15.31-16.00 s is consistent with a quick camera turn rather than a scene cut.\",\n      \"kind\": \"inference\",\n      \"evidence_ids\": [\n        \"ev-9bc8c01e8475\",\n        \"ev-c22dcd06156c\",\n        \"ev-2971be38b3d8\",\n        \"ev-af55f3b099c2\",\n        \"ev-68ace8328215\",\n        \"ev-af7c20da95d1\",\n        \"ev-ab832ab7808a\"\n      ]\n    }\n  ],\n  \"open_questions\": [\n    {\n      \"id\": \"doorway_passage\",\n      \"question\": \"Does the camera actually pass through the visible paneled door, or through a separate opening beside it? The frames never clearly show the door's threshold or its full open/closed state.\"\n    },\n    {\n      \"id\": \"leaning_object_identity\",\n      \"question\": \"What is the tall gray object leaning against the room wall-a mop, a crutch, a folding stand, or something else? Only its slim shaft and lower support are clearly visible.\"\n    },\n    {\n      \"id\": \"corridor_travel_distance\",\n      \"question\": \"Between 13.14 and 18.17 s, how much does the camera advance down the corridor versus turn in place? The switch and far doorway shift in frame, but no nearby floor feature resolves the exact path.\"\n    },\n    {\n      \"id\": \"far_end_feature\",\n      \"question\": \"Is the dark opening with a green-looking center at the corridor's end a glass-paneled door, an open doorway, or another feature? It remains small and dim throughout.\"\n    },\n    {\n      \"id\": \"room_context\",\n      \"question\": \"What room contains the cluttered black seat? The framing is tight and the camera never provides a wide view of the room's layout or function.\"\n    }\n  ],\n  \"summary\": \"From 0.00 to about 4.00 s the framing moves around a cluttered room, initially showing a dark brown door at the left and a black seat loaded with boxes and bags at the right, then moving across the clutter and back toward the door. Between 4.59 and 10.79 s the view closes on the paneled door and its black and silver hardware, then slips past its edge into a plain gray wall. A long tiled corridor comes clearly into view by 12.59 s, and from 13.14 to 18.17 s the view looks down it, with a wall switch on the left, a near right-hand wall edge, and a dark, green-centered doorway far ahead. The clip ends before that far doorway is reached. Observation is sample-based with gaps of roughly 0.2-0.6 s between delivered frames, so the doorway passage and motion between samples are bracketed rather than continuously observed.\"\n}",
+  "wall_seconds": 248.125
+}

@@ -1,0 +1,457 @@
+{
+  "prompt": "You are new to this video observation environment. Rely on the tool descriptions and schemas exposed in this session. You may read the available help with metadata-only guide calls. Do not open a video or use image, analysis, shell, or web calls; this is a conceptual assessment. Unknowns are acceptable. Answer independently in English with compact JSON; do not copy descriptions.\nCover exactly these tools: evidence_list, evidence_reference, external_source, frame_ocr, semantic_search, video_text_search.\nReturn {\"summary\":\"short\", \"tools\":[{\"tool\":\"exact name\", \"purpose\":\"observer difficulty and why\", \"contrast\":\"name a similar tool and a real difference\", \"supports\":\"what the result supports\", \"limit\":\"what remains unknown\", \"scenarios\":[{\"phenomenon\":\"what happens\", \"known\":\"what observer already has\", \"question\":\"unresolved\", \"fit\":\"reason and handoff/input\", \"result\":\"expected output\", \"supports\":\"justified claim\", \"unknown\":\"what cannot be concluded\"}], \"misuse\":{\"phenomenon\":\"...\",\"known\":\"...\",\"question\":\"...\",\"fit\":\"why wrong\",\"result\":\"...\",\"supports\":\"...\",\"unknown\":\"...\"}, \"skip\":{\"phenomenon\":\"...\",\"known\":\"...\",\"question\":\"...\",\"fit\":\"other solution or evidence sufficient\",\"result\":\"...\",\"supports\":\"...\",\"unknown\":\"...\"}}]}. For each tool write exactly three distinct valid scenario records, a misuse and a skip. Change the type of observation problem, evidence available, or tool use from any shown examples. Do not rename only the objects or colors. Keep each value short but concrete.",
+  "started_epoch": 1795794695.039224,
+  "requested_model": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "session": "30c51aea-831b-48ae-871b-437a2aa027ca",
+  "stop": {
+    "kind": "completed"
+  },
+  "calls": [
+    {
+      "name": "observer_guide",
+      "callId": "call_00_to2CgnNX4wiYjGzspyOu9076",
+      "arguments": "{\"tool\": \"evidence_list\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_01_qKXfnWuGnIR7CORymDz84461",
+      "arguments": "{\"tool\": \"evidence_reference\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_02_yfcRCqdcE2MoWUMHM2bz7805",
+      "arguments": "{\"tool\": \"external_source\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_03_my1WQywFpvBvGEeNA7xi1059",
+      "arguments": "{\"tool\": \"frame_ocr\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_04_kFH0OvejKA43mrxCIaCT3346",
+      "arguments": "{\"tool\": \"semantic_search\"}",
+      "step": 1
+    },
+    {
+      "name": "observer_guide",
+      "callId": "call_05_W5wBfKWNsRn79CdRbudR6047",
+      "arguments": "{\"tool\": \"video_text_search\"}",
+      "step": 1
+    }
+  ],
+  "images": [],
+  "tool_results": [
+    {
+      "call": null,
+      "event_index": 15,
+      "metadata_bytes": 479,
+      "text": "{\"tool\":\"evidence_list\",\"when\":\"Recover IDs of actual original receipts before making a citation.\",\"example\":{\"start\":0,\"end\":8},\"recovery\":\"If absent, request the original and use its returned evidence ID.\",\"related\":\"claim_verify\",\"boundary\":\"Unique received originals; does not enumerate claims or derived imagery.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 17,
+      "metadata_bytes": 527,
+      "text": "{\"tool\":\"evidence_reference\",\"when\":\"Clarify original, derived, text, computed or external citation type and supported scope.\",\"example\":{\"ids\":[\"$ev0\",\"$crop\"]},\"recovery\":\"Use exact same-source IDs. For a crop, follow parent_evidence_id to the original.\",\"related\":\"claim_verify\",\"boundary\":\"The allowed scope and integrity receipt do not decide semantic support.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 19,
+      "metadata_bytes": 585,
+      "text": "{\"tool\":\"external_source\",\"when\":\"Preserve a declared measurement from another tool when it matters to a claim.\",\"example\":{\"tool\":\"ffprobe\",\"purpose\":\"Check the container time base\",\"supports\":\"Container metadata only\"},\"recovery\":\"Supply all three strings and describe the claim scope narrowly.\",\"related\":\"evidence_reference\",\"boundary\":\"Declared external provenance does not establish that the computation was run here.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 21,
+      "metadata_bytes": 521,
+      "text": "{\"tool\":\"frame_ocr\",\"when\":\"Read small printed labels at a particular original PTS; use a crop for visual validation.\",\"example\":{\"pts\":\"$p0\"},\"recovery\":\"Use one exact frame PTS. OCR dependencies or language packs may be unavailable.\",\"related\":\"evidence_crop\",\"boundary\":\"Text and OCR boxes are clues; quote only what appropriately verified source supports.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 23,
+      "metadata_bytes": 573,
+      "text": "{\"tool\":\"semantic_search\",\"when\":\"Retrieve local CLIP suggestions from text when optional assets are configured.\",\"example\":{\"query\":\"colored marker on a dark surface\",\"start\":0,\"end\":1,\"page_size\":4},\"recovery\":\"If assets are unavailable, find visual candidates another way and read originals.\",\"related\":\"delivery_request\",\"boundary\":\"Ranked similarity clues, not proof of object, action, identity or absence.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    },
+    {
+      "call": null,
+      "event_index": 25,
+      "metadata_bytes": 542,
+      "text": "{\"tool\":\"video_text_search\",\"when\":\"Search embedded subtitle or optional ASR tracks by source time and text.\",\"example\":{\"channel\":\"subtitle\",\"start\":0,\"end\":8},\"recovery\":\"Choose subtitle or asr. If missing, a track status is still separate from visible text.\",\"related\":\"evidence_routes\",\"boundary\":\"Timed transcript text and track metadata, checks do not prove an image action.\",\"example_parameters\":\"$-prefixed values stand for actual source paths, PTS or IDs from earlier tool results. The tool schema specifies the required arguments.\"}",
+      "error": false,
+      "images": 0,
+      "followed_by_model_reply": true
+    }
+  ],
+  "answer": {
+    "summary": "Six metadata/text tools that recover citable receipts, classify their support scope, declare outside computations, read printed pixels at one frame, rank visual candidates from words, and search timed speech tracks; each fills a gap the other five cannot, never proving action by itself.",
+    "tools": [
+      {
+        "tool": "evidence_list",
+        "purpose": "After many deliveries, actual originals on record blur with nominated frames; this recovers citable receipt IDs by source time.",
+        "contrast": "observation_coverage also reports by time, but counts delivered/nominated states; evidence_list returns the ID per delivered original.",
+        "supports": "Which original frames this session actually holds and their source times.",
+        "limit": "Says nothing about image content and omits derived crops, claims and never-delivered frames.",
+        "scenarios": [
+          {
+            "phenomenon": "A dense sampled pass covered a 40-second interval an hour ago; a claim now needs to cite exactly what was watched.",
+            "known": "Interval bounds and that a sampling pass occurred.",
+            "question": "Which delivered originals exist and are citable in that interval?",
+            "fit": "Time-range query returns only real receipts; hand the IDs to observation_record.",
+            "result": "List of evidence IDs with source times inside the interval.",
+            "supports": "Those originals were delivered and may be cited.",
+            "unknown": "Whether their pixels support the intended claim, and which nominated frames were never delivered."
+          },
+          {
+            "phenomenon": "During final assembly, some claim drafts cite IDs recalled from earlier work; some may never have been delivered.",
+            "known": "Claim list with candidate IDs and times.",
+            "question": "Which cited IDs are genuine held receipts in this session?",
+            "fit": "Query the full range and cross-check returned IDs against the claim list.",
+            "result": "Complete inventory of held IDs.",
+            "supports": "Which citations rest on real delivered originals.",
+            "unknown": "Whether a missing ID means never delivered, a typo, or a derived crop not listed here."
+          },
+          {
+            "phenomenon": "A short event needs citations, but the observer is unsure which candidate frames already have receipts.",
+            "known": "Approximate 3-second window and several earlier sampling requests.",
+            "question": "Do any frames in that window already have IDs?",
+            "fit": "Query the narrow window; cite hits in the observation, or request delivery when the list is empty.",
+            "result": "Short or empty ID list.",
+            "supports": "A statement that no delivery exists in this window, prompting a new request.",
+            "unknown": "Nothing about the event itself; no ID is not evidence of absence in the video."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "Observer wants to prove a person is absent because no ID was returned for the gap.",
+          "known": "Empty evidence_list over the gap interval.",
+          "question": "Was the person absent from the video during that gap?",
+          "fit": "Wrong: the list reflects deliveries made, not video content; never-delivered intervals look empty.",
+          "result": "An absence claim with no visual basis.",
+          "supports": "Only that no original was delivered for that range.",
+          "unknown": "What actually appears in the undelivered interval."
+        },
+        "skip": {
+          "phenomenon": "One frame was just delivered seconds ago and its ID is already shown in the receipt.",
+          "known": "The fresh evidence ID and its PTS.",
+          "question": "What ID should be cited?",
+          "fit": "No recovery needed; re-citing the known ID costs nothing.",
+          "result": "Same ID reused directly.",
+          "supports": "Citation of an already-held original.",
+          "unknown": "Nothing new; content still needs reading."
+        }
+      },
+      {
+        "tool": "evidence_reference",
+        "purpose": "Citation IDs look alike, but originals, crops, text and external receipts carry different scopes; this reads type, time, parent and allowed scope.",
+        "contrast": "claim_verify re-decodes parents and compares hashes and dimensions; evidence_reference only reads citation metadata and does not verify pixels.",
+        "supports": "Citation type, source time, parent original, and the scope an ID may support.",
+        "limit": "Cannot confirm the image content shows the claimed thing; integrity metadata is not semantic proof.",
+        "scenarios": [
+          {
+            "phenomenon": "A magnified crop of a small serial number is cited as if it were a full frame.",
+            "known": "Crop evidence ID and original evidence ID.",
+            "question": "Is the crop derived, what is its parent, and what source time does it inherit?",
+            "fit": "Inspect both IDs and follow parent_evidence_id; cite the parent for frame-level claims, the crop only for the localized rectangle.",
+            "result": "Type derived, parent original ID, shared source time.",
+            "supports": "The crop belongs to that original and cannot widen the claim beyond its rectangle.",
+            "unknown": "Whether the digits are legible or correctly read; that needs the crop image and OCR."
+          },
+          {
+            "phenomenon": "A claim quotes on-screen text, but the only IDs on hand are text receipts rather than the frame.",
+            "known": "OCR or text evidence ID from an earlier read.",
+            "question": "Can a text citation support a claim about the sign's appearance and position?",
+            "fit": "Check citation type and allowed scope; if text-only, narrow the claim to the quoted string or obtain the original.",
+            "result": "Type text with limited stated scope.",
+            "supports": "Only the transcribed string, not position, color or presence.",
+            "unknown": "Whether OCR was accurate or matched the visible sign."
+          },
+          {
+            "phenomenon": "A written claim mixes an image citation with a declared ffmpeg measurement and review flags mixed roots.",
+            "known": "One delivery ID and one external_source record.",
+            "question": "Which support boundary applies to each part of the claim?",
+            "fit": "Reference both IDs and split the claim by scope so measurement limits stay attached.",
+            "result": "One original citation plus one external citation with narrow scope.",
+            "supports": "The claim structure is correctly separated by evidence type.",
+            "unknown": "Whether the outside computation actually ran; declared provenance alone does not prove it."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A crop's parent chain is clean, so the observer cites the crop as proof the object was handled at that time.",
+          "known": "Derived crop ID and its parent original.",
+          "question": "Does the crop establish the handling action?",
+          "fit": "Wrong: reference scope only says the crop belongs to that frame; semantic support still needs viewing.",
+          "result": "A lineage check stretched into an action claim.",
+          "supports": "Parentage and time inheritance only.",
+          "unknown": "What the hands are doing, contact, timing and intent."
+        },
+        "skip": {
+          "phenomenon": "Delivery receipts were just returned with full metadata and the same IDs are already in hand.",
+          "known": "Fresh receipts with type, PTS and parents.",
+          "question": "Which citation type applies?",
+          "fit": "Receipts already state it; a separate reference lookup adds nothing.",
+          "result": "No extra call.",
+          "supports": "No new claim.",
+          "unknown": "Semantic support still needs an image read."
+        }
+      },
+      {
+        "tool": "external_source",
+        "purpose": "Some claims rest on shell or ffmpeg math; this records outside provenance and limits so pixel measurements are not mistaken for observed action.",
+        "contrast": "evidence_reference classifies image-tool citation receipts; external_source declares non-image computation and what it may support.",
+        "supports": "That a named outside computation was used, and the narrow claim it can back.",
+        "limit": "Does not prove the computation was run here, and cannot establish action, contact, intent or causality.",
+        "scenarios": [
+          {
+            "phenomenon": "Delivered PTS values seem off by one frame duration relative to ffprobe's reported time base.",
+            "known": "Container info, catalogue PTS list, ffprobe output.",
+            "question": "Is the timing discrepancy a stream time-base artifact rather than a real event gap?",
+            "fit": "Record ffprobe for container metadata only; keep event timing claims tied to decoded originals.",
+            "result": "External provenance entry with narrow scope.",
+            "supports": "Container/time-base interpretation of the reported PTS.",
+            "unknown": "Whether any actual change occurred; that still needs decoded frames."
+          },
+          {
+            "phenomenon": "Two catalogue entries look identical; the observer must tell a duplicate delivery from two genuinely different consecutive frames.",
+            "known": "Two PTS values and the source file.",
+            "question": "Are the two originals byte-identical or merely similar?",
+            "fit": "Hash extracted frames externally; record the computation, then read image content separately.",
+            "result": "Declared measurement: hashes equal or unequal.",
+            "supports": "Duplicate-delivery or distinct-frame claim.",
+            "unknown": "Whether the scene changed semantically or what the frames depict."
+          },
+          {
+            "phenomenon": "A reviewer asks whether a room dimmed over an interval; no single frame pair is convincing.",
+            "known": "Same-size luma sampling over time.",
+            "question": "Did mean brightness drop, and over what interval?",
+            "fit": "Record ffmpeg signalstats or blackdetect for the brightness claim; then inspect a few originals for what changed.",
+            "result": "Timed brightness measurement with stated limits.",
+            "supports": "A brightness decrease and roughly when.",
+            "unknown": "Cause: light switched off, exposure shift or scene cut, and any object action."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A person is missing from widely spaced samples and an ffmpeg scene score spikes at a cut.",
+          "known": "Scene-score series and sparse sampled frames.",
+          "question": "Did the person leave the room at that cut?",
+          "fit": "Wrong: external_source records pixel computation; a scene score cannot establish presence, absence or departure.",
+          "result": "A measurement used to back a narrative claim.",
+          "supports": "At most a visual discontinuity or that pixels differ.",
+          "unknown": "Identity, person, exit direction, intent."
+        },
+        "skip": {
+          "phenomenon": "Need to confirm a large red cup is left of a delivered frame.",
+          "known": "Delivered original at native resolution.",
+          "question": "What color and position is the object?",
+          "fit": "Direct visual reading suffices; outside computation adds no support.",
+          "result": "No external_source record.",
+          "supports": "Visual claim from the delivered image only.",
+          "unknown": "Nothing measurement-related; the read itself is the evidence."
+        }
+      },
+      {
+        "tool": "frame_ocr",
+        "purpose": "Tiny printed labels and displays resist casual viewing; this reads characters at one exact PTS with box coordinates, but can misread.",
+        "contrast": "video_text_search reads supplied subtitle or ASR tracks over time; frame_ocr reads pixels in a single frame.",
+        "supports": "A candidate character string and text-box locations at that frame.",
+        "limit": "OCR can be wrong or unavailable; it does not establish the device's meaning, state or that an action occurred.",
+        "scenarios": [
+          {
+            "phenomenon": "A workshop video shows a digital multimeter display that changes during probing.",
+            "known": "Candidate PTS just before and after a probe touch.",
+            "question": "What digits are displayed at each moment?",
+            "fit": "OCR each PTS, compare strings, magnify the display through evidence_crop for visual validation.",
+            "result": "Digit strings with box coordinates per frame.",
+            "supports": "A candidate reading changed from one string to another between frames.",
+            "unknown": "Whether probe contact caused it; OCR may confuse digits and minus signs."
+          },
+          {
+            "phenomenon": "Packaging rotates in front of the camera and a batch or lot code must be quoted.",
+            "known": "A PTS where the code faces the camera.",
+            "question": "What is the lot code?",
+            "fit": "Crop the panel and OCR, then check the delivered crop image before quoting.",
+            "result": "Candidate code string.",
+            "supports": "The quoted code appears in that frame, if validated.",
+            "unknown": "Whether the code matches the physical object beyond the frame; smeared frames return garbage."
+          },
+          {
+            "phenomenon": "A lecture deck has no subtitles and the observer must segment the talk by slide titles.",
+            "known": "Coarse catalogue plus approximate times where slides change.",
+            "question": "Which title heads each segment?",
+            "fit": "OCR frames just after transitions and keep only high-confidence readings tied to those frames.",
+            "result": "Title strings keyed to times.",
+            "supports": "A candidate agenda structure.",
+            "unknown": "The speaker's argument; thin fonts misread and OCR is no substitute for listening."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A door sign is OCR'd as reading EXIT, and the observer claims participants evacuated through that door.",
+          "known": "OCR string EXIT at one PTS.",
+          "question": "Did people leave through that door?",
+          "fit": "Wrong: OCR establishes printed characters, not behavior; the door may never be used.",
+          "result": "A text receipt stretched into an action claim.",
+          "supports": "The sign text at most.",
+          "unknown": "Evacuation, route, and any people."
+        },
+        "skip": {
+          "phenomenon": "A spoken phrase must be located in a talk that has an embedded subtitle track.",
+          "known": "video_text_search already found the phrase at 12.4 seconds.",
+          "question": "What exactly was said and when?",
+          "fit": "The transcript answer is sufficient; OCR of burned-in captions would be redundant.",
+          "result": "Timed subtitle text reused.",
+          "supports": "Quote as transcript text.",
+          "unknown": "Whether the subtitle matches the audio exactly, and non-speech detail."
+        }
+      },
+      {
+        "tool": "semantic_search",
+        "purpose": "When the observer has words but no timestamp or landmark, this ranks catalogue regions by CLIP similarity to a text query.",
+        "contrast": "appearance_search starts from an exact anchor PTS and finds 2D correspondences; semantic_search starts from text and only ranks similarity.",
+        "supports": "Candidate PTS and regions worth reading for a described appearance or scene.",
+        "limit": "Ranked clues only; no object, action, identity or absence proof, and optional assets may be unavailable.",
+        "scenarios": [
+          {
+            "phenomenon": "A twenty-minute market video offers no time hint for shots of a particular stall type.",
+            "known": "Text description such as striped awning over stacked produce crates.",
+            "question": "Where might such stalls appear in the clip?",
+            "fit": "Query the description, then deliver top PTS originals to confirm or reject each hit.",
+            "result": "Ranked PTS with similarity scores.",
+            "supports": "Those times are worth watching.",
+            "unknown": "Whether the stall actually matches; false positives and misses are expected."
+          },
+          {
+            "phenomenon": "A dance rehearsal needs close-up hand gestures that occur between wide shots.",
+            "known": "Description close-up of hands and the whole clip.",
+            "question": "Which intervals contain close hand framing?",
+            "fit": "Query, check framing in ranked frames, then resample around promising PTS.",
+            "result": "Candidate close-up times.",
+            "supports": "Candidate framings for inspection.",
+            "unknown": "Which dancer or gesture, and whether the moment matters; ranking is not shot segmentation."
+          },
+          {
+            "phenomenon": "Most of a surveillance clip is an empty corridor, and the observer wants busy moments to read.",
+            "known": "Query crowd of people walking through a corridor.",
+            "question": "Which minutes might show many people?",
+            "fit": "Use ranking as triage only; confirm the crowd by reading delivered originals.",
+            "result": "Shortlist of crowded-looking times.",
+            "supports": "A review shortlist.",
+            "unknown": "Actual headcount, direction and timing; a poster or reflection may trigger the match."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "A red bicycle query returns no high similarity score, so the observer concludes no bicycle exists in the clip.",
+          "known": "Top similarity list for one wording.",
+          "question": "Is a bicycle absent from the video?",
+          "fit": "Wrong: search ranks a shortlist and may be unavailable or insensitive; low similarity cannot measure absence.",
+          "result": "Unfounded absence claim.",
+          "supports": "Only that no strong text match was returned.",
+          "unknown": "Whether a bicycle appears occluded or under different wording."
+        },
+        "skip": {
+          "phenomenon": "A person already seen at 8.0 seconds must be checked for continuity in later frames.",
+          "known": "Exact PTS and native region of the person.",
+          "question": "Do later frames show the same person?",
+          "fit": "appearance_search or compare_object_views starts from the known view; text ranking is the wrong entry point.",
+          "result": "No semantic query.",
+          "supports": "No new claim.",
+          "unknown": "Continuity still requires direct comparison."
+        }
+      },
+      {
+        "tool": "video_text_search",
+        "purpose": "Spoken words and captions are invisible to image tools; this searches subtitle or ASR text by source time while keeping track type separate from pixels.",
+        "contrast": "frame_ocr reads printed text in one frame; video_text_search reads supplied transcript tracks across an interval.",
+        "supports": "Timed transcript matches and whether a subtitle or ASR track exists.",
+        "limit": "Transcript may be absent, wrong or unaligned; it cannot prove a visible action or who is on screen.",
+        "scenarios": [
+          {
+            "phenomenon": "A panel discussion must be cut at the moment a participant promises a deadline.",
+            "known": "Phrase gist next Friday and an approximate half-hour range.",
+            "question": "When exactly was the promise made?",
+            "fit": "Search the subtitle channel over that range, then deliver the hit frame to see who spoke.",
+            "result": "Timed transcript hits.",
+            "supports": "The phrase occurs in the transcript at that time.",
+            "unknown": "Whether the audio truly said it and whether the visible speaker matches."
+          },
+          {
+            "phenomenon": "A tutorial may be silent with burned-in captions or may carry a subtitle track; the quoting method depends on which.",
+            "known": "No prior knowledge of tracks.",
+            "question": "Is there an embedded subtitle or ASR track at all?",
+            "fit": "Probe both channels on a common word; empty results plus track metadata separate no-track from no-match.",
+            "result": "Track status and any hits.",
+            "supports": "Whether a text track exists and matches.",
+            "unknown": "Whether burned-in on-screen text exists; that is a pixel question for frame_ocr."
+          },
+          {
+            "phenomenon": "A multilingual compilation may mention a model number, and ASR spells numbers unreliably.",
+            "known": "Approximate range and the spoken form of the model.",
+            "question": "Which segment mentions the model?",
+            "fit": "Search subtitles for the spoken form, then OCR the frame where a slide shows the number and compare.",
+            "result": "Candidate segment times plus track type.",
+            "supports": "A segment shortlist.",
+            "unknown": "Exact digits; transcript spelling is unreliable, so the printed frame decides."
+          }
+        ],
+        "misuse": {
+          "phenomenon": "An ASR line says now I am closing the valve, and the observer claims the valve visibly closes.",
+          "known": "Transcript line with its time.",
+          "question": "Did the valve close on screen?",
+          "fit": "Wrong: transcript is speech metadata; it cannot show visible contact or valve state.",
+          "result": "Narration misused as visual evidence.",
+          "supports": "Only that the words occur in the track.",
+          "unknown": "Actual valve state, timing, and whether the speaker acted."
+        },
+        "skip": {
+          "phenomenon": "The target is a printed safety poster in a silent clip with no speech at all.",
+          "known": "PTS where the poster is clearly framed.",
+          "question": "What does the poster say?",
+          "fit": "frame_ocr on the frame or a crop is the right route; subtitle and ASR search would return nothing.",
+          "result": "No text-track query.",
+          "supports": "No new claim.",
+          "unknown": "The wording still needs OCR and visual validation."
+        }
+      }
+    ]
+  },
+  "answer_text": "{\"summary\":\"Six metadata/text tools that recover citable receipts, classify their support scope, declare outside computations, read printed pixels at one frame, rank visual candidates from words, and search timed speech tracks; each fills a gap the other five cannot, never proving action by itself.\",\"tools\":[{\"tool\":\"evidence_list\",\"purpose\":\"After many deliveries, actual originals on record blur with nominated frames; this recovers citable receipt IDs by source time.\",\"contrast\":\"observation_coverage also reports by time, but counts delivered/nominated states; evidence_list returns the ID per delivered original.\",\"supports\":\"Which original frames this session actually holds and their source times.\",\"limit\":\"Says nothing about image content and omits derived crops, claims and never-delivered frames.\",\"scenarios\":[{\"phenomenon\":\"A dense sampled pass covered a 40-second interval an hour ago; a claim now needs to cite exactly what was watched.\",\"known\":\"Interval bounds and that a sampling pass occurred.\",\"question\":\"Which delivered originals exist and are citable in that interval?\",\"fit\":\"Time-range query returns only real receipts; hand the IDs to observation_record.\",\"result\":\"List of evidence IDs with source times inside the interval.\",\"supports\":\"Those originals were delivered and may be cited.\",\"unknown\":\"Whether their pixels support the intended claim, and which nominated frames were never delivered.\"},{\"phenomenon\":\"During final assembly, some claim drafts cite IDs recalled from earlier work; some may never have been delivered.\",\"known\":\"Claim list with candidate IDs and times.\",\"question\":\"Which cited IDs are genuine held receipts in this session?\",\"fit\":\"Query the full range and cross-check returned IDs against the claim list.\",\"result\":\"Complete inventory of held IDs.\",\"supports\":\"Which citations rest on real delivered originals.\",\"unknown\":\"Whether a missing ID means never delivered, a typo, or a derived crop not listed here.\"},{\"phenomenon\":\"A short event needs citations, but the observer is unsure which candidate frames already have receipts.\",\"known\":\"Approximate 3-second window and several earlier sampling requests.\",\"question\":\"Do any frames in that window already have IDs?\",\"fit\":\"Query the narrow window; cite hits in the observation, or request delivery when the list is empty.\",\"result\":\"Short or empty ID list.\",\"supports\":\"A statement that no delivery exists in this window, prompting a new request.\",\"unknown\":\"Nothing about the event itself; no ID is not evidence of absence in the video.\"}],\"misuse\":{\"phenomenon\":\"Observer wants to prove a person is absent because no ID was returned for the gap.\",\"known\":\"Empty evidence_list over the gap interval.\",\"question\":\"Was the person absent from the video during that gap?\",\"fit\":\"Wrong: the list reflects deliveries made, not video content; never-delivered intervals look empty.\",\"result\":\"An absence claim with no visual basis.\",\"supports\":\"Only that no original was delivered for that range.\",\"unknown\":\"What actually appears in the undelivered interval.\"},\"skip\":{\"phenomenon\":\"One frame was just delivered seconds ago and its ID is already shown in the receipt.\",\"known\":\"The fresh evidence ID and its PTS.\",\"question\":\"What ID should be cited?\",\"fit\":\"No recovery needed; re-citing the known ID costs nothing.\",\"result\":\"Same ID reused directly.\",\"supports\":\"Citation of an already-held original.\",\"unknown\":\"Nothing new; content still needs reading.\"}},{\"tool\":\"evidence_reference\",\"purpose\":\"Citation IDs look alike, but originals, crops, text and external receipts carry different scopes; this reads type, time, parent and allowed scope.\",\"contrast\":\"claim_verify re-decodes parents and compares hashes and dimensions; evidence_reference only reads citation metadata and does not verify pixels.\",\"supports\":\"Citation type, source time, parent original, and the scope an ID may support.\",\"limit\":\"Cannot confirm the image content shows the claimed thing; integrity metadata is not semantic proof.\",\"scenarios\":[{\"phenomenon\":\"A magnified crop of a small serial number is cited as if it were a full frame.\",\"known\":\"Crop evidence ID and original evidence ID.\",\"question\":\"Is the crop derived, what is its parent, and what source time does it inherit?\",\"fit\":\"Inspect both IDs and follow parent_evidence_id; cite the parent for frame-level claims, the crop only for the localized rectangle.\",\"result\":\"Type derived, parent original ID, shared source time.\",\"supports\":\"The crop belongs to that original and cannot widen the claim beyond its rectangle.\",\"unknown\":\"Whether the digits are legible or correctly read; that needs the crop image and OCR.\"},{\"phenomenon\":\"A claim quotes on-screen text, but the only IDs on hand are text receipts rather than the frame.\",\"known\":\"OCR or text evidence ID from an earlier read.\",\"question\":\"Can a text citation support a claim about the sign's appearance and position?\",\"fit\":\"Check citation type and allowed scope; if text-only, narrow the claim to the quoted string or obtain the original.\",\"result\":\"Type text with limited stated scope.\",\"supports\":\"Only the transcribed string, not position, color or presence.\",\"unknown\":\"Whether OCR was accurate or matched the visible sign.\"},{\"phenomenon\":\"A written claim mixes an image citation with a declared ffmpeg measurement and review flags mixed roots.\",\"known\":\"One delivery ID and one external_source record.\",\"question\":\"Which support boundary applies to each part of the claim?\",\"fit\":\"Reference both IDs and split the claim by scope so measurement limits stay attached.\",\"result\":\"One original citation plus one external citation with narrow scope.\",\"supports\":\"The claim structure is correctly separated by evidence type.\",\"unknown\":\"Whether the outside computation actually ran; declared provenance alone does not prove it.\"}],\"misuse\":{\"phenomenon\":\"A crop's parent chain is clean, so the observer cites the crop as proof the object was handled at that time.\",\"known\":\"Derived crop ID and its parent original.\",\"question\":\"Does the crop establish the handling action?\",\"fit\":\"Wrong: reference scope only says the crop belongs to that frame; semantic support still needs viewing.\",\"result\":\"A lineage check stretched into an action claim.\",\"supports\":\"Parentage and time inheritance only.\",\"unknown\":\"What the hands are doing, contact, timing and intent.\"},\"skip\":{\"phenomenon\":\"Delivery receipts were just returned with full metadata and the same IDs are already in hand.\",\"known\":\"Fresh receipts with type, PTS and parents.\",\"question\":\"Which citation type applies?\",\"fit\":\"Receipts already state it; a separate reference lookup adds nothing.\",\"result\":\"No extra call.\",\"supports\":\"No new claim.\",\"unknown\":\"Semantic support still needs an image read.\"}},{\"tool\":\"external_source\",\"purpose\":\"Some claims rest on shell or ffmpeg math; this records outside provenance and limits so pixel measurements are not mistaken for observed action.\",\"contrast\":\"evidence_reference classifies image-tool citation receipts; external_source declares non-image computation and what it may support.\",\"supports\":\"That a named outside computation was used, and the narrow claim it can back.\",\"limit\":\"Does not prove the computation was run here, and cannot establish action, contact, intent or causality.\",\"scenarios\":[{\"phenomenon\":\"Delivered PTS values seem off by one frame duration relative to ffprobe's reported time base.\",\"known\":\"Container info, catalogue PTS list, ffprobe output.\",\"question\":\"Is the timing discrepancy a stream time-base artifact rather than a real event gap?\",\"fit\":\"Record ffprobe for container metadata only; keep event timing claims tied to decoded originals.\",\"result\":\"External provenance entry with narrow scope.\",\"supports\":\"Container/time-base interpretation of the reported PTS.\",\"unknown\":\"Whether any actual change occurred; that still needs decoded frames.\"},{\"phenomenon\":\"Two catalogue entries look identical; the observer must tell a duplicate delivery from two genuinely different consecutive frames.\",\"known\":\"Two PTS values and the source file.\",\"question\":\"Are the two originals byte-identical or merely similar?\",\"fit\":\"Hash extracted frames externally; record the computation, then read image content separately.\",\"result\":\"Declared measurement: hashes equal or unequal.\",\"supports\":\"Duplicate-delivery or distinct-frame claim.\",\"unknown\":\"Whether the scene changed semantically or what the frames depict.\"},{\"phenomenon\":\"A reviewer asks whether a room dimmed over an interval; no single frame pair is convincing.\",\"known\":\"Same-size luma sampling over time.\",\"question\":\"Did mean brightness drop, and over what interval?\",\"fit\":\"Record ffmpeg signalstats or blackdetect for the brightness claim; then inspect a few originals for what changed.\",\"result\":\"Timed brightness measurement with stated limits.\",\"supports\":\"A brightness decrease and roughly when.\",\"unknown\":\"Cause: light switched off, exposure shift or scene cut, and any object action.\"}],\"misuse\":{\"phenomenon\":\"A person is missing from widely spaced samples and an ffmpeg scene score spikes at a cut.\",\"known\":\"Scene-score series and sparse sampled frames.\",\"question\":\"Did the person leave the room at that cut?\",\"fit\":\"Wrong: external_source records pixel computation; a scene score cannot establish presence, absence or departure.\",\"result\":\"A measurement used to back a narrative claim.\",\"supports\":\"At most a visual discontinuity or that pixels differ.\",\"unknown\":\"Identity, person, exit direction, intent.\"},\"skip\":{\"phenomenon\":\"Need to confirm a large red cup is left of a delivered frame.\",\"known\":\"Delivered original at native resolution.\",\"question\":\"What color and position is the object?\",\"fit\":\"Direct visual reading suffices; outside computation adds no support.\",\"result\":\"No external_source record.\",\"supports\":\"Visual claim from the delivered image only.\",\"unknown\":\"Nothing measurement-related; the read itself is the evidence.\"}},{\"tool\":\"frame_ocr\",\"purpose\":\"Tiny printed labels and displays resist casual viewing; this reads characters at one exact PTS with box coordinates, but can misread.\",\"contrast\":\"video_text_search reads supplied subtitle or ASR tracks over time; frame_ocr reads pixels in a single frame.\",\"supports\":\"A candidate character string and text-box locations at that frame.\",\"limit\":\"OCR can be wrong or unavailable; it does not establish the device's meaning, state or that an action occurred.\",\"scenarios\":[{\"phenomenon\":\"A workshop video shows a digital multimeter display that changes during probing.\",\"known\":\"Candidate PTS just before and after a probe touch.\",\"question\":\"What digits are displayed at each moment?\",\"fit\":\"OCR each PTS, compare strings, magnify the display through evidence_crop for visual validation.\",\"result\":\"Digit strings with box coordinates per frame.\",\"supports\":\"A candidate reading changed from one string to another between frames.\",\"unknown\":\"Whether probe contact caused it; OCR may confuse digits and minus signs.\"},{\"phenomenon\":\"Packaging rotates in front of the camera and a batch or lot code must be quoted.\",\"known\":\"A PTS where the code faces the camera.\",\"question\":\"What is the lot code?\",\"fit\":\"Crop the panel and OCR, then check the delivered crop image before quoting.\",\"result\":\"Candidate code string.\",\"supports\":\"The quoted code appears in that frame, if validated.\",\"unknown\":\"Whether the code matches the physical object beyond the frame; smeared frames return garbage.\"},{\"phenomenon\":\"A lecture deck has no subtitles and the observer must segment the talk by slide titles.\",\"known\":\"Coarse catalogue plus approximate times where slides change.\",\"question\":\"Which title heads each segment?\",\"fit\":\"OCR frames just after transitions and keep only high-confidence readings tied to those frames.\",\"result\":\"Title strings keyed to times.\",\"supports\":\"A candidate agenda structure.\",\"unknown\":\"The speaker's argument; thin fonts misread and OCR is no substitute for listening.\"}],\"misuse\":{\"phenomenon\":\"A door sign is OCR'd as reading EXIT, and the observer claims participants evacuated through that door.\",\"known\":\"OCR string EXIT at one PTS.\",\"question\":\"Did people leave through that door?\",\"fit\":\"Wrong: OCR establishes printed characters, not behavior; the door may never be used.\",\"result\":\"A text receipt stretched into an action claim.\",\"supports\":\"The sign text at most.\",\"unknown\":\"Evacuation, route, and any people.\"},\"skip\":{\"phenomenon\":\"A spoken phrase must be located in a talk that has an embedded subtitle track.\",\"known\":\"video_text_search already found the phrase at 12.4 seconds.\",\"question\":\"What exactly was said and when?\",\"fit\":\"The transcript answer is sufficient; OCR of burned-in captions would be redundant.\",\"result\":\"Timed subtitle text reused.\",\"supports\":\"Quote as transcript text.\",\"unknown\":\"Whether the subtitle matches the audio exactly, and non-speech detail.\"}},{\"tool\":\"semantic_search\",\"purpose\":\"When the observer has words but no timestamp or landmark, this ranks catalogue regions by CLIP similarity to a text query.\",\"contrast\":\"appearance_search starts from an exact anchor PTS and finds 2D correspondences; semantic_search starts from text and only ranks similarity.\",\"supports\":\"Candidate PTS and regions worth reading for a described appearance or scene.\",\"limit\":\"Ranked clues only; no object, action, identity or absence proof, and optional assets may be unavailable.\",\"scenarios\":[{\"phenomenon\":\"A twenty-minute market video offers no time hint for shots of a particular stall type.\",\"known\":\"Text description such as striped awning over stacked produce crates.\",\"question\":\"Where might such stalls appear in the clip?\",\"fit\":\"Query the description, then deliver top PTS originals to confirm or reject each hit.\",\"result\":\"Ranked PTS with similarity scores.\",\"supports\":\"Those times are worth watching.\",\"unknown\":\"Whether the stall actually matches; false positives and misses are expected.\"},{\"phenomenon\":\"A dance rehearsal needs close-up hand gestures that occur between wide shots.\",\"known\":\"Description close-up of hands and the whole clip.\",\"question\":\"Which intervals contain close hand framing?\",\"fit\":\"Query, check framing in ranked frames, then resample around promising PTS.\",\"result\":\"Candidate close-up times.\",\"supports\":\"Candidate framings for inspection.\",\"unknown\":\"Which dancer or gesture, and whether the moment matters; ranking is not shot segmentation.\"},{\"phenomenon\":\"Most of a surveillance clip is an empty corridor, and the observer wants busy moments to read.\",\"known\":\"Query crowd of people walking through a corridor.\",\"question\":\"Which minutes might show many people?\",\"fit\":\"Use ranking as triage only; confirm the crowd by reading delivered originals.\",\"result\":\"Shortlist of crowded-looking times.\",\"supports\":\"A review shortlist.\",\"unknown\":\"Actual headcount, direction and timing; a poster or reflection may trigger the match.\"}],\"misuse\":{\"phenomenon\":\"A red bicycle query returns no high similarity score, so the observer concludes no bicycle exists in the clip.\",\"known\":\"Top similarity list for one wording.\",\"question\":\"Is a bicycle absent from the video?\",\"fit\":\"Wrong: search ranks a shortlist and may be unavailable or insensitive; low similarity cannot measure absence.\",\"result\":\"Unfounded absence claim.\",\"supports\":\"Only that no strong text match was returned.\",\"unknown\":\"Whether a bicycle appears occluded or under different wording.\"},\"skip\":{\"phenomenon\":\"A person already seen at 8.0 seconds must be checked for continuity in later frames.\",\"known\":\"Exact PTS and native region of the person.\",\"question\":\"Do later frames show the same person?\",\"fit\":\"appearance_search or compare_object_views starts from the known view; text ranking is the wrong entry point.\",\"result\":\"No semantic query.\",\"supports\":\"No new claim.\",\"unknown\":\"Continuity still requires direct comparison.\"}},{\"tool\":\"video_text_search\",\"purpose\":\"Spoken words and captions are invisible to image tools; this searches subtitle or ASR text by source time while keeping track type separate from pixels.\",\"contrast\":\"frame_ocr reads printed text in one frame; video_text_search reads supplied transcript tracks across an interval.\",\"supports\":\"Timed transcript matches and whether a subtitle or ASR track exists.\",\"limit\":\"Transcript may be absent, wrong or unaligned; it cannot prove a visible action or who is on screen.\",\"scenarios\":[{\"phenomenon\":\"A panel discussion must be cut at the moment a participant promises a deadline.\",\"known\":\"Phrase gist next Friday and an approximate half-hour range.\",\"question\":\"When exactly was the promise made?\",\"fit\":\"Search the subtitle channel over that range, then deliver the hit frame to see who spoke.\",\"result\":\"Timed transcript hits.\",\"supports\":\"The phrase occurs in the transcript at that time.\",\"unknown\":\"Whether the audio truly said it and whether the visible speaker matches.\"},{\"phenomenon\":\"A tutorial may be silent with burned-in captions or may carry a subtitle track; the quoting method depends on which.\",\"known\":\"No prior knowledge of tracks.\",\"question\":\"Is there an embedded subtitle or ASR track at all?\",\"fit\":\"Probe both channels on a common word; empty results plus track metadata separate no-track from no-match.\",\"result\":\"Track status and any hits.\",\"supports\":\"Whether a text track exists and matches.\",\"unknown\":\"Whether burned-in on-screen text exists; that is a pixel question for frame_ocr.\"},{\"phenomenon\":\"A multilingual compilation may mention a model number, and ASR spells numbers unreliably.\",\"known\":\"Approximate range and the spoken form of the model.\",\"question\":\"Which segment mentions the model?\",\"fit\":\"Search subtitles for the spoken form, then OCR the frame where a slide shows the number and compare.\",\"result\":\"Candidate segment times plus track type.\",\"supports\":\"A segment shortlist.\",\"unknown\":\"Exact digits; transcript spelling is unreliable, so the printed frame decides.\"}],\"misuse\":{\"phenomenon\":\"An ASR line says now I am closing the valve, and the observer claims the valve visibly closes.\",\"known\":\"Transcript line with its time.\",\"question\":\"Did the valve close on screen?\",\"fit\":\"Wrong: transcript is speech metadata; it cannot show visible contact or valve state.\",\"result\":\"Narration misused as visual evidence.\",\"supports\":\"Only that the words occur in the track.\",\"unknown\":\"Actual valve state, timing, and whether the speaker acted.\"},\"skip\":{\"phenomenon\":\"The target is a printed safety poster in a silent clip with no speech at all.\",\"known\":\"PTS where the poster is clearly framed.\",\"question\":\"What does the poster say?\",\"fit\":\"frame_ocr on the frame or a crop is the right route; subtitle and ASR search would return nothing.\",\"result\":\"No text-track query.\",\"supports\":\"No new claim.\",\"unknown\":\"The wording still needs OCR and visual validation.\"}}]}",
+  "usage": {
+    "inputTokens": 8662,
+    "outputTokens": 10112,
+    "cacheReadTokens": 8192,
+    "cacheWriteTokens": 0,
+    "totalTokens": 26966
+  },
+  "seconds": 61.531,
+  "provider": [
+    {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "contextWindow": 1000000
+    }
+  ],
+  "reasoning": [
+    "max"
+  ]
+}

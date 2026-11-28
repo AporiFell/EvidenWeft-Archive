@@ -1,0 +1,134 @@
+{
+  "shared_structure": {
+    "bounds": [
+      [
+        3900,
+        5400
+      ],
+      [
+        10000,
+        11500
+      ]
+    ],
+    "roles": [
+      {
+        "id": "plate_arrival",
+        "pts": [
+          1300,
+          1600
+        ],
+        "native_roi": [
+          60,
+          36,
+          56,
+          52
+        ]
+      },
+      {
+        "id": "plate_persists",
+        "pts": [
+          2000,
+          2700
+        ],
+        "native_roi": [
+          60,
+          36,
+          56,
+          52
+        ]
+      },
+      {
+        "id": "plate_departure",
+        "pts": [
+          3500,
+          3800
+        ],
+        "native_roi": [
+          60,
+          36,
+          56,
+          52
+        ]
+      },
+      {
+        "id": "moving_left",
+        "pts": [
+          12500,
+          12800
+        ],
+        "native_roi": [
+          200,
+          104,
+          49,
+          38
+        ]
+      },
+      {
+        "id": "moving_right",
+        "pts": [
+          14000,
+          14300
+        ],
+        "native_roi": [
+          245,
+          104,
+          55,
+          38
+        ]
+      },
+      {
+        "id": "post_motion",
+        "pts": [
+          14400,
+          14800
+        ],
+        "native_roi": [
+          248,
+          104,
+          48,
+          38
+        ]
+      }
+    ],
+    "relations": [
+      [
+        "plate_arrival",
+        "plate_persists",
+        "plate_departure"
+      ],
+      [
+        "moving_left",
+        "moving_right",
+        "post_motion"
+      ]
+    ],
+    "structured_controls": {
+      "fixed_environment": [
+        0,
+        1000
+      ],
+      "exposure_same_layout": [
+        6200,
+        7400
+      ],
+      "common_layout_strip_xywh": [
+        136,
+        0,
+        45,
+        180
+      ],
+      "nominal_plate_roi": [
+        60,
+        36,
+        56,
+        52
+      ]
+    }
+  },
+  "real_holdout_window": {
+    "bounds": null,
+    "roles": [],
+    "relations": [],
+    "annotation": "New chronological raster window from the same prior raw recording. No negative labels inferred."
+  }
+}
