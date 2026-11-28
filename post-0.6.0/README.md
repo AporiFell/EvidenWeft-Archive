@@ -18,4 +18,6 @@
 - [Module study Stage 7](partial_modules_stage7/) · 106 records. Frozen OLD/L/P/LP ablations. P reached 7/10 reference envelopes in the evaluated cohort.
 - [Module study Stage 8](partial_modules_stage8/) · 135 records. Scoped M4 references, outward local anchors and R2 dependence ablations. P stayed the candidate at 7/12 matched envelopes with no unmatched results. C reached 10/12 with six unmatched. Eleven regressions and a separate replay passed.
 
-Contains result tables, protocols, diagnostics, failure logs and receipts suitable for public release. Raw images and videos, database and host caches, model assets, credential-bearing data and some local paths are omitted. Source or receipt paths may consequently refer to unpublished files.
+Contains result tables, protocols, diagnostics, failure logs and receipts suitable for public release. Raw real-source images and videos, database and host caches, model assets, credential-bearing data and some local paths are omitted. Source or receipt paths may consequently refer to unpublished files.
+
+[Generated control videos and synthetic illustrations](SYNTHETIC_FIXTURES.json). These files contain no real-source footage.
