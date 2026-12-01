@@ -1,5 +1,19 @@
 # 归档索引
 
+## 阶段十四研究数据 · 2026-12-01
+
+[阶段十四分类归档](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/records-2026-12-01-stage14) 收录六维分配审计、等量与同库存对照、全真实源帧完整算法、基础扫描与 AMR 实测。
+
+| 压缩包 | 对应资料 |
+|---|---|
+| [reports.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/reports.zip) | 选择、互补、覆盖、全源和依赖报告 |
+| [evaluations.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/evaluations.zip) | 覆盖 CSV 和五臂密度测量汇总 |
+| [failures.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/failures.zip) | 运行恢复及各臂遗漏 |
+| [observations.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/observations.zip) | 宿主六维查询、签名 C 测量复用及 AMR 附件统计 |
+| [provenance.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/provenance.zip) | 源签名、阶段十三留出曝光、冻结基线 |
+
+[附件签名清单](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/archive-index.json)
+
 ## 阶段十三研究数据 · 2026-12-01
 
 [阶段十三分类归档](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/records-2026-12-01-stage13) 收录等量与自然目录对照、证据互补、时间细化反例及两段新实拍来源。
