@@ -1,5 +1,21 @@
 # 归档索引
 
+## 阶段十三研究数据 · 2026-12-01
+
+[阶段十三分类归档](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/records-2026-12-01-stage13) 收录等量与自然目录对照、证据互补、时间细化反例及两段新实拍来源。
+
+| 压缩包 | 对应资料 |
+|---|---|
+| [reports.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/reports.zip) | 六份独立阶段报告 |
+| [evaluations.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/evaluations.zip) | 等图量、自然目录与固定回归汇总 |
+| [failures.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/failures.zip) | 短事件和观察失败诊断 |
+| [observations.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/observations.zip) | DSH Max 完成、失败、附件和用量汇总 |
+| [provenance.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/provenance.zip) | 拍摄作品署名、源签名及封存评价哈希 |
+
+[附件签名清单](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/archive-index.json)
+
+## 历史分类归档
+
 [2026-11-30 分类归档](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/records-2026-11-30)
 
 | 压缩包 | 内容 |
