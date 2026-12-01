@@ -1,5 +1,10 @@
 # 归档索引
 
+## 历史研究源码 · 2026-12-01
+
+[研究源码快照](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/research-source-2026-12-01) 保留原始导入结构、实验配置、阶段十一至十四复跑入口和 Apache 2.0 许可。两个 ZIP 对应迁移前的 EvidenWeft 默认分支与研究分支。下载后用同一 Release 的 archive-index.json 核验 SHA-256。素材和研究数据见下列分类归档。
+
+
 ## 阶段十四研究数据 · 2026-12-01
 
 [阶段十四分类归档](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/records-2026-12-01-stage14) 收录六维分配审计、等量与同库存对照、全真实源帧完整算法、基础扫描与 AMR 实测。
