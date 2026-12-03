@@ -26,8 +26,21 @@
 - **阶段 19：** 保留 `README.md`、`audit.py`、`review_images.py` 的固定引用。初始额度拒绝与后续完成的四次观察属于两次记录；公开摘要应同时保留两者，不把补跑写回最初记录。原始观察、原图、费用和封存评分输入不迁。
 - **不发布** 私有原片、截图、未脱敏模型日志、手工答案、凭证、个人信息或机器绝对路径。后续如有新归档，以新增 Release 和逐文件清单记录，不覆盖旧附件。
 
+## 首批六项：文件级比对
+
+已复核下列六个 Git 文件的固定来源，并将它们的 Git blob 散列与现有 17 个 ZIP 的 731 个包内文件逐一比对；未发现字节相同的成员。此结论不排除内容经过改写或脱敏后的相似项。三个 `summary.json` 包含按实验组的结构化细节，仍需检查字段，不能仅凭文件名按汇总直接发布。
+
+| 固定源文件 | Git blob |
+|---|---|
+| [`research/cloud-cr01/STAGE15_REPORT.md`](https://github.com/AporiFell/EvidenWeft/blob/fb94fb0047e40420102c82f4ed447027de5c3df6/research/cloud-cr01/STAGE15_REPORT.md) | `dff077c72a2ebf9c944057e0f055accc51d902e8` |
+| [`research/cloud-cr01/results/summary.json`](https://github.com/AporiFell/EvidenWeft/blob/fb94fb0047e40420102c82f4ed447027de5c3df6/research/cloud-cr01/results/summary.json) | `a7ebdbf038849315598cb17f9b6b5044fbb76902` |
+| [`research/cloud-cr02/STAGE16_REPORT.md`](https://github.com/AporiFell/EvidenWeft/blob/b041c76c49bf9dfe3843d4d4313446313c270641/research/cloud-cr02/STAGE16_REPORT.md) | `913d1846a2e645a96dc01867cc616f4558fe1e9d` |
+| [`research/cloud-cr02/results/summary.json`](https://github.com/AporiFell/EvidenWeft/blob/b041c76c49bf9dfe3843d4d4313446313c270641/research/cloud-cr02/results/summary.json) | `6ff9e1617b8a5ed70ca35cf5fa81cbcc9619405b` |
+| [`research/cloud-cr03/STAGE17_REPORT.md`](https://github.com/AporiFell/EvidenWeft/blob/679ed3eca910bb4d6278c6f260b3ef841b842dd9/research/cloud-cr03/STAGE17_REPORT.md) | `b603bff80bc717f04d557f59b0c13e4e4b14cf1d` |
+| [`research/cloud-cr03/results/summary.json`](https://github.com/AporiFell/EvidenWeft/blob/679ed3eca910bb4d6278c6f260b3ef841b842dd9/research/cloud-cr03/results/summary.json) | `52e97789697a36a9fa729deffea805709f67a77a` |
+
 ## 发布前检查
 
-1. 逐项核对许可、内容和相对链接；用文件哈希排查现有 17 个 ZIP 中的重复成员。
+1. 逐项核对许可、内容和相对链接；新增任何候选时，与现有 ZIP 成员重新比对。
 2. 从审核通过的清单构建新包，比较包内清单、源路径与源提交；下载 Release 草稿的附件复验。
 3. 先保留原仓文件和各历史 tag。真正需要迁出的目录必须先通过依赖和复跑验证，不做整理式删除。
