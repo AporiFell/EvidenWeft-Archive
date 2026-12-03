@@ -2,6 +2,8 @@
 
 算法、运行入口与通用基准留在 [EvidenWeft](https://github.com/AporiFell/EvidenWeft)；这里收录已公开的研究档案与历史复跑快照。若只想装插件，请到 [VisuReach 的稳定发行版](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0)。
 
+[阶段 15–19 归档候选与复跑边界](STAGES-15-19-ARCHIVE-PLAN.md)
+
 ## 当前研究分支
 
 下列入口固定到核对时的算法仓提交。它们不是本仓库的分类归档 Release；公开入口不代表原片、私有标注或原始观察日志可以下载。
