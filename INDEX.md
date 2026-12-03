@@ -63,3 +63,33 @@
 | [provenance.zip](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/provenance.zip) | 素材元数据、来源签名、允许公开的历史协议 |
 
 [附件校验清单](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/archive-index.json) 给出每个 ZIP 的 SHA-256。各包内的 MANIFEST.json 给出每个文件的许可和发布字节签名。路径前缀标记资料来自 Archive 旧树、算法或插件。
+
+## 附件内查找与核验
+
+下列计数包含包内清单与许可文件，不包含目录项。此次下载的 21 个附件与 GitHub 登记的 SHA-256 一致，17 个 ZIP 均通过解压 CRC 检查。旧版运行时署名与源码签名在历史 `provenance.zip` 的 `algorithm/RESEARCH_SOURCE_MANIFEST.json`；它与两个源码 ZIP 内各自的 `ARCHIVE-MANIFEST.json` 不同。
+
+| 批次 | 附件 | 包内文件数 |
+|---|---|---:|
+| 历史源码 | [`evidenweft-main-research-source.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/research-source-2026-12-01/evidenweft-main-research-source.zip) | 100 |
+| 历史源码 | [`evidenweft-research-bwi01-research-source.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/research-source-2026-12-01/evidenweft-research-bwi01-research-source.zip) | 128 |
+| 阶段 14 | [`evaluations.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/evaluations.zip) | 3 |
+| 阶段 14 | [`failures.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/failures.zip) | 2 |
+| 阶段 14 | [`observations.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/observations.zip) | 2 |
+| 阶段 14 | [`provenance.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/provenance.zip) | 3 |
+| 阶段 14 | [`reports.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage14/reports.zip) | 8 |
+| 阶段 13 | [`evaluations.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/evaluations.zip) | 2 |
+| 阶段 13 | [`failures.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/failures.zip) | 2 |
+| 阶段 13 | [`observations.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/observations.zip) | 2 |
+| 阶段 13 | [`provenance.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/provenance.zip) | 3 |
+| 阶段 13 | [`reports.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-12-01-stage13/reports.zip) | 8 |
+| 历史分类归档 | [`evaluations.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/evaluations.zip) | 125 |
+| 历史分类归档 | [`failures.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/failures.zip) | 29 |
+| 历史分类归档 | [`observations.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/observations.zip) | 53 |
+| 历史分类归档 | [`provenance.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/provenance.zip) | 148 |
+| 历史分类归档 | [`reports.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/records-2026-11-30/reports.zip) | 113 |
+
+常用报告的包内路径：
+
+- 阶段 14 的阶段总览、全源帧扫描与选择审计：`reports/STAGE14_REPORT.md`、`reports/SOURCE_SCAN_REPORT.md`、`reports/SELECTION_AUDIT.md`（阶段 14 的 `reports.zip`）。
+- 阶段 13 的阶段总览、Agent 观察与 AMR 时间细化：`reports/STAGE13_REPORT.md`、`reports/AGENT_OBSERVATION_REPORT.md`、`reports/AMR_TEMPORAL_REPORT.md`（阶段 13 的 `reports.zip`）。
+- 历史 B0 与阶段 11–12：`algorithm/BENCHMARK_REPORT.md`、`algorithm/research/stage11/REPORT.md`、`algorithm/research/stage12/STAGE12_REPORT.md`（历史分类归档的 `reports.zip`）。
