@@ -1,9 +1,26 @@
 # 归档索引
 
+算法、运行入口与通用基准留在 [EvidenWeft](https://github.com/AporiFell/EvidenWeft)；这里收录已公开的研究档案与历史复跑快照。若只想装插件，请到 [VisuReach 的稳定发行版](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0)。
+
+## 当前研究分支
+
+下列入口固定到核对时的算法仓提交。它们不是本仓库的分类归档 Release；公开入口不代表原片、私有标注或原始观察日志可以下载。
+
+| 阶段 | 算法仓入口 | 固定提交 |
+|---|---|---|
+| 阶段 15 · CR-01 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/fb94fb0047e40420102c82f4ed447027de5c3df6/research/cloud-cr01/STAGE15_REPORT.md) | [`fb94fb0`](https://github.com/AporiFell/EvidenWeft/commit/fb94fb0047e40420102c82f4ed447027de5c3df6) |
+| 阶段 16 · CR-02 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/b041c76c49bf9dfe3843d4d4313446313c270641/research/cloud-cr02/STAGE16_REPORT.md) | [`b041c76`](https://github.com/AporiFell/EvidenWeft/commit/b041c76c49bf9dfe3843d4d4313446313c270641) |
+| 阶段 17 · CR-03 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/679ed3eca910bb4d6278c6f260b3ef841b842dd9/research/cloud-cr03/STAGE17_REPORT.md) | [`679ed3e`](https://github.com/AporiFell/EvidenWeft/commit/679ed3eca910bb4d6278c6f260b3ef841b842dd9) |
+| 阶段 18 | [统一候选入口](https://github.com/AporiFell/EvidenWeft/blob/6966b1980f04a566a1e9aa407c7de8a61a8b273a/research/stage18/README.md) | [`6966b19`](https://github.com/AporiFell/EvidenWeft/commit/6966b1980f04a566a1e9aa407c7de8a61a8b273a) |
+| 阶段 19 | [观察与审计入口](https://github.com/AporiFell/EvidenWeft/blob/0d82df20b56cfb677b93774154954e7bf9ba3628/research/stage19/README.md) | [`0d82df2`](https://github.com/AporiFell/EvidenWeft/commit/0d82df20b56cfb677b93774154954e7bf9ba3628) |
+
 ## 历史研究源码 · 2026-12-01
 
 [研究源码快照](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/research-source-2026-12-01) 保留原始导入结构、实验配置、阶段十一至十四复跑入口和 Apache 2.0 许可。两个 ZIP 对应迁移前的 EvidenWeft 默认分支与研究分支。下载后用同一 Release 的 archive-index.json 核验 SHA-256。素材和研究数据见下列分类归档。
 
+- [`evidenweft-main-research-source.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/research-source-2026-12-01/evidenweft-main-research-source.zip)
+- [`evidenweft-research-bwi01-research-source.zip`](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/research-source-2026-12-01/evidenweft-research-bwi01-research-source.zip)
+- [两个 ZIP 的校验清单](https://github.com/AporiFell/EvidenWeft-Archive/releases/download/research-source-2026-12-01/archive-index.json)
 
 ## 阶段十四研究数据 · 2026-12-01
 
