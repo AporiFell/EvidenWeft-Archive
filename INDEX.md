@@ -2,20 +2,23 @@
 
 算法、运行入口与通用基准留在 [EvidenWeft](https://github.com/AporiFell/EvidenWeft)；这里收录已公开的研究档案与历史复跑快照。若只想装插件，请到 [VisuReach 的稳定发行版](https://github.com/AporiFell/dsh-visureach/releases/tag/v0.6.0)。
 
-[阶段 15–19 归档候选与复跑边界](STAGES-15-19-ARCHIVE-PLAN.md)
+[阶段 15–19 归档候选与复跑边界](STAGES-15-19-ARCHIVE-PLAN.md) · [IC-01 完整研究成果清单](RESEARCH_INVENTORY.md) · [阶段 15–23 归档目录](research/README.md)
 
 ## 当前研究分支
 
 下列入口固定到核对时的算法仓提交。它们不是本仓库的分类归档 Release；公开入口不代表原片、私有标注或原始观察日志可以下载。
 
-| 阶段 | 算法仓入口 | 固定提交 |
-|---|---|---|
-| 阶段 15 · CR-01 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/fb94fb0047e40420102c82f4ed447027de5c3df6/research/cloud-cr01/STAGE15_REPORT.md) | [`fb94fb0`](https://github.com/AporiFell/EvidenWeft/commit/fb94fb0047e40420102c82f4ed447027de5c3df6) |
-| 阶段 16 · CR-02 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/b041c76c49bf9dfe3843d4d4313446313c270641/research/cloud-cr02/STAGE16_REPORT.md) | [`b041c76`](https://github.com/AporiFell/EvidenWeft/commit/b041c76c49bf9dfe3843d4d4313446313c270641) |
-| 阶段 17 · CR-03 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/679ed3eca910bb4d6278c6f260b3ef841b842dd9/research/cloud-cr03/STAGE17_REPORT.md) | [`679ed3e`](https://github.com/AporiFell/EvidenWeft/commit/679ed3eca910bb4d6278c6f260b3ef841b842dd9) |
-| 阶段 18 | [统一候选入口](https://github.com/AporiFell/EvidenWeft/blob/6966b1980f04a566a1e9aa407c7de8a61a8b273a/research/stage18/README.md) | [`6966b19`](https://github.com/AporiFell/EvidenWeft/commit/6966b1980f04a566a1e9aa407c7de8a61a8b273a) |
-| 阶段 19 | [观察与审计入口](https://github.com/AporiFell/EvidenWeft/blob/0d82df20b56cfb677b93774154954e7bf9ba3628/research/stage19/README.md) | [`0d82df2`](https://github.com/AporiFell/EvidenWeft/commit/0d82df20b56cfb677b93774154954e7bf9ba3628) |
-| 阶段 20 · CR-04 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/a7b9790665da960c95ed8b9db00febd9364137d5/research/cloud-cr04/STAGE20_REPORT.md) | [`a7b9790`](https://github.com/AporiFell/EvidenWeft/commit/a7b9790665da960c95ed8b9db00febd9364137d5) |
+| 阶段 | 算法仓入口 | EWA 归档目录 | 固定提交 |
+|---|---|---|---|
+| 阶段 15 · CR-01 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/fb94fb0047e40420102c82f4ed447027de5c3df6/research/cloud-cr01/STAGE15_REPORT.md) | [research/cloud-cr01](research/cloud-cr01/) | [`fb94fb0`](https://github.com/AporiFell/EvidenWeft/commit/fb94fb0047e40420102c82f4ed447027de5c3df6) |
+| 阶段 16 · CR-02 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/b041c76c49bf9dfe3843d4d4313446313c270641/research/cloud-cr02/STAGE16_REPORT.md) | [research/cloud-cr02](research/cloud-cr02/) | [`b041c76`](https://github.com/AporiFell/EvidenWeft/commit/b041c76c49bf9dfe3843d4d4313446313c270641) |
+| 阶段 17 · CR-03 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/679ed3eca910bb4d6278c6f260b3ef841b842dd9/research/cloud-cr03/STAGE17_REPORT.md) | [research/cloud-cr03](research/cloud-cr03/) | [`679ed3e`](https://github.com/AporiFell/EvidenWeft/commit/679ed3eca910bb4d6278c6f260b3ef841b842dd9) |
+| 阶段 18 | [统一候选入口](https://github.com/AporiFell/EvidenWeft/blob/6966b1980f04a566a1e9aa407c7de8a61a8b273a/research/stage18/README.md) | [research/stage18](research/stage18/) | [`6966b19`](https://github.com/AporiFell/EvidenWeft/commit/6966b1980f04a566a1e9aa407c7de8a61a8b273a) |
+| 阶段 19 | [观察与审计入口](https://github.com/AporiFell/EvidenWeft/blob/0d82df20b56cfb677b93774154954e7bf9ba3628/research/stage19/README.md) | [research/stage19](research/stage19/) | [`0d82df2`](https://github.com/AporiFell/EvidenWeft/commit/0d82df20b56cfb677b93774154954e7bf9ba3628) |
+| 阶段 20 · CR-04 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/a7b9790665da960c95ed8b9db00febd9364137d5/research/cloud-cr04/STAGE20_REPORT.md) | [research/cloud-cr04](research/cloud-cr04/) | [`a7b9790`](https://github.com/AporiFell/EvidenWeft/commit/a7b9790665da960c95ed8b9db00febd9364137d5) |
+| 阶段 21 · CR-05 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/abe60e28c4d61f5ee0e96a8d2e8883c98cbb673c/research/cloud-cr05/STAGE21_REPORT.md) | [research/cloud-cr05](research/cloud-cr05/) | [`abe60e2`](https://github.com/AporiFell/EvidenWeft/commit/abe60e28c4d61f5ee0e96a8d2e8883c98cbb673c) |
+| 阶段 22 · CR-06 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/234b4a41b5d0e747ccb75aad2208a19b52e47cc0/research/cloud-cr06/STAGE22_REPORT.md) | [research/cloud-cr06](research/cloud-cr06/) | [`234b4a4`](https://github.com/AporiFell/EvidenWeft/commit/234b4a41b5d0e747ccb75aad2208a19b52e47cc0) |
+| 阶段 23 · CR-07 | [阶段报告](https://github.com/AporiFell/EvidenWeft/blob/c92da96facd76a4f8a5f84da3b3780960e2957f2/research/cloud-cr07/STAGE23_REPORT.md) | [research/cloud-cr07](research/cloud-cr07/) | [`c92da96`](https://github.com/AporiFell/EvidenWeft/commit/c92da96facd76a4f8a5f84da3b3780960e2957f2) |
 
 ## 历史研究源码 · 2026-12-01
 
