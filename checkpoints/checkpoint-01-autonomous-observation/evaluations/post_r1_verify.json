@@ -1,0 +1,2012 @@
+{
+  "contract_before": {
+    "mode": "contract_before",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30014
+    },
+    "contracts": {
+      "video_text_search_subtitle": {
+        "isError": true,
+        "thrown": null,
+        "value": null,
+        "text": "Error: tool \"video_text_search\" returned invalid output: value is not lossless JSON"
+      },
+      "video_text_search_asr": {
+        "isError": true,
+        "thrown": null,
+        "value": null,
+        "text": "Error: tool \"video_text_search\" returned invalid output: value is not lossless JSON"
+      },
+      "evidence_crop_oob": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: <ic01-transition-ref>/frozen/venv/Scripts/python.exe exited 1: Traceback (most recent call last):\r\n  File \"<ic01-frozen-ref>/install/node_modules/@local/dsh-video-observer/python/evidence.py\", line 222, in <module>\r\n    main()\r\n    ~~~~^^\r\n  File \"<ic01-frozen-ref>/install/node_modules/@local/dsh-video-observer/python/evidence.py\", line 213, in main\r\n    result = fn(request"
+      },
+      "observation_record_mixed_visual": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: Cited evidence type cannot directly support scope visual. Inspect evidence_reference or label an inference. Recovery: A revise call needs observation_id, current supersedes_revision, and a reason. Use same-source evidence. For an example, call observer_guide with tool=observation_record."
+      },
+      "observation_record_ev_measurement": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: Cited evidence type cannot directly support scope measurement. Inspect evidence_reference or label an inference. Recovery: A revise call needs observation_id, current supersedes_revision, and a reason. Use same-source evidence. For an example, call observer_guide with tool=observation_record."
+      },
+      "observation_record_visual_region_ok": {
+        "isError": false,
+        "revision_id": "933a399c-637c-4504-abd9-4a3a13306c5f"
+      },
+      "frame_ocr_eng": {
+        "isError": false,
+        "value": {
+          "status": "failed",
+          "reason": "No matching Windows OCR language is installed.\n所在位置 <ic01-frozen-ref>/install/node_modules/@local/dsh-video-observer/python/ocr_windows.ps1:28 字符: 30\n+ ... q $engine) { throw 'No matching Windows OCR language is installed.' }\n+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : OperationStopped: (No matching Win...e is installed.:String) [], RuntimeException\n    + FullyQualifiedErrorId : No matching Windows OCR language is installed.\n \n",
+          "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "source_frame": {
+            "pts": 14400,
+            "seconds": 14.4,
+            "time_base": "1/1000",
+            "source_frame": 360
+          },
+          "png_sha256": "76013b1320eba4d10b71399c502cdf9b1a5ac362ba9a1afe02d58f6839455f98",
+          "metadata_only": true,
+          "result_ref": "vo-d2472b336dedf21347d571a3053a52e091f7e6660797e21165a702c076309fe2",
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"failed\",\"reason\":\"No matching Windows OCR language is installed. 所在位置 <ic01-frozen-ref>/install//node_modules//@local//dsh-video-observer//python//ocr_windows.ps1:28 字符: 30 + ... q $engine) { throw 'No matching Windows OCR language is installed.' } +                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~     + CategoryInfo          : OperationStopped: (No matching W"
+      },
+      "frame_ocr_chi_sim": {
+        "isError": false,
+        "value": {
+          "status": "failed",
+          "reason": "使用“1”个参数调用“.ctor”时发生异常:“The parameter is incorrect.\nlanguageTag”\n所在位置 <ic01-frozen-ref>/install/node_modules/@local/dsh-video-observer/python/ocr_windows.ps1:25 字符: 9\n+         $lang = [Windows.Globalization.Language,Windows.Globalization ...\n+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException\n    + FullyQualifiedErrorId : ArgumentException\n \n",
+          "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "source_frame": {
+            "pts": 14400,
+            "seconds": 14.4,
+            "time_base": "1/1000",
+            "source_frame": 360
+          },
+          "png_sha256": "76013b1320eba4d10b71399c502cdf9b1a5ac362ba9a1afe02d58f6839455f98",
+          "metadata_only": true,
+          "result_ref": "vo-43d2ab012bd2b12808d6c4a2bd00432814bbee1b906eaf2faf0128805633b1d6",
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"failed\",\"reason\":\"使用“1”个参数调用“.ctor”时发生异常:“The parameter is incorrect. languageTag” 所在位置 <ic01-frozen-ref>/install//node_modules//@local//dsh-video-observer//python//ocr_windows.ps1:25 字符: 9 +         $lang = [Windows.Globalization.Language,Windows.Globalization ... +         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~     + CategoryInfo          : NotSpecified: (:"
+      },
+      "frame_ocr_invalid_lang": {
+        "isError": false,
+        "value": {
+          "status": "failed",
+          "reason": "No matching Windows OCR language is installed.\n所在位置 <ic01-frozen-ref>/install/node_modules/@local/dsh-video-observer/python/ocr_windows.ps1:28 字符: 30\n+ ... q $engine) { throw 'No matching Windows OCR language is installed.' }\n+                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n    + CategoryInfo          : OperationStopped: (No matching Win...e is installed.:String) [], RuntimeException\n    + FullyQualifiedErrorId : No matching Windows OCR language is installed.\n \n",
+          "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "source_frame": {
+            "pts": 14400,
+            "seconds": 14.4,
+            "time_base": "1/1000",
+            "source_frame": 360
+          },
+          "png_sha256": "76013b1320eba4d10b71399c502cdf9b1a5ac362ba9a1afe02d58f6839455f98",
+          "metadata_only": true,
+          "result_ref": "vo-d2472b336dedf21347d571a3053a52e091f7e6660797e21165a702c076309fe2",
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"failed\",\"reason\":\"No matching Windows OCR language is installed. 所在位置 <ic01-frozen-ref>/install//node_modules//@local//dsh-video-observer//python//ocr_windows.ps1:28 字符: 30 + ... q $engine) { throw 'No matching Windows OCR language is installed.' } +                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~     + CategoryInfo          : OperationStopped: (No matching W"
+      },
+      "amr_scope_oob": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: AMR bounds_pts must match two ordered exact source PTS in this video. Recovery: Supply two ordered exact source PTS in bounds_pts; follow returned amr_node_id in amr_query or amr_refine. For an example, call observer_guide with tool=amr_scope."
+      },
+      "amr_refine_array": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: INVALID_PTS. Supply one exact interior PTS or omit it to use the midpoint. Recovery: For mode='space', pass >=2 exact PTS within node bounds and an integer native_xywh (>=2x2) inside parent ROI; never pass crop_pts. For an example, call observer_guide with tool=amr_refine."
+      }
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 128.132,
+    "journal_lines": 11
+  },
+  "contract_after": {
+    "mode": "contract_after",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30299
+    },
+    "contracts": {
+      "video_text_search_subtitle": {
+        "isError": false,
+        "thrown": null,
+        "value": {
+          "status": "unavailable",
+          "channel": "subtitle",
+          "reason": "No corresponding source stream.",
+          "source_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "metadata_only": true,
+          "result_ref": "vo-dfe4bb8fb1837bf6e0952561150e8fa3bf00d2dcc7544c7bb44aa726aeebca2f",
+          "track_ref": "vo-e21ea9d24e1ed93f920f3512b42a88b1569a7b7cf45bc72ac140bbd9ea367f6e",
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"unavailable\",\"channel\":\"subtitle\",\"reason\":\"No corresponding source stream.\",\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"metadata_only\":true,\"result_ref\":\"vo-dfe4bb8fb1837bf6e0952561150e8fa3bf00d2dcc7544c7bb44aa726aeebca2f\",\"track_ref\":\"vo-e21ea9d24"
+      },
+      "video_text_search_asr": {
+        "isError": false,
+        "thrown": null,
+        "value": {
+          "status": "unavailable",
+          "channel": "asr",
+          "reason": "No corresponding source stream.",
+          "source_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "metadata_only": true,
+          "result_ref": "vo-2805fc7eb51469484f7e22aeed4b9e3a71411e2e3724f69f6ffc7b8b8c47008e",
+          "track_ref": "vo-8c6791ced0019b49e4c5f962bfb05bd4991b2c3e19603124cb32385b78fe1539",
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"unavailable\",\"channel\":\"asr\",\"reason\":\"No corresponding source stream.\",\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"metadata_only\":true,\"result_ref\":\"vo-2805fc7eb51469484f7e22aeed4b9e3a71411e2e3724f69f6ffc7b8b8c47008e\",\"track_ref\":\"vo-8c6791ced0019b"
+      },
+      "evidence_crop_oob": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: Crop [80, 430, 1120, 300] is outside the native image (1280x720); coordinates are never silently clamped. Recovery: Use the full original ID and an in-bounds native rectangle. Reduce payload by narrowing the rectangle. For an example, call observer_guide with tool=evidence_crop."
+      },
+      "observation_record_mixed_visual": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: Cited evidence type cannot directly support scope visual: derived-7f75a818-6ae2-4191-8a32-c1b2bc5219f4(derived; allows=[visual_region]). Use \"visual_region\" for derived crops or parent original ev-* for \"visual\", and vo-* result_ref (or kind=\"inference\") for \"measurement\". Inspect evidence_reference or label an inference. Recovery: A revise call needs observation_id, current supersedes_revi"
+      },
+      "observation_record_ev_measurement": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: Cited evidence type cannot directly support scope measurement: ev-4f5e449c63ef(original; allows=[visual,visual_region]). Use \"visual_region\" for derived crops or parent original ev-* for \"visual\", and vo-* result_ref (or kind=\"inference\") for \"measurement\". Inspect evidence_reference or label an inference. Recovery: A revise call needs observation_id, current supersedes_revision, and a reas"
+      },
+      "observation_record_visual_region_ok": {
+        "isError": false,
+        "revision_id": "e59cdb31-eba2-41d0-ab5a-885c4171e42b"
+      },
+      "frame_ocr_eng": {
+        "isError": false,
+        "value": {
+          "status": "completed",
+          "channel": "OCR",
+          "engine": "Windows.Media.Ocr",
+          "resolved_language": "en-US",
+          "installed_languages": [
+            "en-US",
+            "zh-Hans-CN"
+          ],
+          "items": [
+            {
+              "text": "SYNTHETIC",
+              "native_xywh": [
+                961,
+                20,
+                97,
+                13
+              ]
+            },
+            {
+              "text": "I",
+              "native_xywh": [
+                1074,
+                17,
+                3,
+                20
+              ]
+            },
+            {
+              "text": "Bmø1-ø2",
+              "native_xywh": [
+                1093,
+                20,
+                75,
+                13
+              ]
+            },
+            {
+              "text": "|",
+              "native_xywh": [
+                1184,
+                17,
+                3,
+                20
+              ]
+            }
+          ],
+          "matches": [],
+          "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "source_frame": {
+            "pts": 14400,
+            "seconds": 14.4,
+            "time_base": "1/1000",
+            "source_frame": 360
+          },
+          "png_sha256": "76013b1320eba4d10b71399c502cdf9b1a5ac362ba9a1afe02d58f6839455f98",
+          "metadata_only": true,
+          "result_ref": "vo-e2a8f913b9ca0c9f8d4ed4ca5bb07f45f01e3e2afdb88bc0708fc0c89d20423c",
+          "returned_in_full_result": 15,
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"completed\",\"channel\":\"OCR\",\"engine\":\"Windows.Media.Ocr\",\"resolved_language\":\"en-US\",\"installed_languages\":[\"en-US\",\"zh-Hans-CN\"],\"items\":[{\"text\":\"SYNTHETIC\",\"native_xywh\":[961,20,97,13]},{\"text\":\"I\",\"native_xywh\":[1074,17,3,20]},{\"text\":\"Bmø1-ø2\",\"native_xywh\":[1093,20,75,13]},{\"text\":\"|\",\"native_xywh\":[1184,17,3,20]}],\"matches\":[],\"video_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f811"
+      },
+      "frame_ocr_chi_sim": {
+        "isError": false,
+        "value": {
+          "status": "completed",
+          "channel": "OCR",
+          "engine": "Windows.Media.Ocr",
+          "resolved_language": "zh-Hans-CN",
+          "installed_languages": [
+            "en-US",
+            "zh-Hans-CN"
+          ],
+          "items": [
+            {
+              "text": "SYNTH",
+              "native_xywh": [
+                961,
+                20,
+                53,
+                13
+              ]
+            },
+            {
+              "text": "ETIC",
+              "native_xywh": [
+                1017,
+                20,
+                41,
+                13
+              ]
+            },
+            {
+              "text": "|",
+              "native_xywh": [
+                1074,
+                17,
+                3,
+                20
+              ]
+            },
+            {
+              "text": "B",
+              "native_xywh": [
+                1093,
+                20,
+                9,
+                13
+              ]
+            }
+          ],
+          "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "source_frame": {
+            "pts": 14400,
+            "seconds": 14.4,
+            "time_base": "1/1000",
+            "source_frame": 360
+          },
+          "png_sha256": "76013b1320eba4d10b71399c502cdf9b1a5ac362ba9a1afe02d58f6839455f98",
+          "metadata_only": true,
+          "result_ref": "vo-870fa0c4b6ebd8b348166aee68ec6cb4828665c89e6c0a68c85d4f47dee313d7",
+          "returned_in_full_result": 33,
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"completed\",\"channel\":\"OCR\",\"engine\":\"Windows.Media.Ocr\",\"resolved_language\":\"zh-Hans-CN\",\"installed_languages\":[\"en-US\",\"zh-Hans-CN\"],\"items\":[{\"text\":\"SYNTH\",\"native_xywh\":[961,20,53,13]},{\"text\":\"ETIC\",\"native_xywh\":[1017,20,41,13]},{\"text\":\"|\",\"native_xywh\":[1074,17,3,20]},{\"text\":\"B\",\"native_xywh\":[1093,20,9,13]}],\"video_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b"
+      },
+      "frame_ocr_invalid_lang": {
+        "isError": false,
+        "value": {
+          "status": "failed",
+          "channel": "OCR",
+          "engine": "Windows.Media.Ocr",
+          "reason": "No matching Windows OCR language is installed for 'zzz'. Installed languages: en-US, zh-Hans-CN.",
+          "requested_language": "zzz",
+          "installed_languages": [
+            "en-US",
+            "zh-Hans-CN"
+          ],
+          "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "source_frame": {
+            "pts": 14400,
+            "seconds": 14.4,
+            "time_base": "1/1000",
+            "source_frame": 360
+          },
+          "png_sha256": "76013b1320eba4d10b71399c502cdf9b1a5ac362ba9a1afe02d58f6839455f98",
+          "metadata_only": true,
+          "result_ref": "vo-9edd187aaa4aab4025a40e1922a8c9c85ef4e155ac204da785f1b4af9344427d",
+          "scope": "Source-bound tool result. Read full fields via evidence_detail."
+        },
+        "text": "{\"status\":\"failed\",\"channel\":\"OCR\",\"engine\":\"Windows.Media.Ocr\",\"reason\":\"No matching Windows OCR language is installed for 'zzz'. Installed languages: en-US, zh-Hans-CN.\",\"requested_language\":\"zzz\",\"installed_languages\":[\"en-US\",\"zh-Hans-CN\"],\"video_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"source_frame\":{\"pts\":14400,\"seconds\":14.4,\"time_base\":\"1/1000\",\"source_fr"
+      },
+      "amr_scope_oob": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: AMR bounds_pts [0, 30000] must match two ordered exact source PTS in this video (valid source range: [0, 29960], 750 frames). Recovery: Supply two ordered exact source PTS in bounds_pts; follow returned amr_node_id in amr_query or amr_refine. For an example, call observer_guide with tool=amr_scope."
+      },
+      "amr_refine_array": {
+        "isError": true,
+        "thrown": null,
+        "text": "Error: INVALID_PTS. Supply one exact interior PTS strictly inside node bounds (0 < pts < 29960) or omit pts to bisect at the midpoint; use amr_query or source_resample for multi-timestamp checks. Recovery: For mode='space', pass >=2 exact PTS within node bounds and an integer native_xywh (>=2x2) inside parent ROI; never pass crop_pts. For an example, call observer_guide with tool=amr_refine."
+      }
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 125.661,
+    "journal_lines": 11
+  },
+  "B_static": {
+    "mode": "B_static",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 38,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 28251
+    },
+    "discovery": {
+      "root_overview": {
+        "overview": "VisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+        "mode": "progressive_tree",
+        "disclosure_mode": "static",
+        "top_level": [
+          {
+            "id": "overview",
+            "name": "视频与观察能力概览",
+            "summary": "Bind a local video (or inspect live stream status), register the observation goal, inspect coverage/watch receipts, and discover capabilities on demand.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 6,
+            "available_tools": 6,
+            "status": "partial"
+          },
+          {
+            "id": "multidimensional_evidence",
+            "name": "多维视觉证据查询",
+            "summary": "Navigate coarse frame addresses, discrete I/S wave cues, D1-D6 independent nomination channels, and optional CLIP/OCR/text clues.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 13,
+            "available_tools": 10,
+            "status": "available"
+          },
+          {
+            "id": "spatial_relation_evidence",
+            "name": "空间、状态及关系证据",
+            "summary": "Inspect 2D region/relation graphs, independent pair geometry & photometry, ROI view comparisons, coherent point/group relations (R0/R3/R4), discrete evolution (E), and candidate state chains.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 8,
+            "status": "available"
+          },
+          {
+            "id": "scope_refinement",
+            "name": "调查范围与尺度细化",
+            "summary": "Screen change brackets, recheck triggers against source frames, query/refine AMR time-space investigation trees (DACF/AMR), and page stored calculation results.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 5,
+            "available_tools": 7,
+            "status": "available"
+          },
+          {
+            "id": "original_access",
+            "name": "原片观察与回源",
+            "summary": "Directly deliver native-resolution original PNG frames by exact PTS/frame_id, freely resample any source time interval, magnify native crops, or read committed live frames.",
+            "delivers_images": true,
+            "direct_access": true,
+            "child_count": 4,
+            "available_tools": 3,
+            "status": "partial"
+          },
+          {
+            "id": "observation_ledger",
+            "name": "观察记录与证据修订",
+            "summary": "List delivered original receipts, check citation types/scopes, re-verify source pixels, create/revise immutable observations, track disputes, declare external tools, and audit final claims.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 7,
+            "status": "available"
+          }
+        ],
+        "available": [
+          "observer_guide",
+          "evidence_detail",
+          "evidence_reference",
+          "relation_figure2",
+          "change_triggers",
+          "change_recheck",
+          "appearance_search",
+          "evidence_search",
+          "evidence_graph",
+          "change_search",
+          "visual_compare",
+          "semantic_search",
+          "frame_ocr",
+          "video_text_search",
+          "observation_record",
+          "claim_verify",
+          "evidence_crop",
+          "observation_dispute",
+          "object_candidate",
+          "compare_object_views",
+          "state_chain",
+          "observation_review",
+          "evidence_routes",
+          "requirement_query",
+          "requirement_expand",
+          "evidence_views",
+          "reference_sample",
+          "context_resample",
+          "amr_scope",
+          "amr_query",
+          "amr_refine",
+          "video_open",
+          "catalog_search",
+          "wave_query",
+          "observation_goal",
+          "observation_coverage",
+          "evidence_list",
+          "external_source",
+          "delivery_request",
+          "source_resample"
+        ],
+        "requirement_discovery_note": "Optional: call requirement_query({}) or pass information-need clauses (e.g. local_change_detection, spatial_context_support, temporal_evolution_tracking, hierarchical_refinement) to find ALL compatible observation capabilities without knowing internal tool names.",
+        "topics": [
+          "short_event",
+          "recurrence",
+          "motion",
+          "state",
+          "comparison",
+          "contradiction",
+          "final_check"
+        ],
+        "lookup": {
+          "expand_branch_or_leaf": "observer_guide({capability:\"<id>\"})",
+          "tool_details": "observer_guide({tool:\"<name>\"})",
+          "dimension_rules": "observer_guide({dimension:\"D1\"..\"D6\"})",
+          "full_manifest": "observer_guide({manifest:true})"
+        }
+      },
+      "after_actions": [
+        {
+          "action": "observer_guide({capability:\"scope_refinement\"})",
+          "newly_exposed_tools": [],
+          "surface": {
+            "tool_count": 38,
+            "tool_names": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope",
+              "appearance_search",
+              "catalog_search",
+              "change_recheck",
+              "change_search",
+              "change_triggers",
+              "claim_verify",
+              "compare_object_views",
+              "context_resample",
+              "delivery_request",
+              "evidence_crop",
+              "evidence_detail",
+              "evidence_graph",
+              "evidence_list",
+              "evidence_reference",
+              "evidence_routes",
+              "evidence_search",
+              "evidence_views",
+              "external_source",
+              "frame_ocr",
+              "object_candidate",
+              "observation_coverage",
+              "observation_dispute",
+              "observation_goal",
+              "observation_record",
+              "observation_review",
+              "observer_guide",
+              "reference_sample",
+              "relation_figure2",
+              "semantic_search",
+              "source_resample",
+              "state_chain",
+              "video_open",
+              "video_text_search",
+              "visual_compare",
+              "wave_query"
+            ],
+            "schema_bytes": 28251
+          }
+        }
+      ],
+      "b_requirement_discovery_status": "available",
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 38,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 28251
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 120.501,
+    "journal_lines": 11
+  },
+  "C_static": {
+    "mode": "C_static",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30299
+    },
+    "discovery": {
+      "root_overview": {
+        "overview": "VisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+        "mode": "progressive_tree",
+        "disclosure_mode": "static",
+        "top_level": [
+          {
+            "id": "overview",
+            "name": "视频与观察能力概览",
+            "summary": "Bind a local video (or inspect live stream status), register the observation goal, inspect coverage/watch receipts, and discover capabilities on demand.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 6,
+            "available_tools": 6,
+            "status": "partial"
+          },
+          {
+            "id": "multidimensional_evidence",
+            "name": "多维视觉证据查询",
+            "summary": "Navigate coarse frame addresses, discrete I/S wave cues, D1-D6 independent nomination channels, and optional CLIP/OCR/text clues.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 13,
+            "available_tools": 10,
+            "status": "available"
+          },
+          {
+            "id": "spatial_relation_evidence",
+            "name": "空间、状态及关系证据",
+            "summary": "Inspect 2D region/relation graphs, independent pair geometry & photometry, ROI view comparisons, coherent point/group relations (R0/R3/R4), discrete evolution (E), and candidate state chains.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 8,
+            "status": "available"
+          },
+          {
+            "id": "scope_refinement",
+            "name": "调查范围与尺度细化",
+            "summary": "Screen change brackets, recheck triggers against source frames, query/refine AMR time-space investigation trees (DACF/AMR), and page stored calculation results.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 5,
+            "available_tools": 7,
+            "status": "available"
+          },
+          {
+            "id": "original_access",
+            "name": "原片观察与回源",
+            "summary": "Directly deliver native-resolution original PNG frames by exact PTS/frame_id, freely resample any source time interval, magnify native crops, or read committed live frames.",
+            "delivers_images": true,
+            "direct_access": true,
+            "child_count": 4,
+            "available_tools": 3,
+            "status": "partial"
+          },
+          {
+            "id": "observation_ledger",
+            "name": "观察记录与证据修订",
+            "summary": "List delivered original receipts, check citation types/scopes, re-verify source pixels, create/revise immutable observations, track disputes, declare external tools, and audit final claims.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 7,
+            "status": "available"
+          }
+        ],
+        "available": [
+          "observer_guide",
+          "evidence_detail",
+          "evidence_reference",
+          "relation_figure2",
+          "change_triggers",
+          "change_recheck",
+          "appearance_search",
+          "evidence_search",
+          "evidence_graph",
+          "change_search",
+          "visual_compare",
+          "semantic_search",
+          "frame_ocr",
+          "video_text_search",
+          "observation_record",
+          "claim_verify",
+          "evidence_crop",
+          "observation_dispute",
+          "object_candidate",
+          "compare_object_views",
+          "state_chain",
+          "observation_review",
+          "evidence_routes",
+          "requirement_query",
+          "requirement_expand",
+          "evidence_views",
+          "reference_sample",
+          "context_resample",
+          "amr_scope",
+          "amr_query",
+          "amr_refine",
+          "video_open",
+          "catalog_search",
+          "wave_query",
+          "observation_goal",
+          "observation_coverage",
+          "evidence_list",
+          "external_source",
+          "delivery_request",
+          "source_resample"
+        ],
+        "requirement_discovery_note": "Optional: call requirement_query({}) or pass information-need clauses (e.g. local_change_detection, spatial_context_support, temporal_evolution_tracking, hierarchical_refinement) to find ALL compatible observation capabilities without knowing internal tool names.",
+        "topics": [
+          "short_event",
+          "recurrence",
+          "motion",
+          "state",
+          "comparison",
+          "contradiction",
+          "final_check"
+        ],
+        "lookup": {
+          "expand_branch_or_leaf": "observer_guide({capability:\"<id>\"})",
+          "tool_details": "observer_guide({tool:\"<name>\"})",
+          "dimension_rules": "observer_guide({dimension:\"D1\"..\"D6\"})",
+          "full_manifest": "observer_guide({manifest:true})"
+        }
+      },
+      "after_actions": [
+        {
+          "action": "observer_guide({capability:\"scope_refinement\"})",
+          "newly_exposed_tools": [],
+          "surface": {
+            "tool_count": 40,
+            "tool_names": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope",
+              "appearance_search",
+              "catalog_search",
+              "change_recheck",
+              "change_search",
+              "change_triggers",
+              "claim_verify",
+              "compare_object_views",
+              "context_resample",
+              "delivery_request",
+              "evidence_crop",
+              "evidence_detail",
+              "evidence_graph",
+              "evidence_list",
+              "evidence_reference",
+              "evidence_routes",
+              "evidence_search",
+              "evidence_views",
+              "external_source",
+              "frame_ocr",
+              "object_candidate",
+              "observation_coverage",
+              "observation_dispute",
+              "observation_goal",
+              "observation_record",
+              "observation_review",
+              "observer_guide",
+              "reference_sample",
+              "relation_figure2",
+              "requirement_expand",
+              "requirement_query",
+              "semantic_search",
+              "source_resample",
+              "state_chain",
+              "video_open",
+              "video_text_search",
+              "visual_compare",
+              "wave_query"
+            ],
+            "schema_bytes": 30299
+          }
+        }
+      ],
+      "prediloom_attr_count": 29,
+      "prediloom_need_match": {
+        "compatible_ids": [
+          {
+            "id": "catalog_search",
+            "capability_ids": [
+              "multidimensional_evidence.catalog",
+              "multidimensional_evidence.wave"
+            ],
+            "tools": [
+              "catalog_search",
+              "wave_query"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "evidence_views",
+            "capability_ids": [
+              "multidimensional_evidence.views"
+            ],
+            "tools": [
+              "evidence_views"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "evidence_routes_local",
+            "capability_ids": [
+              "spatial_relation_evidence.evidence_graph_links",
+              "spatial_relation_evidence.figure_graph"
+            ],
+            "tools": [
+              "evidence_routes",
+              "relation_figure2"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "context_resample",
+            "capability_ids": [
+              "multidimensional_evidence.d1"
+            ],
+            "tools": [
+              "context_resample"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "reference_sample",
+            "capability_ids": [
+              "multidimensional_evidence.reference_sample"
+            ],
+            "tools": [
+              "reference_sample"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "amr_scope",
+            "capability_ids": [
+              "scope_refinement.amr_tree_query",
+              "scope_refinement.amr_time_space_refine"
+            ],
+            "tools": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          }
+        ],
+        "bridge": {
+          "mode": "static",
+          "purpose": "PrediLoom selects compatible capabilities from your stated information needs rather than requiring prior knowledge of internal algorithm names.",
+          "mandatory": false,
+          "next_step": "All compatible tools above are already registered in this session and can be called directly."
+        }
+      },
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30299
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 124.117,
+    "journal_lines": 11
+  },
+  "B_dynamic": {
+    "mode": "B_dynamic",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 8,
+      "tool_names": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 6738
+    },
+    "discovery": {
+      "root_overview": {
+        "overview": "VisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+        "mode": "progressive_tree",
+        "disclosure_mode": "dynamic",
+        "top_level": [
+          {
+            "id": "overview",
+            "name": "视频与观察能力概览",
+            "summary": "Bind a local video (or inspect live stream status), register the observation goal, inspect coverage/watch receipts, and discover capabilities on demand.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 6,
+            "available_tools": 4,
+            "status": "partial"
+          },
+          {
+            "id": "multidimensional_evidence",
+            "name": "多维视觉证据查询",
+            "summary": "Navigate coarse frame addresses, discrete I/S wave cues, D1-D6 independent nomination channels, and optional CLIP/OCR/text clues.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 13,
+            "available_tools": 2,
+            "status": "partial"
+          },
+          {
+            "id": "spatial_relation_evidence",
+            "name": "空间、状态及关系证据",
+            "summary": "Inspect 2D region/relation graphs, independent pair geometry & photometry, ROI view comparisons, coherent point/group relations (R0/R3/R4), discrete evolution (E), and candidate state chains.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 0,
+            "status": "on_demand"
+          },
+          {
+            "id": "scope_refinement",
+            "name": "调查范围与尺度细化",
+            "summary": "Screen change brackets, recheck triggers against source frames, query/refine AMR time-space investigation trees (DACF/AMR), and page stored calculation results.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 5,
+            "available_tools": 0,
+            "status": "on_demand"
+          },
+          {
+            "id": "original_access",
+            "name": "原片观察与回源",
+            "summary": "Directly deliver native-resolution original PNG frames by exact PTS/frame_id, freely resample any source time interval, magnify native crops, or read committed live frames.",
+            "delivers_images": true,
+            "direct_access": true,
+            "child_count": 4,
+            "available_tools": 2,
+            "status": "partial"
+          },
+          {
+            "id": "observation_ledger",
+            "name": "观察记录与证据修订",
+            "summary": "List delivered original receipts, check citation types/scopes, re-verify source pixels, create/revise immutable observations, track disputes, declare external tools, and audit final claims.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 1,
+            "status": "partial"
+          }
+        ],
+        "available": [
+          "observer_guide",
+          "video_open",
+          "catalog_search",
+          "observation_goal",
+          "observation_coverage",
+          "evidence_list",
+          "delivery_request",
+          "source_resample"
+        ],
+        "on_demand_tool_count": 30,
+        "topics": [
+          "short_event",
+          "recurrence",
+          "motion",
+          "state",
+          "comparison",
+          "contradiction",
+          "final_check"
+        ],
+        "lookup": {
+          "expand_branch_or_leaf": "observer_guide({capability:\"<id>\"})",
+          "tool_details": "observer_guide({tool:\"<name>\"})",
+          "dimension_rules": "observer_guide({dimension:\"D1\"..\"D6\"})",
+          "full_manifest": "observer_guide({manifest:true})"
+        },
+        "disclosure_status": "dynamic_session_registration"
+      },
+      "after_actions": [
+        {
+          "action": "observer_guide({capability:\"scope_refinement\"})",
+          "disclosure_status": "dynamic_session_registration",
+          "newly_exposed_tools": [
+            "change_search",
+            "change_triggers",
+            "change_recheck",
+            "amr_query",
+            "amr_scope",
+            "amr_refine",
+            "evidence_detail"
+          ],
+          "surface": {
+            "tool_count": 15,
+            "tool_names": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope",
+              "catalog_search",
+              "change_recheck",
+              "change_search",
+              "change_triggers",
+              "delivery_request",
+              "evidence_detail",
+              "evidence_list",
+              "observation_coverage",
+              "observation_goal",
+              "observer_guide",
+              "source_resample",
+              "video_open"
+            ],
+            "schema_bytes": 10806
+          }
+        }
+      ],
+      "b_requirement_discovery_status": "unavailable",
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 15,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "delivery_request",
+        "evidence_detail",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 10806
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 123.284,
+    "journal_lines": 11
+  },
+  "C_dynamic": {
+    "mode": "C_dynamic",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 10,
+      "tool_names": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 8786
+    },
+    "discovery": {
+      "root_overview": {
+        "overview": "VisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+        "mode": "progressive_tree",
+        "disclosure_mode": "dynamic",
+        "top_level": [
+          {
+            "id": "overview",
+            "name": "视频与观察能力概览",
+            "summary": "Bind a local video (or inspect live stream status), register the observation goal, inspect coverage/watch receipts, and discover capabilities on demand.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 6,
+            "available_tools": 6,
+            "status": "partial"
+          },
+          {
+            "id": "multidimensional_evidence",
+            "name": "多维视觉证据查询",
+            "summary": "Navigate coarse frame addresses, discrete I/S wave cues, D1-D6 independent nomination channels, and optional CLIP/OCR/text clues.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 13,
+            "available_tools": 2,
+            "status": "partial"
+          },
+          {
+            "id": "spatial_relation_evidence",
+            "name": "空间、状态及关系证据",
+            "summary": "Inspect 2D region/relation graphs, independent pair geometry & photometry, ROI view comparisons, coherent point/group relations (R0/R3/R4), discrete evolution (E), and candidate state chains.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 0,
+            "status": "on_demand"
+          },
+          {
+            "id": "scope_refinement",
+            "name": "调查范围与尺度细化",
+            "summary": "Screen change brackets, recheck triggers against source frames, query/refine AMR time-space investigation trees (DACF/AMR), and page stored calculation results.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 5,
+            "available_tools": 0,
+            "status": "on_demand"
+          },
+          {
+            "id": "original_access",
+            "name": "原片观察与回源",
+            "summary": "Directly deliver native-resolution original PNG frames by exact PTS/frame_id, freely resample any source time interval, magnify native crops, or read committed live frames.",
+            "delivers_images": true,
+            "direct_access": true,
+            "child_count": 4,
+            "available_tools": 2,
+            "status": "partial"
+          },
+          {
+            "id": "observation_ledger",
+            "name": "观察记录与证据修订",
+            "summary": "List delivered original receipts, check citation types/scopes, re-verify source pixels, create/revise immutable observations, track disputes, declare external tools, and audit final claims.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 1,
+            "status": "partial"
+          }
+        ],
+        "available": [
+          "observer_guide",
+          "requirement_query",
+          "requirement_expand",
+          "video_open",
+          "catalog_search",
+          "observation_goal",
+          "observation_coverage",
+          "evidence_list",
+          "delivery_request",
+          "source_resample"
+        ],
+        "on_demand_tool_count": 30,
+        "requirement_discovery_note": "Optional: call requirement_query({}) or pass information-need clauses (e.g. local_change_detection, spatial_context_support, temporal_evolution_tracking, hierarchical_refinement) to find ALL compatible observation capabilities without knowing internal tool names.",
+        "topics": [
+          "short_event",
+          "recurrence",
+          "motion",
+          "state",
+          "comparison",
+          "contradiction",
+          "final_check"
+        ],
+        "lookup": {
+          "expand_branch_or_leaf": "observer_guide({capability:\"<id>\"})",
+          "tool_details": "observer_guide({tool:\"<name>\"})",
+          "dimension_rules": "observer_guide({dimension:\"D1\"..\"D6\"})",
+          "full_manifest": "observer_guide({manifest:true})"
+        },
+        "disclosure_status": "dynamic_session_registration"
+      },
+      "after_actions": [
+        {
+          "action": "observer_guide({\"capability\":\"multidimensional_evidence.wave\"})",
+          "from_option": "catalog_search",
+          "disclosure_status": "dynamic_session_registration",
+          "newly_exposed_tools": [
+            "wave_query"
+          ],
+          "surface": {
+            "tool_count": 11,
+            "tool_names": [
+              "catalog_search",
+              "delivery_request",
+              "evidence_list",
+              "observation_coverage",
+              "observation_goal",
+              "observer_guide",
+              "requirement_expand",
+              "requirement_query",
+              "source_resample",
+              "video_open",
+              "wave_query"
+            ],
+            "schema_bytes": 10011
+          }
+        },
+        {
+          "action": "observer_guide({\"capability\":\"scope_refinement.amr_tree_query\"})",
+          "from_option": "amr_scope",
+          "disclosure_status": "dynamic_session_registration",
+          "newly_exposed_tools": [
+            "amr_query",
+            "amr_scope"
+          ],
+          "surface": {
+            "tool_count": 13,
+            "tool_names": [
+              "amr_query",
+              "amr_scope",
+              "catalog_search",
+              "delivery_request",
+              "evidence_list",
+              "observation_coverage",
+              "observation_goal",
+              "observer_guide",
+              "requirement_expand",
+              "requirement_query",
+              "source_resample",
+              "video_open",
+              "wave_query"
+            ],
+            "schema_bytes": 11624
+          }
+        }
+      ],
+      "prediloom_attr_count": 29,
+      "prediloom_need_match": {
+        "compatible_ids": [
+          {
+            "id": "catalog_search",
+            "capability_ids": [
+              "multidimensional_evidence.catalog",
+              "multidimensional_evidence.wave"
+            ],
+            "tools": [
+              "catalog_search",
+              "wave_query"
+            ],
+            "activation": {
+              "status": "on_demand",
+              "deferred_tools": [
+                "wave_query"
+              ],
+              "activate_via": {
+                "tool": "observer_guide",
+                "arguments": {
+                  "capability": "multidimensional_evidence.wave"
+                }
+              }
+            }
+          },
+          {
+            "id": "evidence_views",
+            "capability_ids": [
+              "multidimensional_evidence.views"
+            ],
+            "tools": [
+              "evidence_views"
+            ],
+            "activation": {
+              "status": "on_demand",
+              "deferred_tools": [
+                "evidence_views"
+              ],
+              "activate_via": {
+                "tool": "observer_guide",
+                "arguments": {
+                  "capability": "multidimensional_evidence.views"
+                }
+              }
+            }
+          },
+          {
+            "id": "evidence_routes_local",
+            "capability_ids": [
+              "spatial_relation_evidence.evidence_graph_links",
+              "spatial_relation_evidence.figure_graph"
+            ],
+            "tools": [
+              "evidence_routes",
+              "relation_figure2"
+            ],
+            "activation": {
+              "status": "on_demand",
+              "deferred_tools": [
+                "evidence_routes",
+                "relation_figure2"
+              ],
+              "activate_via": {
+                "tool": "observer_guide",
+                "arguments": {
+                  "capability": "spatial_relation_evidence.evidence_graph_links"
+                }
+              }
+            }
+          },
+          {
+            "id": "context_resample",
+            "capability_ids": [
+              "multidimensional_evidence.d1"
+            ],
+            "tools": [
+              "context_resample"
+            ],
+            "activation": {
+              "status": "on_demand",
+              "deferred_tools": [
+                "context_resample"
+              ],
+              "activate_via": {
+                "tool": "observer_guide",
+                "arguments": {
+                  "capability": "multidimensional_evidence.d1"
+                }
+              }
+            }
+          },
+          {
+            "id": "reference_sample",
+            "capability_ids": [
+              "multidimensional_evidence.reference_sample"
+            ],
+            "tools": [
+              "reference_sample"
+            ],
+            "activation": {
+              "status": "on_demand",
+              "deferred_tools": [
+                "reference_sample"
+              ],
+              "activate_via": {
+                "tool": "observer_guide",
+                "arguments": {
+                  "capability": "multidimensional_evidence.reference_sample"
+                }
+              }
+            }
+          },
+          {
+            "id": "amr_scope",
+            "capability_ids": [
+              "scope_refinement.amr_tree_query",
+              "scope_refinement.amr_time_space_refine"
+            ],
+            "tools": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope"
+            ],
+            "activation": {
+              "status": "on_demand",
+              "deferred_tools": [
+                "amr_query",
+                "amr_refine",
+                "amr_scope"
+              ],
+              "activate_via": {
+                "tool": "observer_guide",
+                "arguments": {
+                  "capability": "scope_refinement.amr_tree_query"
+                }
+              }
+            }
+          }
+        ],
+        "bridge": {
+          "mode": "dynamic",
+          "purpose": "PrediLoom selects compatible capabilities from your stated information needs rather than requiring prior knowledge of internal algorithm names.",
+          "mandatory": false,
+          "next_step": "To unlock any on_demand capability in this session, call observer_guide with its capability_ids entry (or tool name); active_in_session tools can be called directly."
+        }
+      },
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 13,
+      "tool_names": [
+        "amr_query",
+        "amr_scope",
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open",
+        "wave_query"
+      ],
+      "schema_bytes": 11624
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 122.91,
+    "journal_lines": 11
+  },
+  "C_dynamic_fallback": {
+    "mode": "C_dynamic_fallback",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30299
+    },
+    "discovery": {
+      "root_overview": {
+        "overview": "VisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+        "mode": "progressive_tree",
+        "disclosure_mode": "static_fallback",
+        "top_level": [
+          {
+            "id": "overview",
+            "name": "视频与观察能力概览",
+            "summary": "Bind a local video (or inspect live stream status), register the observation goal, inspect coverage/watch receipts, and discover capabilities on demand.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 6,
+            "available_tools": 6,
+            "status": "partial"
+          },
+          {
+            "id": "multidimensional_evidence",
+            "name": "多维视觉证据查询",
+            "summary": "Navigate coarse frame addresses, discrete I/S wave cues, D1-D6 independent nomination channels, and optional CLIP/OCR/text clues.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 13,
+            "available_tools": 10,
+            "status": "available"
+          },
+          {
+            "id": "spatial_relation_evidence",
+            "name": "空间、状态及关系证据",
+            "summary": "Inspect 2D region/relation graphs, independent pair geometry & photometry, ROI view comparisons, coherent point/group relations (R0/R3/R4), discrete evolution (E), and candidate state chains.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 8,
+            "status": "available"
+          },
+          {
+            "id": "scope_refinement",
+            "name": "调查范围与尺度细化",
+            "summary": "Screen change brackets, recheck triggers against source frames, query/refine AMR time-space investigation trees (DACF/AMR), and page stored calculation results.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 5,
+            "available_tools": 7,
+            "status": "available"
+          },
+          {
+            "id": "original_access",
+            "name": "原片观察与回源",
+            "summary": "Directly deliver native-resolution original PNG frames by exact PTS/frame_id, freely resample any source time interval, magnify native crops, or read committed live frames.",
+            "delivers_images": true,
+            "direct_access": true,
+            "child_count": 4,
+            "available_tools": 3,
+            "status": "partial"
+          },
+          {
+            "id": "observation_ledger",
+            "name": "观察记录与证据修订",
+            "summary": "List delivered original receipts, check citation types/scopes, re-verify source pixels, create/revise immutable observations, track disputes, declare external tools, and audit final claims.",
+            "delivers_images": false,
+            "direct_access": false,
+            "child_count": 7,
+            "available_tools": 7,
+            "status": "available"
+          }
+        ],
+        "available": [
+          "observer_guide",
+          "evidence_detail",
+          "evidence_reference",
+          "relation_figure2",
+          "change_triggers",
+          "change_recheck",
+          "appearance_search",
+          "evidence_search",
+          "evidence_graph",
+          "change_search",
+          "visual_compare",
+          "semantic_search",
+          "frame_ocr",
+          "video_text_search",
+          "observation_record",
+          "claim_verify",
+          "evidence_crop",
+          "observation_dispute",
+          "object_candidate",
+          "compare_object_views",
+          "state_chain",
+          "observation_review",
+          "evidence_routes",
+          "requirement_query",
+          "requirement_expand",
+          "evidence_views",
+          "reference_sample",
+          "context_resample",
+          "amr_scope",
+          "amr_query",
+          "amr_refine",
+          "video_open",
+          "catalog_search",
+          "wave_query",
+          "observation_goal",
+          "observation_coverage",
+          "evidence_list",
+          "external_source",
+          "delivery_request",
+          "source_resample"
+        ],
+        "requirement_discovery_note": "Optional: call requirement_query({}) or pass information-need clauses (e.g. local_change_detection, spatial_context_support, temporal_evolution_tracking, hierarchical_refinement) to find ALL compatible observation capabilities without knowing internal tool names.",
+        "topics": [
+          "short_event",
+          "recurrence",
+          "motion",
+          "state",
+          "comparison",
+          "contradiction",
+          "final_check"
+        ],
+        "lookup": {
+          "expand_branch_or_leaf": "observer_guide({capability:\"<id>\"})",
+          "tool_details": "observer_guide({tool:\"<name>\"})",
+          "dimension_rules": "observer_guide({dimension:\"D1\"..\"D6\"})",
+          "full_manifest": "observer_guide({manifest:true})"
+        }
+      },
+      "after_actions": [
+        {
+          "action": "observer_guide({capability:\"scope_refinement\"})",
+          "newly_exposed_tools": [],
+          "surface": {
+            "tool_count": 40,
+            "tool_names": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope",
+              "appearance_search",
+              "catalog_search",
+              "change_recheck",
+              "change_search",
+              "change_triggers",
+              "claim_verify",
+              "compare_object_views",
+              "context_resample",
+              "delivery_request",
+              "evidence_crop",
+              "evidence_detail",
+              "evidence_graph",
+              "evidence_list",
+              "evidence_reference",
+              "evidence_routes",
+              "evidence_search",
+              "evidence_views",
+              "external_source",
+              "frame_ocr",
+              "object_candidate",
+              "observation_coverage",
+              "observation_dispute",
+              "observation_goal",
+              "observation_record",
+              "observation_review",
+              "observer_guide",
+              "reference_sample",
+              "relation_figure2",
+              "requirement_expand",
+              "requirement_query",
+              "semantic_search",
+              "source_resample",
+              "state_chain",
+              "video_open",
+              "video_text_search",
+              "visual_compare",
+              "wave_query"
+            ],
+            "schema_bytes": 30299
+          }
+        }
+      ],
+      "prediloom_attr_count": 29,
+      "prediloom_need_match": {
+        "compatible_ids": [
+          {
+            "id": "catalog_search",
+            "capability_ids": [
+              "multidimensional_evidence.catalog",
+              "multidimensional_evidence.wave"
+            ],
+            "tools": [
+              "catalog_search",
+              "wave_query"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "evidence_views",
+            "capability_ids": [
+              "multidimensional_evidence.views"
+            ],
+            "tools": [
+              "evidence_views"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "evidence_routes_local",
+            "capability_ids": [
+              "spatial_relation_evidence.evidence_graph_links",
+              "spatial_relation_evidence.figure_graph"
+            ],
+            "tools": [
+              "evidence_routes",
+              "relation_figure2"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "context_resample",
+            "capability_ids": [
+              "multidimensional_evidence.d1"
+            ],
+            "tools": [
+              "context_resample"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "reference_sample",
+            "capability_ids": [
+              "multidimensional_evidence.reference_sample"
+            ],
+            "tools": [
+              "reference_sample"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          },
+          {
+            "id": "amr_scope",
+            "capability_ids": [
+              "scope_refinement.amr_tree_query",
+              "scope_refinement.amr_time_space_refine"
+            ],
+            "tools": [
+              "amr_query",
+              "amr_refine",
+              "amr_scope"
+            ],
+            "activation": {
+              "status": "active_in_session"
+            }
+          }
+        ],
+        "bridge": {
+          "mode": "static",
+          "purpose": "PrediLoom selects compatible capabilities from your stated information needs rather than requiring prior knowledge of internal algorithm names.",
+          "mandatory": false,
+          "next_step": "All compatible tools above are already registered in this session and can be called directly."
+        }
+      },
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30299
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 121.129,
+    "journal_lines": 11
+  }
+}

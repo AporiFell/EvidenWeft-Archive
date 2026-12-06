@@ -1,0 +1,695 @@
+{
+  "C_dynamic_full_accept": {
+    "mode": "C_dynamic_full_accept",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 10,
+      "tool_names": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 9180
+    },
+    "video_open": {
+      "ms": 1658.42,
+      "value": {
+        "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+        "duration_seconds": 30,
+        "source_frames": 750,
+        "sampled_frames": 750,
+        "catalog_frames": 0,
+        "width": 1280,
+        "height": 720,
+        "time_base": "1/1000",
+        "reused_index": false,
+        "sampling": "all real source PTS",
+        "visual_computation": "uncomputed"
+      }
+    },
+    "checks": {
+      "source_entries_at_open": [
+        "catalog.json",
+        "clock.json",
+        "manifest.json",
+        "wave.json"
+      ],
+      "time_nav_count": 1670,
+      "delivered_count": 3,
+      "prediloom_attr_count": 29,
+      "prediloom_theory_status": "uncomputed",
+      "guide_activation_steps": [
+        {
+          "from_option": "catalog_search",
+          "arg": {
+            "capability": "multidimensional_evidence.wave"
+          },
+          "newly_exposed_tools": [
+            "wave_query"
+          ],
+          "surface": {
+            "tool_count": 11,
+            "tool_names": [
+              "catalog_search",
+              "delivery_request",
+              "evidence_list",
+              "observation_coverage",
+              "observation_goal",
+              "observer_guide",
+              "requirement_expand",
+              "requirement_query",
+              "source_resample",
+              "video_open",
+              "wave_query"
+            ],
+            "schema_bytes": 10405
+          }
+        },
+        {
+          "from_option": "amr_scope",
+          "arg": {
+            "capability": "scope_refinement.amr_tree_query"
+          },
+          "newly_exposed_tools": [
+            "amr_query",
+            "amr_scope"
+          ],
+          "surface": {
+            "tool_count": 13,
+            "tool_names": [
+              "amr_query",
+              "amr_scope",
+              "catalog_search",
+              "delivery_request",
+              "evidence_list",
+              "observation_coverage",
+              "observation_goal",
+              "observer_guide",
+              "requirement_expand",
+              "requirement_query",
+              "source_resample",
+              "video_open",
+              "wave_query"
+            ],
+            "schema_bytes": 12018
+          }
+        }
+      ],
+      "video_text_search_status": [
+        "unavailable",
+        "unavailable"
+      ],
+      "evidence_crop_oob_text": "Error: Crop [80, 430, 1120, 300] is outside the native image (1280x720); coordinates are never silently clamped. Recovery: Use the full original ID and an in-bounds native rectangle. Reduce payload by narrowing the recta",
+      "observation_record_bad_text": "Error: Cited evidence type cannot directly support scope visual: derived-7983ae00-486f-4c30-9fbb-16af545c7e43(derived; allows=[visual_region]). Use \"visual_region\" for derived crops or parent original ev-* for \"visual\", ",
+      "ocr_resolved": [
+        "en-US",
+        "zh-Hans-CN",
+        "failed"
+      ],
+      "amr_oob_text": "Error: AMR bounds_pts [0, 30000] must match two ordered exact source PTS in this video (valid source range: [0, 29960], 750 frames). Recovery: Supply two ordered exact source PTS in bounds_pts; follow returned amr_node_i",
+      "amr_refine_bad_text": "Error: INVALID_PTS. Supply one exact interior PTS strictly inside node bounds (0 < pts < 29960) or omit pts to bisect at the midpoint; use amr_query or source_resample for multi-timestamp checks. Recovery: For mode='spac",
+      "r4_tracks_reused": 124,
+      "interruption_aborted": true,
+      "interruption_no_complete_leak": true,
+      "resumed_cache_hit": [
+        false,
+        true
+      ],
+      "pl_measured_weight_d2": {
+        "n": 29,
+        "pass": 29,
+        "fail": 0,
+        "unknown": 0,
+        "weight": 1,
+        "interval": [
+          1,
+          1
+        ],
+        "scope": {
+          "source_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+          "time_base": "1/1000",
+          "pts_bounds": [
+            13800,
+            15000
+          ],
+          "native_xywh": null,
+          "coordinate_space": "320-wide analysis raster",
+          "original_context_ids": [
+            "5d9e4727a010febad50c7614d927920f2541e58f1c5258f08afca05e68312a45"
+          ]
+        },
+        "source": "original_context_predicate"
+      }
+    },
+    "final_surface": {
+      "tool_count": 22,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "catalog_search",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_list",
+        "evidence_routes",
+        "frame_ocr",
+        "observation_coverage",
+        "observation_goal",
+        "observation_record",
+        "observer_guide",
+        "reference_sample",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open",
+        "video_text_search",
+        "wave_query"
+      ],
+      "schema_bytes": 18524
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 87.305,
+    "journal_lines": 11,
+    "storage": {
+      "sqlite_exists": true,
+      "sqlite_tables": {
+        "records": 1
+      },
+      "attachment_files": 4,
+      "attachment_bytes": 258993
+    }
+  },
+  "B_dynamic": {
+    "mode": "B_dynamic",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 8,
+      "tool_names": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 6830
+    },
+    "video_open": {
+      "ms": 1513.95,
+      "value": {
+        "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+        "duration_seconds": 30,
+        "source_frames": 750,
+        "sampled_frames": 750,
+        "catalog_frames": 0,
+        "width": 1280,
+        "height": 720,
+        "time_base": "1/1000",
+        "reused_index": false,
+        "sampling": "all real source PTS",
+        "visual_computation": "uncomputed"
+      }
+    },
+    "checks": {
+      "b_requirement_discovery_status": "unavailable",
+      "newly_exposed_tools": [
+        "change_search",
+        "change_triggers",
+        "change_recheck",
+        "amr_query",
+        "amr_scope",
+        "amr_refine",
+        "evidence_detail"
+      ],
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 15,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "delivery_request",
+        "evidence_detail",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observer_guide",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 10898
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 33.299,
+    "journal_lines": 11,
+    "storage": {
+      "sqlite_exists": true,
+      "sqlite_tables": {
+        "records": 0
+      },
+      "attachment_files": 0,
+      "attachment_bytes": 0
+    }
+  },
+  "C_static": {
+    "mode": "C_static",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30837
+    },
+    "video_open": {
+      "ms": 1557.11,
+      "value": {
+        "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+        "duration_seconds": 30,
+        "source_frames": 750,
+        "sampled_frames": 750,
+        "catalog_frames": 0,
+        "width": 1280,
+        "height": 720,
+        "time_base": "1/1000",
+        "reused_index": false,
+        "sampling": "all real source PTS",
+        "visual_computation": "uncomputed"
+      }
+    },
+    "checks": {
+      "disclosure_mode": "static",
+      "visual_computation_at_open": "uncomputed",
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30837
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 33.209,
+    "journal_lines": 11,
+    "storage": {
+      "sqlite_exists": true,
+      "sqlite_tables": {
+        "records": 0
+      },
+      "attachment_files": 0,
+      "attachment_bytes": 0
+    }
+  },
+  "C_dynamic_fallback": {
+    "mode": "C_dynamic_fallback",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30837
+    },
+    "video_open": {
+      "ms": 1599.35,
+      "value": {
+        "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+        "duration_seconds": 30,
+        "source_frames": 750,
+        "sampled_frames": 750,
+        "catalog_frames": 0,
+        "width": 1280,
+        "height": 720,
+        "time_base": "1/1000",
+        "reused_index": false,
+        "sampling": "all real source PTS",
+        "visual_computation": "uncomputed"
+      }
+    },
+    "checks": {
+      "disclosure_mode": "static_fallback",
+      "visual_computation_at_open": "uncomputed",
+      "amr_executable": true
+    },
+    "final_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30837
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 33.259,
+    "journal_lines": 11,
+    "storage": {
+      "sqlite_exists": true,
+      "sqlite_tables": {
+        "records": 0
+      },
+      "attachment_files": 0,
+      "attachment_bytes": 0
+    }
+  },
+  "explicit_full": {
+    "mode": "explicit_full",
+    "paid_model_requests": 0,
+    "provider_start_intercepted": 1,
+    "finish": "passed",
+    "initial_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30837
+    },
+    "video_open": {
+      "ms": 92990.29,
+      "value": {
+        "video_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+        "duration_seconds": 30,
+        "source_frames": 750,
+        "sampled_frames": 750,
+        "catalog_frames": 750,
+        "width": 1280,
+        "height": 720,
+        "time_base": "1/1000",
+        "reused_index": false,
+        "sampling": "all real source PTS",
+        "visual_computation": "computed",
+        "nominations_by_dimension": "D1:1792 D2:1389 D3:1792 D5:12 D6:8"
+      }
+    },
+    "checks": {
+      "catalog_frames": 750,
+      "has_routes_json": true,
+      "visual_computation": "computed"
+    },
+    "final_surface": {
+      "tool_count": 40,
+      "tool_names": [
+        "amr_query",
+        "amr_refine",
+        "amr_scope",
+        "appearance_search",
+        "catalog_search",
+        "change_recheck",
+        "change_search",
+        "change_triggers",
+        "claim_verify",
+        "compare_object_views",
+        "context_resample",
+        "delivery_request",
+        "evidence_crop",
+        "evidence_detail",
+        "evidence_graph",
+        "evidence_list",
+        "evidence_reference",
+        "evidence_routes",
+        "evidence_search",
+        "evidence_views",
+        "external_source",
+        "frame_ocr",
+        "object_candidate",
+        "observation_coverage",
+        "observation_dispute",
+        "observation_goal",
+        "observation_record",
+        "observation_review",
+        "observer_guide",
+        "reference_sample",
+        "relation_figure2",
+        "requirement_expand",
+        "requirement_query",
+        "semantic_search",
+        "source_resample",
+        "state_chain",
+        "video_open",
+        "video_text_search",
+        "visual_compare",
+        "wave_query"
+      ],
+      "schema_bytes": 30837
+    },
+    "session_stop": {
+      "kind": "error",
+      "error": {
+        "message": "BM01_NO_PAID_PREFLIGHT: zero paid model calls",
+        "code": "UNKNOWN"
+      }
+    },
+    "wall_seconds": 124.251,
+    "journal_lines": 11,
+    "storage": {
+      "sqlite_exists": true,
+      "sqlite_tables": {
+        "records": 0
+      },
+      "attachment_files": 0,
+      "attachment_bytes": 0
+    }
+  }
+}

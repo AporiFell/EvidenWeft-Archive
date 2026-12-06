@@ -1,5 +1,26 @@
 # 归档索引
 
+## Checkpoint 01 · Autonomous Observation（`checkpoint-01-autonomous-observation`）
+
+[Checkpoint 01 归档目录](checkpoints/checkpoint-01-autonomous-observation/README.md) 封存 CR-08 按能力、真实支持域及共享根计算架构在 Windows/DSH 宿主上的集成与 Benchmark 验收检查点（仅提交至独立归档分支 `checkpoints/checkpoint-01-autonomous-observation`，未合并 `main`，未发布 Release）。
+
+- **统一 Git Tag**：`checkpoint-01-autonomous-observation`
+  - `AporiFell/dsh-visureach` (`bm01/cr08-integrated`): `2fe76fa319725e721e1aaba15c351603e00504ff`（Tag 对象 `bf8461defe0d948a2e01eb77e353d2fb0a941f1e`，Apache-2.0）
+  - `AporiFell/EvidenWeft` (`bm01/cr08-win-fix`): `3661b42377c85ae2eda134d25758ced35620fd3c`（Tag 对象 `cfad76db1c530b9d1a02000d8be2f74624eadb32`，Apache-2.0）
+  - `AporiFell/PrediLoom` (`fix/pl04-constraint-propagation`): `9e212088c930bce2e02d24ef74dbc337ab0a0726`（Tag 对象 `5a79dad6fad9cde6875e32bd8d7f9b98712b4607`，MIT）
+
+| 目录 / 文件 | 内容说明 |
+|---|---|
+| [PROVENANCE.json](checkpoints/checkpoint-01-autonomous-observation/PROVENANCE.json) | 三个锁定仓库提交、Tag 引用、CR-08 上游输入、Round 1 与竞争插件（`dsh-video-storyboard@0.8.3`, `watch-skill@1.4.3`）基线锁与排除声明 |
+| [MANIFEST.json](checkpoints/checkpoint-01-autonomous-observation/MANIFEST.json) | Checkpoint 01 全部 58 个已脱敏公开文件的逐文件字节数、SHA-256 与许可清单 |
+| [reports/](checkpoints/checkpoint-01-autonomous-observation/reports) | 18 份 CR-08 验收、Round 1 对比、契约修复回归、冷启动剖析、统计修订与 Round 2 计划报告及版本锁 (`bm01-lock-v2.json`, `RELEASE_CANDIDATE_LOCK.json`) |
+| [evaluations/](checkpoints/checkpoint-01-autonomous-observation/evaluations) | 12 份公开确定性实测数据（冷启动剖析、CR-08 性能与同源奇偶校验、Round 1 请求重放、Windows DSH 5 模式验证、Layer-1 基线、统计审计、引用审计） |
+| [observations/](checkpoints/checkpoint-01-autonomous-observation/observations) | Round 1 全部 20 场实验去标识结构化执行与 SDK 收据汇总 (`round1_receipts_sanitized.json`) |
+| [provenance/](checkpoints/checkpoint-01-autonomous-observation/provenance) | 合成语料元数据 (`generated_media_meta.json`) 与不含真值答案的公开任务清单 (`TASK_MANIFEST.public.json`) |
+| [tools/](checkpoints/checkpoint-01-autonomous-observation/tools) | 20 份已脱敏的可复现 Benchmark、重放、奇偶校验、统计与 DSH 探针脚本（已通过 Python 编译与 Node 语法检查） |
+
+> **明确排除项**：账户凭据、API 密钥、钱包/会话/账户标识、本地配置文件（`profile.yml` / `dispatch.json`）、私有素材与原片视频/图片帧、未公开封存评测答案与语料生成真值脚本（`EVALUATION_LOCK.json`、`generate_corpus.py`、`verify_corpus_integrity.py` 及 `MODEL_ISOLATION`）、未经脱敏的模型提示词/推理过程/全文回答，以及大型可重建路由/特征缓存、虚拟环境、`node_modules`、`whl`/`tgz` 安装包与原始 JSONL 转录日志。
+
 ## 历史研究源码 · 2026-12-01
 
 [研究源码快照](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/research-source-2026-12-01) 保留原始导入结构、实验配置、阶段十一至十四复跑入口和 Apache 2.0 许可。两个 ZIP 对应迁移前的 EvidenWeft 默认分支与研究分支。下载后用同一 Release 的 archive-index.json 核验 SHA-256。素材和研究数据见下列分类归档。

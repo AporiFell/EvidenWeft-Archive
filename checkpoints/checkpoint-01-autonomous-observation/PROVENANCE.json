@@ -1,0 +1,71 @@
+{
+  "checkpoint": "checkpoint-01-autonomous-observation",
+  "title": "Checkpoint 01: Autonomous Observation",
+  "sealed_at": "2026-12-06",
+  "unified_git_tag": "checkpoint-01-autonomous-observation",
+  "repositories": {
+    "dsh-visureach": {
+      "url": "https://github.com/AporiFell/dsh-visureach",
+      "branch": "bm01/cr08-integrated",
+      "commit": "2fe76fa319725e721e1aaba15c351603e00504ff",
+      "tag": "checkpoint-01-autonomous-observation",
+      "tag_object": "bf8461defe0d948a2e01eb77e353d2fb0a941f1e",
+      "license": "Apache-2.0",
+      "role": "Demand-driven VisuReach DSH host integration, BM01 contract fixes, and acceptance scripts"
+    },
+    "EvidenWeft": {
+      "url": "https://github.com/AporiFell/EvidenWeft",
+      "branch": "bm01/cr08-win-fix",
+      "commit": "3661b42377c85ae2eda134d25758ced35620fd3c",
+      "tag": "checkpoint-01-autonomous-observation",
+      "tag_object": "cfad76db1c530b9d1a02000d8be2f74624eadb32",
+      "license": "Apache-2.0",
+      "role": "CR-08 on-demand source-support runtime with Windows r+b fsync compatibility fix"
+    },
+    "PrediLoom": {
+      "url": "https://github.com/AporiFell/PrediLoom",
+      "branch": "fix/pl04-constraint-propagation",
+      "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+      "tag": "checkpoint-01-autonomous-observation",
+      "tag_object": "5a79dad6fad9cde6875e32bd8d7f9b98712b4607",
+      "license": "MIT",
+      "role": "Frozen PL-04 theoretical requirement propagation & measurement weights"
+    }
+  },
+  "upstream_cr08_references": {
+    "visureach_report_commit": "9a071daa878fca47536386e7f2506e80640acf52",
+    "visureach_cloud_pack_commit": "1764586d1398dddbec3b35c68b266f86f78d8c1d",
+    "evidenweft_cr08_commit": "f58ffda28e6cf5aa61fd448e34b758cb47837fd"
+  },
+  "frozen_baselines": {
+    "visureach_round1_commit": "c5e5ea8b6b999581538efa67d34dee9ebff805c0",
+    "visureach_post_r1_opt_commit": "20e586f966971be111dcbfc87927fb1f09643d6f",
+    "evidenweft_round1_commit": "f00a4b30e39160a1a323eaaa88dd73a52e2348af",
+    "competitor_p1_dsh_video_storyboard": {
+      "url": "https://github.com/SAOS-3624/dsh-video-storyboard",
+      "version": "0.8.3",
+      "commit": "7fa3d7be93bbadda1699b602486e55bb7a9414eb",
+      "license": "Apache-2.0"
+    },
+    "competitor_p2_watch_skill": {
+      "url": "https://github.com/oxbshw/watch-skill",
+      "version": "1.4.3",
+      "commit": "f1317c8fe64744a606c31867b05fbbe3144268c6",
+      "tag": "core-v1.4.3",
+      "license": "MIT"
+    }
+  },
+  "archive_policy": {
+    "license": "Apache-2.0",
+    "main_merged": false,
+    "release_published": false,
+    "paid_model_calls_in_sealing": 0,
+    "exclusions": [
+      "account credentials, API keys, wallet status, profile.yml, dispatch.json, session/account IDs",
+      "private media files, raw frame attachments, and third-party webm/mp4 assets",
+      "unreleased held-out evaluation keys and answer truth (EVALUATION_LOCK.json, generate_corpus.py, verify_corpus_integrity.py, prepare_model_isolation.py, run_model_isolation.py, MODEL_ISOLATION_REPORT.md)",
+      "raw model prompts, chain-of-thought/reasoning payloads, and full LLM textual answers",
+      "large rebuildable caches, virtualenvs, node_modules, wheels, tarballs, and SDK raw JSONL transcripts"
+    ]
+  }
+}

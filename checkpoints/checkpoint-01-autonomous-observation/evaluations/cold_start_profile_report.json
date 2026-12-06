@@ -1,0 +1,430 @@
+{
+  "sources": {
+    "M02_micro_transient": {
+      "source_key": "M02_micro_transient",
+      "frames": 750,
+      "resolution": [
+        1280,
+        720
+      ],
+      "duration_s": 30.0,
+      "totals": {
+        "index_wall_s": 28.318,
+        "index_cpu_s": 67.516,
+        "relations_wall_s": 58.878,
+        "relations_cpu_s": 57.469,
+        "combined_cold_wall_s": 87.196,
+        "combined_cold_cpu_s": 124.984,
+        "idx_io_read_mb": 154.17,
+        "idx_io_write_mb": 38.96,
+        "rel_io_read_mb": 127.92,
+        "rel_io_write_mb": 48.89,
+        "peak_rss_mb": 1153.59,
+        "idx_decode_and_png_io_derived_wall_s": 6.4762
+      },
+      "phases": {
+        "idx.d1_d6_nominate": {
+          "calls": 1,
+          "wall_s": 19.8174,
+          "cpu_s": 64.0
+        },
+        "idx.probe_source": {
+          "calls": 1,
+          "wall_s": 0.6797,
+          "cpu_s": 0.0
+        },
+        "idx.resumable_describe_probe": {
+          "calls": 1,
+          "wall_s": 0.7091,
+          "cpu_s": 0.0469
+        },
+        "idx.resumable_scan_total": {
+          "calls": 1,
+          "wall_s": 27.0027,
+          "cpu_s": 66.875
+        },
+        "idx.wave_build": {
+          "calls": 1,
+          "wall_s": 0.0363,
+          "cpu_s": 0.0469
+        },
+        "rel.describe_groups": {
+          "calls": 5072,
+          "wall_s": 9.0461,
+          "cpu_s": 8.9375
+        },
+        "rel.dump_gzip": {
+          "calls": 1,
+          "wall_s": 0.9509,
+          "cpu_s": 0.9375
+        },
+        "rel.dump_json": {
+          "calls": 2,
+          "wall_s": 0.5103,
+          "cpu_s": 0.5
+        },
+        "rel.duplicate_digest": {
+          "calls": 1,
+          "wall_s": 0.0014,
+          "cpu_s": 0.0
+        },
+        "rel.duplicate_probe_source": {
+          "calls": 1,
+          "wall_s": 0.6995,
+          "cpu_s": 0.0
+        },
+        "rel.figure1_spatial_study": {
+          "calls": 2622,
+          "wall_s": 7.1839,
+          "cpu_s": 7.25
+        },
+        "rel.paired_endpoints_spatial_total": {
+          "calls": 1,
+          "wall_s": 26.0549,
+          "cpu_s": 26.0469
+        },
+        "rel.r0_fit_point_support": {
+          "calls": 746,
+          "wall_s": 1.4782,
+          "cpu_s": 1.625
+        },
+        "rel.raster_stream_decode": {
+          "calls": 1,
+          "wall_s": 0.7009,
+          "cpu_s": 0.0469
+        },
+        "rel.reference_model_r4": {
+          "calls": 2309,
+          "wall_s": 5.4409,
+          "cpu_s": 5.2969
+        },
+        "rel.relation_rows_r1_r3_r4": {
+          "calls": 6927,
+          "wall_s": 2.9668,
+          "cpu_s": 3.0938
+        },
+        "rel.source_tracks_klt_sift": {
+          "calls": 2536,
+          "wall_s": 9.6603,
+          "cpu_s": 9.75
+        }
+      },
+      "disk_cache": {
+        "total_files": 761,
+        "total_bytes": 92098129,
+        "total_mb": 87.83,
+        "buckets": {
+          "catalog.json": {
+            "files": 1,
+            "bytes": 17791883
+          },
+          "index.json": {
+            "files": 1,
+            "bytes": 1929514
+          },
+          "manifest.json": {
+            "files": 1,
+            "bytes": 144702
+          },
+          "measurements.json.gz": {
+            "files": 1,
+            "bytes": 3766137
+          },
+          "receipt.json": {
+            "files": 1,
+            "bytes": 830725
+          },
+          "relations-receipt.json": {
+            "files": 1,
+            "bytes": 457
+          },
+          "routes.json": {
+            "files": 1,
+            "bytes": 47500309
+          },
+          "wave.json": {
+            "files": 1,
+            "bytes": 1446855
+          },
+          "checkpoints": {
+            "files": 753,
+            "bytes": 18687547
+          }
+        }
+      },
+      "receipt": {
+        "source_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+        "time_base": "1/1000",
+        "raster_count": 750,
+        "unique_comparison_roots": 2536,
+        "plans": {
+          "5fps": 150,
+          "10fps": 300,
+          "adjacent": 749,
+          "near": 746,
+          "long": 741
+        },
+        "stage_counts": {
+          "R0_pair_attempts": 746,
+          "paired_direction": 2622,
+          "component_label": 2622,
+          "paired_edge_pass": 2622,
+          "spatial_comparison_pairs": 1495
+        },
+        "rows": {
+          "R1": 121,
+          "R3": 84,
+          "R4": 84,
+          "R0": 360
+        },
+        "spatial_records": 25791,
+        "evolution_records": 0
+      },
+      "alternatives": {
+        "fast_source_bind": {
+          "wall_s": 0.68,
+          "cpu_s": 0.0312,
+          "disk_bytes": 129091,
+          "pool_frames_verified": 750,
+          "clock_and_frame_id_exact_match": true,
+          "uncomputed_label_preserved": true
+        },
+        "staged_range": {
+          "frame_range": [
+            300,
+            450
+          ],
+          "window_frames": 151,
+          "wall_s": 12.4514,
+          "cpu_s": 32.5312,
+          "pairs_computed": 496,
+          "spatial_records_computed": 5108,
+          "interior_pts_checked": 140,
+          "interior_spatial_exact_matches": 140,
+          "interior_spatial_mismatches": [],
+          "active_relation_arms_matched": 57,
+          "active_relation_arms_total": 57
+        }
+      }
+    },
+    "M08_long_monitor": {
+      "source_key": "M08_long_monitor",
+      "frames": 2400,
+      "resolution": [
+        960,
+        540
+      ],
+      "duration_s": 240.0,
+      "totals": {
+        "index_wall_s": 89.398,
+        "index_cpu_s": 75.062,
+        "relations_wall_s": 228.697,
+        "relations_cpu_s": 226.438,
+        "combined_cold_wall_s": 318.095,
+        "combined_cold_cpu_s": 301.5,
+        "idx_io_read_mb": 456.61,
+        "idx_io_write_mb": 129.71,
+        "rel_io_read_mb": 398.75,
+        "rel_io_write_mb": 477.82,
+        "peak_rss_mb": 3063.66,
+        "idx_decode_and_png_io_derived_wall_s": 19.9016
+      },
+      "phases": {
+        "idx.d1_d6_nominate": {
+          "calls": 8,
+          "wall_s": 64.7863,
+          "cpu_s": 64.75
+        },
+        "idx.probe_source": {
+          "calls": 1,
+          "wall_s": 1.0469,
+          "cpu_s": 0.0
+        },
+        "idx.resumable_describe_probe": {
+          "calls": 1,
+          "wall_s": 1.1012,
+          "cpu_s": 0.0469
+        },
+        "idx.resumable_scan_total": {
+          "calls": 1,
+          "wall_s": 85.7891,
+          "cpu_s": 72.5
+        },
+        "idx.wave_build": {
+          "calls": 1,
+          "wall_s": 0.3229,
+          "cpu_s": 0.3281
+        },
+        "rel.describe_groups": {
+          "calls": 14288,
+          "wall_s": 28.7749,
+          "cpu_s": 27.9688
+        },
+        "rel.dump_gzip": {
+          "calls": 1,
+          "wall_s": 5.6836,
+          "cpu_s": 5.6719
+        },
+        "rel.dump_json": {
+          "calls": 2,
+          "wall_s": 4.8963,
+          "cpu_s": 4.6719
+        },
+        "rel.duplicate_digest": {
+          "calls": 1,
+          "wall_s": 0.0011,
+          "cpu_s": 0.0
+        },
+        "rel.duplicate_probe_source": {
+          "calls": 1,
+          "wall_s": 1.0233,
+          "cpu_s": 0.0
+        },
+        "rel.e_build_evolution": {
+          "calls": 2,
+          "wall_s": 0.278,
+          "cpu_s": 0.2656
+        },
+        "rel.e_witness_pair": {
+          "calls": 1760,
+          "wall_s": 3.5797,
+          "cpu_s": 4.0625
+        },
+        "rel.figure1_spatial_study": {
+          "calls": 9520,
+          "wall_s": 34.9772,
+          "cpu_s": 34.3906
+        },
+        "rel.paired_endpoints_spatial_total": {
+          "calls": 8,
+          "wall_s": 107.4584,
+          "cpu_s": 107.4062
+        },
+        "rel.r0_fit_point_support": {
+          "calls": 2384,
+          "wall_s": 5.5428,
+          "cpu_s": 5.4688
+        },
+        "rel.raster_stream_decode": {
+          "calls": 1,
+          "wall_s": 1.0987,
+          "cpu_s": 0.1562
+        },
+        "rel.reference_model_r4": {
+          "calls": 7144,
+          "wall_s": 17.18,
+          "cpu_s": 15.3438
+        },
+        "rel.relation_rows_r1_r3_r4": {
+          "calls": 21432,
+          "wall_s": 14.8693,
+          "cpu_s": 15.9531
+        },
+        "rel.source_tracks_klt_sift": {
+          "calls": 7144,
+          "wall_s": 33.292,
+          "cpu_s": 34.2969
+        }
+      },
+      "disk_cache": {
+        "total_files": 2418,
+        "total_bytes": 636907450,
+        "total_mb": 607.4,
+        "buckets": {
+          "catalog.json": {
+            "files": 1,
+            "bytes": 69769445
+          },
+          "index.json": {
+            "files": 1,
+            "bytes": 6656746
+          },
+          "manifest.json": {
+            "files": 1,
+            "bytes": 468369
+          },
+          "measurements.json.gz": {
+            "files": 1,
+            "bytes": 25799530
+          },
+          "receipt.json": {
+            "files": 1,
+            "bytes": 2839057
+          },
+          "relations-receipt.json": {
+            "files": 1,
+            "bytes": 539
+          },
+          "routes.json": {
+            "files": 1,
+            "bytes": 475234993
+          },
+          "wave.json": {
+            "files": 1,
+            "bytes": 3915764
+          },
+          "checkpoints": {
+            "files": 2410,
+            "bytes": 52223007
+          }
+        }
+      },
+      "receipt": {
+        "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799",
+        "time_base": "1/1000",
+        "raster_count": 2400,
+        "unique_comparison_roots": 7144,
+        "plans": {
+          "5fps": 1193,
+          "10fps": 2392,
+          "adjacent": 2392,
+          "near": 2384,
+          "long": 2368
+        },
+        "stage_counts": {
+          "R0_pair_attempts": 2384,
+          "E_tracking_pair_calls": 1760,
+          "E_intermediate_raster_reuses": 6128,
+          "paired_direction": 9520,
+          "component_label": 9520,
+          "paired_edge_pass": 9520,
+          "spatial_comparison_pairs": 4760
+        },
+        "rows": {
+          "R1": 11360,
+          "R3": 8046,
+          "R4": 7876,
+          "R0": 19072
+        },
+        "spatial_records": 241554,
+        "evolution_records": 60
+      },
+      "alternatives": {
+        "fast_source_bind": {
+          "wall_s": 1.3391,
+          "cpu_s": 0.0156,
+          "disk_bytes": 419777,
+          "pool_frames_verified": 2400,
+          "clock_and_frame_id_exact_match": true,
+          "uncomputed_label_preserved": true
+        },
+        "staged_range": {
+          "frame_range": [
+            1590,
+            1709
+          ],
+          "window_frames": 120,
+          "wall_s": 14.0981,
+          "cpu_s": 31.4844,
+          "pairs_computed": 353,
+          "spatial_records_computed": 12138,
+          "interior_pts_checked": 109,
+          "interior_spatial_exact_matches": 109,
+          "interior_spatial_mismatches": [],
+          "active_relation_arms_matched": 311,
+          "active_relation_arms_total": 311
+        }
+      }
+    }
+  }
+}
