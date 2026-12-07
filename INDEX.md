@@ -1,5 +1,11 @@
 # 归档索引
 
+## ISI-01 · 完整 VisuReach 独立研究
+
+[研究状态](bm01/research/isi-01/RESEARCH_STATE.json) · [架构审查](bm01/research/isi-01/INDEPENDENT_SYSTEM_AUDIT.md) · [结果](bm01/research/isi-01/EXPERIMENT_RESULTS.md) · [GitHub 复现](bm01/research/isi-01/REPRODUCTION_GUIDE.md)
+
+独立研究分支汇集冻结候选、清洗收据的零模型调用复跑、确定性试验与触发器原型。原有 BM01 归档基线由固定提交引用。
+
 ## Checkpoint 03 Candidate · Spatial Demand Execution（`bm01/`）
 
 [BM01 完整研究归档目录](bm01/README.md) 为后续独立研究准备的完整自包含工作区（仅提交至独立归档分支 `checkpoints/checkpoint-03-spatial-demand-candidate`，未合并 `main`，未发布 Release；冻结 Checkpoint 01/02 保持未动）。包含 **56 场真实 Agent 轨迹去标识收据与评阅台账、CR-08 / SO-01 / SO-02 全量性能与 `T02/T12/T07a/T09/T11/T08` 六轨迹离线重放数据、全部 8 段合成可控视频（M01–M08）、七维指标与帕累托前沿、完整复现脚本与缺失/排除说明**。
