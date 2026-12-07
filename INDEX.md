@@ -1,5 +1,9 @@
 # 归档索引
 
+## ISI-02 · 完整系统计算与证据依赖
+
+[研究状态](bm01/research/isi-02/RESEARCH_STATE.json) · [依赖审计](bm01/research/isi-02/SYSTEM_DEPENDENCY_AUDIT.md) · [实验结果](bm01/research/isi-02/EXPERIMENT_RESULTS.md) · [GitHub 复现](bm01/research/isi-02/REPRODUCTION_GUIDE.md)
+
 ## ISI-01 · 完整 VisuReach 独立研究
 
 [研究状态](bm01/research/isi-01/RESEARCH_STATE.json) · [架构审查](bm01/research/isi-01/INDEPENDENT_SYSTEM_AUDIT.md) · [结果](bm01/research/isi-01/EXPERIMENT_RESULTS.md) · [GitHub 复现](bm01/research/isi-01/REPRODUCTION_GUIDE.md)
