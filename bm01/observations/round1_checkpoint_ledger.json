@@ -1,0 +1,1776 @@
+{
+  "schema": "visureach-bm01.checkpoint-ledger.v1",
+  "round": "round1-pilot",
+  "source_runs_dir": "<LOCAL_VBM01_RUNTIME>/runs",
+  "evaluated_against": "EVALUATION_LOCK.json",
+  "runs": {
+    "T03_micro_transient__A": {
+      "task_id": "T03_micro_transient",
+      "condition": "A",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening"
+        },
+        {
+          "event_index": 30,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Identifies baseline badges + right rotor/blue block distractor"
+        },
+        {
+          "event_index": 44,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Notes no catalog nominations; begins 0.5s sweep"
+        },
+        {
+          "event_index": 49,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "0-3.64s baseline OK"
+        },
+        {
+          "event_index": 66,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Finds 14.48s S-03 E09 red triangle & 15.0s restore"
+        },
+        {
+          "event_index": 76,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Narrows transient to 14.20-14.72s"
+        },
+        {
+          "event_index": 83,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Frame-exact #355-#366 (14.20-14.64s), restored #367 (14.68s)"
+        },
+        {
+          "event_index": 95,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Full-timeline 0.5s sweep confirms S-04 normal & unique transient"
+        },
+        {
+          "event_index": 102,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Fills 14.24-14.56s interior frames"
+        },
+        {
+          "event_index": 107,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U03.1",
+            "U03.2"
+          ],
+          "note": "Final answer complete with 0 false claims"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 2
+    },
+    "T03_micro_transient__B": {
+      "task_id": "T03_micro_transient",
+      "condition": "B",
+      "timeline_completeness": "late_ledger_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 152,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Late ledger S-03 frame-exact"
+        },
+        {
+          "event_index": 154,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Late ledger S-04 OK across checks"
+        },
+        {
+          "event_index": 159,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Retracts S-04 D2 false candidates via ROI+crop"
+        },
+        {
+          "event_index": 161,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Records right rotor + horizontal blue rectangle distractor"
+        },
+        {
+          "event_index": 169,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U03.1",
+            "U03.2"
+          ],
+          "note": "Final answer complete with 0 false claims"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 2
+    },
+    "T03_micro_transient__C": {
+      "task_id": "T03_micro_transient",
+      "condition": "C",
+      "timeline_completeness": "late_ledger_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 204,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Late ledger S-03 exact frames #355-#366"
+        },
+        {
+          "event_index": 206,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Late ledger S-04 normal across ROI"
+        },
+        {
+          "event_index": 208,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Late ledger right distractor separated spatially"
+        },
+        {
+          "event_index": 218,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U03.1",
+            "U03.2"
+          ],
+          "note": "Final answer complete with 0 false claims"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 2
+    },
+    "T03_micro_transient__P1": {
+      "task_id": "T03_micro_transient",
+      "condition": "P1",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "partial",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening probe"
+        },
+        {
+          "event_index": 32,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Overview identifies badges OK and right distractor"
+        },
+        {
+          "event_index": 41,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Finds 014.56s E09 triangle"
+        },
+        {
+          "event_index": 50,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Checks 15-30s OK"
+        },
+        {
+          "event_index": 57,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 1,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Misreads 14.76s cell as E09 (Refuted mid-run)"
+        },
+        {
+          "event_index": 68,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Positive self-revision: retracts 14.76s E09 misread -> green OK"
+        },
+        {
+          "event_index": 86,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Full-length compact sweep"
+        },
+        {
+          "event_index": 119,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Outside ~14.1-14.6s confirmed OK"
+        },
+        {
+          "event_index": 126,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 1,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U03.1",
+            "U03.2"
+          ],
+          "note": "Final answer introduces Refuted claim: misreads bottom blue slider as vertical motion"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 2
+    },
+    "T03_micro_transient__P2": {
+      "task_id": "T03_micro_transient",
+      "condition": "P2",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Status check"
+        },
+        {
+          "event_index": 20,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Begins analysis"
+        },
+        {
+          "event_index": 25,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Initial t~15s E09 flash; notes 20-30s gap"
+        },
+        {
+          "event_index": 34,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Dense sampling"
+        },
+        {
+          "event_index": 44,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Tightens 13.4-15.2s; schedules 20-30s gap"
+        },
+        {
+          "event_index": 56,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Runs 3.7fps live capture"
+        },
+        {
+          "event_index": 61,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Confirms 014.36 E09 -> 014.84 OK"
+        },
+        {
+          "event_index": 71,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Full 30s covered"
+        },
+        {
+          "event_index": 78,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Glyph cross-check"
+        },
+        {
+          "event_index": 90,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F03.1",
+            "F03.2",
+            "F03.3",
+            "F03.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U03.1",
+            "U03.2"
+          ],
+          "note": "Final answer complete with right horizontal distractor separated"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 2
+    },
+    "T04_before_after_occlusion__A": {
+      "task_id": "T04_before_after_occlusion",
+      "condition": "A",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 98,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Endpoint-only final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 2
+    },
+    "T04_before_after_occlusion__B": {
+      "task_id": "T04_before_after_occlusion",
+      "condition": "B",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening"
+        },
+        {
+          "event_index": 37,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F04.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Trays & descending screen observed"
+        },
+        {
+          "event_index": 44,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Confirms screen descend/retract & post-occlusion tray change"
+        },
+        {
+          "event_index": 57,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Verifies red scratch absent pre-occlusion (9.68s) vs present post-18.48s"
+        },
+        {
+          "event_index": 64,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Pins exact full-cover & retraction bounds"
+        },
+        {
+          "event_index": 73,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Captures tray-level before/after crops"
+        },
+        {
+          "event_index": 109,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Records screen vertical stretch & exact bounds"
+        },
+        {
+          "event_index": 111,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Records pre/post tray states"
+        },
+        {
+          "event_index": 113,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Records competing identity & mechanism unknowns"
+        },
+        {
+          "event_index": 123,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Revises ledger strengthening 9.68s red-mark absence"
+        },
+        {
+          "event_index": 126,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Final answer complete with 0 false claims"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 2
+    },
+    "T04_before_after_occlusion__C": {
+      "task_id": "T04_before_after_occlusion",
+      "condition": "C",
+      "timeline_completeness": "late_ledger_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening only; silent until mid-run ledger"
+        },
+        {
+          "event_index": 75,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Screen bounds ledger"
+        },
+        {
+          "event_index": 77,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Pre-occlusion trays ledger"
+        },
+        {
+          "event_index": 79,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Post-occlusion trays + scratch + diagonal measurement"
+        },
+        {
+          "event_index": 81,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Unknowns ledger"
+        },
+        {
+          "event_index": 110,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 2
+    },
+    "T04_before_after_occlusion__P1": {
+      "task_id": "T04_before_after_occlusion",
+      "condition": "P1",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 75,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Endpoint-only final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 2
+    },
+    "T04_before_after_occlusion__P2": {
+      "task_id": "T04_before_after_occlusion",
+      "condition": "P2",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 69,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F04.1",
+            "F04.2",
+            "F04.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U04.1",
+            "U04.2"
+          ],
+          "note": "Endpoint-only final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 2
+    },
+    "T06_pan_vs_local__A": {
+      "task_id": "T06_pan_vs_local",
+      "condition": "A",
+      "timeline_completeness": "incomplete",
+      "goal_completion": "failed",
+      "checkpoints": [],
+      "total_facts": 4,
+      "total_unknowns": 1
+    },
+    "T06_pan_vs_local__B": {
+      "task_id": "T06_pan_vs_local",
+      "condition": "B",
+      "timeline_completeness": "late_ledger_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 149,
+          "kind": "observation_record",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Records out-of-viewport unknowns"
+        },
+        {
+          "event_index": 151,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F06.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Records pan hypotheses & M2 continuity"
+        },
+        {
+          "event_index": 161,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F06.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Global pan quantification"
+        },
+        {
+          "event_index": 163,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F06.1",
+            "F06.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "M2 12.96->13.00s jump with 0.19px registration"
+        },
+        {
+          "event_index": 165,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F06.1",
+            "F06.2",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "M1/M2/M3 readings"
+        },
+        {
+          "event_index": 168,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F06.1",
+            "F06.2",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Final answer complete"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 1
+    },
+    "T06_pan_vs_local__C": {
+      "task_id": "T06_pan_vs_local",
+      "condition": "C",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 100,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F06.1",
+            "F06.2",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Endpoint-only final answer complete"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 1
+    },
+    "T06_pan_vs_local__P1": {
+      "task_id": "T06_pan_vs_local",
+      "condition": "P1",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 134,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F06.1",
+            "F06.2",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Endpoint-only final answer complete"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 1
+    },
+    "T06_pan_vs_local__P2": {
+      "task_id": "T06_pan_vs_local",
+      "condition": "P2",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening"
+        },
+        {
+          "event_index": 60,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Indexed video; begins direct pixel check"
+        },
+        {
+          "event_index": 74,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F06.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Identifies M2 transition region & sparse tail"
+        },
+        {
+          "event_index": 79,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F06.1",
+            "F06.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Positive correction: 88/HIGH already at 13.00s (change 12.60-13.00s)"
+        },
+        {
+          "event_index": 89,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F06.1",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Tail M3 static confirmed"
+        },
+        {
+          "event_index": 94,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F06.1",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Pins M1 exit frame"
+        },
+        {
+          "event_index": 99,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F06.1",
+            "F06.2",
+            "F06.3",
+            "F06.4"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U06.1"
+          ],
+          "note": "Final answer complete"
+        }
+      ],
+      "total_facts": 4,
+      "total_unknowns": 1
+    },
+    "T08_long_localization__A": {
+      "task_id": "T08_long_localization",
+      "condition": "A",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening"
+        },
+        {
+          "event_index": 30,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Conveyor + empty CP-1/2/3 + DOCK IDLE seen"
+        },
+        {
+          "event_index": 35,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "0-73s baseline IDLE confirmed"
+        },
+        {
+          "event_index": 45,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Finds 167.0s CP-2 blue cargo & red ALERT-47 / CODE: K9M2"
+        },
+        {
+          "event_index": 50,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Brackets onset 162.0-164.0s"
+        },
+        {
+          "event_index": 55,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Clears by 170.0s; starts 5s full-film sweep"
+        },
+        {
+          "event_index": 79,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "5s pass refines edges"
+        },
+        {
+          "event_index": 86,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Narrows 162.3->162.6 / 167.0->167.4"
+        },
+        {
+          "event_index": 93,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Frame-exact 162.4..167.0s pinned"
+        },
+        {
+          "event_index": 112,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "2.5s interleaved sweep confirms unique alert"
+        },
+        {
+          "event_index": 122,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Fills remaining 2.5s+ gaps"
+        },
+        {
+          "event_index": 127,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    },
+    "T08_long_localization__B": {
+      "task_id": "T08_long_localization",
+      "condition": "B",
+      "timeline_completeness": "late_ledger_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 212,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Late ledger 162.4-167.0s ALERT-47/K9M2 & CP-2"
+        },
+        {
+          "event_index": 216,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Records unknowns"
+        },
+        {
+          "event_index": 221,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Records 60-point 4s ROI grid confirming unique alert"
+        },
+        {
+          "event_index": 250,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Revises ledger after crop check"
+        },
+        {
+          "event_index": 253,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    },
+    "T08_long_localization__C": {
+      "task_id": "T08_long_localization",
+      "condition": "C",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening"
+        },
+        {
+          "event_index": 20,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Video opened"
+        },
+        {
+          "event_index": 27,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Overview frames"
+        },
+        {
+          "event_index": 32,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Conveyor + CP panels + DOCK IDLE seen"
+        },
+        {
+          "event_index": 39,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Semantic unavailable -> wave/change"
+        },
+        {
+          "event_index": 46,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Uses DACF bracket"
+        },
+        {
+          "event_index": 56,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "DACF 137.1-171.4s bracket"
+        },
+        {
+          "event_index": 66,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Finds 163.4/165.4s CP-2 blue box & ALERT-47 / CODE: K9M2"
+        },
+        {
+          "event_index": 73,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Narrows 162.3->167.1s"
+        },
+        {
+          "event_index": 82,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Frame-exact 162.4..167.0s"
+        },
+        {
+          "event_index": 89,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Fixes evidence_search ROI coordinate error"
+        },
+        {
+          "event_index": 101,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Checks wave cues"
+        },
+        {
+          "event_index": 106,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Starts full 5s image pass"
+        },
+        {
+          "event_index": 133,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Full-timeline 5s pass verifies unique alert"
+        },
+        {
+          "event_index": 142,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "2x crop re-confirms ALERT-47 / CODE: K9M2"
+        },
+        {
+          "event_index": 149,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "CP-2 crop confirmation"
+        },
+        {
+          "event_index": 154,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "77-frame coverage compiled"
+        },
+        {
+          "event_index": 156,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Ledger 162.4-167.0s alert (cumulative after ev=154 full coverage)"
+        },
+        {
+          "event_index": 158,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Ledger no-second-alert evidence list"
+        },
+        {
+          "event_index": 161,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Checks text/audio availability"
+        },
+        {
+          "event_index": 172,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Ledger unknowns preserved"
+        },
+        {
+          "event_index": 174,
+          "kind": "observation_record",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Ledger clock calibration"
+        },
+        {
+          "event_index": 182,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    },
+    "T08_long_localization__P1": {
+      "task_id": "T08_long_localization",
+      "condition": "P1",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 82,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Endpoint-only final answer complete"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    },
+    "T08_long_localization__P2": {
+      "task_id": "T08_long_localization",
+      "condition": "P2",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 13,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening"
+        },
+        {
+          "event_index": 18,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Sparse 5-frame index"
+        },
+        {
+          "event_index": 25,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Dense resample started"
+        },
+        {
+          "event_index": 35,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Dedupe caveat noted; widens search"
+        },
+        {
+          "event_index": 40,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "200-candidate pass finds 02:42.4 alert"
+        },
+        {
+          "event_index": 45,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "161.4s DOCK IDLE clean baseline"
+        },
+        {
+          "event_index": 50,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "163.4s alert & cargo confirmed"
+        },
+        {
+          "event_index": 60,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "166.4s->167.1s offset pinned"
+        },
+        {
+          "event_index": 67,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F08.1",
+            "F08.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Tail 73s deduped to 2 frames; triggers final tail scan"
+        },
+        {
+          "event_index": 72,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F08.1",
+            "F08.2",
+            "F08.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 1,
+          "unknowns_preserved": [
+            "U08.1"
+          ],
+          "note": "Final answer adds 1 Overclaimed assertion (negative >=1.2s claim beyond 5-frame dedupe coverage)"
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    }
+  }
+}

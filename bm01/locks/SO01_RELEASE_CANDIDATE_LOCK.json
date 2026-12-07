@@ -1,0 +1,112 @@
+{
+  "benchmark": "VisuReach-BM01",
+  "lock_version": "4.0.0-so01-option2-ready",
+  "updated_at": "2026-12-07T15:15:00+08:00",
+  "policy": {
+    "paid_model_calls_in_prep": 0,
+    "merge_to_main": false,
+    "publish_release": false,
+    "checkpoint01_preserved_immutable": true,
+    "historical_51_runs_immutable": true,
+    "evidenweft_prediloom_algorithms_unmodified": true,
+    "competitor_algorithms_unmodified": true,
+    "causal_replay_no_future_lookahead": true,
+    "pixel_parity_not_equated_to_visual_comprehension": true,
+    "evaluation_protocol_version": "2.0.1-cp01-round2-frozen"
+  },
+  "frozen_checkpoint_01": {
+    "tag": "checkpoint-01-autonomous-observation",
+    "tag_object_sha": "bf8461defe0d948a2e01eb77e353d2fb0a941f1e",
+    "visureach_commit": "2fe76fa319725e721e1aaba15c351603e00504ff",
+    "evidenweft_commit": "3661b42377c85ae2eda134d25758ced35620fd3c",
+    "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+    "installed_entry_frozen": "<LOCAL_VBM01_RUNTIME>/install\\visureach-cr08\\node_modules\\@local\\dsh-video-observer\\index.js"
+  },
+  "release_candidate": {
+    "visureach": {
+      "repo": "https://github.com/AporiFell/dsh-visureach.git",
+      "worktree": "<LOCAL_VBM01_RUNTIME>/cr08_src\\dsh-visureach",
+      "branch": "optimization/so01-observation-economy",
+      "commit": "1925c3ae783ec4454f7282151e43709d72021147",
+      "remote_ref": "refs/heads/optimization/so01-observation-economy",
+      "tarball": "<LOCAL_VBM01_RUNTIME>/install\\visureach-so01\\local-dsh-video-observer-0.7.0-rc.1.tgz",
+      "tarball_sha256": "83c5a62b1e54f2d1a77ec7101e6c912e25c373da80d4f68fd4e978e6ffe1995a",
+      "tarball_bytes": 580429,
+      "installed_entry": "<LOCAL_VBM01_RUNTIME>/install\\visureach-so01\\node_modules\\@local\\dsh-video-observer\\index.js",
+      "demand_scope": "scope",
+      "frame_limit": 0,
+      "disclosure_mode": "dynamic",
+      "background_full_compute": false
+    },
+    "evidenweft": {
+      "repo": "https://github.com/AporiFell/EvidenWeft",
+      "worktree": "<LOCAL_VBM01_RUNTIME>/cr08_src\\EvidenWeft",
+      "branch": "bm01/cr08-win-fix",
+      "commit": "3661b42377c85ae2eda134d25758ced35620fd3c"
+    },
+    "prediloom": {
+      "package": "prediloom==0.4.0rc1",
+      "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+      "venv": "<LOCAL_VBM01_RUNTIME>/cr08-venv\\Scripts\\python.exe"
+    }
+  },
+  "competitors_frozen": {
+    "P1_storyboard": {
+      "package": "dsh-video-storyboard",
+      "version": "0.8.3",
+      "installed_entry": "<LOCAL_VBM01_RUNTIME>/install\\storyboard\\node_modules\\dsh-video-storyboard\\src\\index.js"
+    },
+    "P2_watch_skill": {
+      "package": "watch-skill",
+      "version": "1.4.3",
+      "tag": "core-v1.4.3",
+      "pure_visual_wrapper": "bm01/tools/watch_skill_pure_visual_mcp.py",
+      "allowed_pure_visual_tool_count": 16,
+      "blocked_non_visual_tool_count": 23,
+      "total_upstream_tool_count": 39,
+      "native_source_unmodified": true
+    }
+  },
+  "acceptance_evidence": {
+    "stage1_dsh_verify": "<LOCAL_VBM01_RUNTIME>/so01_accept\\so01_stage1_verify.json",
+    "stage1_task_preflight": "<LOCAL_VBM01_RUNTIME>/so01_accept\\so01_task_preflight.json",
+    "implementation_report": "bm01/SO01_IMPLEMENTATION_REPORT.md",
+    "regression_report": "bm01/SO01_REGRESSION_REPORT.md",
+    "host_acceptance_report": "bm01/SO01_HOST_ACCEPTANCE_REPORT.md",
+    "delivery_parity_report": "bm01/SO01_DELIVERY_PARITY_REPORT.md",
+    "experiment_plan": "bm01/SO01_EXPERIMENT_PLAN.md"
+  },
+  "so01_regression_plan_option2": {
+    "authorized": false,
+    "paid_calls_executed": 0,
+    "runner": "bm01/tools/bm01_so01_runner.py",
+    "runs_dir": "<LOCAL_VBM01_RUNTIME>/runs_so01",
+    "conditions": [
+      "C"
+    ],
+    "tasks": [
+      "T09_real_bottle_flip",
+      "T11_m09_competing_trajectory",
+      "T07a_endpoints_active",
+      "T02_corner_indicator",
+      "T12_m01_open_observation"
+    ],
+    "slot_count": 5,
+    "cp01_c_baseline_verified": {
+      "clean_completions": "5/5",
+      "total_proxy_cny": 2.36,
+      "total_wall_seconds": 1461.454,
+      "total_model_wait_seconds": 1332.937,
+      "total_images": 318,
+      "unique_images": 266,
+      "duplicate_images": 52,
+      "duplicate_rate": 0.1635,
+      "output_tokens": 185237,
+      "total_tokens": 2854691
+    },
+    "recommended_per_run_cap_cny": 0.9,
+    "recommended_t11_cap_cny": 1.1,
+    "recommended_total_cap_cny": 4.0,
+    "diagnostic_only_note": "Single-run before/after diagnostic against frozen CP01-C baseline; never treated as strict causal proof or held-out score."
+  }
+}

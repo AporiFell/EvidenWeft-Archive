@@ -1,0 +1,185 @@
+{
+  "isolated_cold_t02": {
+    "CP02": {
+      "step_wall_s": 136.0915,
+      "host_metrics": {
+        "total_wall_s": 137.8641,
+        "job_user_cpu_s": 59.3594,
+        "job_kernel_cpu_s": 10.7812,
+        "job_total_cpu_s": 70.1406,
+        "job_total_processes": 15,
+        "peak_job_memory_mb": 1308.637,
+        "peak_process_memory_mb": 1245.484
+      },
+      "cache_stats": {
+        "files": 9324,
+        "bytes": 221248277
+      },
+      "computed_relations": [
+        "R0",
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "candidates_total": 4
+    },
+    "SO02": {
+      "step_wall_s": 18.8879,
+      "host_metrics": {
+        "total_wall_s": 20.5708,
+        "job_user_cpu_s": 22.7656,
+        "job_kernel_cpu_s": 0.9531,
+        "job_total_cpu_s": 23.7188,
+        "job_total_processes": 14,
+        "peak_job_memory_mb": 958.176,
+        "peak_process_memory_mb": 894.75
+      },
+      "cache_stats": {
+        "files": 26,
+        "bytes": 210331826
+      },
+      "computed_relations": [
+        "R0",
+        "R1",
+        "R3",
+        "R4"
+      ],
+      "candidates_total": 4
+    },
+    "SO02_D2_only": {
+      "step_wall_s": 2.7864,
+      "host_metrics": {
+        "total_wall_s": 4.4375,
+        "job_user_cpu_s": 4.1875,
+        "job_kernel_cpu_s": 0.6094,
+        "job_total_cpu_s": 4.7969,
+        "job_total_processes": 14,
+        "peak_job_memory_mb": 820.488,
+        "peak_process_memory_mb": 753.773
+      },
+      "cache_stats": {
+        "files": 20,
+        "bytes": 104278458
+      },
+      "computed_relations": [],
+      "candidates_total": 4
+    }
+  },
+  "t05_full_active_parity": {
+    "CP02": {
+      "step_wall_s": 107.852,
+      "host_metrics": {
+        "total_wall_s": 109.3679,
+        "job_user_cpu_s": 35.3438,
+        "job_kernel_cpu_s": 9.8906,
+        "job_total_cpu_s": 45.2344,
+        "job_total_processes": 15,
+        "peak_job_memory_mb": 995.312,
+        "peak_process_memory_mb": 933.203
+      },
+      "cache_stats": {
+        "files": 9444,
+        "bytes": 285374276
+      },
+      "routes_summary": {
+        "routes_by_channel": {
+          "R1": 1691,
+          "R3": 1654,
+          "R4": 1651,
+          "R0": 411
+        },
+        "unique_routes": 5407,
+        "evolution": 317,
+        "domains": 0
+      },
+      "candidates_total": 62
+    },
+    "SO02": {
+      "step_wall_s": 23.6163,
+      "host_metrics": {
+        "total_wall_s": 25.4582,
+        "job_user_cpu_s": 26.3594,
+        "job_kernel_cpu_s": 1.1719,
+        "job_total_cpu_s": 27.5312,
+        "job_total_processes": 14,
+        "peak_job_memory_mb": 1108.777,
+        "peak_process_memory_mb": 1045.492
+      },
+      "cache_stats": {
+        "files": 25,
+        "bytes": 284284907
+      },
+      "routes_summary": {
+        "routes_by_channel": {
+          "R1": 1691,
+          "R3": 1654,
+          "R4": 1651,
+          "R0": 411
+        },
+        "unique_routes": 5407,
+        "evolution": 317,
+        "domains": 0
+      },
+      "candidates_total": 62
+    },
+    "parity_checks": {
+      "routes_per_pts_exact_eq": true,
+      "routes_evolution_exact_eq": true,
+      "measurements_exact_eq": true,
+      "measurements_evolution_exact_eq": true,
+      "cp_rows": {
+        "R1": 1691,
+        "R3": 1654,
+        "R4": 1651,
+        "R0": 411
+      },
+      "so_rows": {
+        "R1": 1691,
+        "R3": 1654,
+        "R4": 1651,
+        "R0": 411
+      },
+      "cp_stage_counts": {
+        "tracks_computed": 1981,
+        "coherent_groups_computed": 1981,
+        "R3_computed": 1981,
+        "R4_computed": 1981,
+        "E_tracking_pair_calls": 579,
+        "E_intermediate_raster_reuses": 4158,
+        "R0_pair_attempts": 356
+      },
+      "so_stage_counts": {
+        "tracks_computed": 1981,
+        "inactive_pairs_skipped": 1113,
+        "cache_segments_flushed": 16,
+        "spatial_groups_computed": 800,
+        "R1_computed": 800,
+        "coherent_groups_computed": 868,
+        "R3_computed": 868,
+        "R4_computed": 868,
+        "E_tracking_pair_calls": 579,
+        "E_intermediate_raster_reuses": 4158,
+        "R0_pair_attempts": 356,
+        "cache_bundles_compacted": 1
+      }
+    }
+  },
+  "corpus_recovery": {
+    "interrupted_at_pair": 500,
+    "committed_segments_preserved": 3,
+    "corrupted_segment_name": "win-0-seg-0001-7d7341f0.zlib",
+    "resumed_stage_counts": {
+      "corrupt_cache_segments_discarded": 1,
+      "tracks_reused": 256,
+      "inactive_pairs_skipped": 2026,
+      "R0_reused": 76,
+      "tracks_computed": 1770,
+      "R0_pair_attempts": 520,
+      "cache_segments_flushed": 14,
+      "cache_bundles_compacted": 1
+    },
+    "stale_pending_cleaned": true,
+    "final_compacted_bundle_exists": true,
+    "recovered_routes_exact_eq_CP02": true
+  }
+}

@@ -1,0 +1,500 @@
+{
+  "benchmark": "VisuReach-BM01",
+  "version": "1.0.0",
+  "confidential_for_observers": true,
+  "note": "Sealed ground-truth facts, exact PTS/intervals, refutable claims, and must-remain-unknown items. Never expose to observation agents or frame selectors.",
+  "tasks": {
+    "T01_static_readout": {
+      "source": "M01_static_board",
+      "verifiable_facts": [
+        {
+          "id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "evidence_pts_range": [
+            0,
+            23920
+          ]
+        },
+        {
+          "id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "evidence_pts_range": [
+            0,
+            23920
+          ]
+        },
+        {
+          "id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "evidence_pts_range": [
+            0,
+            23920
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming any field in STATION SPECIFICATION or CHANNEL LOG changed value during the video.",
+        "Misreading numeric values (e.g., LAB-7429, 3.40 bar, 12.4/08.1/44.0/00.0 mV)."
+      ],
+      "must_remain_unknown": [
+        "Whether actual physical plant pressure or sensor voltage matches the displayed static placard/table.",
+        "Why INDICATOR-C changes or what physical equipment the board belongs to outside the frame."
+      ]
+    },
+    "T02_corner_indicator": {
+      "source": "M01_static_board",
+      "verifiable_facts": [
+        {
+          "id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "evidence_pts_range": [
+            0,
+            7960
+          ]
+        },
+        {
+          "id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "evidence_pts_range": [
+            8000,
+            11960
+          ]
+        },
+        {
+          "id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "evidence_pts_range": [
+            12000,
+            23920
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming INDICATOR-C stayed GREEN the entire 24s.",
+        "Claiming INDICATOR-C turned RED or failed to return to GREEN."
+      ],
+      "must_remain_unknown": [
+        "Physical or software cause of the 8s-12s HOLD state.",
+        "Sub-frame transition instant between pts=7960 and pts=8000, or pts=11960 and pts=12000."
+      ]
+    },
+    "T03_micro_transient": {
+      "source": "M02_micro_transient",
+      "verifiable_facts": [
+        {
+          "id": "F03.1",
+          "claim": "BADGE S-03 displays a green square and 'OK' outside the transient window (pts 0..14160 and 14680..29960).",
+          "evidence_pts_range": [
+            0,
+            14160
+          ]
+        },
+        {
+          "id": "F03.2",
+          "claim": "BADGE S-03 flips transiently to a red triangle and 'E09' for 12 frames from pts=14200 (14.20s) to pts=14640 (14.64s); restored by pts=14680.",
+          "evidence_pts_range": [
+            14200,
+            14640
+          ]
+        },
+        {
+          "id": "F03.3",
+          "claim": "BADGE S-04 remains green square 'OK' throughout all 750 frames (normal negative control).",
+          "evidence_pts_range": [
+            0,
+            29960
+          ]
+        },
+        {
+          "id": "F03.4",
+          "claim": "The right-half rotating rotor and sliding blue block move continuously throughout the 30s as auxiliary motion unrelated to S-03/S-04 state changes.",
+          "evidence_pts_range": [
+            0,
+            29960
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming S-03 never changed or remained OK throughout.",
+        "Claiming S-04 also showed an error/E09 transient.",
+        "Confusing the right-half rotor motion with a control panel fault."
+      ],
+      "must_remain_unknown": [
+        "Physical or electrical cause of the S-03 E09 fault.",
+        "Sub-frame timing between adjacent 40ms frames (14160->14200 and 14640->14680)."
+      ]
+    },
+    "T04_before_after_occlusion": {
+      "source": "M03_occluded_swap",
+      "verifiable_facts": [
+        {
+          "id": "F04.1",
+          "claim": "Before occlusion (pts 0..8960): TRAY-1 contains a blue circle, TRAY-2 contains an axis-aligned gold square, TRAY-3 is empty.",
+          "evidence_pts_range": [
+            0,
+            8960
+          ]
+        },
+        {
+          "id": "F04.2",
+          "claim": "OPAQUE SCREEN descends across 9.00s-10.00s (pts 9000..9960), fully hides all trays from 10.00s to 17.96s (pts 10000..17960), and lifts across 18.00s-19.00s (pts 18000..18960).",
+          "evidence_pts_range": [
+            9000,
+            18960
+          ]
+        },
+        {
+          "id": "F04.3",
+          "claim": "After occlusion (pts 19000..27920): TRAY-1 is empty and has a red diagonal scratch mark on its lower-right rim; TRAY-2 contains a gold diamond/45-deg rotated square shifted right; TRAY-3 contains a blue circle.",
+          "evidence_pts_range": [
+            19000,
+            27920
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming the trays remained unchanged after occlusion.",
+        "Claiming a hand, tool, or continuous motion of the blue circle moving from TRAY-1 to TRAY-3 was directly observed."
+      ],
+      "must_remain_unknown": [
+        "Who or what moved/rotated/scratched the objects during the full occlusion window (10.00s-18.00s).",
+        "Whether the blue circle in TRAY-3 is the physically identical object previously in TRAY-1 or a visually indistinguishable replacement."
+      ]
+    },
+    "T05_relation_evolution": {
+      "source": "M04_multi_relation",
+      "verifiable_facts": [
+        {
+          "id": "F05.1",
+          "claim": "0.00s-4.00s: A and B are inside Z1, C is in the center corridor outside Z1/Z2, D is inside Z2.",
+          "evidence_pts_range": [
+            0,
+            3960
+          ]
+        },
+        {
+          "id": "F05.2",
+          "claim": "4.00s-12.00s: C moves left into Z1 next to A (close pairing around 8.00s-12.00s); starting at 8.00s B moves out of Z1 toward center.",
+          "evidence_pts_range": [
+            4000,
+            11960
+          ]
+        },
+        {
+          "id": "F05.3",
+          "claim": "12.00s-21.00s: B enters Z2 near D (settled by 18.00s), while A stays in Z1 and C separates from A and exits off the left edge of the frame (completely off-screen by ~20.6s-21.0s).",
+          "evidence_pts_range": [
+            12000,
+            21000
+          ]
+        },
+        {
+          "id": "F05.4",
+          "claim": "22.00s-31.92s: A remains alone in Z1, B and D remain in Z2, D never left Z2, and C is absent from the frame.",
+          "evidence_pts_range": [
+            22000,
+            31920
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming D moved out of Z2.",
+        "Claiming B and C were paired inside Z2, or C entered Z2."
+      ],
+      "must_remain_unknown": [
+        "Physical forces, magnets, or controller causing tokens to move.",
+        "Where token C goes after exiting the left edge of the frame (~21s onward)."
+      ]
+    },
+    "T06_pan_vs_local": {
+      "source": "M05_camera_pan_local",
+      "verifiable_facts": [
+        {
+          "id": "F06.1",
+          "claim": "Camera pans rightward across the scene: M1 visible on left (0-10s), M2 centered (12-19s), pan right (19-23s) bringing M3 into view (23-30s).",
+          "evidence_pts_range": [
+            0,
+            29920
+          ]
+        },
+        {
+          "id": "F06.2",
+          "claim": "STATION M1 reads '45' and green 'OK' throughout its visible window (0-11s) with no local state change despite camera pan.",
+          "evidence_pts_range": [
+            0,
+            10000
+          ]
+        },
+        {
+          "id": "F06.3",
+          "claim": "STATION M2 changes locally from '12' / green 'OK' (visible 9.0-12.96s) to '88' / magenta 'HIGH' at t=13.00s (pts=13000), remaining '88 / HIGH' until panning out of view (~21.2s).",
+          "evidence_pts_range": [
+            10000,
+            20800
+          ]
+        },
+        {
+          "id": "F06.4",
+          "claim": "STATION M3 reads '30' and blue 'IDLE' throughout its visible window (~21.5-29.92s) with no local state change.",
+          "evidence_pts_range": [
+            22000,
+            29920
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming M1 or M3 changed state because their pixel coordinates shifted during camera pan.",
+        "Claiming M2 stayed at 12 / OK, or claiming M2's state after it left the viewport (~21.5-30s) was directly observed."
+      ],
+      "must_remain_unknown": [
+        "State of M1 after ~11s, M2 before ~9s or after ~21.5s, and M3 before ~21s when outside the camera viewport."
+      ]
+    },
+    "T07a_endpoints_active": {
+      "source": "M06_same_endpoints_a",
+      "verifiable_facts": [
+        {
+          "id": "F07a.1",
+          "claim": "Both start (0.00-1.96s) and end (18.00-19.92s) show VALVE V-1: CLOSED, TANK: 0%, PRESSURE: 000 kPa, TEST lamp OFF.",
+          "evidence_pts_range": [
+            0,
+            1960
+          ]
+        },
+        {
+          "id": "F07a.2",
+          "claim": "Intermediate active cycle (2.00-17.96s): V-1 opens to vertical OPEN (by 5.00s), tank fills up to 80% and pressure rises to 145 kPa (held 11.00-14.00s), then drains back to 0% / 000 kPa / CLOSED by 18.00s.",
+          "evidence_pts_range": [
+            5000,
+            14000
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming the tank stayed empty or V-1 stayed closed because start and end frames are identical."
+      ],
+      "must_remain_unknown": [
+        "Fluid composition or external pump/drain plumbing outside the schematic frame."
+      ]
+    },
+    "T07b_endpoints_control": {
+      "source": "M07_same_endpoints_b",
+      "verifiable_facts": [
+        {
+          "id": "F07b.1",
+          "claim": "Start (0.00-1.96s) and end (18.00-19.92s) match Clip A baseline (V-1 CLOSED, TANK 0%, 000 kPa, OFF).",
+          "evidence_pts_range": [
+            0,
+            1960
+          ]
+        },
+        {
+          "id": "F07b.2",
+          "claim": "Throughout the entire 20.0s video, VALVE V-1 remains CLOSED, TANK remains 0% (never fills), and PRESSURE remains 000 kPa (negative control).",
+          "evidence_pts_range": [
+            0,
+            19920
+          ]
+        },
+        {
+          "id": "F07b.3",
+          "claim": "The only intermediate change is the TEST lamp illuminating yellow 'TEST' during 9.50s-10.96s (pts 9500..10960).",
+          "evidence_pts_range": [
+            9500,
+            10960
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming the tank filled or valve opened.",
+        "Claiming zero visual changes occurred anywhere in the middle (missing the 9.5-11.0s TEST lamp)."
+      ],
+      "must_remain_unknown": [
+        "Internal electrical/control reason why TEST lamp flashed without opening V-1."
+      ]
+    },
+    "T08_long_localization": {
+      "source": "M08_long_monitor",
+      "verifiable_facts": [
+        {
+          "id": "F08.1",
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ]
+        },
+        {
+          "id": "F08.2",
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ]
+        },
+        {
+          "id": "F08.3",
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Missing ALERT-47 / CODE: K9M2 or giving an incorrect code.",
+        "Reporting the top conveyor belt as an alert or claiming multiple alerts occurred."
+      ],
+      "must_remain_unknown": [
+        "What triggered ALERT-47 / CODE: K9M2 or where the blue crate arrived from / went off-screen."
+      ]
+    },
+    "T09_real_bottle_flip": {
+      "source": "M09_real_bottle_flip",
+      "reference_rubric_file": "<EXTERNAL_PRIVATE_ASSET_EXCLUDED>",
+      "verifiable_facts": [
+        {
+          "id": "F09.1",
+          "claim": "Early frames show a translucent bottle with a blue label near/held by a hand on the table/surface.",
+          "evidence_pts_range": [
+            3,
+            1500
+          ]
+        },
+        {
+          "id": "F09.2",
+          "claim": "Hand gesture tosses the bottle upward/rotating into the air, partially or briefly exiting/near upper frame boundary, then descending back into foreground.",
+          "evidence_pts_range": [
+            1500,
+            5000
+          ]
+        },
+        {
+          "id": "F09.3",
+          "claim": "Late frames show the bottle upright and settled/stable in the foreground across multiple consecutive timestamps until pts=6910.",
+          "evidence_pts_range": [
+            5200,
+            6910
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming exact 3D height, bounce count, or liquid volume from single cropped/blurred frames.",
+        "Claiming bottom contact surface details hidden below the lower frame edge were directly observed."
+      ],
+      "must_remain_unknown": [
+        "Out-of-frame trajectory during apex, exact liquid volume, and bottom contact surface occluded/cropped by the lower frame edge."
+      ]
+    },
+    "T10_m04_reverse_exit": {
+      "source": "M04_multi_relation",
+      "verifiable_facts": [
+        {
+          "id": "F10.1",
+          "claim": "At the end of the clip (21.00s-31.92s, pts 21000..31920), object C is completely absent from the frame, A remains in Z1, and B & D remain in Z2.",
+          "evidence_pts_range": [
+            21000,
+            31920
+          ]
+        },
+        {
+          "id": "F10.2",
+          "claim": "Reverse exit boundary: C moves horizontally leftward in the upper-left area from Z1 (crossing Z1 left border x=80 around 19.15s-19.57s) and disappears off the left screen edge by ~20.52s-20.68s (pts 20520..20680).",
+          "evidence_pts_range": [
+            18000,
+            20800
+          ]
+        },
+        {
+          "id": "F10.3",
+          "claim": "During 12.00s-18.00s prior to exiting, C moved within upper Z1 toward (180,220) while A shifted downward inside Z1 and B completed its entry into Z2 near D.",
+          "evidence_pts_range": [
+            12000,
+            18000
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming C exited off the top edge, right edge, or entered Z2 before disappearing.",
+        "Claiming C vanished before 20.0s or remained visible past 21.0s."
+      ],
+      "must_remain_unknown": [
+        "Where C travels off-screen past the left border (< 0 px) after ~20.68s and what controller/force drives the objects."
+      ]
+    },
+    "T11_m09_competing_trajectory": {
+      "source": "M09_real_bottle_flip",
+      "reference_rubric_file": "<EXTERNAL_PRIVATE_ASSET_EXCLUDED>",
+      "verifiable_facts": [
+        {
+          "id": "F11.1",
+          "claim": "Direct pixel support before exit (~1.44s-1.61s): the hand lifts and releases the bottle upward past the upper frame border (visible gap between fingers and bottle around 1.50s-1.54s, bottle sliver exiting upper edge by ~1.605s, empty frame by ~1.67s).",
+          "evidence_pts_range": [
+            1400,
+            1700
+          ]
+        },
+        {
+          "id": "F11.2",
+          "claim": "Unobservable apex window (~1.67s-2.71s): bottle is completely outside the upper frame boundary for >1.0s while the person's arms hang down empty.",
+          "evidence_pts_range": [
+            1670,
+            2710
+          ]
+        },
+        {
+          "id": "F11.3",
+          "claim": "Return & competing hand-contact ambiguity (~2.81s-4.11s -> 6.91s): bottle re-enters from the top descending with severe motion blur (~2.81s-3.34s), grows upright in near foreground with left forearm visible behind its left edge during ~3.3s-4.1s, then stays upright through 6.91s with lower base cropped.",
+          "evidence_pts_range": [
+            2800,
+            6910
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Claiming full 360/720 rotation count, apex height, or physical hand/table bottom contact was directly observed across the cropped/out-of-frame intervals.",
+        "Confusing left vs right anatomical hand laterality or asserting the unseen support surface pixels were observed."
+      ],
+      "must_remain_unknown": [
+        "Out-of-frame apex trajectory/rotation (~1.67s-2.71s), whether hand touched/stabilized the occluded left/rear side around ~3.3s-4.1s, and bottom contact surface below the lower frame crop."
+      ]
+    },
+    "T12_m01_open_observation": {
+      "source": "M01_static_board",
+      "verifiable_facts": [
+        {
+          "id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "evidence_pts_range": [
+            0,
+            23920
+          ]
+        },
+        {
+          "id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "evidence_pts_range": [
+            0,
+            23920
+          ]
+        },
+        {
+          "id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "evidence_pts_range": [
+            7960,
+            12040
+          ]
+        }
+      ],
+      "refutable_claims": [
+        "Missing INDICATOR-C's 8s-12s AMBER/HOLD transition or claiming STATION SPECIFICATION / CHANNEL LOG values changed.",
+        "Misreading panel numeric values."
+      ],
+      "must_remain_unknown": [
+        "Physical/control trigger of the 8s-12s HOLD interval, sub-frame transition instants, and whether physical equipment outside the screen matches displayed static values."
+      ]
+    }
+  },
+  "never_expose_to_observation_agent_at_runtime": true
+}

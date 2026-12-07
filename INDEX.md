@@ -1,5 +1,24 @@
 # 归档索引
 
+## Checkpoint 03 Candidate · Spatial Demand Execution（`bm01/`）
+
+[BM01 完整研究归档目录](bm01/README.md) 为后续独立研究准备的完整自包含工作区（仅提交至独立归档分支 `checkpoints/checkpoint-03-spatial-demand-candidate`，未合并 `main`，未发布 Release；冻结 Checkpoint 01/02 保持未动）。包含 **56 场真实 Agent 轨迹去标识收据与评阅台账、CR-08 / SO-01 / SO-02 全量性能与 `T02/T12/T07a/T09/T11/T08` 六轨迹离线重放数据、全部 8 段合成可控视频（M01–M08）、七维指标与帕累托前沿、完整复现脚本与缺失/排除说明**。
+
+- **统一候选 Git Tag**：`checkpoint-03-spatial-demand-candidate`
+  - `AporiFell/dsh-visureach` (`optimization/so02-spatial-demand`): `cf8d10e6d72f691f7bfb0802ac5de8922e2ddf3a`（研究交接文档入口位于独立分支 `handoff/so02-codex-research` 的 `docs/research-handoff/`）
+  - `AporiFell/EvidenWeft` (`optimization/so02-spatial-demand`): `dc61f595626f8285dc757536d4e5f46039d4b161`
+  - `AporiFell/PrediLoom` (`fix/pl04-constraint-propagation`): `9e212088c930bce2e02d24ef74dbc337ab0a0726`
+
+| 目录 / 文件 | 内容说明 |
+|---|---|
+| [bm01/PROVENANCE.json](bm01/PROVENANCE.json) & [MANIFEST.json](bm01/MANIFEST.json) | 跨仓锁定提交、171 份公开文件的 SHA-256 与零凭据/零本地路径卫生检验证明 |
+| [bm01/RAW_TO_PUBLIC_MAP.json](bm01/RAW_TO_PUBLIC_MAP.json) & [MISSING_AND_EXCLUDED_MATERIALS.md](bm01/MISSING_AND_EXCLUDED_MATERIALS.md) | 原始实验文件到脱敏公开数据的哈希对应关系，及缺失/排除材料与复现替代方案清单 |
+| [bm01/observations/](bm01/observations) | 56 场真实 Agent 实验（Round 1 20 场、Round 2 B1 10 场、System B2 21 场、SO-01 5 场）去标识逐调用收据与 4 份评阅台账 |
+| [bm01/evaluations/](bm01/evaluations) | 四批七维指标/AUBC/AUBT/帕累托数据集、CR-08 校验、SO-01 验收、`so02_semantic_decomposition_and_cache_audit.json` 与 `so02_trace_replay_comparison.json` |
+| [bm01/reports/](bm01/reports) · [protocols/](bm01/protocols) · [plans/](bm01/plans) · [locks/](bm01/locks) | 含 `SO02_OFFLINE_REPLAY_REPORT.md`、`SO02_SUPPLEMENTARY_PERFORMANCE_AND_CACHE_AUDIT.md`、`SO02_PRODUCT_PERFORMANCE_SUMMARY.md`、`SO02_EXPERIMENT_PLAN.md` 及协议/版本锁 |
+| [bm01/corpus/](bm01/corpus) · [evaluation_sealed/](bm01/evaluation_sealed) | 8 段可控合成视频 (`M01–M08`, `TASK_MANIFEST.public.json`, `MEDIA_PROVENANCE.md`) 及运行隔离评测真值 (`EVALUATION_LOCK.json`) |
+| [bm01/tools/](bm01/tools) & [plots/](bm01/plots) | 可移植复现/分析/绘图/离线重放工具脚本与 SVG 收益/帕累托图 |
+
 ## Checkpoint 02 Candidate · Observation Economy（`checkpoint-02-observation-economy-candidate`）
 
 [Checkpoint 02 Candidate 归档目录](checkpoints/checkpoint-02-observation-economy/README.md) 封存 SO-01 Observation Economy 回归候选版本及全部可公开验收/七维评价数据（仅提交至独立归档分支 `checkpoints/checkpoint-02-observation-economy`，未合并 `main`，未发布 Release；冻结 Checkpoint 01 保持未动）。

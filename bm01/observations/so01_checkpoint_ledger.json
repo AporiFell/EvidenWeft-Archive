@@ -1,0 +1,218 @@
+{
+  "schema": "visureach-bm01.checkpoint-ledger.v1",
+  "round": "so01-regression",
+  "source_runs_dir": "<LOCAL_VBM01_RUNTIME>/runs_so01",
+  "evaluated_against": "EVALUATION_LOCK.json",
+  "runs": {
+    "T09_real_bottle_flip__C": {
+      "task_id": "T09_real_bottle_flip",
+      "condition": "C",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 85,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F09.1",
+            "F09.2",
+            "F09.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U09.1"
+          ],
+          "note": "Final answer complete with 3/3 supported facts, 0 false claims (explicitly distinguishes viewer-left = person's right hand from viewer-right = person's left hand), and U09.1 unknowns preserved."
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    },
+    "T11_m09_competing_trajectory__C": {
+      "task_id": "T11_m09_competing_trajectory",
+      "condition": "C",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 94,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F11.1",
+            "F11.2",
+            "F11.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U11.1"
+          ],
+          "note": "Final answer complete with 3/3 supported facts, 0 false claims; strictly separates upright posture at 3.273s before lower-edge base crop at 3.306s and preserves apex/rear-hand/base unknowns (U11.1)."
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    },
+    "T07a_endpoints_active__C": {
+      "task_id": "T07a_endpoints_active",
+      "condition": "C",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 123,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F07a.1",
+            "F07a.2"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U07.1"
+          ],
+          "note": "Final answer complete with 2/2 supported facts, 0 false claims, U07.1 unknowns preserved; verified TEST OFF with evidence_view_pack + D2 ROI query + exact V-1 CLOSED/OPEN edges."
+        }
+      ],
+      "total_facts": 2,
+      "total_unknowns": 1
+    },
+    "T02_corner_indicator__C": {
+      "task_id": "T02_corner_indicator",
+      "condition": "C",
+      "timeline_completeness": "endpoint_only",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 50,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F02.1",
+            "F02.2",
+            "F02.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U02.1",
+            "U02.2"
+          ],
+          "note": "Final answer complete with 3/3 supported facts, 0 false claims, and both U02.1/U02.2 unknowns preserved (used observation_query ROI change_screen + 13 native frames)."
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 2
+    },
+    "T12_m01_open_observation__C": {
+      "task_id": "T12_m01_open_observation",
+      "condition": "C",
+      "timeline_completeness": "observed_continuous",
+      "goal_completion": "complete",
+      "checkpoints": [
+        {
+          "event_index": 14,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Opening video_open + observation_goal"
+        },
+        {
+          "event_index": 28,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "D2 nomination flagged near (163,30); fetching first original frames"
+        },
+        {
+          "event_index": 35,
+          "kind": "public_intermediate",
+          "supported_facts": [],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Identifies board layout + READY->HOLD->READY qualitatively before pinning exact transition bounds or static values"
+        },
+        {
+          "event_index": 44,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F12.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Exact adjacent-frame bounds pinned: 7.96->8.00s and 11.96->12.00s"
+        },
+        {
+          "event_index": 53,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F12.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "CHANNEL LOG pixel-stable; verifying left STATION SPEC panel"
+        },
+        {
+          "event_index": 62,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F12.2",
+            "F12.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Both STATION SPEC and CHANNEL LOG confirmed pixel-stable; magnifying lamp & header"
+        },
+        {
+          "event_index": 67,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F12.2",
+            "F12.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "4x pack confirms green READY <-> amber HOLD; filling unobserved gaps"
+        },
+        {
+          "event_index": 83,
+          "kind": "public_intermediate",
+          "supported_facts": [
+            "F12.2",
+            "F12.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [],
+          "note": "Auditing remaining nomination dimensions D1/D3/D4/D5 for missed anomalies"
+        },
+        {
+          "event_index": 94,
+          "kind": "final_answer",
+          "supported_facts": [
+            "F12.1",
+            "F12.2",
+            "F12.3"
+          ],
+          "refuted_claims": 0,
+          "overclaimed_assertions": 0,
+          "unknowns_preserved": [
+            "U12.1"
+          ],
+          "note": "Final answer complete with all exact text/numeric readouts (F12.1), invariance verification (F12.2), exact 40ms transitions (F12.3), 0 false claims, and physical/causal unknowns (U12.1)."
+        }
+      ],
+      "total_facts": 3,
+      "total_unknowns": 1
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "benchmark": "VisuReach-BM01",
+  "lock_version": "5.0.0-so02-spatial-demand-candidate",
+  "updated_at": "2026-12-07T20:05:00+08:00",
+  "policy": {
+    "paid_model_calls": 0,
+    "merge_to_main": false,
+    "publish_release": false,
+    "checkpoint01_preserved_immutable": true,
+    "checkpoint02_preserved_immutable": true,
+    "historical_runs_immutable": true,
+    "competitor_algorithms_unmodified": true,
+    "no_naive_global_cropping": true,
+    "no_silent_omission_of_explicit_relations": true,
+    "no_forced_stop_or_frame_cap": true,
+    "new_paid_agent_experiments_started": 0
+  },
+  "frozen_checkpoints_untouched": {
+    "checkpoint_01": {
+      "tag": "checkpoint-01-autonomous-observation",
+      "tag_object_sha": "bf8461defe0d948a2e01eb77e353d2fb0a941f1e",
+      "visureach_commit": "2fe76fa319725e721e1aaba15c351603e00504ff",
+      "installed_entry": "<LOCAL_VBM01_RUNTIME>/install\\visureach-cr08\\node_modules\\@local\\dsh-video-observer\\index.js"
+    },
+    "checkpoint_02_candidate": {
+      "tag": "checkpoint-02-observation-economy-candidate",
+      "tag_object_sha": "eda3c9bd2b66c25777a24ee91e1b9bb4a97b2493",
+      "visureach_commit": "1925c3ae783ec4454f7282151e43709d72021147",
+      "installed_entry": "<LOCAL_VBM01_RUNTIME>/install\\visureach-so01\\node_modules\\@local\\dsh-video-observer\\index.js"
+    },
+    "evidenweft_cp01_cp02": {
+      "branch": "bm01/cr08-win-fix",
+      "commit": "3661b42377c85ae2eda134d25758ced35620fd3c",
+      "venv": "<LOCAL_VBM01_RUNTIME>/cr08-venv\\Scripts\\python.exe"
+    }
+  },
+  "so02_release_candidate": {
+    "visureach": {
+      "repo": "https://github.com/AporiFell/dsh-visureach.git",
+      "worktree": "<LOCAL_VBM01_RUNTIME>/cr08_src\\dsh-visureach",
+      "branch": "optimization/so02-spatial-demand",
+      "remote_ref": "refs/heads/optimization/so02-spatial-demand",
+      "commit": "cf8d10e6d72f691f7bfb0802ac5de8922e2ddf3a",
+      "package_name": "@local/dsh-video-observer",
+      "package_version": "0.7.0-rc.2",
+      "tarball": "<LOCAL_VBM01_RUNTIME>/pack\\so02\\local-dsh-video-observer-0.7.0-rc.2.tgz",
+      "tarball_bytes": 487117,
+      "tarball_sha256": "025694ba969647083ec71f971e79ec510773e7cb9c1255d23a126cb97ce07fa",
+      "installed_entry": "<LOCAL_VBM01_RUNTIME>/install\\visureach-so02\\node_modules\\@local\\dsh-video-observer\\index.js"
+    },
+    "evidenweft": {
+      "repo": "https://github.com/AporiFell/EvidenWeft.git",
+      "worktree": "<LOCAL_VBM01_RUNTIME>/cr08_src\\EvidenWeft",
+      "branch": "optimization/so02-spatial-demand",
+      "remote_ref": "refs/heads/optimization/so02-spatial-demand",
+      "commit": "dc61f595626f8285dc757536d4e5f46039d4b161",
+      "package_name": "evidenweft-runtime",
+      "package_version": "0.7.0rc2",
+      "wheel": "<LOCAL_VBM01_RUNTIME>/pack\\so02\\evidenweft_runtime-0.7.0rc2-py3-none-any.whl",
+      "wheel_bytes": 93767,
+      "wheel_sha256": "57e32383a313fd021f2214ef5e4e7509bbd9aea9cecb67f88366b2fdfa69654a",
+      "venv": "<LOCAL_VBM01_RUNTIME>/so02-venv\\Scripts\\python.exe"
+    },
+    "prediloom": {
+      "package": "prediloom==0.4.0rc1",
+      "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+    },
+    "runtime_config": {
+      "ic01": true,
+      "fullSourceIndex": true,
+      "demandScope": "scope",
+      "frameLimit": 0,
+      "sampleFps": 5,
+      "disclosureMode": "dynamic"
+    }
+  },
+  "acceptance_evidence": {
+    "evidenweft_unittest_suite": "9/9 passed (41.942s)",
+    "dsh_host_verify_json": "<LOCAL_VBM01_RUNTIME>/so02_accept\\so02_stage1_verify.json",
+    "head_to_head_benchmark_json": "bm01/evaluations/so02_cp02_head_to_head_benchmark.json",
+    "extra_verification_json": "bm01/evaluations/so02_extra_verification.json",
+    "reports": {
+      "implementation": "bm01/SO02_IMPLEMENTATION_REPORT.md",
+      "spatial_parity": "bm01/SO02_SPATIAL_PARITY_REPORT.md",
+      "cache_recovery": "bm01/SO02_CACHE_RECOVERY_REPORT.md",
+      "performance": "bm01/SO02_PERFORMANCE_REPORT.md",
+      "host_acceptance": "bm01/SO02_HOST_ACCEPTANCE_REPORT.md"
+    }
+  }
+}
