@@ -1,5 +1,24 @@
 # 归档索引
 
+## Checkpoint 02 Candidate · Observation Economy（`checkpoint-02-observation-economy-candidate`）
+
+[Checkpoint 02 Candidate 归档目录](checkpoints/checkpoint-02-observation-economy/README.md) 封存 SO-01 Observation Economy 回归候选版本及全部可公开验收/七维评价数据（仅提交至独立归档分支 `checkpoints/checkpoint-02-observation-economy`，未合并 `main`，未发布 Release；冻结 Checkpoint 01 保持未动）。
+
+- **候选 Git Tag**：`checkpoint-02-observation-economy-candidate`
+  - `AporiFell/dsh-visureach` (`optimization/so01-observation-economy`): `1925c3ae783ec4454f7282151e43709d72021147`（Tag 对象 `eda3c9bd2b66c25777a24ee91e1b9bb4a97b2493`，Apache-2.0）
+  - `AporiFell/EvidenWeft` (`bm01/cr08-win-fix`): `3661b42377c85ae2eda134d25758ced35620fd3c`（沿用 `checkpoint-01-autonomous-observation`，Apache-2.0）
+  - `AporiFell/PrediLoom` (`fix/pl04-constraint-propagation`): `9e212088c930bce2e02d24ef74dbc337ab0a0726`（沿用 `checkpoint-01-autonomous-observation`，MIT）
+
+| 目录 / 文件 | 内容说明 |
+|---|---|
+| [PROVENANCE.json](checkpoints/checkpoint-02-observation-economy/PROVENANCE.json) | 锁定仓库提交、候选 Tag、基线 Checkpoint 01 引用与排除声明 |
+| [MANIFEST.json](checkpoints/checkpoint-02-observation-economy/MANIFEST.json) | Checkpoint 02 全部 65 个已脱敏公开文件的逐文件字节数、SHA-256 与卫生零命中证明 |
+| [reports/](checkpoints/checkpoint-02-observation-economy/reports) | 20 份 SO-01 设计/实现/验收/实验报告、Round 2/System B2 诊断报告、版本锁与 `RUN_INDEX.md` |
+| [evaluations/](checkpoints/checkpoint-02-observation-economy/evaluations) | Stage 1 DSH 验收、Preflight、`SO01_RUN_SUMMARY.json`、七维指标报告、同任务对照及 SVG 图表 |
+| [observations/](checkpoints/checkpoint-02-observation-economy/observations) | SO-01 五场真实回归去标识结构化收据 (`so01_receipts_sanitized.json`) 与 CP01 对照诊断 |
+| [provenance/](checkpoints/checkpoint-02-observation-economy/provenance) | 公开合成语料元数据与不含真值答案的任务清单 |
+| [tools/](checkpoints/checkpoint-02-observation-economy/tools) | 10 份已脱敏与语法验证通过的 BM01/SO-01 指标分析、绘图、DSH 探针与复现脚本 |
+
 ## Checkpoint 01 · Autonomous Observation（`checkpoint-01-autonomous-observation`）
 
 [Checkpoint 01 归档目录](checkpoints/checkpoint-01-autonomous-observation/README.md) 封存 CR-08 按能力、真实支持域及共享根计算架构在 Windows/DSH 宿主上的集成与 Benchmark 验收检查点（仅提交至独立归档分支 `checkpoints/checkpoint-01-autonomous-observation`，未合并 `main`，未发布 Release）。

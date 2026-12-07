@@ -1,0 +1,64 @@
+{
+  "checkpoint": "checkpoint-02-observation-economy-candidate",
+  "title": "Checkpoint 02 Candidate: SO-01 Observation Economy",
+  "sealed_at": "2026-12-07",
+  "candidate_git_tag": "checkpoint-02-observation-economy-candidate",
+  "base_checkpoint_01": {
+    "tag": "checkpoint-01-autonomous-observation",
+    "visureach_commit": "2fe76fa319725e721e1aaba15c351603e00504ff",
+    "evidenweft_commit": "3661b42377c85ae2eda134d25758ced35620fd3c",
+    "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+  },
+  "repositories": {
+    "dsh-visureach": {
+      "url": "https://github.com/AporiFell/dsh-visureach",
+      "branch": "optimization/so01-observation-economy",
+      "commit": "1925c3ae783ec4454f7282151e43709d72021147",
+      "tag": "checkpoint-02-observation-economy-candidate",
+      "license": "Apache-2.0",
+      "role": "SO-01 Observation Economy: evidence_view_pack, observation_query, delivery_request snap/reuse, batch dedup, multi-layer observation_coverage"
+    },
+    "EvidenWeft": {
+      "url": "https://github.com/AporiFell/EvidenWeft",
+      "branch": "bm01/cr08-win-fix",
+      "commit": "3661b42377c85ae2eda134d25758ced35620fd3c",
+      "tag": "checkpoint-01-autonomous-observation",
+      "license": "Apache-2.0",
+      "role": "Unmodified frozen source-support runtime from Checkpoint 01"
+    },
+    "PrediLoom": {
+      "url": "https://github.com/AporiFell/PrediLoom",
+      "branch": "fix/pl04-constraint-propagation",
+      "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+      "tag": "checkpoint-01-autonomous-observation",
+      "license": "MIT",
+      "role": "Unmodified frozen PL-04 measurement weights from Checkpoint 01"
+    }
+  },
+  "regression_summary": {
+    "tasks": [
+      "T09_real_bottle_flip",
+      "T11_m09_competing_trajectory",
+      "T07a_endpoints_active",
+      "T02_corner_indicator",
+      "T12_m01_open_observation"
+    ],
+    "clean_completions": "5/5",
+    "total_proxy_cny": 1.7039,
+    "budget_cap_cny": 4.0,
+    "paid_review_calls": 0
+  },
+  "archive_policy": {
+    "license": "Apache-2.0",
+    "main_merged": false,
+    "release_published": false,
+    "paid_model_calls_in_sealing": 0,
+    "exclusions": [
+      "account credentials, API keys, wallet/session/account identifiers, profile.yml, dispatch.json",
+      "private media binaries, PNG/JPEG attachments, and third-party webm/mp4 assets",
+      "unreleased held-out evaluation keys and answer truth (EVALUATION_LOCK.json, generate_corpus.py, verify_corpus_integrity.py, MODEL_ISOLATION*)",
+      "raw model prompts, reasoning payloads, and full LLM answers",
+      "large rebuildable caches, virtualenvs, node_modules, wheels, tarballs, and raw JSONL transcripts"
+    ]
+  }
+}
