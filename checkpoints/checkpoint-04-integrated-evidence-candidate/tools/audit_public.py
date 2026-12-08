@@ -30,7 +30,7 @@ def main():
         if not path.is_file() or "__pycache__" in path.parts:
             continue
         rel = path.relative_to(ROOT).as_posix()
-        if path.suffix in {".md", ".json", ".py", ".mjs", ".log"}:
+        if path.suffix in {".md", ".json", ".py", ".mjs", ".log", ".gitattributes"} or path.name == ".gitattributes":
             # The audit's own patterns are definitions, not credentials.
             if path.name != "audit_public.py":
                 check(rel, path.read_bytes())
