@@ -11,3 +11,4 @@ This directory provides a complete, self-contained archive of **VisuReach-BM01**
 - `evaluation_sealed/`: Path-sanitized `EVALUATION_LOCK.json` (`never_expose_to_observation_agent_at_runtime: true`) enabling deterministic re-execution of `analyze_bm01.py`.
 - `tools/`: Portable runners, statistical analyzers, plotters, regression tests, and offline trace replay harnesses.
 - `RAW_TO_PUBLIC_MAP.json` & `MISSING_AND_EXCLUDED_MATERIALS.md`: Complete SHA-256 lineage and exclusion accounting.
+- `research/isi-integration/`: [ISI-01/02 integrated candidate](research/isi-integration/README.md), Windows SDK acceptance, complete-product offline replay and the pending paid-experiment plan. The frozen checkpoint remains available at its original commit.

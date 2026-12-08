@@ -10,6 +10,23 @@
 
 独立研究分支汇集冻结候选、清洗收据的零模型调用复跑、确定性试验与触发器原型。原有 BM01 归档基线由固定提交引用。
 
+## Checkpoint 04 Candidate · ISI-01/02 Integrated Evidence
+
+[Checkpoint 04 归档目录](checkpoints/checkpoint-04-integrated-evidence-candidate/README.md) 封存 ISI-01/02 完整产品集成候选：工程集成、Windows DSH SDK `0.2.0-rc.2` 宿主验收 **9/9**、六条历史轨迹离线重放与零付费预检均已完成，状态 **`ready_for_approval`**。仅提交至独立归档分支 `integration/isi-01-02-candidate`，未合并 `main`，未发布 Release；冻结 Checkpoint 01/02/03 保持未动。真实 Agent 实验尚未执行，付费模型调用为 **0**。
+
+- **候选版本锁**：[ISI_RELEASE_CANDIDATE_LOCK.json](checkpoints/checkpoint-04-integrated-evidence-candidate/locks/ISI_RELEASE_CANDIDATE_LOCK.json)
+  - `AporiFell/dsh-visureach` (`integration/isi-01-02-rc`): `6466eebe6b618598b6e1a8c33a34f2d33ed62dbe`
+  - `AporiFell/EvidenWeft` (`integration/isi-01-02-candidate`): `323df669bb806984e18c25b3a75756504d646491`
+  - `AporiFell/PrediLoom` (`integration/isi-01-02-candidate`): `9e212088c930bce2e02d24ef74dbc337ab0a0726`
+
+| 目录 | 内容说明 |
+|---|---|
+| [reports/](checkpoints/checkpoint-04-integrated-evidence-candidate/reports) | 六份交付文档：集成、宿主验收、语义回归、完整产品性能、真实 Agent 实验计划、版本锁 |
+| [locks/](checkpoints/checkpoint-04-integrated-evidence-candidate/locks) | 候选版本锁（提交、安装包 SHA-256、依赖、SDK 身份、运行配置、预检证据与风险） |
+| [measurements/](checkpoints/checkpoint-04-integrated-evidence-candidate/measurements) | 公开审查通过的原始测量：SDK 宿主验收、MCP 合同、投影控制、六轨迹重放、缓存/PAK 完整性、零付费预检 |
+| [tools/](checkpoints/checkpoint-04-integrated-evidence-candidate/tools) | Windows 验收、重放、发布与预检工具 |
+| [artifacts/](checkpoints/checkpoint-04-integrated-evidence-candidate/artifacts) | 可公开的 PrediLoom 安装包（MIT）；VisuReach/EvidenWeft 验收包含本机绝对路径，扣留本地 |
+
 ## Checkpoint 03 Candidate · Spatial Demand Execution（`bm01/`）
 
 [BM01 完整研究归档目录](bm01/README.md) 为后续独立研究准备的完整自包含工作区（仅提交至独立归档分支 `checkpoints/checkpoint-03-spatial-demand-candidate`，未合并 `main`，未发布 Release；冻结 Checkpoint 01/02 保持未动）。包含 **56 场真实 Agent 轨迹去标识收据与评阅台账、CR-08 / SO-01 / SO-02 全量性能与 `T02/T12/T07a/T09/T11/T08` 六轨迹离线重放数据、全部 8 段合成可控视频（M01–M08）、七维指标与帕累托前沿、完整复现脚本与缺失/排除说明**。

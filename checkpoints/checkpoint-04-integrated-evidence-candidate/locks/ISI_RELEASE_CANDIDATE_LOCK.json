@@ -1,0 +1,186 @@
+{
+  "lock_version": "1.0.0-isi-01-02-candidate",
+  "status": "ready_for_approval",
+  "paid_model_calls": 0,
+  "repositories": {
+    "visureach": {
+      "repository": "https://github.com/AporiFell/dsh-visureach",
+      "branch": "integration/isi-01-02-rc",
+      "commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+      "prototype_parent": "b7db8bb842ba49e915b7f39585f8be0551b5336f",
+      "cp03": "cf8d10e6d72f691f7bfb0802ac5de8922e2ddf3a"
+    },
+    "evidenweft": {
+      "repository": "https://github.com/AporiFell/EvidenWeft",
+      "branch": "integration/isi-01-02-candidate",
+      "commit": "323df669bb806984e18c25b3a75756504d646491",
+      "prototype_parent": "99541c4699c34150ff4d02961aa16874b44f88a3",
+      "cp03": "dc61f595626f8285dc757536d4e5f46039d4b161"
+    },
+    "prediloom": {
+      "repository": "https://github.com/AporiFell/PrediLoom",
+      "branch": "integration/isi-01-02-candidate",
+      "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+    },
+    "archive_base": "e2cba2c9163fe9f2c27cde8796b66be967d76585"
+  },
+  "artifacts": {
+    "visureach": {
+      "name": "local-dsh-video-observer-0.7.0-rc.3.tgz",
+      "version": "0.7.0-rc.3",
+      "sha256": "e44ecdcdcd8b1dcf57a4f68c44ae2dcfaf94d3579eb26ba5ae32b6478c4c3d66"
+    },
+    "evidenweft": {
+      "name": "evidenweft_runtime-0.7.0rc3-py3-none-any.whl",
+      "version": "0.7.0rc3",
+      "sha256": "11555c6321a99e096491e4e30d62b0b068cd896ff3dd075ef38ed26813d3ffc5"
+    },
+    "prediloom": {
+      "name": "prediloom-0.4.0rc1-py3-none-any.whl",
+      "version": "0.4.0rc1",
+      "sha256": "4c94947e993976c902f5d042b2691cc2ff1fab55b47451f643fd401e37989c4c"
+    }
+  },
+  "runtime_versions": {
+    "python": "3.14.5",
+    "numpy": "2.5.5",
+    "opencv": "5.0.0",
+    "opencv_python_headless": "5.0.0.93",
+    "pillow": "13.0.0",
+    "node": "v24.19.0",
+    "sdk_host_node": "v24.21.0",
+    "dsh_sdk": "0.2.0-rc.2",
+    "cordis": "4.0.4",
+    "ffmpeg": "ffmpeg version 9.0.2-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffprobe": "ffprobe version 9.0.2-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+  },
+  "host_binaries": {
+    "node": {
+      "sha256": "ba4e6d110e8c1592a1ecd390f6b05f3da124b13871a5be62b341a07a853c6c32"
+    },
+    "cli": {
+      "sha256": "1a03dee18683483ff6a1b27b2a1e650230da6bcca9a0f55f7d81b3308c3f307f"
+    },
+    "ffmpeg": {
+      "sha256": "589e50b766d251afdf181dd664d40bd94407e200b019989fd7468c7d118a28d0"
+    },
+    "ffprobe": {
+      "sha256": "02264dfa4f56baaa31e443ece8aa16d397f6b008200e7fd184d22b9009e75fd3"
+    }
+  },
+  "host_packages": {
+    "dsh": {
+      "version": "0.2.0-rc.2",
+      "manifest_sha256": "0a85203e3e907dd2e3bec34324a2494758ca6cdee234b07090a7c8df0b11acac"
+    },
+    "dsh-sdk-app": {
+      "version": "0.2.0-rc.2",
+      "manifest_sha256": "cb169720b9fc61ee0384f79f4206792fdd974c31d00e9dea2da5ac47b28c73b8"
+    },
+    "dsh-sdk-jsonrpc-server": {
+      "version": "0.2.0-rc.2",
+      "manifest_sha256": "68f45f66415caaf20995bb6f22629eba07eea093ee639f26853aed94e6be49ce"
+    },
+    "dsh-tools": {
+      "version": "0.2.0-rc.2",
+      "manifest_sha256": "fa34d96a62f4b40ee3add8e23dab87e50379781e04faeaceeddd084c258435af"
+    },
+    "dsh-scope": {
+      "version": "0.2.0-rc.2",
+      "manifest_sha256": "5e7472b2722d3badae17e01da000138ac8af77396f05bc21e5621049ac9eaa48"
+    },
+    "cordis": {
+      "version": "4.0.4",
+      "manifest_sha256": "41c9dee4715a89ef94f227384460c8445857c8faf33493eb545604a948828649"
+    },
+    "dsh-llm-deepseek-account": {
+      "version": "0.2.0-rc.2",
+      "manifest_sha256": "4017e2b8498b6ebba2bee1681c2e3449ce18f463505cec2ea09157dc56baa607"
+    }
+  },
+  "agent_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "candidate_configuration": {
+    "ic01": true,
+    "fullSourceIndex": true,
+    "demandScope": "scope",
+    "frameLimit": 0,
+    "sampleFps": 5,
+    "purposeGate": true,
+    "disclosureMode": "dynamic",
+    "experimentCondition": "C",
+    "isi02FeatureStorage": "zlib",
+    "isi02LazyTriggerRasters": true
+  },
+  "acceptance_evidence": {
+    "integration_report": "ISI_INTEGRATION_REPORT.md",
+    "host_report": "ISI_HOST_ACCEPTANCE_REPORT.md",
+    "semantic_report": "ISI_SEMANTIC_REGRESSION_REPORT.md",
+    "performance_report": "ISI_PRODUCT_PERFORMANCE_REPORT.md",
+    "experiment_plan": "ISI_AGENT_EXPERIMENT_PLAN.md"
+  },
+  "status_history": [
+    {
+      "status": "validation_in_progress",
+      "since": "2026-12-08T21:08+08:00",
+      "note": "engineering integration, Windows SDK 9/9 acceptance, six-trace replay"
+    },
+    {
+      "status": "ready_for_approval",
+      "since": "2026-12-08T22:20+08:00",
+      "note": "close-out verification: zero-cost precheck passed on final packages; no paid model calls; pending explicit user budget approval"
+    }
+  ],
+  "checkpoint": "checkpoint-04-integrated-evidence-candidate",
+  "precheck": {
+    "tool": "tools/agent_experiment_runner.py",
+    "paid_model_calls": 0,
+    "verified_package_files": {
+      "visureach": 207,
+      "evidenweft": 25,
+      "prediloom": 11
+    },
+    "install_entry": "candidate install containing package SHA-256 e44ecdcdcd8b1dcf57a4f68c44ae2dcfaf94d3579eb26ba5ae32b6478c4c3d66",
+    "python": "3.14.5",
+    "numpy": "2.5.5",
+    "opencv": "5.0.0",
+    "pillow": "13.0.0",
+    "package_versions": {
+      "evidenweft_runtime": "0.7.0rc3",
+      "prediloom": "0.4.0rc1"
+    },
+    "source_sha256": {
+      "M01_static_board": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1",
+      "M08_long_monitor": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799"
+    },
+    "tasks": [
+      "T02_corner_indicator",
+      "T12_m01_open_observation",
+      "T08_long_localization"
+    ],
+    "budget_guard": "post-step proxy, not a provider-enforced hard limit",
+    "runs_dir": "isolated new directory (empty before run; no historical run dir reused)",
+    "scoring_lock": "bm01/evaluation_sealed/EVALUATION_LOCK.json sha256 55956f38ad22703737d172607278c5e86fc1525d8ba0f6612e52079e9aec2e92",
+    "model_route": "deepseek-account / deepseek-flash / reasoningEffort=max / maxTokens=32768",
+    "evidence": "measurements/agent_preflight_checkpoint04.json",
+    "measurement_provenance": "results/windows_sdk_replay_checkpoint04.json is the final-package (commit 6466eeb) replay; results/windows_sdk_replay.json is byte-identical to the pre-fallback-fix exploratory run and is the source of the numbers in ISI_PRODUCT_PERFORMANCE_REPORT.md",
+    "final_package_replay": "measurements/windows_sdk_replay_checkpoint04.json"
+  },
+  "open_risks": [
+    "budget guard is a post-step proxy; an in-flight aborted request can overshoot the reserve (theoretical single-step order ~CNY 0.56)",
+    "PAK equal-length corruption is not detectable per frame; storage refactor explicitly out of scope",
+    "VisuReach and EvidenWeft acceptance packages contain inherited local absolute paths and are withheld from public archiving",
+    "all performance numbers are single paired offline replays, not real Agent end-to-end measurements"
+  ],
+  "checkpoint_paths": {
+    "reports": "reports/",
+    "lock": "locks/ISI_RELEASE_CANDIDATE_LOCK.json",
+    "measurements": "measurements/",
+    "tools": "tools/",
+    "artifacts": "artifacts/"
+  }
+}

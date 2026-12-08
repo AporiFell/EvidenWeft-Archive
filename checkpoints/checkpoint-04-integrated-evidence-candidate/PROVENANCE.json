@@ -1,0 +1,80 @@
+{
+  "checkpoint": "checkpoint-04-integrated-evidence-candidate",
+  "title": "Checkpoint 04 Candidate: ISI-01/02 Integrated Evidence Candidate",
+  "sealed_at": "2026-12-08",
+  "status": "ready_for_approval",
+  "paid_model_calls": 0,
+  "real_agent_experiments_run": 0,
+  "merged_to_main": false,
+  "github_release_published": false,
+  "repositories": {
+    "dsh-visureach": {
+      "url": "https://github.com/AporiFell/dsh-visureach",
+      "branch": "integration/isi-01-02-rc",
+      "commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+      "working_branch": "integration/isi-01-02-candidate",
+      "working_commit": "c1bb9fbb11ba786ea15102dd2152fe7339584bac",
+      "tree": "4360846c41b3fbbaf839786045c5e784185e417e",
+      "license": "Apache-2.0"
+    },
+    "EvidenWeft": {
+      "url": "https://github.com/AporiFell/EvidenWeft",
+      "branch": "integration/isi-01-02-candidate",
+      "commit": "323df669bb806984e18c25b3a75756504d646491",
+      "license": "Apache-2.0"
+    },
+    "PrediLoom": {
+      "url": "https://github.com/AporiFell/PrediLoom",
+      "branch": "integration/isi-01-02-candidate",
+      "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+      "license": "MIT"
+    }
+  },
+  "artifacts": {
+    "visureach": {
+      "name": "local-dsh-video-observer-0.7.0-rc.3.tgz",
+      "version": "0.7.0-rc.3",
+      "sha256": "e44ecdcdcd8b1dcf57a4f68c44ae2dcfaf94d3579eb26ba5ae32b6478c4c3d66",
+      "public": false,
+      "withheld_reason": "inherited local absolute paths in acceptance package"
+    },
+    "evidenweft": {
+      "name": "evidenweft_runtime-0.7.0rc3-py3-none-any.whl",
+      "version": "0.7.0rc3",
+      "sha256": "11555c6321a99e096491e4e30d62b0b068cd896ff3dd075ef38ed26813d3ffc5",
+      "public": false,
+      "withheld_reason": "inherited local absolute paths in acceptance package"
+    },
+    "prediloom": {
+      "name": "prediloom-0.4.0rc1-py3-none-any.whl",
+      "version": "0.4.0rc1",
+      "sha256": "4c94947e993976c902f5d042b2691cc2ff1fab55b47451f643fd401e37989c4c",
+      "public": true
+    }
+  },
+  "acceptance_summary": {
+    "windows_sdk_host_acceptance": "9/9 passed, provider intercepted, paid_model_requests=0",
+    "evidenweft_deterministic_tests": "9/9",
+    "window_feature_reliability_tests": "2/2",
+    "prediloom_tests": "39/39",
+    "node_e2e": "passed",
+    "corpus": "9/9 source SHA-256, 13 tasks, M06/M07 endpoint identity",
+    "six_trace_replay": "CP03 vs candidate, 6 traces, 136 calls per arm, provider intercepted",
+    "precheck": "zero-cost preflight passed on final packages (tools/agent_experiment_runner.py)"
+  },
+  "residual_risks": [
+    "PAK equal-length corruption is not detectable per frame (results/pak_integrity.json); storage refactor out of scope",
+    "budget guard is a post-step proxy; in-flight aborted request can overshoot the reserve",
+    "performance data are single paired offline replays, not real Agent end-to-end measurements",
+    "VisuReach/EvidenWeft acceptance packages withheld due to inherited local absolute paths",
+    "M09 video not redistributed; only derived numeric/PTS/digest data published"
+  ],
+  "excluded": [
+    "original media",
+    "raw model prompts and SDK events",
+    "credentials and accounts",
+    "local absolute paths",
+    "rebuildable caches",
+    "withheld acceptance packages"
+  ]
+}
