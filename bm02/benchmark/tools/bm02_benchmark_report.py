@@ -74,6 +74,26 @@ def main() -> None:
               f"{f(row['wall_median_s'], 1)} | {f(row['wall_min_s'], 1)}–{f(row['wall_max_s'], 1)} | "
               f"{f(row['cost_median_cny'], 4)} | {f(row['cost_total_cny'], 4)} | {row['clean_runs']}/3 |")
     a("")
+    a("### 2.1 三轮逐轮实际结果")
+    a("")
+    a("上表是聚合值；下表列出每一轮的**实际结果**，便于核对聚合是否忠实、")
+    a("也便于看出同一产品不同轮次之间的波动。")
+    a("")
+    a("| 任务 | 产品 | 轮 | 理解（证据严格） | 墙钟 (s) | 费用 (CNY) | 工具调用 | 图片附件 | 唯一附件 |")
+    a("|---|---|---:|---:|---:|---:|---:|---:|---:|")
+    for task, block in per_task.items():
+        for product in ("C", "P1", "P2"):
+            row = block["by_product"].get(product)
+            if not row:
+                continue
+            for r in sorted(row["rounds"], key=lambda x: x["round"]):
+                a(f"| `{task}` | **{product}** | R{r['round']} | {f(r['understanding'])} | "
+                  f"{f(r['wall_seconds'], 1)} | {f(r['peak_proxy_cny'], 4)} | "
+                  f"{r.get('tool_calls', '—')} | {r.get('image_attachments', '—')} | "
+                  f"{r.get('unique_attachments', '—')} |")
+    a("")
+    a("> 行数应为 15 任务×产品组合 × 3 轮 = 45 行，与正式运行总数一致。")
+    a("")
     a("## 3. 三轮稳定性")
     a("")
     a("| 任务 | 产品 | 墙钟极差 (s) | 费用极差 (CNY) | 最快单场 | 最省单场 | 是否同场 |")

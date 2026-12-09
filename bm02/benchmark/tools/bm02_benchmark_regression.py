@@ -66,6 +66,25 @@ def main() -> None:
     check("overview still forbids cross-task pooled ranking",
           "不使用跨任务合并的单场前沿宣布产品排名" in overview)
 
+    # --- per-round results (task §3.4 requires the three actual rounds) ---
+    check("overview contains the per-round section", "### 2.1 三轮逐轮实际结果" in overview)
+    import re as _re
+
+    section = overview.split("### 2.1 三轮逐轮实际结果", 1)[1].split("## 3.", 1)[0]
+    rows = _re.findall(r"^\| `[^`]+` \| \*\*[CP][^|]*\| R\d \|", section, _re.M)
+    check("per-round table has 45 data rows (15 cells x 3 rounds)",
+          len(rows) == 45, f"found {len(rows)}")
+
+    # --- no stitched product points -------------------------------------
+    check("overview states that fastest and cheapest must not be stitched",
+          "不得" in overview and "拼成" in overview)
+
+    # --- reliability covers all attempts, not just completions ----------
+    check("overview reports invalidated attempts alongside completions",
+          "无效尝试" in overview and "全部尝试" in overview)
+    check("overview attributes each invalidated attempt",
+          "runner_fault" in overview and "model_failure" in overview)
+
     # --- arbitration revision -------------------------------------------
     rev_path = BM01 / "evaluation" / "ADJUDICATION_REVISION.json"
     check("revision file exists", rev_path.exists())
