@@ -1,6 +1,6 @@
 # BM02-02 · REPEATED_TRIAL_ANALYSIS
 
-- 生成时间：2026-12-09T13:59:16+08:00
+- 生成时间：2026-12-09T14:00:38+08:00
 - n = 3 / 产品，仅描述性比较，**不宣称统计显著性**
 - 统计工具为 BM02-01 修正版（区间并集时间、Z 双零、逐任务前沿）
 
@@ -87,6 +87,14 @@ BM01 有 `T03_micro_transient` 的历史单次运行。本批次不与其直接�
 | `T03_micro_transient__P2__R3` | P2 | endpoint_only | 0 | — | — |
 | `T03_micro_transient__C__R3` | C | endpoint_only | 0 | — | — |
 | `T03_micro_transient__P1__R3` | P1 | endpoint_only | 0 | — | — |
+
+> **先澄清两件不同的事，避免与时间闭合混淆：**
+>
+> 1. **时间分项闭合：9/9 全部闭合。**
+>    `startup + model_wait + tool_union + tail + unaccounted = wall`，九场差额均为 0.000 s。
+> 2. **AUBT/AUBC 可积分性：2/9 可积分，7/9 为 endpoint_only。**
+>    这取决于该场是否在过程中向对话输出过中间文本，与时间是否闭合无关。
+>    7 场没有中间文本，因此没有可积分的理解轨迹数据，按协议记 `unavailable`。
 
 **只有 2 场具备真实同期记录**（C/R1 与 P2/R1），其余 7 场只有终点回答，
 按协议记 `unavailable`，**不用最终答案或图片数量反推中间理解过程**。
