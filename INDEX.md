@@ -6,9 +6,27 @@
 
 1 个冻结任务 × 3 个完整产品 × 3 轮独立重复 = **9 场真实 Agent 观察**。观察路由与 BM02-01 完全相同。预检在**动态激活后**复查工具面：C 由 11 增至 18 个工具（均为自身视觉能力），P1/P2 持平，零泄漏。9/9 自然完成，累计代理费用 CNY 4.0705。
 
-三个产品在陈述层面全部正确识别 S-03 瞬态（14.20–14.64 s 红色三角形 + `E09`）并否定 S-04 变化；差异在证据覆盖——C/P1 的窗口卡到真值，P2 因工具只标整秒只能收窄到 14.12–15.48 s，其 3 场覆盖率**待仲裁**（非失败）。
+三个产品在陈述层面全部正确识别 S-03 瞬态（14.20–14.64 s 红色三角形 + `E09`）并否定 S-04 变化。P2 三场的**图像覆盖仲裁已完成**：直接查看实际交付的图像附件，确认收到烧录时码 014.52 / 014.64 / 014.56 s 的帧，均在真值窗口内；该仲裁为**单评**，不是双评。
+
+恢复冻结四项事实（F03.1–F03.4，分母 4）后：`P1/R3` 的 F03.2 未获支持（把 14.64 s 断言为已恢复，真值窗口延续到 14.64 s、14.68 s 才恢复）；P2 三场的 F03.3 未获支持（采样间隔 2–3 s，无法排除 0.44 s 的 S-04 瞬态，其否定陈述本身正确）。初评分母 3 的结果完整保留，帕累托前沿仍以初评为基准。
 
 [批次目录](bm02/02/README.md) · [BM02 总览与累计进度](bm02/README.md) · [BM02 索引](bm02/BM02_INDEX.md) · [9 场去标识收据](bm02/02/observations/bm02_02_9_receipts_sanitized.json) · [评分](bm02/02/evaluations/SCORES.json) · [帕累托前沿](bm02/02/evaluations/PARETO_FRONTIERS.json)
+
+## BM02-07 · 长视频观察与重复实验（M08_long_monitor 第三批）
+
+[实验协议](bm02/07/EXPERIMENT_PROTOCOL.md) · [版本锁](bm02/07/EXPERIMENT_LOCK.json) · [插件隔离](bm02/07/PLUGIN_ISOLATION_REPORT.md) · [结果](bm02/07/EXPERIMENT_RESULTS.md) · [三轮重复分析](bm02/07/REPEATED_TRIAL_ANALYSIS.md) · [研究状态](bm02/07/RESEARCH_STATE.json)
+
+1 个冻结任务 × 3 个完整产品 × 3 轮独立重复 = **9 场真实 Agent 观察**，素材 240 秒。观察路由与前两批完全相同。预检在动态激活后复查工具面：C 由 11 增至 18 个工具（均为自身视觉能力），P1/P2 持平，零泄漏。9/9 自然完成，累计代理费用 CNY 2.754633，本批次无无效尝试。
+
+九场在**陈述层面全部满分**：都定位到 162.4–167.0 s 的唯一告警，读出 `ALERT-47` / `CODE: K9M2`，描述 CP-2 的蓝色货块，否定第二次告警并声明未知边界。差异只在 F08.3 全片否定：C 靠 2400 帧全片 D2 扫描、P1 靠全片场景切换检测加 3–6.3 s 采样支持；P2 的最大采样间隔 25–50 s 无法排除同为 4.6 s 的第二次事件。P2 的否定陈述正确且已如实声明采样限制，属**证据不足**而非越界断言，越界计数为 0。
+
+[批次目录](bm02/07/README.md) · [9 场去标识收据](bm02/07/observations/bm02_07_9_receipts_sanitized.json) · [三项事实逐项复核](bm02/07/evaluations/THREE_FACT_REVIEW.json) · [已复核未计分候选标记](bm02/07/evaluations/ADJUDICATION.json) · [评分](bm02/07/evaluations/SCORES.json) · [帕累托前沿](bm02/07/PARETO_FRONTIERS.json)
+
+## 阶段性 Benchmark 汇总
+
+[总览](bm02/benchmark/BENCHMARK_OVERVIEW.md) · [覆盖矩阵](bm02/benchmark/BENCHMARK_COVERAGE_MATRIX.json) · [聚合结果](bm02/benchmark/BENCHMARK_AGGREGATE_RESULTS.json) · [限制与待仲裁](bm02/benchmark/BENCHMARK_LIMITATIONS.md) · [BM02 索引](bm02/BM02_INDEX.md)
+
+**累计 45 场正式运行**（BM02-01 = 27，BM02-02 = 9，BM02-07 = 9），2 次无效尝试，已覆盖 3 段素材（24 / 30 / 240 秒）与 5 个任务。代理费用合计 CNY 14.149890；实际支付费用 **unknown**。时长覆盖与视频类型覆盖分列报告；不使用跨任务合并的单场前沿宣布产品排名；不把三轮中最快时间与最低费用拼接为虚构运行。
 
 ## BM02-01 统计修正（只读审计，零新增付费调用）
 
