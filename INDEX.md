@@ -1,5 +1,13 @@
 # 归档索引
 
+## BM02-01 · 完整视觉观察产品重复实验（M01_static_board 第一批）
+
+[实验协议](bm02/01/EXPERIMENT_PROTOCOL.md) · [版本锁](bm02/01/EXPERIMENT_LOCK.json) · [插件隔离](bm02/01/PLUGIN_ISOLATION_REPORT.md) · [结果](bm02/01/EXPERIMENT_RESULTS.md) · [三轮重复分析](bm02/01/REPEATED_TRIAL_ANALYSIS.md) · [研究状态](bm02/01/RESEARCH_STATE.json)
+
+3 个冻结任务 × 3 个完整产品 × 3 轮独立重复 = **27 场真实 Agent 观察**。每场一个独立进程与冷缓存；24 个通用能力禁用；P2 watch-skill 由 39 个原生 MCP 工具裁剪至 16 个纯视觉工具。9/9 零付费预检通过。27/27 自然完成，26/27 干净零错误，累计代理费用 CNY 7.3247。
+
+[批次目录](bm02/01/README.md) · [BM02 总览](bm02/README.md) · [27 场去标识收据](bm02/01/observations/bm02_01_27_receipts_sanitized.json) · [评分](bm02/01/evaluations/SCORES.json) · [帕累托前沿](bm02/01/evaluations/PARETO_FRONTIERS.json)
+
 ## ISI-02 · 完整系统计算与证据依赖
 
 [研究状态](bm01/research/isi-02/RESEARCH_STATE.json) · [依赖审计](bm01/research/isi-02/SYSTEM_DEPENDENCY_AUDIT.md) · [实验结果](bm01/research/isi-02/EXPERIMENT_RESULTS.md) · [GitHub 复现](bm01/research/isi-02/REPRODUCTION_GUIDE.md)
