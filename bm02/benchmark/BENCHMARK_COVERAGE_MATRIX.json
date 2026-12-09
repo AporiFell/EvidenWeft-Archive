@@ -1,7 +1,8 @@
 {
   "generated_from": [
     "BM02-01",
-    "BM02-02"
+    "BM02-02",
+    "BM02-07"
   ],
   "videos": {
     "M01_static_board": {
@@ -62,20 +63,33 @@
       ],
       "demand_note": "sub-second transient plus rejection of large-scale distractor motion",
       "video_duration_s": 30.0
+    },
+    "T08_long_localization": {
+      "batch": "BM02-07",
+      "video": "M08_long_monitor",
+      "demand": [
+        "long_video_localization",
+        "distractor_rejection"
+      ],
+      "demand_note": "locate a unique alarm in a 240 s clip and exclude a second one",
+      "video_duration_s": 240.0
     }
   },
   "coverage_separation": {
     "video_types_covered": [
       "M01_static_board",
-      "M02_micro_transient"
+      "M02_micro_transient",
+      "M08_long_monitor"
     ],
     "video_duration_span_s": [
       24.0,
-      30.0
+      30.0,
+      240.0
     ],
     "demand_classes_covered": [
       "distractor_rejection",
       "localization",
+      "long_video_localization",
       "open_observation",
       "process_tracing",
       "reverse_localization",

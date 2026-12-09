@@ -1,0 +1,217 @@
+{
+  "lock_version": "bm02-07.1.0.0",
+  "benchmark": "VisuReach-BM02-07",
+  "status": "frozen_before_first_paid_run",
+  "frozen_at": "2026-12-09T19:00:00+08:00",
+  "frozen_note": "Written after the zero-paid post-activation isolation preflight began and before any paid observation run in this batch. BM02-01 and BM02-02 are separate archived batches and are neither rerun nor modified.",
+  "batch": {
+    "video": "M08_long_monitor",
+    "tasks": [
+      "T08_long_localization"
+    ],
+    "products": [
+      "C",
+      "P1",
+      "P2"
+    ],
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "planned_runs": 9,
+    "serial_execution": true,
+    "round_order": {
+      "1": [
+        "C",
+        "P1",
+        "P2"
+      ],
+      "2": [
+        "P1",
+        "P2",
+        "C"
+      ],
+      "3": [
+        "P2",
+        "C",
+        "P1"
+      ]
+    },
+    "task_round_shift": {
+      "T08_long_localization": 0
+    }
+  },
+  "media": {
+    "id": "M08_long_monitor",
+    "path": "bm01/corpus/media/bm01_long_monitor.mp4",
+    "sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799",
+    "width": 960,
+    "height": 540,
+    "fps": "10/1",
+    "time_base": "1/1000",
+    "frame_count": 2400,
+    "first_pts": 0,
+    "last_pts": 239800,
+    "duration_s": 240.0,
+    "origin": "synthetic_controlled"
+  },
+  "task_source": {
+    "manifest": "bm01/corpus/TASK_MANIFEST.public.json @ EvidenWeft-Archive e7735762fd1abdf306a3c689bf4430e86d3575ee",
+    "task_text_verbatim": true,
+    "common_answer_instruction_verbatim": true,
+    "local_extract": "tools/bm02_07_tasks.json",
+    "no_hint_added": true,
+    "no_alert_time_location_or_route_hint": true
+  },
+  "evaluation_truth_source": {
+    "path": "bm01/evaluation_sealed/EVALUATION_LOCK.json",
+    "task_key": "T08_long_localization",
+    "confidential_for_observers": true,
+    "never_written_into_any_observer_process": true,
+    "verifiable_facts": [
+      "F08.1",
+      "F08.2",
+      "F08.3"
+    ],
+    "denominator": 3,
+    "denominator_note": "The sealed lock defines three verifiable facts for T08. The denominator must stay 3.",
+    "must_remain_unknown": [
+      "What triggered ALERT-47 / CODE: K9M2 or where the blue crate arrived from / went off-screen."
+    ],
+    "refutable_claims": [
+      "Missing ALERT-47 / CODE: K9M2 or giving an incorrect code.",
+      "Reporting the top conveyor belt as an alert or claiming multiple alerts occurred."
+    ]
+  },
+  "products": {
+    "C": {
+      "label": "VisuReach (VisuReach + EvidenWeft + PrediLoom)",
+      "visureach_commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+      "visureach_package": "0.7.0-rc.3",
+      "visureach_package_sha256": "e44ecdcdcd8b1dcf57a4f68c44ae2dcfaf94d3579eb26ba5ae32b6478c4c3d66",
+      "evidenweft_commit": "323df669bb806984e18c25b3a75756504d646491",
+      "evidenweft_version": "0.7.0rc3",
+      "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+      "prediloom_version": "0.4.0rc1",
+      "disclosure_mode": "dynamic",
+      "plugin_config": {
+        "ic01": true,
+        "fullSourceIndex": true,
+        "demandScope": "scope",
+        "frameLimit": 0,
+        "sampleFps": 5,
+        "purposeGate": true,
+        "disclosureMode": "dynamic",
+        "supportsDynamicRegistration": true,
+        "fallbackToStatic": true,
+        "unobservedAxis": true,
+        "isi02FeatureStorage": "zlib",
+        "isi02LazyTriggerRasters": true,
+        "experimentCondition": "C"
+      }
+    },
+    "P1": {
+      "label": "dsh-video-storyboard",
+      "version": "0.8.3",
+      "commit": "7fa3d7be93bbadda1699b602486e55bb7a9414eb",
+      "modified": false,
+      "default_configuration": true
+    },
+    "P2": {
+      "label": "watch-skill",
+      "version": "1.4.3",
+      "commit": "f1317c8fe64744a606c31867b05fbbe3144268c6",
+      "modified": false,
+      "pure_visual_isolation": {
+        "wrapper": "<LOCAL_WORKSPACE>",
+        "native_tool_count": 39,
+        "allowed_tool_count": 16,
+        "removed_tool_count": 23,
+        "same_allowlist_as_bm02_01_and_02": true
+      }
+    }
+  },
+  "observation_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768,
+    "identical_to_bm02_01_and_02": true,
+    "verified_per_run": "every request/header is compared against this object; mismatch aborts the run"
+  },
+  "experiment_management_agent": {
+    "model": "session root model",
+    "role": "root orchestration session (not measured)"
+  },
+  "model_batch": {
+    "bm02_independent_model_batch": false,
+    "reason": "Observation route identical to BM02-01, BM02-02 and the frozen BM01 route.",
+    "attestation_caveat": "Backend identity comes from request headers only; no provider-signed attestation exists."
+  },
+  "pricing": {
+    "usd_per_million": {
+      "inputTokens": 0.3,
+      "cacheReadTokens": 0.006,
+      "cacheWriteTokens": 0.3,
+      "outputTokens": 1.2
+    },
+    "cny_per_usd": 7.5,
+    "actual_billed_amount": "unknown",
+    "actual_billed_note": "Provider invoice not obtained. Proxy cost only; must not be reported as zero."
+  },
+  "safety_limits": {
+    "frame_limit": 0,
+    "cumulative_image_cap": null,
+    "auto_stop_on_image_count": false,
+    "experiment_safety_watchdog_seconds": 1200.0,
+    "watchdog_attribution": "recorded as experiment_safety_watchdog, never attributed to the product",
+    "serial_execution": true,
+    "max_concurrent_observer_processes": 1
+  },
+  "isolation": {
+    "mechanism": "one process per run, one product per process, one observer Agent per process, per-run cold cache",
+    "preflight_scenarios": 3,
+    "preflight_paid_requests": 0,
+    "preflight_checked_post_activation": true,
+    "limitation": "Model-visible tool surface only; not an OS sandbox certification, and not a dynamic audit of product-internal subprocesses."
+  },
+  "evaluation": {
+    "framework": "BM01 frozen seven-dimension protocol v2.0.1",
+    "corrected_statistics": "interval-union tool wall clock, Z = refuted AND overclaim zero, per-task primary, five separate image/evidence counts",
+    "evidence_coverage_rule": "Do not deny actual image evidence because a product uses a different time metadata format. If tool metadata is insufficient, recheck using delivered images and legitimate time sources.",
+    "review_uses_paid_models": false,
+    "deterministic_match_is_initial_only": true,
+    "unreliable_scores_marked_pending_arbitration": true,
+    "no_fabricated_double_review": true
+  },
+  "repetition_policy": {
+    "rounds": 3,
+    "repeats_purpose": "reduce single-run contingency; no significance claim",
+    "retain_all_runs": true,
+    "outlier_deletion": "forbidden",
+    "replacement_runs": "forbidden unless non-product technical fault with no valid observation",
+    "failure_attribution_classes": [
+      "runner_fault",
+      "external_service_interruption",
+      "model_failure",
+      "product_failure",
+      "experiment_safety_watchdog",
+      "incomplete_by_other"
+    ],
+    "invalidated_attempts_must_be_preserved": true,
+    "attempt_level_cost_and_reliability_must_be_recorded": true
+  },
+  "cumulative_program_state": {
+    "bm02_01_formal_runs": 27,
+    "bm02_02_formal_runs": 9,
+    "bm02_07_planned_runs": 9,
+    "bm02_expected_total_after_this_batch": 45,
+    "bm02_01_and_02_unchanged": true
+  },
+  "progress": {
+    "completed_runs": 0,
+    "planned_runs": 9,
+    "checkpoints": "one per completed round (3 expected)"
+  }
+}

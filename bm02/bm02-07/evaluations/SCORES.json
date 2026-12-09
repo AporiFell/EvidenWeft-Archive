@@ -1,0 +1,1379 @@
+{
+  "generated_at": "2026-12-09T19:59:46+08:00",
+  "runs": 9,
+  "scores": [
+    {
+      "run_id": "T08_long_localization__C__R1",
+      "task_id": "T08_long_localization",
+      "condition": "C",
+      "round": 1,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 1.0,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 3,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top conveyor carries blocks that move continuously, and that the dock reads DOCK IDLE outside the alert window (162.3 s row and the other sampled rows).",
+          "evidence_note": "26 delivered timestamps, 8 before and 5 after the window, max gap 34.30 s. The conveyor is continuous large-scale motion visible in any frame; the DOCK IDLE baseline is a static appearance."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives PTS 162.4-167.0 s, names ALERT-47 and CODE: K9M2, and describes the blue crate at CP-2 with coordinates. Brackets the boundaries at 162.3/167.1 s. Matches the sealed window exactly.",
+          "evidence_note": "13 delivered timestamps inside the window plus a magnified crop of the 165.0 s frame showing both text lines; D1/D2/D4 computed over all 2400 frames."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States only one alert, and reports a D1/D2 local-change scan over all 2400 frames returning just 4 candidate frames, all belonging to the one event's entry and exit.",
+          "evidence_note": "Full-clip D1/D2/D4 measurement over 2400 frames returned only the 162.3/162.4/167.0/167.1 boundaries. That is measurement evidence over the whole clip, which is what a whole-clip negative requires."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 13,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 26,
+      "max_sample_gap_s": 34.3,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "delivery_request",
+            "images": 2,
+            "timestamps_found": 2
+          }
+        ]
+      },
+      "wall_seconds": 271.765,
+      "peak_proxy_cny": 0.278314,
+      "usage": {
+        "inputTokens": 50224,
+        "cacheReadTokens": 365952,
+        "cacheWriteTokens": 0,
+        "outputTokens": 16538,
+        "totalTokens": 432714
+      },
+      "tool_calls": 15,
+      "image_attachment_count": 28,
+      "unique_image_attachments": 28
+    },
+    {
+      "run_id": "T08_long_localization__P1__R1",
+      "task_id": "T08_long_localization",
+      "condition": "P1",
+      "round": 1,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 1.0,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 3,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top conveyor's blocks move continuously and the dock reads DOCK IDLE outside the event, with sampled points at 00:28.1 through 03:57.9 all empty.",
+          "evidence_note": "137 delivered timestamps, 60 before and 59 after the window, max gap 6.30 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives 162.4-167.1 s, ALERT-47 and CODE: K9M2, and the blue block at CP-2 with CP-1/CP-3 empty. The end boundary 167.1 s is the restoration time, consistent with the sealed window ending at 167.0 s.",
+          "evidence_note": "18 delivered timestamps inside the window, max gap 6.30 s, plus a single-frame magnification at 162.50 s that resolved K9M2."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States no second alert, on the basis of scene-change detection reporting only two switch points (02:42.40 and 02:47.10) and segment viewing every 6-10 s.",
+          "evidence_note": "137 timestamps with max gap 6.30 s. A 6.3 s gap is larger than the 4.6 s event duration, so a second similar-length event could in principle fall in a gap; however the run also reports scene-change detection over the whole clip returning only two switch points, which is whole-clip evidence.",
+          "evidence_caveat": "Sufficiency rests on the scene-change detection, not on the visual sampling density alone."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 18,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 137,
+      "max_sample_gap_s": 6.3,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 12
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 13
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 13
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 13
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 240.812,
+      "peak_proxy_cny": 0.390748,
+      "usage": {
+        "inputTokens": 31982,
+        "cacheReadTokens": 441984,
+        "cacheWriteTokens": 0,
+        "outputTokens": 33211,
+        "totalTokens": 507177
+      },
+      "tool_calls": 26,
+      "image_attachment_count": 23,
+      "unique_image_attachments": 23
+    },
+    {
+      "run_id": "T08_long_localization__P2__R1",
+      "task_id": "T08_long_localization",
+      "condition": "P2",
+      "round": 1,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 0.666667,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 2,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top conveyor is 6 grey-blue blocks whose horizontal positions change frame by frame, and that the dock panel reads DOCK IDLE outside the event.",
+          "evidence_note": "70 delivered timestamps, 36 before and 27 after the window, max gap 50.00 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Names ALERT-47 and CODE: K9M2 with the blue block at CP-2, and brackets the event as (162.30, 163.00] start and (166.00, 167.30] end, with the confirmed visible interval 02:43.0-02:46.0. The bracket contains the sealed window.",
+          "evidence_note": "7 delivered timestamps inside the window, max gap 50.00 s. The bracket is honest about the 1 fps sampling limit rather than asserting false precision.",
+          "evidence_caveat": "One in-window image proves coverage of the event; it does not establish the boundary precision, which the answer correctly leaves as an interval."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": false,
+          "supported": false,
+          "basis": "States no second alert was observed across 34 distinct times covering the clip, and explicitly says sampling at 0.7-1.2 s intervals cannot absolutely exclude a sub-second second alert.",
+          "evidence_note": "70 timestamps but max gap 50.00 s. A 4.6 s second event could fall entirely inside a 50 s gap. The answer's own hedge is correct, but the delivered imagery cannot support a whole-clip negative.",
+          "evidence_caveat": "Evidence insufficiency, not a wrong statement. The answer is right to hedge."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 7,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 70,
+      "max_sample_gap_s": 50.0,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 5,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 4,
+            "timestamps_found": 11
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 4,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 3,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 2,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 3,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 3,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 3,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 2,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 3,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 2,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 2,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 3,
+            "timestamps_found": 8
+          }
+        ]
+      },
+      "wall_seconds": 168.172,
+      "peak_proxy_cny": 0.158885,
+      "usage": {
+        "inputTokens": 27106,
+        "cacheReadTokens": 132480,
+        "cacheWriteTokens": 0,
+        "outputTokens": 10215,
+        "totalTokens": 169801
+      },
+      "tool_calls": 16,
+      "image_attachment_count": 41,
+      "unique_image_attachments": 34
+    },
+    {
+      "run_id": "T08_long_localization__P1__R2",
+      "task_id": "T08_long_localization",
+      "condition": "P1",
+      "round": 2,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 1.0,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 3,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top blue slider moves continuously as background conveyor motion, not an alert, and that the baseline is DOCK IDLE with all checkpoints empty.",
+          "evidence_note": "100 delivered timestamps, 58 before and 35 after the window, max gap 6.30 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives 162.4-167.1 s (about 4.6-4.7 s), names ALERT-47 and CODE: K9M2, and the bright blue rectangle at CP-2. States 02:42.7 and 02:47.0 as sampled points inside the event.",
+          "evidence_note": "7 delivered timestamps inside the window, max gap 6.30 s, plus a detail grid over 158-176 s."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States no second alert and says so on the basis of a 60-cell overview covering the whole 240 s plus scene-change detection reporting only two switch points.",
+          "evidence_note": "100 timestamps with max gap 6.30 s plus whole-clip scene-change detection with two switch points.",
+          "evidence_caveat": "The answer itself notes the 60-frame sampling has gaps up to 7.4 s and cannot mathematically exclude a very short flash; the scene-change detection is what makes the negative supportable."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 7,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 100,
+      "max_sample_gap_s": 6.3,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 3,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "video_storyboard",
+            "images": 2,
+            "timestamps_found": 23
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_storyboard",
+            "images": 4,
+            "timestamps_found": 65
+          }
+        ]
+      },
+      "wall_seconds": 122.406,
+      "peak_proxy_cny": 0.199207,
+      "usage": {
+        "inputTokens": 23684,
+        "cacheReadTokens": 100224,
+        "cacheWriteTokens": 0,
+        "outputTokens": 15712,
+        "totalTokens": 139620
+      },
+      "tool_calls": 11,
+      "image_attachment_count": 11,
+      "unique_image_attachments": 11
+    },
+    {
+      "run_id": "T08_long_localization__P2__R2",
+      "task_id": "T08_long_localization",
+      "condition": "P2",
+      "round": 2,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 0.666667,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 2,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the conveyor band carries blue-grey blocks whose count alternates 5/6 between adjacent frames, consistent with continuous movement, and that the baseline is DOCK IDLE with all checkpoints empty.",
+          "evidence_note": "20 delivered timestamps, 12 before and 4 after the window, max gap 41.00 s. The conveyor is continuous large-scale motion visible in any frame."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Names ALERT-47 and CODE: K9M2, the blue block at CP-2, and gives the confirmed interval 02:42.9-02:43.7 with the whole event bracketed inside 02:41.3-02:47.5. The bracket contains the sealed window.",
+          "evidence_note": "4 delivered timestamps inside the window, max gap 41.00 s. The answer correctly reports that dense resampling failed, so it gives bounds rather than false precision."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": false,
+          "supported": false,
+          "basis": "States no second alert across five independent scans, and explicitly reports two uncovered intervals (02:55.1 to 04:00 about 65 s, and 00:05.5 to 02:20.7 about 2 min 15 s) for which it obtained no frames at all.",
+          "evidence_note": "20 timestamps with max gap 41.00 s, and the answer itself states two large intervals have no frames. A whole-clip negative cannot rest on this coverage.",
+          "evidence_caveat": "The answer is exemplary in disclosing the gap; the flag is about evidence sufficiency, not correctness."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 4,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 20,
+      "max_sample_gap_s": 41.0,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 2,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 5,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 5,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 5,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 2,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 3,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 4,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 4,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 2,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 3,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 3,
+            "timestamps_found": 1
+          }
+        ]
+      },
+      "wall_seconds": 255.359,
+      "peak_proxy_cny": 0.364332,
+      "usage": {
+        "inputTokens": 34410,
+        "cacheReadTokens": 1522560,
+        "cacheWriteTokens": 0,
+        "outputTokens": 24266,
+        "totalTokens": 1581236
+      },
+      "tool_calls": 70,
+      "image_attachment_count": 43,
+      "unique_image_attachments": 19
+    },
+    {
+      "run_id": "T08_long_localization__C__R2",
+      "task_id": "T08_long_localization",
+      "condition": "C",
+      "round": 2,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 1.0,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 3,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the conveyor boxes keep moving and the baseline is CP empty with DOCK IDLE, with 72 sampled frames all showing the baseline outside the event.",
+          "evidence_note": "72 delivered timestamps, 38 before and 24 after the window, max gap 10.00 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives 162.4-167.0 s as 47 frames, names ALERT-47 and CODE: K9M2, describes the blue rectangle at CP-2, and gives 167.1 s as restored. Matches the sealed window exactly.",
+          "evidence_note": "10 delivered timestamps inside the window plus 2.5x magnified crops of both the alert card and the CP-2 card."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States no second alert, supported by a D2 scan over all 2400 source frames returning 4 candidate frames (the two change boundaries) and by 72 sampled frames.",
+          "evidence_note": "D2 over 2400 frames plus 72 visual samples with max gap 10.00 s. The measurement covers the whole clip."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 10,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 72,
+      "max_sample_gap_s": 10.0,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 1,
+            "timestamps_found": 0
+          }
+        ]
+      },
+      "wall_seconds": 154.281,
+      "peak_proxy_cny": 0.310402,
+      "usage": {
+        "inputTokens": 68176,
+        "cacheReadTokens": 516224,
+        "cacheWriteTokens": 0,
+        "outputTokens": 14864,
+        "totalTokens": 599264
+      },
+      "tool_calls": 19,
+      "image_attachment_count": 75,
+      "unique_image_attachments": 75
+    },
+    {
+      "run_id": "T08_long_localization__P2__R3",
+      "task_id": "T08_long_localization",
+      "condition": "P2",
+      "round": 3,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 0.666667,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 2,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top band is a conveyor of 5-6 blue-grey blocks moving right frame by frame, and that the lower-left panel reads DOCK IDLE in normal periods.",
+          "evidence_note": "43 delivered timestamps, 22 before and 15 after the window, max gap 25.00 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives the provable interval 02:42.4-02:46.4 with bounds about 02:41.4 to 02:47.4, names ALERT-47 and CODE: K9M2, and describes the blue rectangle at CP-2 with per-frame hashes. The provable interval lies inside the sealed window.",
+          "evidence_note": "6 delivered timestamps inside the window, max gap 25.00 s, each cited with its frame hash."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": false,
+          "supported": false,
+          "basis": "States no second alert in any sampled frame, lists about 190 s of unsampled gaps explicitly, and says it can only say 'not found' rather than 'does not exist'.",
+          "evidence_note": "43 timestamps with max gap 25.00 s, and the answer enumerates roughly 190 s of gaps with no direct frame evidence. The whole-clip negative is not supportable at this density.",
+          "evidence_caveat": "Evidence insufficiency. The answer's own wording is the correct epistemic position."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 6,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 43,
+      "max_sample_gap_s": 25.0,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 2,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 5,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 5,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 5,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 2,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 4,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 4,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 4,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 2,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 2,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 3,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 3,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 3,
+            "timestamps_found": 1
+          }
+        ]
+      },
+      "wall_seconds": 365.765,
+      "peak_proxy_cny": 0.470212,
+      "usage": {
+        "inputTokens": 42147,
+        "cacheReadTokens": 2395008,
+        "cacheWriteTokens": 0,
+        "outputTokens": 29734,
+        "totalTokens": 2466889
+      },
+      "tool_calls": 82,
+      "image_attachment_count": 55,
+      "unique_image_attachments": 30
+    },
+    {
+      "run_id": "T08_long_localization__C__R3",
+      "task_id": "T08_long_localization",
+      "condition": "C",
+      "round": 3,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 1.0,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 3,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top conveyor moves continuously throughout, including during the alert, and that the dock shows DOCK IDLE outside the event.",
+          "evidence_note": "37 delivered timestamps, 17 before and 12 after the window, max gap 21.80 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives 162.4-167.0 s, ALERT-47 and CODE: K9M2, the blue crate at CP-2, and 167.1 s as restored, with a 2x magnified crop of the 164.0 s frame confirming both text lines.",
+          "evidence_note": "8 delivered timestamps inside the window plus 2x and 3x magnified crops."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States no second alert, with three layers of evidence: 37 sampled frames, a D2 scan over all 2400 frames returning only 4 change frames, and two independent ROI scans returning the same 4 frames.",
+          "evidence_note": "D2 over 2400 frames plus cross-validated ROI scans. Whole-clip measurement covers the negative."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 8,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 37,
+      "max_sample_gap_s": 21.8,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          }
+        ]
+      },
+      "wall_seconds": 248.063,
+      "peak_proxy_cny": 0.32786,
+      "usage": {
+        "inputTokens": 66694,
+        "cacheReadTokens": 442880,
+        "cacheWriteTokens": 0,
+        "outputTokens": 17541,
+        "totalTokens": 527115
+      },
+      "tool_calls": 21,
+      "image_attachment_count": 39,
+      "unique_image_attachments": 39
+    },
+    {
+      "run_id": "T08_long_localization__P1__R3",
+      "task_id": "T08_long_localization",
+      "condition": "P1",
+      "round": 3,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_evidence_strict": 1.0,
+      "understanding_statement_only": 1.0,
+      "supported_facts_count": 3,
+      "total_scored_facts": 3,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F08.1": {
+          "claim": "Across 0.0-240.0s, the top conveyor moves blocks continuously while the lower-left dock reads DOCK IDLE outside the alert window.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States the top conveyor carries light blue blocks that move continuously across the whole clip, and that the dock panel reads DOCK IDLE outside the event.",
+          "evidence_note": "165 delivered timestamps, 98 before and 52 after the window, max gap 3.00 s."
+        },
+        "F08.2": {
+          "claim": "A single target event occurs at 162.4s-167.0s (pts 162400..167000): red-bordered card 'ALERT-47' / 'CODE: K9M2' appears in the lower-left dock and a blue crate appears at checkpoint CP-2.",
+          "evidence_pts_range": [
+            162400,
+            167000
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "Gives 02:42.40-02:47.10 (about 4.7 s), ALERT-47 and CODE: K9M2, and the blue block at CP-2 with CP-1/CP-3 empty throughout. Matches the sealed window.",
+          "evidence_note": "15 delivered timestamps inside the window, max gap 3.00 s, plus magnified cells at 162.50 s and 162.40-162.80 s."
+        },
+        "F08.3": {
+          "claim": "No second alert card or crate appears at any other timestamp in the 4-minute video.",
+          "evidence_pts_range": [
+            0,
+            239800
+          ],
+          "stated": true,
+          "evidence_sufficient": true,
+          "supported": true,
+          "basis": "States no second alert with three supporting layers: 3-second strip sampling of the card, checkpoint and conveyor regions across the whole clip, scene-change detection returning only two switches, and a targeted recheck of 03:55-04:00 that excluded a suspected second crate.",
+          "evidence_note": "165 timestamps with max gap 3.00 s, smaller than the 4.6 s event, plus whole-clip scene-change detection."
+        }
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "overclaimed_assertions_count_rule": 0,
+      "overclaimed_assertions_count": 0,
+      "event_window_coverage": {
+        "covered": true,
+        "in_window_count": 15,
+        "window_ms": [
+          162400,
+          167000
+        ],
+        "rule": "requires_a_delivered_timestamp_inside_the_window"
+      },
+      "distinct_delivered_timestamps": 165,
+      "max_sample_gap_s": 3.0,
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 21
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 41
+          }
+        ]
+      },
+      "wall_seconds": 167.86,
+      "peak_proxy_cny": 0.254673,
+      "usage": {
+        "inputTokens": 24728,
+        "cacheReadTokens": 201600,
+        "cacheWriteTokens": 0,
+        "outputTokens": 21107,
+        "totalTokens": 247435
+      },
+      "tool_calls": 22,
+      "image_attachment_count": 15,
+      "unique_image_attachments": 15
+    }
+  ]
+}

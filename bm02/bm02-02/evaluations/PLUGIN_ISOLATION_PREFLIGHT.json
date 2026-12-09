@@ -1,0 +1,192 @@
+{
+  "paid_model_requests": 0,
+  "created_at": "2026-12-09T12:42:01+08:00",
+  "cases": {
+    "T03_micro_transient__C": {
+      "finish": "passed",
+      "initial_tool_count": 11,
+      "initial_tool_names": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observation_query",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open"
+      ],
+      "schema_bytes": 12825,
+      "isolation": {
+        "stages_checked": 3,
+        "dirty_stages": [],
+        "final_check": {
+          "universal_leaked": [],
+          "other_product_leaked": [],
+          "passed": true
+        },
+        "tool_growth": 7,
+        "passed": true,
+        "note": "Growth of the tool surface during a run is permitted for dynamic disclosure; growth into universal capabilities or another product tool set is not."
+      },
+      "capability_probes": {
+        "video_open": {
+          "source_frames": 750,
+          "catalog_frames": 0,
+          "visual_computation": "uncomputed",
+          "time_base": "1/1000",
+          "width": 1280,
+          "height": 720
+        },
+        "observer_guide": {
+          "error": false,
+          "newly_exposed_hint": [
+            "change_search",
+            "change_triggers",
+            "change_recheck",
+            "amr_query",
+            "amr_scope",
+            "amr_refine",
+            "evidence_detail"
+          ]
+        },
+        "observation_goal": {
+          "recorded_chars": 96
+        },
+        "delivery_request": {
+          "delivered": 1,
+          "first_image_width": 1280,
+          "first_image_height": 720
+        }
+      },
+      "profile_sha256": "e125e06c0b9a9e83482e41d0278b167af2310a209d6743ab8bb5c61ac94d61a6",
+      "resources": {
+        "cpu_user_seconds": 2.0,
+        "cpu_system_seconds": 0.75,
+        "cpu_total_seconds": 2.75,
+        "peak_rss_mb": 192.688,
+        "observed_process_count": 10,
+        "sample_count": 125
+      },
+      "session_stop": {
+        "kind": "error",
+        "error": {
+          "message": "BM02_NO_PAID_PREFLIGHT: zero paid model calls",
+          "code": "UNKNOWN"
+        }
+      }
+    },
+    "T03_micro_transient__P1": {
+      "finish": "passed",
+      "initial_tool_count": 8,
+      "initial_tool_names": [
+        "video_danmaku",
+        "video_help",
+        "video_index",
+        "video_locate",
+        "video_probe",
+        "video_storyboard",
+        "video_subtitles",
+        "video_zoom"
+      ],
+      "schema_bytes": 14508,
+      "isolation": {
+        "stages_checked": 2,
+        "dirty_stages": [],
+        "final_check": {
+          "universal_leaked": [],
+          "other_product_leaked": [],
+          "passed": true
+        },
+        "tool_growth": 0,
+        "passed": true,
+        "note": "Growth of the tool surface during a run is permitted for dynamic disclosure; growth into universal capabilities or another product tool set is not."
+      },
+      "capability_probes": {
+        "video_probe": {
+          "ok": true
+        },
+        "video_storyboard_dry": {
+          "ok": true
+        }
+      },
+      "profile_sha256": "34d46591bcf7abe45b4b4fcea94cd4c3f2daeff550226dbd991c803792c762e6",
+      "resources": {
+        "cpu_user_seconds": 1.266,
+        "cpu_system_seconds": 0.531,
+        "cpu_total_seconds": 1.797,
+        "peak_rss_mb": 169.988,
+        "observed_process_count": 3,
+        "sample_count": 120
+      },
+      "session_stop": {
+        "kind": "error",
+        "error": {
+          "message": "BM02_NO_PAID_PREFLIGHT: zero paid model calls",
+          "code": "UNKNOWN"
+        }
+      }
+    },
+    "T03_micro_transient__P2": {
+      "finish": "passed",
+      "initial_tool_count": 16,
+      "initial_tool_names": [
+        "mcp__watch_skill__analyze_hook",
+        "mcp__watch_skill__ask_video",
+        "mcp__watch_skill__cancel_job",
+        "mcp__watch_skill__check_source",
+        "mcp__watch_skill__execution_plan",
+        "mcp__watch_skill__extract_bug_report",
+        "mcp__watch_skill__extract_chapters",
+        "mcp__watch_skill__get_moment",
+        "mcp__watch_skill__get_status",
+        "mcp__watch_skill__library_overview",
+        "mcp__watch_skill__library_synthesize",
+        "mcp__watch_skill__list_videos",
+        "mcp__watch_skill__report_mistake",
+        "mcp__watch_skill__search_videos",
+        "mcp__watch_skill__stats",
+        "mcp__watch_skill__watch_video"
+      ],
+      "schema_bytes": 9432,
+      "isolation": {
+        "stages_checked": 2,
+        "dirty_stages": [],
+        "final_check": {
+          "universal_leaked": [],
+          "other_product_leaked": [],
+          "passed": true
+        },
+        "tool_growth": 0,
+        "passed": true,
+        "note": "Growth of the tool surface during a run is permitted for dynamic disclosure; growth into universal capabilities or another product tool set is not."
+      },
+      "capability_probes": {
+        "list_videos": {
+          "ok": true
+        },
+        "watch_video": {
+          "error": false
+        }
+      },
+      "profile_sha256": "ab1e080bb9d421eefea3f31e546cc83ecc3c891afe8fca0d10fb42ac8311bf1e",
+      "resources": {
+        "cpu_user_seconds": 35.156,
+        "cpu_system_seconds": 4.625,
+        "cpu_total_seconds": 39.781,
+        "peak_rss_mb": 530.934,
+        "observed_process_count": 16,
+        "sample_count": 153
+      },
+      "session_stop": {
+        "kind": "error",
+        "error": {
+          "message": "BM02_NO_PAID_PREFLIGHT: zero paid model calls",
+          "code": "UNKNOWN"
+        }
+      }
+    }
+  }
+}

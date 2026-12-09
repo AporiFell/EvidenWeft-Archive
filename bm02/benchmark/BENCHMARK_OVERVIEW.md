@@ -1,8 +1,8 @@
 # BM02 · 阶段性 Benchmark 总览
 
-- 批次来源：BM02-01, BM02-02
-- 正式运行：**36** 场；无效尝试：**2** 次；全部尝试 **38** 次
-- 代理费用合计：**CNY 11.395257**；实际支付费用：**unknown**
+- 批次来源：BM02-01, BM02-02, BM02-07
+- 正式运行：**45** 场；无效尝试：**2** 次；全部尝试 **47** 次
+- 代理费用合计：**CNY 14.149890**；实际支付费用：**unknown**
 - 本文件由 `tools/bm02_benchmark.py` 从各批次机器可读结果生成，不含手工录入
 - 本阶段为只读整理，零新增付费模型调用
 
@@ -14,6 +14,7 @@
 |---|---:|---:|---|---|
 | `M01_static_board` | 24.0 | 600 | synthetic_controlled | static panel |
 | `M02_micro_transient` | 30.0 | 750 | synthetic_controlled | transient with distractor |
+| `M08_long_monitor` | 240.0 | 2400 | synthetic_controlled | long monitoring feed |
 
 ### 1.2 任务与观察需求
 
@@ -23,12 +24,13 @@
 | `T02_corner_indicator` | BM02-01 | `M01_static_board` | 24.0 | process_tracing、reverse_localization | state sequence and boundaries of one local unit |
 | `T12_m01_open_observation` | BM02-01 | `M01_static_board` | 24.0 | open_observation | no preset component; identify units and changes |
 | `T03_micro_transient` | BM02-02 | `M02_micro_transient` | 30.0 | transient_micro_change、distractor_rejection | sub-second transient plus rejection of large-scale distractor motion |
+| `T08_long_localization` | BM02-07 | `M08_long_monitor` | 240.0 | long_video_localization、distractor_rejection | locate a unique alarm in a 240 s clip and exclude a second one |
 
 ### 1.3 覆盖口径的区分（重要）
 
-- 已覆盖视频类型：M01_static_board, M02_micro_transient
-- 已覆盖视频时长：24.0, 30.0 秒
-- 已覆盖观察需求：distractor_rejection, localization, open_observation, process_tracing, reverse_localization, static_information, transient_micro_change
+- 已覆盖视频类型：M01_static_board, M02_micro_transient, M08_long_monitor
+- 已覆盖视频时长：24.0, 30.0, 240.0 秒
+- 已覆盖观察需求：distractor_rejection, localization, long_video_localization, open_observation, process_tracing, reverse_localization, static_information, transient_micro_change
 
 > Duration coverage and type coverage are different axes. Three tasks on M01 cover one video type and one duration, not three independent capabilities. T01/T02/T12 share M01_static_board, so they are not counted as independent video-type coverage.
 
@@ -48,6 +50,9 @@
 | `T03_micro_transient` | **C** | 3 | 1.00 | 1.00–1.00 | 196.9 | 168.1–259.9 | 0.4607 | 1.5265 | 3/3 |
 | `T03_micro_transient` | **P1** | 3 | 1.00 | 1.00–1.00 | 317.5 | 268.8–375.2 | 0.5333 | 1.6377 | 3/3 |
 | `T03_micro_transient` | **P2** | 3 | 1.00 | 1.00–1.00 | 202.1 | 142.1–258.0 | 0.2962 | 0.9063 | 3/3 |
+| `T08_long_localization` | **C** | 3 | 1.00 | 1.00–1.00 | 248.1 | 154.3–271.8 | 0.3104 | 0.9166 | 3/3 |
+| `T08_long_localization` | **P1** | 3 | 1.00 | 1.00–1.00 | 167.9 | 122.4–240.8 | 0.2547 | 0.8446 | 3/3 |
+| `T08_long_localization` | **P2** | 3 | 0.67 | 0.67–0.67 | 255.4 | 168.2–365.8 | 0.3643 | 0.9934 | 0/3 |
 
 ## 3. 三轮稳定性
 
@@ -65,6 +70,9 @@
 | `T03_micro_transient` | **C** | 91.8 | 0.2363 | `T03_micro_transient__C__R1` | `T03_micro_transient__C__R1` | 是 |
 | `T03_micro_transient` | **P1** | 106.4 | 0.2142 | `T03_micro_transient__P1__R1` | `T03_micro_transient__P1__R1` | 是 |
 | `T03_micro_transient` | **P2** | 115.9 | 0.1496 | `T03_micro_transient__P2__R1` | `T03_micro_transient__P2__R1` | 是 |
+| `T08_long_localization` | **C** | 117.5 | 0.0495 | `T08_long_localization__C__R2` | `T08_long_localization__C__R1` | **否** |
+| `T08_long_localization` | **P1** | 118.4 | 0.1915 | `T08_long_localization__P1__R2` | `T08_long_localization__P1__R2` | 是 |
+| `T08_long_localization` | **P2** | 197.6 | 0.3113 | `T08_long_localization__P2__R1` | `T08_long_localization__P2__R1` | 是 |
 
 > `否` 表示该产品最快与最省来自不同轮次。**不得**把一方的最快时间与另一方的最低费用
 > 拼成一个不存在的运行。上表因此分别列出两个真实场次。
@@ -76,6 +84,9 @@
 | `T03_micro_transient` | **C** | 186.6 | 20.2 | 20.2 | 0.0 |
 | `T03_micro_transient` | **P1** | 287.6 | 31.4 | 108.3 | 76.9 |
 | `T03_micro_transient` | **P2** | 162.8 | 31.3 | 31.3 | 0.0 |
+| `T08_long_localization` | **C** | 123.9 | 99.1 | 99.1 | 0.0 |
+| `T08_long_localization` | **P1** | 151.5 | 23.8 | 48.6 | 24.8 |
+| `T08_long_localization` | **P2** | 229.4 | 25.0 | 25.0 | 0.0 |
 
 > BM02-01 首版把工具时间跨并行调用累加，导致分项之和超过实际墙钟。
 > 现采用 BM01 的区间并集规则：并集是真实占用，累计与并集之差是并行重叠，不是额外耗时。
@@ -96,6 +107,9 @@
 | `T03_micro_transient` | **C** | 37.3 | 37.0 | 35.06 | 583.2 |
 | `T03_micro_transient` | **P1** | 42.7 | 41.3 | 91.74 | 1158.5 |
 | `T03_micro_transient` | **P2** | 39.3 | 32.0 | 137.96 | 601.5 |
+| `T08_long_localization` | **C** | 47.3 | 47.3 | 106.56 | 845.3 |
+| `T08_long_localization` | **P1** | 16.3 | 16.3 | 49.01 | 817.3 |
+| `T08_long_localization` | **P2** | 46.3 | 27.7 | 213.17 | 734.3 |
 
 ## 6. 可靠性
 
@@ -103,6 +117,7 @@
 |---|---:|---:|---:|
 | BM02-01 | 27 | 27 | 1 |
 | BM02-02 | 9 | 9 | 1 |
+| BM02-07 | 9 | 9 | 0 |
 
 - `T01_static_readout__P1__R1` attempt 1（BM02-01）：归因 `runner_fault`，完整保留，不计入结果统计
 - `T03_micro_transient__C__R2` attempt 1（BM02-02）：归因 `model_failure`，完整保留，不计入结果统计
@@ -113,6 +128,7 @@
 |---|---:|---:|---:|
 | BM02-01 | 27 | 12 | 15 |
 | BM02-02 | 9 | 2 | 7 |
+| BM02-07 | 9 | 3 | 6 |
 
 > AUBT/AUBC 只在存在真实同期理解记录时计算。仅终点回答的场次按协议记 `unavailable`，
 > 不用最终答案或图片数量反推中间过程。
