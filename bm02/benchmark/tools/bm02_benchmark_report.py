@@ -5,6 +5,9 @@ import json
 from pathlib import Path
 
 OUT = Path(r"<LOCAL_WORKSPACE>")
+BM01_DIR = Path(r"<LOCAL_WORKSPACE>")
+BM02_DIR = Path(r"<LOCAL_WORKSPACE>")
+BM07_DIR = Path(r"<LOCAL_WORKSPACE>")
 MATRIX = OUT / "BENCHMARK_COVERAGE_MATRIX.json"
 AGG = OUT / "BENCHMARK_AGGREGATE_RESULTS.json"
 
@@ -127,6 +130,42 @@ def main() -> None:
             avg = lambda v, d=1: f(sum(v) / len(v), d) if v else "—"
             a(f"| `{task}` | **{product}** | {avg(im)} | {avg(uq)} | {avg(cpu, 2)} | {avg(rss)} |")
     a("")
+    a("### 5.1 自主性")
+    a("")
+    a("| 任务 | 产品 | 工具调用均值 | 回查尝试均值 | 回查有效均值 | 回查产出率 |")
+    a("|---|---|---:|---:|---:|---:|")
+    for task, block in per_task.items():
+        for product in ("C", "P1", "P2"):
+            row = block["by_product"].get(product)
+            if not row:
+                continue
+            auto = row.get("autonomy_mean") or {}
+            a(f"| `{task}` | **{product}** | {f(auto.get('tool_calls_total'), 1)} | "
+              f"{f(auto.get('recheck_attempts'), 1)} | {f(auto.get('recheck_with_new_images'), 1)} | "
+              f"{(auto.get('recheck_yield_ratio') or 0) * 100:.0f}% |")
+    a("")
+    a("> 回查 = 首次取图后主动发起的局部回看（`delivery_request` / `source_resample` / "
+      "`evidence_crop` / `change_recheck` / `amr_*` / `video_zoom` / `get_moment` / `ask_video`）。")
+    a("> 回查产出率为这些调用中真正带回此前未见图像的比例，用于区分「有效补盲」与「空转」。")
+    a("")
+    a("### 5.2 计算资源")
+    a("")
+    a("| 任务 | 产品 | CPU 均值 (s) | 峰值 RSS (MiB) | CPU 可用场次 |")
+    a("|---|---|---:|---:|---|")
+    for task, block in per_task.items():
+        for product in ("C", "P1", "P2"):
+            row = block["by_product"].get(product)
+            if not row:
+                continue
+            res = row.get("resources_mean") or {}
+            res_cov = row.get("resources_coverage") or {}
+            a(f"| `{task}` | **{product}** | {f(res.get('cpu_total_seconds'), 2)} | "
+              f"{f(res.get('peak_rss_mb'), 1)} | "
+              f"{res_cov.get('runs_with_cpu', '—')}/{res_cov.get('runs_total', '—')} |")
+    a("")
+    a("> CPU 与 RSS 缺失的场次标「—」而不估算：`T01_static_readout__P1__R1` 是仪表中断后")
+    a("> 从收据恢复的，没有进程监控采样。可用场次数列显式给出，读者可据此判断均值代表性。")
+    a("")
     a("## 6. 可靠性")
     a("")
     a("| 批次 | 正式运行 | 自然完成 | 无效尝试 |")
@@ -156,10 +195,50 @@ def main() -> None:
     a("前沿按 `(理解↑, 墙钟↓, 费用↓)` 逐任务求解，并列 S / Z / CZ 三套。")
     a("**不使用跨任务合并的单场前沿宣布产品排名**：不同任务的 100% 理解不代表相同观察工作量。")
     a("")
-    a("各批次的前沿文件：")
+    frontier_files = {
+        "BM02-01": (BM01_DIR / "PARETO_FRONTIERS_CORRECTED.json", "per_task"),
+        "BM02-02": (BM02_DIR / "PARETO_FRONTIERS.json", "frontiers"),
+        "BM02-07": (BM07_DIR / "PARETO_FRONTIERS.json", "frontiers"),
+    }
+    for batch, (path, shape) in frontier_files.items():
+        if not path.exists():
+            continue
+        data = json.loads(path.read_text(encoding="utf-8"))
+        block = data.get(shape) or {}
+        if batch == "BM02-01":
+            per_task_block = block
+        else:
+            per_task_block = None
+        a(f"### {batch}")
+        a("")
+        if batch == "BM02-01":
+            for task, entry in per_task_block.items():
+                a(f"**{task}**")
+                a("")
+                a("| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |")
+                a("|---|---|---|---:|---:|---:|")
+                for name, label in (("S_standard", "S"), ("Z_zero_error", "Z"),
+                                    ("CZ_complete_zero_error", "CZ")):
+                    for p in entry.get(name, []):
+                        a(f"| {label} | `{p['run_id']}` | {p['product']} | "
+                          f"{p['understanding']:.2f} | {p['wall_seconds']:.1f} | "
+                          f"{p['peak_proxy_cny']:.4f} |")
+                a("")
+        else:
+            a("| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |")
+            a("|---|---|---|---:|---:|---:|")
+            for name, label in (("S_standard", "S"), ("Z_zero_error", "Z"),
+                                ("CZ_complete_zero_error", "CZ")):
+                for p in block.get(name, []):
+                    a(f"| {label} | `{p['run_id']}` | {p['product']} | "
+                      f"{p['understanding']:.2f} | {p['wall_seconds']:.1f} | "
+                      f"{p['peak_proxy_cny']:.4f} |")
+            a("")
+    a("前沿文件：")
     a("")
     a("- BM02-01：`<LOCAL_WORKSPACE>")
     a("- BM02-02：`<LOCAL_WORKSPACE>")
+    a("- BM02-07：`<LOCAL_WORKSPACE>")
     a("")
     a("## 9. 待仲裁与限制")
     a("")

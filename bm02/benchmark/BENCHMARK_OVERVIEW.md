@@ -111,6 +111,52 @@
 | `T08_long_localization` | **P1** | 16.3 | 16.3 | 49.01 | 817.3 |
 | `T08_long_localization` | **P2** | 46.3 | 27.7 | 213.17 | 734.3 |
 
+### 5.1 自主性
+
+| 任务 | 产品 | 工具调用均值 | 回查尝试均值 | 回查有效均值 | 回查产出率 |
+|---|---|---:|---:|---:|---:|
+| `T01_static_readout` | **C** | 20.3 | 11.0 | 6.3 | 59% |
+| `T01_static_readout` | **P1** | 18.7 | 14.7 | 14.7 | 100% |
+| `T01_static_readout` | **P2** | 19.0 | 5.0 | 0.0 | 0% |
+| `T02_corner_indicator` | **C** | 14.3 | 7.3 | 5.3 | 74% |
+| `T02_corner_indicator` | **P1** | 35.7 | 31.3 | 28.7 | 93% |
+| `T02_corner_indicator` | **P2** | 44.7 | 5.0 | 0.3 | 6% |
+| `T12_m01_open_observation` | **C** | 16.0 | 9.0 | 5.7 | 62% |
+| `T12_m01_open_observation` | **P1** | 22.3 | 16.3 | 16.3 | 100% |
+| `T12_m01_open_observation` | **P2** | 32.0 | 8.7 | 0.0 | 0% |
+| `T03_micro_transient` | **C** | 24.7 | 9.0 | 9.0 | 100% |
+| `T03_micro_transient` | **P1** | 47.3 | 36.3 | 35.0 | 93% |
+| `T03_micro_transient` | **P2** | 17.0 | 4.0 | 0.0 | 0% |
+| `T08_long_localization` | **C** | 18.3 | 8.3 | 8.3 | 100% |
+| `T08_long_localization` | **P1** | 19.7 | 10.3 | 10.0 | 98% |
+| `T08_long_localization` | **P2** | 56.0 | 16.0 | 9.7 | 44% |
+
+> 回查 = 首次取图后主动发起的局部回看（`delivery_request` / `source_resample` / `evidence_crop` / `change_recheck` / `amr_*` / `video_zoom` / `get_moment` / `ask_video`）。
+> 回查产出率为这些调用中真正带回此前未见图像的比例，用于区分「有效补盲」与「空转」。
+
+### 5.2 计算资源
+
+| 任务 | 产品 | CPU 均值 (s) | 峰值 RSS (MiB) | CPU 可用场次 |
+|---|---|---:|---:|---|
+| `T01_static_readout` | **C** | 32.33 | 769.3 | 3/3 |
+| `T01_static_readout` | **P1** | 26.71 | 576.8 | 2/3 |
+| `T01_static_readout` | **P2** | 93.05 | 557.4 | 3/3 |
+| `T02_corner_indicator` | **C** | 39.63 | 750.8 | 3/3 |
+| `T02_corner_indicator` | **P1** | 68.12 | 1065.0 | 3/3 |
+| `T02_corner_indicator` | **P2** | 220.83 | 696.1 | 3/3 |
+| `T12_m01_open_observation` | **C** | 22.86 | 507.3 | 3/3 |
+| `T12_m01_open_observation` | **P1** | 44.37 | 691.1 | 3/3 |
+| `T12_m01_open_observation` | **P2** | 118.05 | 528.8 | 3/3 |
+| `T03_micro_transient` | **C** | 35.06 | 583.2 | 3/3 |
+| `T03_micro_transient` | **P1** | 91.75 | 1158.5 | 3/3 |
+| `T03_micro_transient` | **P2** | 137.96 | 601.5 | 3/3 |
+| `T08_long_localization` | **C** | 106.56 | 845.3 | 3/3 |
+| `T08_long_localization` | **P1** | 49.01 | 817.3 | 3/3 |
+| `T08_long_localization` | **P2** | 213.17 | 734.3 | 3/3 |
+
+> CPU 与 RSS 缺失的场次标「—」而不估算：`T01_static_readout__P1__R1` 是仪表中断后
+> 从收据恢复的，没有进程监控采样。可用场次数列显式给出，读者可据此判断均值代表性。
+
 ## 6. 可靠性
 
 | 批次 | 正式运行 | 自然完成 | 无效尝试 |
@@ -138,10 +184,62 @@
 前沿按 `(理解↑, 墙钟↓, 费用↓)` 逐任务求解，并列 S / Z / CZ 三套。
 **不使用跨任务合并的单场前沿宣布产品排名**：不同任务的 100% 理解不代表相同观察工作量。
 
-各批次的前沿文件：
+### BM02-01
+
+**T01_static_readout**
+
+| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |
+|---|---|---|---:|---:|---:|
+| S | `T01_static_readout__P2__R1` | P2 | 1.00 | 56.1 | 0.0906 |
+| Z | `T01_static_readout__P2__R1` | P2 | 1.00 | 56.1 | 0.0906 |
+| CZ | `T01_static_readout__P2__R1` | P2 | 1.00 | 56.1 | 0.0906 |
+
+**T02_corner_indicator**
+
+| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |
+|---|---|---|---:|---:|---:|
+| S | `T02_corner_indicator__C__R1` | C | 1.00 | 78.2 | 0.1823 |
+| Z | `T02_corner_indicator__C__R1` | C | 1.00 | 78.2 | 0.1823 |
+| CZ | `T02_corner_indicator__C__R1` | C | 1.00 | 78.2 | 0.1823 |
+
+**T12_m01_open_observation**
+
+| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |
+|---|---|---|---:|---:|---:|
+| S | `T12_m01_open_observation__C__R2` | C | 1.00 | 76.5 | 0.2504 |
+| S | `T12_m01_open_observation__C__R3` | C | 1.00 | 91.4 | 0.2399 |
+| S | `T12_m01_open_observation__P2__R3` | P2 | 1.00 | 118.2 | 0.2070 |
+| S | `T12_m01_open_observation__P2__R1` | P2 | 0.33 | 106.7 | 0.1897 |
+| Z | `T12_m01_open_observation__C__R2` | C | 1.00 | 76.5 | 0.2504 |
+| Z | `T12_m01_open_observation__C__R3` | C | 1.00 | 91.4 | 0.2399 |
+| Z | `T12_m01_open_observation__P2__R3` | P2 | 1.00 | 118.2 | 0.2070 |
+| CZ | `T12_m01_open_observation__C__R2` | C | 1.00 | 76.5 | 0.2504 |
+| CZ | `T12_m01_open_observation__C__R3` | C | 1.00 | 91.4 | 0.2399 |
+| CZ | `T12_m01_open_observation__P2__R3` | P2 | 1.00 | 118.2 | 0.2070 |
+
+### BM02-02
+
+| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |
+|---|---|---|---:|---:|---:|
+| S | `T03_micro_transient__P2__R1` | P2 | 1.00 | 142.1 | 0.2302 |
+| Z | `T03_micro_transient__P2__R1` | P2 | 1.00 | 142.1 | 0.2302 |
+| CZ | `T03_micro_transient__P2__R1` | P2 | 1.00 | 142.1 | 0.2302 |
+
+### BM02-07
+
+| 前沿 | 运行 | 产品 | U | 墙钟 (s) | 费用 (CNY) |
+|---|---|---|---:|---:|---:|
+| S | `T08_long_localization__P1__R2` | P1 | 1.00 | 122.4 | 0.1992 |
+| S | `T08_long_localization__P2__R1` | P2 | 0.67 | 168.2 | 0.1589 |
+| Z | `T08_long_localization__P1__R2` | P1 | 1.00 | 122.4 | 0.1992 |
+| Z | `T08_long_localization__P2__R1` | P2 | 0.67 | 168.2 | 0.1589 |
+| CZ | `T08_long_localization__P1__R2` | P1 | 1.00 | 122.4 | 0.1992 |
+
+前沿文件：
 
 - BM02-01：`<LOCAL_WORKSPACE>
 - BM02-02：`<LOCAL_WORKSPACE>
+- BM02-07：`<LOCAL_WORKSPACE>
 
 ## 9. 待仲裁与限制
 

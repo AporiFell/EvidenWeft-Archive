@@ -16,7 +16,11 @@ from __future__ import annotations
 
 import json
 import statistics
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import bm02_behaviour_compat as compat  # noqa: E402
 
 BM01 = Path(r"<LOCAL_WORKSPACE>")
 BM02 = Path(r"<LOCAL_WORKSPACE>")
@@ -140,6 +144,10 @@ def main() -> None:
                 "cpu_total_seconds": (behaviour.get("resources") or {}).get("cpu_total_seconds"),
                 "peak_rss_mb": (behaviour.get("resources") or {}).get("peak_rss_mb"),
                 "understanding_status": score.get("understanding_status", "initial_rule_match"),
+                "autonomy": compat.autonomy_of(behaviour),
+                "resources": compat.resources_of(behaviour, result),
+                "reliability_norm": compat.reliability_of(behaviour),
+                "images_norm": compat.images_of(behaviour, result),
             })
         if not rows:
             continue
@@ -151,8 +159,33 @@ def main() -> None:
             walls = [r["wall_seconds"] for r in group if r["wall_seconds"] is not None]
             costs = [r["peak_proxy_cny"] for r in group if r["peak_proxy_cny"] is not None]
             und = [r["understanding"] for r in group]
+            def mean_of(path):
+                vals = []
+                for r in group:
+                    node = r
+                    for key in path:
+                        node = (node or {}).get(key) if isinstance(node, dict) else None
+                    if isinstance(node, (int, float)):
+                        vals.append(node)
+                return round(statistics.fmean(vals), 3) if vals else None
+
             by_product[product] = {
                 "rounds": group,
+                "autonomy_mean": {
+                    "tool_calls_total": mean_of(("autonomy", "tool_calls_total")),
+                    "recheck_attempts": mean_of(("autonomy", "recheck_attempts")),
+                    "recheck_with_new_images": mean_of(("autonomy", "recheck_with_new_images")),
+                    "recheck_yield_ratio": mean_of(("autonomy", "recheck_yield_ratio")),
+                },
+                "resources_mean": {
+                    "cpu_total_seconds": mean_of(("resources", "cpu_total_seconds")),
+                    "peak_rss_mb": mean_of(("resources", "peak_rss_mb")),
+                },
+                "resources_coverage": {
+                    "runs_with_cpu": sum(1 for r in group
+                                         if isinstance((r.get("resources") or {}).get("cpu_total_seconds"), (int, float))),
+                    "runs_total": len(group),
+                },
                 "understanding_mean": round(statistics.fmean(und), 6),
                 "understanding_min": min(und),
                 "understanding_max": max(und),
