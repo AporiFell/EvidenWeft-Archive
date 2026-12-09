@@ -1,0 +1,318 @@
+{
+  "lock_version": "bm02-01.1.0.0",
+  "benchmark": "VisuReach-BM02-01",
+  "status": "frozen_before_first_result",
+  "frozen_at": "2026-12-09T06:45:00+08:00",
+  "frozen_note": "This lock was written after the 9/9 zero-paid isolation preflight and before any paid observation run. No result existed when it was frozen.",
+  "batch": {
+    "video": "M01_static_board",
+    "tasks": [
+      "T01_static_readout",
+      "T02_corner_indicator",
+      "T12_m01_open_observation"
+    ],
+    "products": [
+      "C",
+      "P1",
+      "P2"
+    ],
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "planned_runs": 27,
+    "serial_execution": true,
+    "round_order": {
+      "1": [
+        "C",
+        "P1",
+        "P2"
+      ],
+      "2": [
+        "P1",
+        "P2",
+        "C"
+      ],
+      "3": [
+        "P2",
+        "C",
+        "P1"
+      ]
+    },
+    "task_round_shift": {
+      "T01_static_readout": 0,
+      "T02_corner_indicator": 1,
+      "T12_m01_open_observation": 2
+    }
+  },
+  "media": {
+    "id": "M01_static_board",
+    "path": "<PUBLIC_ARCHIVE_REPO>",
+    "sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1",
+    "width": 1280,
+    "height": 720,
+    "fps": "25/1",
+    "time_base": "1/1000",
+    "frame_count": 600,
+    "first_pts": 0,
+    "last_pts": 23920,
+    "duration_s": 24.0,
+    "origin": "synthetic_controlled"
+  },
+  "task_source": {
+    "manifest": "bm01/corpus/TASK_MANIFEST.public.json @ EvidenWeft-Archive e7735762fd1abdf306a3c689bf4430e86d3575ee",
+    "task_text_verbatim": true,
+    "common_answer_instruction_verbatim": true,
+    "local_extract": "tools/bm02_tasks.json"
+  },
+  "products": {
+    "C": {
+      "label": "VisuReach (VisuReach + EvidenWeft + PrediLoom)",
+      "complete_product": true,
+      "visureach": {
+        "repository": "http<LOCAL_PATH>",
+        "commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "branch": "integration/isi-01-02-rc",
+        "package_version": "0.7.0-rc.3",
+        "package_sha256": "e44ecdcdcd8b1dcf57a4f68c44ae2dcfaf94d3579eb26ba5ae32b6478c4c3d66",
+        "installed_entry": "<LOCAL_WORKSPACE>"
+      },
+      "evidenweft": {
+        "repository": "http<LOCAL_PATH>",
+        "commit": "323df669bb806984e18c25b3a75756504d646491",
+        "version": "0.7.0rc3",
+        "wheel_sha256": "11555c6321a99e096491e4e30d62b0b068cd896ff3dd075ef38ed26813d3ffc5",
+        "python": "<LOCAL_WORKSPACE>"
+      },
+      "prediloom": {
+        "repository": "http<LOCAL_PATH>",
+        "commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+        "version": "0.4.0rc1",
+        "wheel_sha256": "4c94947e993976c902f5d042b2691cc2ff1fab55b47451f643fd401e37989c4c"
+      },
+      "checkpoint": "checkpoint-04-integrated-evidence-candidate",
+      "observed_tool_count": 11,
+      "observed_tool_names": [
+        "catalog_search",
+        "delivery_request",
+        "evidence_list",
+        "observation_coverage",
+        "observation_goal",
+        "observation_query",
+        "observer_guide",
+        "requirement_expand",
+        "requirement_query",
+        "source_resample",
+        "video_open"
+      ],
+      "plugin_config": {
+        "ic01": true,
+        "fullSourceIndex": true,
+        "demandScope": "scope",
+        "frameLimit": 0,
+        "sampleFps": 5,
+        "purposeGate": true,
+        "disclosureMode": "dynamic",
+        "supportsDynamicRegistration": true,
+        "fallbackToStatic": true,
+        "unobservedAxis": true,
+        "isi02FeatureStorage": "zlib",
+        "isi02LazyTriggerRasters": true,
+        "experimentCondition": "C"
+      }
+    },
+    "P1": {
+      "label": "dsh-video-storyboard",
+      "complete_product": true,
+      "repository": "http<LOCAL_PATH>",
+      "version": "0.8.3",
+      "commit": "7fa3d7be93bbadda1699b602486e55bb7a9414eb",
+      "installed_entry": "<LOCAL_WORKSPACE>",
+      "modified": false,
+      "default_configuration": true,
+      "observed_tool_count": 8,
+      "observed_tool_names": [
+        "video_danmaku",
+        "video_help",
+        "video_index",
+        "video_locate",
+        "video_probe",
+        "video_storyboard",
+        "video_subtitles",
+        "video_zoom"
+      ]
+    },
+    "P2": {
+      "label": "watch-skill",
+      "complete_product": true,
+      "repository": "http<LOCAL_PATH>",
+      "version": "1.4.3",
+      "commit": "f1317c8fe64744a606c31867b05fbbe3144268c6",
+      "install": "<LOCAL_WORKSPACE> (editable install of <LOCAL_WORKSHOP>)",
+      "modified": false,
+      "pure_visual_isolation": {
+        "wrapper": "tools/watch_pure_visual_mcp.py",
+        "mechanism": "FastMCP registry allowlist applied before the stdio server starts",
+        "native_tool_count": 39,
+        "allowed_tool_count": 16,
+        "removed_tool_count": 23,
+        "removed_tools": [
+          "verify_contract",
+          "get_evidence",
+          "loop_start",
+          "loop_iterate",
+          "loop_status",
+          "loop_video_gen",
+          "loop_game",
+          "loop_monitor",
+          "capture",
+          "capture_capabilities",
+          "doctor",
+          "generate_viewer",
+          "watch_workspace",
+          "workspace_delta",
+          "workspace_snapshot",
+          "start_live_watch",
+          "stop_live_watch",
+          "observe_live",
+          "get_live_status",
+          "ask_live",
+          "aligned_evidence",
+          "fused_timeline",
+          "watch_batch"
+        ],
+        "allowed_tools": [
+          "watch_video",
+          "ask_video",
+          "get_moment",
+          "extract_chapters",
+          "extract_bug_report",
+          "analyze_hook",
+          "list_videos",
+          "search_videos",
+          "library_overview",
+          "library_synthesize",
+          "check_source",
+          "get_status",
+          "cancel_job",
+          "execution_plan",
+          "report_mistake",
+          "stats"
+        ]
+      },
+      "observed_tool_count": 16,
+      "observed_tool_names": [
+        "mcp__watch_skill__analyze_hook",
+        "mcp__watch_skill__ask_video",
+        "mcp__watch_skill__cancel_job",
+        "mcp__watch_skill__check_source",
+        "mcp__watch_skill__execution_plan",
+        "mcp__watch_skill__extract_bug_report",
+        "mcp__watch_skill__extract_chapters",
+        "mcp__watch_skill__get_moment",
+        "mcp__watch_skill__get_status",
+        "mcp__watch_skill__library_overview",
+        "mcp__watch_skill__library_synthesize",
+        "mcp__watch_skill__list_videos",
+        "mcp__watch_skill__report_mistake",
+        "mcp__watch_skill__search_videos",
+        "mcp__watch_skill__stats",
+        "mcp__watch_skill__watch_video"
+      ]
+    }
+  },
+  "observation_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768,
+    "identical_for_all_products_tasks_rounds": true,
+    "verified_per_run": "every request/header event is compared against this object; a mismatch aborts the run and records it as failed"
+  },
+  "experiment_management_agent": {
+    "model": "deepseek-v4.1-flash",
+    "role": "root orchestration session (not measured)"
+  },
+  "model_batch": {
+    "bm02_independent_model_batch": false,
+    "reason": "Observation route (deepseek-account/deepseek-flash/max/32768) is identical to the frozen BM01 route, so BM02-01 is comparable to BM01 on model grounds.",
+    "caveat": "The identifier is recorded from actual request headers per run. If any run reports a different served model, that run is flagged and the batch is re-labelled an independent model batch."
+  },
+  "pricing": {
+    "note": "Peak proxy cost from mutually-exclusive token classes at fixed unit prices. This is a comparable proxy, not the provider invoice.",
+    "usd_per_million": {
+      "inputTokens": 0.3,
+      "cacheReadTokens": 0.006,
+      "cacheWriteTokens": 0.3,
+      "outputTokens": 1.2
+    },
+    "cny_per_usd": 7.5
+  },
+  "safety_limits": {
+    "frame_limit": 0,
+    "cumulative_image_cap": null,
+    "auto_stop_on_image_count": false,
+    "experiment_safety_watchdog_seconds": 1200.0,
+    "watchdog_attribution": "recorded as experiment_safety_watchdog, never attributed to the product",
+    "serial_execution": true,
+    "max_concurrent_observer_processes": 1
+  },
+  "isolation": {
+    "mechanism": "one process per run, one product per process, one observer Agent per process, composed from a per-run Cordis patch overlay",
+    "agent_preset_note": "The host supports an `agentPreset` field on dsh-tool-subagent 0.2.2-rc.1, but (a) this session has no subagent tool and (b) dsh-agent-teams children inherit the captain's live preset scope rather than taking a per-member preset. Process-level composition realises the same 'one preset = one plugin set' idea with a stronger boundary.",
+    "per_run_cold_state": [
+      "cache/",
+      "data/",
+      "watch-data/",
+      "tmp/"
+    ],
+    "disabled_universal_rows": 24,
+    "preflight_scenarios": 9,
+    "preflight_paid_requests": 0
+  },
+  "evaluation": {
+    "framework": "BM01 frozen seven-dimension protocol v2.0.1",
+    "dimensions": [
+      "Understanding",
+      "Speed",
+      "Cost",
+      "Evidence",
+      "Autonomy",
+      "Reliability",
+      "Resources"
+    ],
+    "ground_truth_source": "bm01/evaluation_sealed/EVALUATION_LOCK.json (sealed; never exposed to observing agents)",
+    "pareto_frontiers": [
+      "S_standard",
+      "Z_zero_error",
+      "CZ_complete_zero_error"
+    ],
+    "curves": [
+      "benefit_time_AUBT",
+      "benefit_cost_AUBC"
+    ],
+    "process_metrics_require_contemporaneous_records": true,
+    "review_uses_paid_models": false
+  },
+  "repetition_policy": {
+    "rounds": 3,
+    "repeats_purpose": "reduce single-run contingency; no statistical significance claim",
+    "retain_all_runs": true,
+    "outlier_deletion": "forbidden",
+    "replacement_runs": "forbidden",
+    "failure_attribution_classes": [
+      "runner_fault",
+      "external_service_interruption",
+      "model_failure",
+      "product_failure",
+      "experiment_safety_watchdog",
+      "incomplete_by_other"
+    ]
+  },
+  "progress": {
+    "completed_runs": 0,
+    "planned_runs": 27,
+    "checkpoints": "one persisted checkpoint per task after its 9 runs"
+  }
+}

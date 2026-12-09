@@ -1,0 +1,104 @@
+{
+  "benchmark": "VisuReach-BM02",
+  "batch": "BM02-01",
+  "batch_scope": "M01_static_board x 3 frozen tasks x 3 complete products x 3 independent rounds = 27 runs",
+  "state": "batch_complete",
+  "state_note": "All 27 planned runs executed and persisted. One run (P2/T12/R1) is a genuine product failure, retained as-is per protocol. No replacement run was made.",
+  "long_term_objective": "Every video type x eight observation-demand classes x three complete products x three independent repetitions (BM02 overall). Not attempted here.",
+  "this_batch_covers": {
+    "video": "M01_static_board",
+    "observation_demands_covered": [
+      "localization / static_information (T01_static_readout)",
+      "process_tracing + reverse_localization of a local unit (T02_corner_indicator)",
+      "open_observation (T12_m01_open_observation)"
+    ],
+    "demands_not_covered_here": [
+      "state_confirmation as a standalone class",
+      "relationship_understanding",
+      "competing_explanations",
+      "exclusion_verification (standalone)"
+    ],
+    "tasks_executed": 3,
+    "products_executed": 3,
+    "rounds_per_cell": 3
+  },
+  "completion": {
+    "planned_runs": 27,
+    "completed_runs": 27,
+    "clean_zero_error_runs": 26,
+    "invalidated_attempts": 1,
+    "invalidated_attempt_detail": "T01_static_readout__P1__R1 attempt 1 was terminated by the experiment operator after a runner completion-classifier defect was found; the wire shows 20 tool calls and 17 image deliveries but zero assistant output, so no observation result exists. Preserved under invalidated_runs/ and excluded from all statistics.",
+    "checkpoints_persisted": [
+      "T01_static_readout: 9/9",
+      "T02_corner_indicator: 9/9",
+      "T12_m01_open_observation: 9/9"
+    ]
+  },
+  "model_batch": {
+    "is_independent_model_batch": false,
+    "observation_route": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "reasoningEffort": "max",
+      "maxTokens": 32768
+    },
+    "management_model": "deepseek-v4.1-flash",
+    "why_not_independent": "The observation route is byte-identical to the frozen BM01 route, so BM02-01 results are model-comparable with BM01.",
+    "proof": "Every run compared each request/header config against the lock and recorded route_verified=true; see RUN_INDEX.json and each run's result.json.",
+    "caveat": "The served model is identified from request headers, not from a provider-signed attestation. If the provider silently changed the backend behind the same id, this batch cannot detect it.",
+    "cost_of_observation_model": "peak proxy pricing, USD 0.30 / 0.006 / 0.30 / 1.20 per 1M for input / cache-read / cache-write / output, FX 7.50 CNY/USD",
+    "actual_billed_amount": null,
+    "actual_billed_note": "Provider invoice not retrieved in this batch; proxy cost is CNY 7.3247. The two figures must not be conflated."
+  },
+  "main_findings": [
+    "All three complete products reached full supported-fact coverage on all three M01 tasks except one P2 run.",
+    "Understanding is saturated on this video: M01 is a static synthetic board, so this batch discriminates speed, cost and resources rather than comprehension.",
+    "C had the smallest round-to-round spread in wall clock and cost on every task.",
+    "P2 was fastest and cheapest on T01, slowest and most expensive on T02, and its per-round spread was the largest.",
+    "P1 produced the most images at the smallest per-image resolution, and used the most CPU and peak RSS.",
+    "Model waiting dominates wall clock for all three products (66-86% of total), so tool execution time alone is not a valid cross-product speed metric."
+  ],
+  "known_limitations": [
+    "n = 3 per cell. No significance claim is made, and none should be inferred.",
+    "Only one video (M01_static_board) and three tasks. BM02's eight demand classes are not covered by this batch.",
+    "15 of 27 runs produced only a final answer with no contemporaneous intermediate text, so AUBT/AUBC are unavailable for them by protocol. Product-level curve means cover 3-5 runs each, not 9.",
+    "Scoring is deterministic rule matching against the sealed ground truth, not human adjudication. It is transparent and reproducible but cannot judge paraphrase quality beyond its patterns.",
+    "Delivered-image coverage is derived from timestamps a product reported in image-bearing tool results. A product that delivered an image but stated no timestamp would be under-credited on coverage.",
+    "Cost is a proxy from token counts at fixed prices, not a provider invoice.",
+    "CPU and peak RSS cover the observed process tree; short-lived subprocesses between samples may be under-counted."
+  ],
+  "isolation_status": {
+    "passed": true,
+    "mechanism": "one process per run, one product per process, one observer Agent per process",
+    "preflight_scenarios": 9,
+    "preflight_paid_requests": 0,
+    "universal_tools_disabled": 24,
+    "p2_pure_visual_allowlist": 16,
+    "p2_native_tool_count": 39,
+    "p2_removed_tool_count": 23,
+    "report": "PLUGIN_ISOLATION_REPORT.md"
+  },
+  "artifacts": {
+    "protocol": "EXPERIMENT_PROTOCOL.md",
+    "lock": "EXPERIMENT_LOCK.json",
+    "isolation_report": "PLUGIN_ISOLATION_REPORT.md",
+    "run_index": "RUN_INDEX.json",
+    "results": "EXPERIMENT_RESULTS.md",
+    "repeated_trial_analysis": "REPEATED_TRIAL_ANALYSIS.md",
+    "pareto": "PARETO_FRONTIERS.json",
+    "research_state": "RESEARCH_STATE.json",
+    "raw_runs": "runs/<run_id>/ (dispatch.json, profile.yml, sdk-receipts.jsonl, result.json, progress.json, cache/, data/, watch-data/)",
+    "scores": "evaluation/SCORES.json",
+    "curves": "evaluation/CURVES.json",
+    "behaviour": "evaluation/BEHAVIOUR.json",
+    "preflight": "preflight/bm02_preflight_summary.json",
+    "tools": "tools/ (runner, profile composer, evaluator, coverage, matcher, curves, behaviour, analysis, report)"
+  },
+  "next_batch_preconditions": [
+    "This batch is complete; do not add runs to it or re-run any run id.",
+    "Any further BM02 work is a new batch with its own frozen protocol, lock and run index.",
+    "The observation model route must stay identical unless the next batch is explicitly labelled an independent model batch."
+  ],
+  "stopped_here": true,
+  "stop_reason": "BM02-01 first batch finished as scoped. The task statement instructs stopping after this batch and waiting for the next-stage instruction."
+}

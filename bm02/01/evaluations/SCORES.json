@@ -1,0 +1,7023 @@
+{
+  "scored_runs": 27,
+  "generated_at": "2026-12-09T07:59:47+08:00",
+  "scores": [
+    {
+      "run_id": "T01_static_readout__C__R1",
+      "task_id": "T01_static_readout",
+      "condition": "C",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "画面之外",
+        "实际压力"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 16,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 16,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 16,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 17,
+      "delivered_timestamp_sample_ms": [
+        0,
+        4000,
+        6320,
+        7920,
+        7960,
+        8000,
+        8040,
+        10280,
+        11920,
+        11960,
+        12000,
+        12040,
+        12600,
+        14000,
+        18920,
+        22000,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          }
+        ]
+      },
+      "wall_seconds": 89.563,
+      "peak_proxy_cny": 0.188631,
+      "tool_calls": 19,
+      "image_attachment_count": 17,
+      "unique_image_attachments": 17,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 5.203,
+      "model_wait_seconds": 57.689,
+      "tool_execution_seconds": 30.294,
+      "resources": {
+        "cpu_user_seconds": 32.234,
+        "cpu_system_seconds": 4.453,
+        "cpu_total_seconds": 36.688,
+        "peak_rss_mb": 903.484,
+        "observed_process_count": 50,
+        "sample_count": 341,
+        "persistent_data_bytes": 2474996,
+        "rebuildable_cache_bytes": 107800613,
+        "cache_bytes": 107800613,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 27838,
+        "cacheReadTokens": 165504,
+        "cacheWriteTokens": 0,
+        "outputTokens": 13172,
+        "totalTokens": 206514
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__P1__R1",
+      "task_id": "T01_static_readout",
+      "condition": "P1",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "不确定",
+        "实际压力",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 105,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 105,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 105,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 106,
+      "delivered_timestamp_sample_ms": [
+        0,
+        40,
+        100,
+        140,
+        200,
+        240,
+        300,
+        400,
+        470,
+        950,
+        1430,
+        1900,
+        2380,
+        2850,
+        3000,
+        3330,
+        3800,
+        4280,
+        4750,
+        5220,
+        5700,
+        6000,
+        6170,
+        6650,
+        7130,
+        7400,
+        7550,
+        7600,
+        7700,
+        7850,
+        7960,
+        8000,
+        8060,
+        8150,
+        8160,
+        8300,
+        8450,
+        8600,
+        8800,
+        8900
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 9
+          }
+        ]
+      },
+      "wall_seconds": 161.422,
+      "peak_proxy_cny": 0.39169,
+      "tool_calls": 21,
+      "image_attachment_count": 18,
+      "unique_image_attachments": 18,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 4.719,
+      "model_wait_seconds": 144.515,
+      "tool_execution_seconds": 32.923,
+      "resources": null,
+      "usage": {
+        "inputTokens": 25661,
+        "cacheReadTokens": 229376,
+        "cacheWriteTokens": 0,
+        "outputTokens": 35959,
+        "totalTokens": 290996
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__P2__R1",
+      "task_id": "T01_static_readout",
+      "condition": "P2",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "未知",
+        "无法从画面",
+        "实际压力"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 9,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        6000,
+        12000,
+        13000,
+        14000,
+        21000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 4
+          }
+        ]
+      },
+      "wall_seconds": 56.078,
+      "peak_proxy_cny": 0.090605,
+      "tool_calls": 9,
+      "image_attachment_count": 8,
+      "unique_image_attachments": 4,
+      "duplicate_image_attachments": 4,
+      "first_image_delivery_latency_s": 15.688,
+      "model_wait_seconds": 33.015,
+      "tool_execution_seconds": 15.361,
+      "resources": {
+        "cpu_user_seconds": 35.609,
+        "cpu_system_seconds": 6.141,
+        "cpu_total_seconds": 41.75,
+        "peak_rss_mb": 497.965,
+        "observed_process_count": 24,
+        "sample_count": 211,
+        "persistent_data_bytes": 134259,
+        "rebuildable_cache_bytes": 32001564,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32001564
+      },
+      "usage": {
+        "inputTokens": 9245,
+        "cacheReadTokens": 38400,
+        "cacheWriteTokens": 0,
+        "outputTokens": 7564,
+        "totalTokens": 55209
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__P1__R2",
+      "task_id": "T01_static_readout",
+      "condition": "P1",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "画面之外",
+        "实际压力",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 58,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 58,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 58,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 59,
+      "delivered_timestamp_sample_ms": [
+        0,
+        100,
+        200,
+        1000,
+        1100,
+        1200,
+        1300,
+        1400,
+        2000,
+        3000,
+        4000,
+        6000,
+        6750,
+        7200,
+        7350,
+        7420,
+        7500,
+        7580,
+        7650,
+        7700,
+        7800,
+        7850,
+        7960,
+        8000,
+        8060,
+        8070,
+        8150,
+        8160,
+        8220,
+        8250,
+        8300,
+        9000,
+        9100,
+        9200,
+        10500,
+        11400,
+        11700,
+        11800,
+        11850,
+        11900
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 112.093,
+      "peak_proxy_cny": 0.2782,
+      "tool_calls": 17,
+      "image_attachment_count": 14,
+      "unique_image_attachments": 14,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 4.687,
+      "model_wait_seconds": 98.314,
+      "tool_execution_seconds": 26.11,
+      "resources": {
+        "cpu_user_seconds": 27.312,
+        "cpu_system_seconds": 5.688,
+        "cpu_total_seconds": 33.0,
+        "peak_rss_mb": 604.57,
+        "observed_process_count": 105,
+        "sample_count": 426,
+        "persistent_data_bytes": 1675128,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 25196,
+        "cacheReadTokens": 148224,
+        "cacheWriteTokens": 0,
+        "outputTokens": 23871,
+        "totalTokens": 197291
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__P2__R2",
+      "task_id": "T01_static_readout",
+      "condition": "P2",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "画面之外",
+        "实际压力"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 12,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 12,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 12,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 13,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        3000,
+        4000,
+        6000,
+        8000,
+        12000,
+        13000,
+        17000,
+        18000,
+        21000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 69.75,
+      "peak_proxy_cny": 0.12256,
+      "tool_calls": 14,
+      "image_attachment_count": 11,
+      "unique_image_attachments": 7,
+      "duplicate_image_attachments": 4,
+      "first_image_delivery_latency_s": 15.672,
+      "model_wait_seconds": 46.485,
+      "tool_execution_seconds": 15.452,
+      "resources": {
+        "cpu_user_seconds": 48.031,
+        "cpu_system_seconds": 6.391,
+        "cpu_total_seconds": 54.422,
+        "peak_rss_mb": 568.883,
+        "observed_process_count": 23,
+        "sample_count": 264,
+        "persistent_data_bytes": 205999,
+        "rebuildable_cache_bytes": 32017884,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32017884
+      },
+      "usage": {
+        "inputTokens": 11710,
+        "cacheReadTokens": 56448,
+        "cacheWriteTokens": 0,
+        "outputTokens": 10408,
+        "totalTokens": 78566
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__C__R2",
+      "task_id": "T01_static_readout",
+      "condition": "C",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "实际压力",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 29,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        5800,
+        6000,
+        7000,
+        7960,
+        8000,
+        9000,
+        10000,
+        11000,
+        11960,
+        12000,
+        12400,
+        13000,
+        14000,
+        15000,
+        16000,
+        17000,
+        18000,
+        19000,
+        20000,
+        21000,
+        22000,
+        23000,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "source_resample",
+            "images": 7,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 6,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          }
+        ]
+      },
+      "wall_seconds": 105.843,
+      "peak_proxy_cny": 0.286531,
+      "tool_calls": 20,
+      "image_attachment_count": 29,
+      "unique_image_attachments": 29,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 6.906,
+      "model_wait_seconds": 76.39,
+      "tool_execution_seconds": 27.765,
+      "resources": {
+        "cpu_user_seconds": 30.25,
+        "cpu_system_seconds": 4.922,
+        "cpu_total_seconds": 35.172,
+        "peak_rss_mb": 914.637,
+        "observed_process_count": 44,
+        "sample_count": 404,
+        "persistent_data_bytes": 4187410,
+        "rebuildable_cache_bytes": 109557589,
+        "cache_bytes": 109557589,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 51089,
+        "cacheReadTokens": 403712,
+        "cacheWriteTokens": 0,
+        "outputTokens": 17046,
+        "totalTokens": 471847
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__P2__R3",
+      "task_id": "T01_static_readout",
+      "condition": "P2",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "实际压力"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 24,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 24,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 24,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 25,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        6000,
+        7000,
+        8000,
+        9000,
+        10000,
+        11000,
+        12000,
+        13000,
+        14000,
+        15000,
+        16000,
+        17000,
+        18000,
+        19000,
+        20000,
+        21000,
+        22000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          }
+        ]
+      },
+      "wall_seconds": 134.297,
+      "peak_proxy_cny": 0.224158,
+      "tool_calls": 34,
+      "image_attachment_count": 32,
+      "unique_image_attachments": 28,
+      "duplicate_image_attachments": 4,
+      "first_image_delivery_latency_s": 15.687,
+      "model_wait_seconds": 72.923,
+      "tool_execution_seconds": 53.575,
+      "resources": {
+        "cpu_user_seconds": 166.094,
+        "cpu_system_seconds": 16.875,
+        "cpu_total_seconds": 182.969,
+        "peak_rss_mb": 605.23,
+        "observed_process_count": 40,
+        "sample_count": 507,
+        "persistent_data_bytes": 648215,
+        "rebuildable_cache_bytes": 32017881,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32017881
+      },
+      "usage": {
+        "inputTokens": 28695,
+        "cacheReadTokens": 160128,
+        "cacheWriteTokens": 0,
+        "outputTokens": 16932,
+        "totalTokens": 205755
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__C__R3",
+      "task_id": "T01_static_readout",
+      "condition": "C",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "不确定",
+        "画面之外"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 29,
+      "delivered_timestamp_sample_ms": [
+        0,
+        680,
+        1320,
+        2000,
+        3000,
+        4280,
+        5560,
+        6840,
+        7600,
+        7760,
+        7920,
+        7960,
+        8000,
+        8080,
+        8160,
+        8240,
+        8400,
+        9440,
+        10720,
+        11960,
+        12000,
+        13000,
+        14560,
+        16160,
+        17720,
+        19280,
+        20840,
+        22440,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "source_resample",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 6,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 2,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          }
+        ]
+      },
+      "wall_seconds": 88.421,
+      "peak_proxy_cny": 0.274693,
+      "tool_calls": 22,
+      "image_attachment_count": 36,
+      "unique_image_attachments": 35,
+      "duplicate_image_attachments": 1,
+      "first_image_delivery_latency_s": 5.046,
+      "model_wait_seconds": 72.577,
+      "tool_execution_seconds": 14.283,
+      "resources": {
+        "cpu_user_seconds": 21.578,
+        "cpu_system_seconds": 3.547,
+        "cpu_total_seconds": 25.125,
+        "peak_rss_mb": 489.672,
+        "observed_process_count": 52,
+        "sample_count": 337,
+        "persistent_data_bytes": 5363515,
+        "rebuildable_cache_bytes": 109173928,
+        "cache_bytes": 109173928,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 54507,
+        "cacheReadTokens": 380928,
+        "cacheWriteTokens": 0,
+        "outputTokens": 14990,
+        "totalTokens": 450425
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T01_static_readout__P1__R3",
+      "task_id": "T01_static_readout",
+      "condition": "P1",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F01.1",
+          "claim": "STATION SPECIFICATION reads ASSET ID: LAB-7429, CALIBRATED: 2026-11-18, VALVE-B TARGET: 3.40 bar, OPERATING MODE: NORMAL.",
+          "stated_correctly": true,
+          "detail": {
+            "asset_id": true,
+            "calibrated": true,
+            "valve_target": true,
+            "operating_mode": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 46,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.2",
+          "claim": "CHANNEL LOG reads CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV.",
+          "stated_correctly": true,
+          "detail": {
+            "ch1": true,
+            "ch2": true,
+            "ch3": true,
+            "ch4": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 46,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F01.3",
+          "claim": "Neither STATION SPECIFICATION nor CHANNEL LOG values change across the entire 24.0s video (negative control for panel change).",
+          "stated_correctly": true,
+          "detail": {
+            "states_unchanged": true,
+            "claims_change": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 46,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 47,
+      "delivered_timestamp_sample_ms": [
+        0,
+        40,
+        140,
+        240,
+        2500,
+        2630,
+        2750,
+        2880,
+        3000,
+        3100,
+        3200,
+        3250,
+        3500,
+        5960,
+        6000,
+        6060,
+        6160,
+        6260,
+        6360,
+        6460,
+        7560,
+        7660,
+        7760,
+        7960,
+        8060,
+        8160,
+        8960,
+        9000,
+        9060,
+        9160,
+        11660,
+        11760,
+        11860,
+        11960,
+        12000,
+        12060,
+        12160,
+        14960,
+        15060,
+        15160
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 66.797,
+      "peak_proxy_cny": 0.161939,
+      "tool_calls": 18,
+      "image_attachment_count": 15,
+      "unique_image_attachments": 15,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 5.875,
+      "model_wait_seconds": 53.623,
+      "tool_execution_seconds": 19.049,
+      "resources": {
+        "cpu_user_seconds": 15.922,
+        "cpu_system_seconds": 4.5,
+        "cpu_total_seconds": 20.422,
+        "peak_rss_mb": 549.062,
+        "observed_process_count": 80,
+        "sample_count": 254,
+        "persistent_data_bytes": 1359985,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 19976,
+        "cacheReadTokens": 147840,
+        "cacheWriteTokens": 0,
+        "outputTokens": 12260,
+        "totalTokens": 180076
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__P1__R1",
+      "task_id": "T02_corner_indicator",
+      "condition": "P1",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "亚帧",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 49,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 38,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 33,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 121,
+      "delivered_timestamp_sample_ms": [
+        0,
+        100,
+        200,
+        720,
+        1090,
+        1450,
+        1810,
+        2170,
+        2800,
+        2900,
+        2950,
+        3000,
+        3100,
+        3170,
+        3250,
+        3330,
+        3400,
+        3600,
+        4400,
+        4450,
+        5200,
+        5220,
+        5600,
+        6000,
+        6400,
+        6700,
+        6780,
+        6800,
+        7080,
+        7100,
+        7300,
+        7350,
+        7490,
+        7500,
+        7550,
+        7600,
+        7630,
+        7670,
+        7700,
+        7750
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          }
+        ]
+      },
+      "wall_seconds": 149.484,
+      "peak_proxy_cny": 0.374233,
+      "tool_calls": 38,
+      "image_attachment_count": 34,
+      "unique_image_attachments": 32,
+      "duplicate_image_attachments": 2,
+      "first_image_delivery_latency_s": 7.515,
+      "model_wait_seconds": 117.956,
+      "tool_execution_seconds": 53.837,
+      "resources": {
+        "cpu_user_seconds": 50.344,
+        "cpu_system_seconds": 13.953,
+        "cpu_total_seconds": 64.297,
+        "peak_rss_mb": 617.227,
+        "observed_process_count": 242,
+        "sample_count": 565,
+        "persistent_data_bytes": 3644966,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 46030,
+        "cacheReadTokens": 662784,
+        "cacheWriteTokens": 0,
+        "outputTokens": 26760,
+        "totalTokens": 735574
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__P2__R1",
+      "task_id": "T02_corner_indicator",
+      "condition": "P2",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "亚帧",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 4,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 12,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 25,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        6000,
+        7000,
+        8000,
+        9000,
+        10000,
+        11000,
+        12000,
+        13000,
+        14000,
+        15000,
+        16000,
+        17000,
+        18000,
+        19000,
+        20000,
+        21000,
+        22000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          }
+        ]
+      },
+      "wall_seconds": 223.906,
+      "peak_proxy_cny": 0.434469,
+      "tool_calls": 58,
+      "image_attachment_count": 42,
+      "unique_image_attachments": 37,
+      "duplicate_image_attachments": 5,
+      "first_image_delivery_latency_s": 18.891,
+      "model_wait_seconds": 151.424,
+      "tool_execution_seconds": 64.497,
+      "resources": {
+        "cpu_user_seconds": 231.641,
+        "cpu_system_seconds": 22.078,
+        "cpu_total_seconds": 253.719,
+        "peak_rss_mb": 730.441,
+        "observed_process_count": 41,
+        "sample_count": 846,
+        "persistent_data_bytes": 936872,
+        "rebuildable_cache_bytes": 32062994,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32062994
+      },
+      "usage": {
+        "inputTokens": 41656,
+        "cacheReadTokens": 1404672,
+        "cacheWriteTokens": 0,
+        "outputTokens": 30837,
+        "totalTokens": 1477165
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__C__R1",
+      "task_id": "T02_corner_indicator",
+      "condition": "C",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "亚帧",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 7,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 6,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 22,
+      "delivered_timestamp_sample_ms": [
+        0,
+        3440,
+        5800,
+        6840,
+        7880,
+        7920,
+        7960,
+        8000,
+        8040,
+        9200,
+        10280,
+        11200,
+        11880,
+        11920,
+        11960,
+        12000,
+        12040,
+        12400,
+        13720,
+        17160,
+        20560,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "source_resample",
+            "images": 6,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 5,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "delivery_request",
+            "images": 5,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "delivery_request",
+            "images": 2,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 1,
+            "timestamps_found": 0
+          }
+        ]
+      },
+      "wall_seconds": 78.156,
+      "peak_proxy_cny": 0.182309,
+      "tool_calls": 16,
+      "image_attachment_count": 23,
+      "unique_image_attachments": 23,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 14.906,
+      "model_wait_seconds": 45.577,
+      "tool_execution_seconds": 30.938,
+      "resources": {
+        "cpu_user_seconds": 33.953,
+        "cpu_system_seconds": 3.422,
+        "cpu_total_seconds": 37.375,
+        "peak_rss_mb": 859.289,
+        "observed_process_count": 41,
+        "sample_count": 297,
+        "persistent_data_bytes": 3515172,
+        "rebuildable_cache_bytes": 108303025,
+        "cache_bytes": 108303025,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 38117,
+        "cacheReadTokens": 206464,
+        "cacheWriteTokens": 0,
+        "outputTokens": 9695,
+        "totalTokens": 254276
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__P2__R2",
+      "task_id": "T02_corner_indicator",
+      "condition": "P2",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "亚帧",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 4,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 12,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 25,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        6000,
+        7000,
+        8000,
+        9000,
+        10000,
+        11000,
+        12000,
+        13000,
+        14000,
+        15000,
+        16000,
+        17000,
+        18000,
+        19000,
+        20000,
+        21000,
+        22000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          }
+        ]
+      },
+      "wall_seconds": 177.25,
+      "peak_proxy_cny": 0.311319,
+      "tool_calls": 39,
+      "image_attachment_count": 35,
+      "unique_image_attachments": 31,
+      "duplicate_image_attachments": 4,
+      "first_image_delivery_latency_s": 15.875,
+      "model_wait_seconds": 111.39,
+      "tool_execution_seconds": 58.172,
+      "resources": {
+        "cpu_user_seconds": 192.578,
+        "cpu_system_seconds": 19.859,
+        "cpu_total_seconds": 212.438,
+        "peak_rss_mb": 664.266,
+        "observed_process_count": 58,
+        "sample_count": 669,
+        "persistent_data_bytes": 744991,
+        "rebuildable_cache_bytes": 32017880,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32017880
+      },
+      "usage": {
+        "inputTokens": 31935,
+        "cacheReadTokens": 386048,
+        "cacheWriteTokens": 0,
+        "outputTokens": 24677,
+        "totalTokens": 442660
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__C__R2",
+      "task_id": "T02_corner_indicator",
+      "condition": "C",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "亚帧",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 12,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 13,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 15,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 41,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1040,
+        2080,
+        3120,
+        4160,
+        5200,
+        6240,
+        7280,
+        7440,
+        7680,
+        7920,
+        7960,
+        8000,
+        8040,
+        8080,
+        8120,
+        8160,
+        8320,
+        9360,
+        10400,
+        11440,
+        11680,
+        11880,
+        11920,
+        11960,
+        12000,
+        12040,
+        12080,
+        12280,
+        12520,
+        13560,
+        14600,
+        15640,
+        16680,
+        17720,
+        18760,
+        19800,
+        20840,
+        21880,
+        22920
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 6,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 3,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 3,
+            "timestamps_found": 0
+          }
+        ]
+      },
+      "wall_seconds": 87.703,
+      "peak_proxy_cny": 0.265537,
+      "tool_calls": 15,
+      "image_attachment_count": 44,
+      "unique_image_attachments": 44,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 10.781,
+      "model_wait_seconds": 64.813,
+      "tool_execution_seconds": 21.281,
+      "resources": {
+        "cpu_user_seconds": 34.547,
+        "cpu_system_seconds": 4.328,
+        "cpu_total_seconds": 38.875,
+        "peak_rss_mb": 682.121,
+        "observed_process_count": 75,
+        "sample_count": 333,
+        "persistent_data_bytes": 6383664,
+        "rebuildable_cache_bytes": 110604718,
+        "cache_bytes": 110604718,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 54038,
+        "cacheReadTokens": 342528,
+        "cacheWriteTokens": 0,
+        "outputTokens": 14282,
+        "totalTokens": 410848
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__P1__R2",
+      "task_id": "T02_corner_indicator",
+      "condition": "P1",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "亚帧",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 28,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 17,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 33,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 79,
+      "delivered_timestamp_sample_ms": [
+        0,
+        100,
+        150,
+        200,
+        300,
+        450,
+        600,
+        900,
+        1200,
+        1650,
+        1880,
+        2100,
+        2330,
+        2550,
+        3000,
+        3750,
+        4500,
+        5250,
+        6000,
+        6600,
+        7050,
+        7500,
+        7720,
+        7800,
+        7860,
+        7900,
+        7950,
+        7960,
+        8000,
+        8060,
+        8100,
+        8180,
+        8400,
+        9000,
+        9750,
+        10500,
+        11100,
+        11250,
+        11320,
+        11550
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 128.172,
+      "peak_proxy_cny": 0.288122,
+      "tool_calls": 20,
+      "image_attachment_count": 19,
+      "unique_image_attachments": 19,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 6.938,
+      "model_wait_seconds": 111.876,
+      "tool_execution_seconds": 33.529,
+      "resources": {
+        "cpu_user_seconds": 32.922,
+        "cpu_system_seconds": 8.016,
+        "cpu_total_seconds": 40.938,
+        "peak_rss_mb": 821.969,
+        "observed_process_count": 137,
+        "sample_count": 487,
+        "persistent_data_bytes": 1658691,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 23831,
+        "cacheReadTokens": 177152,
+        "cacheWriteTokens": 0,
+        "outputTokens": 25170,
+        "totalTokens": 226153
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__C__R3",
+      "task_id": "T02_corner_indicator",
+      "condition": "C",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "不确定",
+        "亚帧",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 14,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 7,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 11,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 33,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1120,
+        2240,
+        3320,
+        3400,
+        4520,
+        5640,
+        6000,
+        6600,
+        6760,
+        7000,
+        7880,
+        7920,
+        7960,
+        8000,
+        8040,
+        9000,
+        9920,
+        10000,
+        11000,
+        11960,
+        12000,
+        13000,
+        13200,
+        14560,
+        16160,
+        16520,
+        17720,
+        19280,
+        20640,
+        20840,
+        22440,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 6,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "source_resample",
+            "images": 6,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "source_resample",
+            "images": 7,
+            "timestamps_found": 8
+          }
+        ]
+      },
+      "wall_seconds": 111.594,
+      "peak_proxy_cny": 0.270746,
+      "tool_calls": 12,
+      "image_attachment_count": 35,
+      "unique_image_attachments": 33,
+      "duplicate_image_attachments": 2,
+      "first_image_delivery_latency_s": 10.125,
+      "model_wait_seconds": 80.967,
+      "tool_execution_seconds": 28.923,
+      "resources": {
+        "cpu_user_seconds": 39.594,
+        "cpu_system_seconds": 3.062,
+        "cpu_total_seconds": 42.656,
+        "peak_rss_mb": 711.078,
+        "observed_process_count": 34,
+        "sample_count": 425,
+        "persistent_data_bytes": 4753177,
+        "rebuildable_cache_bytes": 214396193,
+        "cache_bytes": 214396193,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 46905,
+        "cacheReadTokens": 272128,
+        "cacheWriteTokens": 0,
+        "outputTokens": 16996,
+        "totalTokens": 336029
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__P1__R3",
+      "task_id": "T02_corner_indicator",
+      "condition": "P1",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "亚帧",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 38,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 21,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 41,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 103,
+      "delivered_timestamp_sample_ms": [
+        0,
+        100,
+        200,
+        1000,
+        1100,
+        1200,
+        2000,
+        2100,
+        2200,
+        3000,
+        3100,
+        3200,
+        4000,
+        4100,
+        4200,
+        5000,
+        5100,
+        5200,
+        6000,
+        6100,
+        6200,
+        6900,
+        7000,
+        7100,
+        7500,
+        7600,
+        7700,
+        7740,
+        7780,
+        7800,
+        7820,
+        7840,
+        7860,
+        7880,
+        7900,
+        7920,
+        7940,
+        7960,
+        7980,
+        8000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 181.641,
+      "peak_proxy_cny": 0.441285,
+      "tool_calls": 49,
+      "image_attachment_count": 41,
+      "unique_image_attachments": 38,
+      "duplicate_image_attachments": 3,
+      "first_image_delivery_latency_s": 9.688,
+      "model_wait_seconds": 157.656,
+      "tool_execution_seconds": 116.936,
+      "resources": {
+        "cpu_user_seconds": 80.812,
+        "cpu_system_seconds": 18.328,
+        "cpu_total_seconds": 99.141,
+        "peak_rss_mb": 1755.789,
+        "observed_process_count": 249,
+        "sample_count": 685,
+        "persistent_data_bytes": 3442396,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 46951,
+        "cacheReadTokens": 323584,
+        "cacheWriteTokens": 0,
+        "outputTokens": 35676,
+        "totalTokens": 406211
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T02_corner_indicator__P2__R3",
+      "task_id": "T02_corner_indicator",
+      "condition": "P2",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "亚帧",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F02.1",
+          "claim": "INDICATOR-C is GREEN / READY from 0.00s up to before 8.00s (last GREEN frame pts=7960).",
+          "stated_correctly": true,
+          "detail": {
+            "green_ready": true,
+            "early_boundary": true
+          },
+          "evidence_pts_range": [
+            0,
+            7960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 7,
+            "window_ms": [
+              0,
+              7960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.2",
+          "claim": "INDICATOR-C switches to AMBER / HOLD from 8.00s (pts=8000) through 11.96s (pts=11960).",
+          "stated_correctly": true,
+          "detail": {
+            "amber_hold": true,
+            "start_8s": true,
+            "end_12s": true
+          },
+          "evidence_pts_range": [
+            8000,
+            11960
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 4,
+            "window_ms": [
+              8000,
+              11960
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F02.3",
+          "claim": "INDICATOR-C returns to GREEN / READY from 12.00s (pts=12000) until the end (pts=23920).",
+          "stated_correctly": true,
+          "detail": {
+            "returns_green": true,
+            "boundary_12s": true,
+            "runs_to_end": true
+          },
+          "evidence_pts_range": [
+            12000,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 6,
+            "window_ms": [
+              12000,
+              23920
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 18,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        4000,
+        5000,
+        6000,
+        7000,
+        8000,
+        9000,
+        10000,
+        11000,
+        12000,
+        14000,
+        16000,
+        18000,
+        20000,
+        22000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          }
+        ]
+      },
+      "wall_seconds": 210.109,
+      "peak_proxy_cny": 0.366593,
+      "tool_calls": 37,
+      "image_attachment_count": 34,
+      "unique_image_attachments": 29,
+      "duplicate_image_attachments": 5,
+      "first_image_delivery_latency_s": 16.015,
+      "model_wait_seconds": 146.827,
+      "tool_execution_seconds": 55.124,
+      "resources": {
+        "cpu_user_seconds": 179.859,
+        "cpu_system_seconds": 16.484,
+        "cpu_total_seconds": 196.344,
+        "peak_rss_mb": 693.586,
+        "observed_process_count": 43,
+        "sample_count": 795,
+        "persistent_data_bytes": 738730,
+        "rebuildable_cache_bytes": 31999365,
+        "cache_bytes": 0,
+        "watch_data_bytes": 31999365
+      },
+      "usage": {
+        "inputTokens": 32367,
+        "cacheReadTokens": 893568,
+        "cacheWriteTokens": 0,
+        "outputTokens": 28173,
+        "totalTokens": 954108
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__P2__R1",
+      "task_id": "T12_m01_open_observation",
+      "condition": "P2",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "partial",
+      "supported_fact_coverage": 0.3333,
+      "supported_facts_count": 1,
+      "total_facts": 3,
+      "refuted_claims": [
+        "misses the 8-12 s AMBER/HOLD state"
+      ],
+      "refuted_claims_count": 1,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知"
+      ],
+      "clean_completion": false,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 5,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": false,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": false
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 5,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": false
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": false,
+          "detail": {
+            "sequence": false,
+            "has_8s": false,
+            "has_12s": false
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": false,
+          "coverage_detail": {
+            "covered": false,
+            "in_window_count": 0,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": false
+        }
+      ],
+      "delivered_unique_timestamps": 6,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        6000,
+        17000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          }
+        ]
+      },
+      "wall_seconds": 106.672,
+      "peak_proxy_cny": 0.189713,
+      "tool_calls": 24,
+      "image_attachment_count": 6,
+      "unique_image_attachments": 1,
+      "duplicate_image_attachments": 5,
+      "first_image_delivery_latency_s": 16.375,
+      "model_wait_seconds": 91.811,
+      "tool_execution_seconds": 6.596,
+      "resources": {
+        "cpu_user_seconds": 17.562,
+        "cpu_system_seconds": 4.328,
+        "cpu_total_seconds": 21.891,
+        "peak_rss_mb": 458.898,
+        "observed_process_count": 16,
+        "sample_count": 405,
+        "persistent_data_bytes": 135668,
+        "rebuildable_cache_bytes": 32013857,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32013857
+      },
+      "usage": {
+        "inputTokens": 9777,
+        "cacheReadTokens": 94592,
+        "cacheWriteTokens": 0,
+        "outputTokens": 18162,
+        "totalTokens": 122531
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__C__R1",
+      "task_id": "T12_m01_open_observation",
+      "condition": "C",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 22,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 22,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": true,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 6,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 23,
+      "delivered_timestamp_sample_ms": [
+        0,
+        4360,
+        4520,
+        5040,
+        5600,
+        6160,
+        6720,
+        7280,
+        7840,
+        7960,
+        8000,
+        8400,
+        8720,
+        11960,
+        12000,
+        13080,
+        14000,
+        17000,
+        17440,
+        20000,
+        21800,
+        23000,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 7,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "source_resample",
+            "images": 4,
+            "timestamps_found": 4
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_crop",
+            "images": 1,
+            "timestamps_found": 0
+          }
+        ]
+      },
+      "wall_seconds": 106.922,
+      "peak_proxy_cny": 0.277603,
+      "tool_calls": 19,
+      "image_attachment_count": 28,
+      "unique_image_attachments": 28,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 7.875,
+      "model_wait_seconds": 89.908,
+      "tool_execution_seconds": 15.405,
+      "resources": {
+        "cpu_user_seconds": 22.328,
+        "cpu_system_seconds": 3.109,
+        "cpu_total_seconds": 25.438,
+        "peak_rss_mb": 504.488,
+        "observed_process_count": 57,
+        "sample_count": 407,
+        "persistent_data_bytes": 3976730,
+        "rebuildable_cache_bytes": 107971094,
+        "cache_bytes": 107971094,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 41804,
+        "cacheReadTokens": 268160,
+        "cacheWriteTokens": 0,
+        "outputTokens": 19053,
+        "totalTokens": 329017
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__P1__R1",
+      "task_id": "T12_m01_open_observation",
+      "condition": "P1",
+      "round": 1,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 65,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 65,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": true,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 23,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 66,
+      "delivered_timestamp_sample_ms": [
+        0,
+        130,
+        250,
+        380,
+        400,
+        500,
+        600,
+        750,
+        1000,
+        3400,
+        3500,
+        3600,
+        6400,
+        6500,
+        6600,
+        7400,
+        7500,
+        7600,
+        7800,
+        7900,
+        7940,
+        8000,
+        8040,
+        8100,
+        8140,
+        8200,
+        8300,
+        8400,
+        8500,
+        8600,
+        9400,
+        9500,
+        9600,
+        10400,
+        10500,
+        10600,
+        11400,
+        11500,
+        11600,
+        11800
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 124.516,
+      "peak_proxy_cny": 0.331138,
+      "tool_calls": 30,
+      "image_attachment_count": 26,
+      "unique_image_attachments": 26,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 6.219,
+      "model_wait_seconds": 107.562,
+      "tool_execution_seconds": 49.777,
+      "resources": {
+        "cpu_user_seconds": 45.203,
+        "cpu_system_seconds": 10.062,
+        "cpu_total_seconds": 55.266,
+        "peak_rss_mb": 905.41,
+        "observed_process_count": 165,
+        "sample_count": 471,
+        "persistent_data_bytes": 4464238,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 39309,
+        "cacheReadTokens": 304768,
+        "cacheWriteTokens": 0,
+        "outputTokens": 25442,
+        "totalTokens": 369519
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__C__R2",
+      "task_id": "T12_m01_open_observation",
+      "condition": "C",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "不确定",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 30,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 30,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": true,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 31,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1520,
+        3000,
+        4480,
+        5000,
+        5040,
+        5280,
+        5520,
+        5760,
+        6000,
+        6280,
+        6520,
+        6760,
+        7920,
+        7960,
+        8000,
+        8040,
+        10080,
+        11920,
+        11960,
+        12000,
+        12040,
+        12520,
+        14680,
+        15120,
+        16880,
+        19120,
+        20160,
+        21280,
+        23480,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 6,
+            "timestamps_found": 6
+          },
+          {
+            "tool": "source_resample",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 3,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "evidence_view_pack",
+            "images": 1,
+            "timestamps_found": 0
+          },
+          {
+            "tool": "source_resample",
+            "images": 3,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "source_resample",
+            "images": 6,
+            "timestamps_found": 6
+          }
+        ]
+      },
+      "wall_seconds": 76.469,
+      "peak_proxy_cny": 0.250407,
+      "tool_calls": 19,
+      "image_attachment_count": 37,
+      "unique_image_attachments": 37,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 7.0,
+      "model_wait_seconds": 59.25,
+      "tool_execution_seconds": 15.547,
+      "resources": {
+        "cpu_user_seconds": 21.141,
+        "cpu_system_seconds": 3.188,
+        "cpu_total_seconds": 24.328,
+        "peak_rss_mb": 534.578,
+        "observed_process_count": 60,
+        "sample_count": 291,
+        "persistent_data_bytes": 6320079,
+        "rebuildable_cache_bytes": 109117984,
+        "cache_bytes": 109117984,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 53405,
+        "cacheReadTokens": 279552,
+        "cacheWriteTokens": 0,
+        "outputTokens": 13074,
+        "totalTokens": 346031
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__P1__R2",
+      "task_id": "T12_m01_open_observation",
+      "condition": "P1",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 67,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 67,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": false,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 19,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 68,
+      "delivered_timestamp_sample_ms": [
+        0,
+        130,
+        250,
+        380,
+        500,
+        750,
+        1000,
+        2500,
+        2600,
+        2700,
+        3000,
+        3800,
+        3900,
+        4000,
+        4100,
+        4200,
+        6000,
+        7800,
+        7860,
+        7900,
+        7960,
+        8000,
+        8060,
+        8100,
+        8160,
+        8200,
+        9000,
+        9500,
+        9630,
+        9750,
+        9880,
+        10000,
+        10250,
+        10500,
+        11800,
+        11860,
+        11900,
+        11960,
+        12000,
+        12060
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 5
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 137.5,
+      "peak_proxy_cny": 0.29389,
+      "tool_calls": 20,
+      "image_attachment_count": 18,
+      "unique_image_attachments": 18,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 6.641,
+      "model_wait_seconds": 123.53,
+      "tool_execution_seconds": 31.891,
+      "resources": {
+        "cpu_user_seconds": 37.766,
+        "cpu_system_seconds": 6.328,
+        "cpu_total_seconds": 44.094,
+        "peak_rss_mb": 776.039,
+        "observed_process_count": 129,
+        "sample_count": 523,
+        "persistent_data_bytes": 1388544,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 22619,
+        "cacheReadTokens": 150144,
+        "cacheWriteTokens": 0,
+        "outputTokens": 26249,
+        "totalTokens": 199012
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__P2__R2",
+      "task_id": "T12_m01_open_observation",
+      "condition": "P2",
+      "round": 2,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "不确定",
+        "原因"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 24,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 24,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": true,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 5,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 25,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        3000,
+        4000,
+        5000,
+        6000,
+        7000,
+        8000,
+        9000,
+        10000,
+        11000,
+        12000,
+        13000,
+        14000,
+        15000,
+        16000,
+        17000,
+        18000,
+        19000,
+        20000,
+        21000,
+        22000,
+        23000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          }
+        ]
+      },
+      "wall_seconds": 179.344,
+      "peak_proxy_cny": 0.315194,
+      "tool_calls": 44,
+      "image_attachment_count": 40,
+      "unique_image_attachments": 33,
+      "duplicate_image_attachments": 7,
+      "first_image_delivery_latency_s": 15.094,
+      "model_wait_seconds": 116.263,
+      "tool_execution_seconds": 55.267,
+      "resources": {
+        "cpu_user_seconds": 186.438,
+        "cpu_system_seconds": 16.734,
+        "cpu_total_seconds": 203.172,
+        "peak_rss_mb": 590.906,
+        "observed_process_count": 30,
+        "sample_count": 678,
+        "persistent_data_bytes": 790359,
+        "rebuildable_cache_bytes": 32017893,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32017893
+      },
+      "usage": {
+        "inputTokens": 34786,
+        "cacheReadTokens": 254208,
+        "cacheWriteTokens": 0,
+        "outputTokens": 25054,
+        "totalTokens": 314048
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__P1__R3",
+      "task_id": "T12_m01_open_observation",
+      "condition": "P1",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 58,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 58,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": true,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 10,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 59,
+      "delivered_timestamp_sample_ms": [
+        0,
+        100,
+        150,
+        200,
+        250,
+        300,
+        400,
+        1000,
+        1500,
+        2000,
+        3000,
+        4000,
+        4500,
+        5000,
+        6000,
+        7000,
+        7400,
+        7470,
+        7500,
+        7550,
+        7630,
+        7700,
+        7850,
+        8000,
+        8500,
+        8750,
+        9000,
+        9500,
+        10250,
+        11000,
+        11800,
+        11900,
+        12000,
+        12100,
+        12200,
+        12300,
+        12400,
+        12500,
+        12600,
+        13000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_storyboard",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 13
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_zoom",
+            "images": 1,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 9
+          },
+          {
+            "tool": "video_subtitles",
+            "images": 1,
+            "timestamps_found": 12
+          }
+        ]
+      },
+      "wall_seconds": 122.234,
+      "peak_proxy_cny": 0.266199,
+      "tool_calls": 17,
+      "image_attachment_count": 13,
+      "unique_image_attachments": 13,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 12.016,
+      "model_wait_seconds": 106.096,
+      "tool_execution_seconds": 26.045,
+      "resources": {
+        "cpu_user_seconds": 28.297,
+        "cpu_system_seconds": 5.453,
+        "cpu_total_seconds": 33.75,
+        "peak_rss_mb": 391.816,
+        "observed_process_count": 123,
+        "sample_count": 465,
+        "persistent_data_bytes": 1865259,
+        "rebuildable_cache_bytes": 0,
+        "cache_bytes": 0,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 20023,
+        "cacheReadTokens": 153984,
+        "cacheWriteTokens": 0,
+        "outputTokens": 23802,
+        "totalTokens": 197809
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__P2__R3",
+      "task_id": "T12_m01_open_observation",
+      "condition": "P2",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 15,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 15,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": false,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 4,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 16,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1000,
+        2000,
+        4000,
+        6000,
+        7000,
+        8000,
+        10000,
+        11000,
+        12000,
+        14000,
+        16000,
+        18000,
+        20000,
+        22000,
+        24000
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__get_moment",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__ask_video",
+            "images": 1,
+            "timestamps_found": 1
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 2
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          },
+          {
+            "tool": "mcp__watch_skill__watch_video",
+            "images": 1,
+            "timestamps_found": 3
+          }
+        ]
+      },
+      "wall_seconds": 118.219,
+      "peak_proxy_cny": 0.207039,
+      "tool_calls": 28,
+      "image_attachment_count": 23,
+      "unique_image_attachments": 17,
+      "duplicate_image_attachments": 6,
+      "first_image_delivery_latency_s": 16.141,
+      "model_wait_seconds": 74.875,
+      "tool_execution_seconds": 35.361,
+      "resources": {
+        "cpu_user_seconds": 116.625,
+        "cpu_system_seconds": 12.469,
+        "cpu_total_seconds": 129.094,
+        "peak_rss_mb": 536.5,
+        "observed_process_count": 44,
+        "sample_count": 446,
+        "persistent_data_bytes": 437912,
+        "rebuildable_cache_bytes": 32017948,
+        "cache_bytes": 0,
+        "watch_data_bytes": 32017948
+      },
+      "usage": {
+        "inputTokens": 22003,
+        "cacheReadTokens": 181120,
+        "cacheWriteTokens": 0,
+        "outputTokens": 16598,
+        "totalTokens": 219721
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    },
+    {
+      "run_id": "T12_m01_open_observation__C__R3",
+      "task_id": "T12_m01_open_observation",
+      "condition": "C",
+      "round": 3,
+      "state": "completed",
+      "goal_completion": "complete",
+      "supported_fact_coverage": 1.0,
+      "supported_facts_count": 3,
+      "total_facts": 3,
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "unknown_preserved": true,
+      "unknown_keyword_hits": [
+        "无法确认",
+        "未知",
+        "原因",
+        "触发"
+      ],
+      "clean_completion": true,
+      "facts": [
+        {
+          "fact_id": "F12.1",
+          "claim": "Identifies all three scene units accurately: left STATION SPECIFICATION (LAB-7429, 2026-11-18, 3.40 bar, NORMAL), lower-right CHANNEL LOG (CH-1: 12.4 mV, CH-2: 08.1 mV, CH-3: 44.0 mV, CH-4: 00.0 mV), and top-right INDICATOR-C.",
+          "stated_correctly": true,
+          "detail": {
+            "station_specification": true,
+            "channel_log": true,
+            "indicator_c": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 22,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.2",
+          "claim": "Confirms STATION SPECIFICATION and CHANNEL LOG stay completely unchanged across all 24.0s (pts 0..23920), isolating INDICATOR-C as the sole changing element.",
+          "stated_correctly": true,
+          "detail": {
+            "unchanged_claimed": true,
+            "sole_change_isolated": true
+          },
+          "evidence_pts_range": [
+            0,
+            23920
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 22,
+            "window_ms": [
+              0,
+              23920
+            ],
+            "rule": "full_video_window_satisfied_by_any_delivery"
+          },
+          "supported": true
+        },
+        {
+          "fact_id": "F12.3",
+          "claim": "Localizes INDICATOR-C state sequence accurately: GREEN/READY (0.00s-7.96s, pts 0..7960) -> AMBER/HOLD (8.00s-11.96s, pts 8000..11960) -> GREEN/READY (12.00s-23.92s, pts 12000..23920).",
+          "stated_correctly": true,
+          "detail": {
+            "sequence": true,
+            "has_8s": true,
+            "has_12s": true
+          },
+          "evidence_pts_range": [
+            7960,
+            12040
+          ],
+          "evidence_pts_covered_by_delivery": true,
+          "coverage_detail": {
+            "covered": true,
+            "in_window_count": 8,
+            "window_ms": [
+              7960,
+              12040
+            ],
+            "rule": "requires_a_delivered_timestamp_inside_the_window"
+          },
+          "supported": true
+        }
+      ],
+      "delivered_unique_timestamps": 23,
+      "delivered_timestamp_sample_ms": [
+        0,
+        1280,
+        3800,
+        5040,
+        6320,
+        7560,
+        7840,
+        7960,
+        8000,
+        8840,
+        10080,
+        11840,
+        11960,
+        12000,
+        12040,
+        12600,
+        13880,
+        16400,
+        17640,
+        20160,
+        21440,
+        22680,
+        23960
+      ],
+      "timestamp_provenance": {
+        "rule": "timestamps parsed only from tool results that attached images",
+        "contributing_tool_results": [
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          },
+          {
+            "tool": "delivery_request",
+            "images": 7,
+            "timestamps_found": 7
+          },
+          {
+            "tool": "delivery_request",
+            "images": 8,
+            "timestamps_found": 8
+          }
+        ]
+      },
+      "wall_seconds": 91.359,
+      "peak_proxy_cny": 0.239919,
+      "tool_calls": 10,
+      "image_attachment_count": 23,
+      "unique_image_attachments": 23,
+      "duplicate_image_attachments": 0,
+      "first_image_delivery_latency_s": 7.703,
+      "model_wait_seconds": 78.671,
+      "tool_execution_seconds": 11.109,
+      "resources": {
+        "cpu_user_seconds": 16.797,
+        "cpu_system_seconds": 2.031,
+        "cpu_total_seconds": 18.828,
+        "peak_rss_mb": 482.934,
+        "observed_process_count": 43,
+        "sample_count": 349,
+        "persistent_data_bytes": 3321147,
+        "rebuildable_cache_bytes": 107731563,
+        "cache_bytes": 107731563,
+        "watch_data_bytes": 0
+      },
+      "usage": {
+        "inputTokens": 32674,
+        "cacheReadTokens": 172032,
+        "cacheWriteTokens": 0,
+        "outputTokens": 17629,
+        "totalTokens": 222335
+      },
+      "route_verified": true,
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "scored_at": "2026-12-09T07:59:47+08:00"
+    }
+  ]
+}
