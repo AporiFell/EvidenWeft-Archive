@@ -1,5 +1,21 @@
 # 归档索引
 
+## BM02-02 · 微小瞬态观察与重复实验（M02_micro_transient 第二批）
+
+[实验协议](bm02/02/EXPERIMENT_PROTOCOL.md) · [版本锁](bm02/02/EXPERIMENT_LOCK.json) · [插件隔离](bm02/02/PLUGIN_ISOLATION_REPORT.md) · [结果](bm02/02/EXPERIMENT_RESULTS.md) · [三轮重复分析](bm02/02/REPEATED_TRIAL_ANALYSIS.md) · [研究状态](bm02/02/RESEARCH_STATE.json)
+
+1 个冻结任务 × 3 个完整产品 × 3 轮独立重复 = **9 场真实 Agent 观察**。观察路由与 BM02-01 完全相同。预检在**动态激活后**复查工具面：C 由 11 增至 18 个工具（均为自身视觉能力），P1/P2 持平，零泄漏。9/9 自然完成，累计代理费用 CNY 4.0705。
+
+三个产品在陈述层面全部正确识别 S-03 瞬态（14.20–14.64 s 红色三角形 + `E09`）并否定 S-04 变化；差异在证据覆盖——C/P1 的窗口卡到真值，P2 因工具只标整秒只能收窄到 14.12–15.48 s，其 3 场覆盖率**待仲裁**（非失败）。
+
+[批次目录](bm02/02/README.md) · [BM02 总览与累计进度](bm02/README.md) · [BM02 索引](bm02/BM02_INDEX.md) · [9 场去标识收据](bm02/02/observations/bm02_02_9_receipts_sanitized.json) · [评分](bm02/02/evaluations/SCORES.json) · [帕累托前沿](bm02/02/evaluations/PARETO_FRONTIERS.json)
+
+## BM02-01 统计修正（只读审计，零新增付费调用）
+
+[统计审计](bm02/01-audit/BM02_01_STATISTICAL_AUDIT.md) · [修正后统计](bm02/01-audit/CORRECTED_STATS.json) · [修正后重复分析](bm02/01-audit/REPEATED_TRIAL_ANALYSIS_CORRECTED.md) · [修正后逐任务前沿](bm02/01-audit/PARETO_FRONTIERS_CORRECTED.json)
+
+核查 BM02-01 首版发布的六项统计说法，五项有误：耗时极差、图片口径、CPU 排序、工具调用次数、以及工具时间被并行调用重复累加（P1 分项之和 156.8 s 超过实际墙钟 131.5 s）。27 场原始运行与首版报告均未改动，首版保留为修订前基线。规则类修改（Z 需反驳与越界双零、逐任务前沿为主、越界检测器 v1→v2）显式标注 `post-hoc`。
+
 ## BM02-01 · 完整视觉观察产品重复实验（M01_static_board 第一批）
 
 [实验协议](bm02/01/EXPERIMENT_PROTOCOL.md) · [版本锁](bm02/01/EXPERIMENT_LOCK.json) · [插件隔离](bm02/01/PLUGIN_ISOLATION_REPORT.md) · [结果](bm02/01/EXPERIMENT_RESULTS.md) · [三轮重复分析](bm02/01/REPEATED_TRIAL_ANALYSIS.md) · [研究状态](bm02/01/RESEARCH_STATE.json)
