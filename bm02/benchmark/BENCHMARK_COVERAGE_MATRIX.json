@@ -1,0 +1,87 @@
+{
+  "generated_from": [
+    "BM02-01",
+    "BM02-02"
+  ],
+  "videos": {
+    "M01_static_board": {
+      "duration_s": 24.0,
+      "frames": 600,
+      "origin": "synthetic_controlled",
+      "type": "static panel"
+    },
+    "M02_micro_transient": {
+      "duration_s": 30.0,
+      "frames": 750,
+      "origin": "synthetic_controlled",
+      "type": "transient with distractor"
+    },
+    "M08_long_monitor": {
+      "duration_s": 240.0,
+      "frames": 2400,
+      "origin": "synthetic_controlled",
+      "type": "long monitoring feed"
+    }
+  },
+  "tasks": {
+    "T01_static_readout": {
+      "batch": "BM02-01",
+      "video": "M01_static_board",
+      "demand": [
+        "static_information",
+        "localization"
+      ],
+      "demand_note": "static field readout plus a negative control for change",
+      "video_duration_s": 24.0
+    },
+    "T02_corner_indicator": {
+      "batch": "BM02-01",
+      "video": "M01_static_board",
+      "demand": [
+        "process_tracing",
+        "reverse_localization"
+      ],
+      "demand_note": "state sequence and boundaries of one local unit",
+      "video_duration_s": 24.0
+    },
+    "T12_m01_open_observation": {
+      "batch": "BM02-01",
+      "video": "M01_static_board",
+      "demand": [
+        "open_observation"
+      ],
+      "demand_note": "no preset component; identify units and changes",
+      "video_duration_s": 24.0
+    },
+    "T03_micro_transient": {
+      "batch": "BM02-02",
+      "video": "M02_micro_transient",
+      "demand": [
+        "transient_micro_change",
+        "distractor_rejection"
+      ],
+      "demand_note": "sub-second transient plus rejection of large-scale distractor motion",
+      "video_duration_s": 30.0
+    }
+  },
+  "coverage_separation": {
+    "video_types_covered": [
+      "M01_static_board",
+      "M02_micro_transient"
+    ],
+    "video_duration_span_s": [
+      24.0,
+      30.0
+    ],
+    "demand_classes_covered": [
+      "distractor_rejection",
+      "localization",
+      "open_observation",
+      "process_tracing",
+      "reverse_localization",
+      "static_information",
+      "transient_micro_change"
+    ],
+    "note": "Duration coverage and type coverage are different axes. Three tasks on M01 cover one video type and one duration, not three independent capabilities. T01/T02/T12 share M01_static_board, so they are not counted as independent video-type coverage."
+  }
+}

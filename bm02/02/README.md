@@ -78,7 +78,7 @@ python tools/bm02_02_regression.py                  # 20 项回归检查
 - n = 3 / 产品，仅描述性比较，**不宣称统计显著性**。
 - Z 前沿同时要求 `refuted_claims_count = 0` 且 `overclaimed_assertions_count = 0`。
 - 反驳主张与越界断言规则均在看过真实答案后修订过，输出标注为**初评**
-  （`pending_independent_review`）；P2 覆盖率标 `pending_arbitration`。
+  （`pending_independent_review`）。P2 覆盖率争议已由图像仲裁解决，该仲裁为**单评**，不是双评。
 
 ## 许可
 

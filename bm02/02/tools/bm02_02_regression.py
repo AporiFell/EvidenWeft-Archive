@@ -183,6 +183,64 @@ def main() -> None:
         all(s.get("understanding_status") for s in scores),
     )
 
+    # --- restored four-fact review -------------------------------------
+    review_path = runner.BM02_ROOT / "evaluation" / "FOUR_FACT_REVIEW.json"
+    merged_path = runner.BM02_ROOT / "evaluation" / "SCORES_WITH_FOUR_FACT.json"
+    if review_path.exists():
+        review = json.loads(review_path.read_text(encoding="utf-8"))
+        check(
+            "four-fact review restores the sealed denominator of 4",
+            review["denominator"] == 4,
+            str(review["denominator"]),
+        )
+        check(
+            "four-fact review is not a regex matcher",
+            all(r.get("not_a_regex") is True for r in review["runs"].values()),
+        )
+        check(
+            "four-fact review states it is a single reviewer, not a double review",
+            review.get("not_independent_double_review") is True,
+        )
+        check(
+            "four-fact review records the coverage scope limit",
+            "does not prove whole-clip coverage" in review.get("scope_limit", ""),
+        )
+        check(
+            "every run has all four sealed facts evaluated",
+            all(
+                sorted(r["facts"]) == ["F03.1", "F03.2", "F03.3", "F03.4"]
+                for r in review["runs"].values()
+            ),
+        )
+        check(
+            "P1/R3 F03.2 is unsupported because of the wrong end boundary",
+            review["runs"]["T03_micro_transient__P1__R3"]["facts"]["F03.2"]["supported"] is False
+            and review["runs"]["T03_micro_transient__P1__R3"]["facts"]["F03.2"]["stated"] is False,
+        )
+        check(
+            "P2 F03.3 is unsupported on evidence, not on statement",
+            all(
+                review["runs"][f"T03_micro_transient__P2__R{n}"]["facts"]["F03.3"]["stated"] is True
+                and review["runs"][f"T03_micro_transient__P2__R{n}"]["facts"]["F03.3"]["evidence_sufficient"] is False
+                for n in (1, 2, 3)
+            ),
+        )
+    if merged_path.exists():
+        merged = json.loads(merged_path.read_text(encoding="utf-8"))
+        check(
+            "merged scores preserve the initial three-fact result",
+            all(r["initial_three_fact"]["denominator"] == 3 for r in merged["runs"]),
+        )
+        check(
+            "merged scores keep the initial score as the frontier basis",
+            merged["frontier_basis"] == "initial_three_fact",
+        )
+        check(
+            "merged scores cover all nine runs",
+            len(merged["runs"]) == 9,
+            str(len(merged["runs"])),
+        )
+
     print(f"{len(PASSED)}/{len(PASSED) + len(FAILED)} checks passed")
     for name in PASSED:
         print(f"  [PASS] {name}" if isinstance(name, str) else f"  [PASS] {name}")
