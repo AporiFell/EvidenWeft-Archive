@@ -33,6 +33,8 @@ def main() -> None:
     behaviour = json.loads(BEHAVIOUR.read_text(encoding="utf-8"))
     timing = json.loads(TIMING.read_text(encoding="utf-8"))
     pareto = json.loads(PARETO.read_text(encoding="utf-8"))
+    curves_path = ROOT / "evaluation" / "CURVES.json"
+    curves = json.loads(curves_path.read_text(encoding="utf-8")) if curves_path.exists() else {"curves": {}, "integrity": {}}
     index = runner.load_index()
 
     S = scores["scores"]
@@ -339,7 +341,38 @@ def main() -> None:
     b("因此只做定性参照：两个批次都观察到 S-03 的短暂状态翻转与 S-04 的稳定阴性对照，")
     b("**不把任何数值差异归因于产品升级**。")
     b("")
-    b("## 7. 限制")
+    b("## 7. 收益—时间 / 收益—成本曲线（AUBT / AUBC）")
+    b("")
+    integ = curves.get("integrity", {})
+    b(f"- T_ref = {curves.get('T_ref_s', 900.0):.0f} s，B_ref = CNY {curves.get('B_ref_cny', 1.0):.2f}")
+    b(f"- 完成场次：{integ.get('total_completed_runs', '—')}")
+    b(f"- 可积分曲线（存在真实同期中间记录）：**{integ.get('curves_computed', '—')}**")
+    b(f"- 仅终点（按协议记 unavailable）：**{integ.get('endpoint_only', '—')}**")
+    b("")
+    b("| 运行 | 产品 | 过程可观测性 | 检查点 | AUBT(900s) | AUBC(1CNY) |")
+    b("|---|---|---|---:|---:|---:|")
+    for run_id, c in curves.get("curves", {}).items():
+        obs = c["process_observability"]
+        if obs.get("curve_integrable"):
+            b(
+                f"| `{run_id}` | {run_id.split('__')[1]} | {obs['level']} | "
+                f"{obs['contemporaneous_checkpoints']} | {c['aubt_900s']:.3f} | {c['aubc_1cny']:.3f} |"
+            )
+        else:
+            b(f"| `{run_id}` | {run_id.split('__')[1]} | {obs['level']} | 0 | — | — |")
+    b("")
+    b("**只有 2 场具备真实同期记录**（C/R1 与 P2/R1），其余 7 场只有终点回答，")
+    b("按协议记 `unavailable`，**不用最终答案或图片数量反推中间理解过程**。")
+    b("")
+    b("这两条曲线的形状本身是一个发现：两场的中间文本都是过程性说明")
+    b("（如「已定位到异常帧，正在收窄」），**没有一条中间文本完整陈述了三项事实**，")
+    b("所以理解值在终点前保持 0，直到最终答案才跃升。")
+    b("这不是曲线计算缺陷，而是产品在观察过程中不向对话输出阶段性结论。")
+    b("")
+    b("注意 P2/R1 的终点值 0.67 反映的是**待仲裁的严格覆盖口径**；")
+    b("其陈述层面为 1.00。")
+    b("")
+    b("## 8. 限制")
     b("")
     b("- n = 3，不构成统计证据。")
     b("- 单任务、单素材，不能外推到其他视频类型或观察需求。")

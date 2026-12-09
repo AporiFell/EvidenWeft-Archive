@@ -1,6 +1,6 @@
 # BM02-02 · REPEATED_TRIAL_ANALYSIS
 
-- 生成时间：2026-12-09T13:46:46+08:00
+- 生成时间：2026-12-09T13:59:16+08:00
 - n = 3 / 产品，仅描述性比较，**不宣称统计显著性**
 - 统计工具为 BM02-01 修正版（区间并集时间、Z 双零、逐任务前沿）
 
@@ -69,7 +69,37 @@ BM01 有 `T03_micro_transient` 的历史单次运行。本批次不与其直接�
 因此只做定性参照：两个批次都观察到 S-03 的短暂状态翻转与 S-04 的稳定阴性对照，
 **不把任何数值差异归因于产品升级**。
 
-## 7. 限制
+## 7. 收益—时间 / 收益—成本曲线（AUBT / AUBC）
+
+- T_ref = 900 s，B_ref = CNY 1.00
+- 完成场次：9
+- 可积分曲线（存在真实同期中间记录）：**2**
+- 仅终点（按协议记 unavailable）：**7**
+
+| 运行 | 产品 | 过程可观测性 | 检查点 | AUBT(900s) | AUBC(1CNY) |
+|---|---|---|---:|---:|---:|
+| `T03_micro_transient__C__R1` | C | sparse_contemporaneous_checkpoints | 2 | 0.813 | 0.585 |
+| `T03_micro_transient__P1__R1` | P1 | endpoint_only | 0 | — | — |
+| `T03_micro_transient__P2__R1` | P2 | dense_contemporaneous_checkpoints | 9 | 0.562 | 0.513 |
+| `T03_micro_transient__P1__R2` | P1 | endpoint_only | 0 | — | — |
+| `T03_micro_transient__P2__R2` | P2 | endpoint_only | 0 | — | — |
+| `T03_micro_transient__C__R2` | C | endpoint_only | 0 | — | — |
+| `T03_micro_transient__P2__R3` | P2 | endpoint_only | 0 | — | — |
+| `T03_micro_transient__C__R3` | C | endpoint_only | 0 | — | — |
+| `T03_micro_transient__P1__R3` | P1 | endpoint_only | 0 | — | — |
+
+**只有 2 场具备真实同期记录**（C/R1 与 P2/R1），其余 7 场只有终点回答，
+按协议记 `unavailable`，**不用最终答案或图片数量反推中间理解过程**。
+
+这两条曲线的形状本身是一个发现：两场的中间文本都是过程性说明
+（如「已定位到异常帧，正在收窄」），**没有一条中间文本完整陈述了三项事实**，
+所以理解值在终点前保持 0，直到最终答案才跃升。
+这不是曲线计算缺陷，而是产品在观察过程中不向对话输出阶段性结论。
+
+注意 P2/R1 的终点值 0.67 反映的是**待仲裁的严格覆盖口径**；
+其陈述层面为 1.00。
+
+## 8. 限制
 
 - n = 3，不构成统计证据。
 - 单任务、单素材，不能外推到其他视频类型或观察需求。
