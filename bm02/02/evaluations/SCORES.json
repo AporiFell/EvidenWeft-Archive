@@ -1,0 +1,2043 @@
+{
+  "generated_at": "2026-12-09T13:44:31+08:00",
+  "runs": 9,
+  "scores": [
+    {
+      "run_id": "T03_micro_transient__C__R1",
+      "task_id": "T03_micro_transient",
+      "condition": "C",
+      "round": 1,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 1.0,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": 1.0,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": true,
+          "in_window_count": 3,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 25,
+        "status": "covered",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "delivery_request",
+              "images": 4,
+              "timestamps_found": 4
+            },
+            {
+              "tool": "delivery_request",
+              "images": 5,
+              "timestamps_found": 5
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 8,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 6,
+              "timestamps_found": 6
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 2,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 2,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 168.078,
+      "peak_proxy_cny": 0.414789,
+      "usage": {
+        "inputTokens": 78620,
+        "cacheReadTokens": 560128,
+        "cacheWriteTokens": 0,
+        "outputTokens": 23632,
+        "totalTokens": 662380
+      },
+      "tool_calls": 23,
+      "image_attachment_count": 32,
+      "unique_image_attachments": 32
+    },
+    {
+      "run_id": "T03_micro_transient__P1__R1",
+      "task_id": "T03_micro_transient",
+      "condition": "P1",
+      "round": 1,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 1.0,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": 1.0,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": true,
+          "in_window_count": 21,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 250,
+        "status": "covered",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "video_storyboard",
+              "images": 1,
+              "timestamps_found": 18
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 268.781,
+      "peak_proxy_cny": 0.445105,
+      "usage": {
+        "inputTokens": 56606,
+        "cacheReadTokens": 563328,
+        "cacheWriteTokens": 0,
+        "outputTokens": 32488,
+        "totalTokens": 652422
+      },
+      "tool_calls": 51,
+      "image_attachment_count": 50,
+      "unique_image_attachments": 50
+    },
+    {
+      "run_id": "T03_micro_transient__P2__R1",
+      "task_id": "T03_micro_transient",
+      "condition": "P2",
+      "round": 1,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 0.666667,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": null,
+      "understanding_status": "pending_arbitration",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": false,
+          "in_window_count": 0,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 23,
+        "status": "disputed_pending_arbitration",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 8,
+              "timestamps_found": 9
+            },
+            {
+              "tool": "mcp__watch_skill__ask_video",
+              "images": 2,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__get_moment",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 6,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 4,
+              "timestamps_found": 5
+            },
+            {
+              "tool": "mcp__watch_skill__ask_video",
+              "images": 1,
+              "timestamps_found": 1
+            },
+            {
+              "tool": "mcp__watch_skill__get_moment",
+              "images": 4,
+              "timestamps_found": 1
+            },
+            {
+              "tool": "mcp__watch_skill__get_moment",
+              "images": 4,
+              "timestamps_found": 1
+            },
+            {
+              "tool": "mcp__watch_skill__get_moment",
+              "images": 4,
+              "timestamps_found": 1
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 4,
+              "timestamps_found": 6
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 3,
+              "timestamps_found": 4
+            },
+            {
+              "tool": "mcp__watch_skill__ask_video",
+              "images": 1,
+              "timestamps_found": 1
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 142.125,
+      "peak_proxy_cny": 0.230236,
+      "usage": {
+        "inputTokens": 25821,
+        "cacheReadTokens": 133504,
+        "cacheWriteTokens": 0,
+        "outputTokens": 18459,
+        "totalTokens": 177784
+      },
+      "tool_calls": 15,
+      "image_attachment_count": 42,
+      "unique_image_attachments": 25
+    },
+    {
+      "run_id": "T03_micro_transient__P1__R2",
+      "task_id": "T03_micro_transient",
+      "condition": "P1",
+      "round": 2,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 1.0,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": 1.0,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": true,
+          "in_window_count": 18,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 271,
+        "status": "covered",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "video_storyboard",
+              "images": 1,
+              "timestamps_found": 12
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 375.203,
+      "peak_proxy_cny": 0.659299,
+      "usage": {
+        "inputTokens": 63560,
+        "cacheReadTokens": 708096,
+        "cacheWriteTokens": 0,
+        "outputTokens": 53825,
+        "totalTokens": 825481
+      },
+      "tool_calls": 57,
+      "image_attachment_count": 50,
+      "unique_image_attachments": 48
+    },
+    {
+      "run_id": "T03_micro_transient__P2__R2",
+      "task_id": "T03_micro_transient",
+      "condition": "P2",
+      "round": 2,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 0.666667,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": null,
+      "understanding_status": "pending_arbitration",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": false,
+          "in_window_count": 0,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 26,
+        "status": "disputed_pending_arbitration",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 8,
+              "timestamps_found": 9
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 7,
+              "timestamps_found": 9
+            },
+            {
+              "tool": "mcp__watch_skill__get_moment",
+              "images": 2,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "mcp__watch_skill__ask_video",
+              "images": 1,
+              "timestamps_found": 1
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 4
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 2,
+              "timestamps_found": 4
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 6,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 4,
+              "timestamps_found": 6
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 258.031,
+      "peak_proxy_cny": 0.379826,
+      "usage": {
+        "inputTokens": 28976,
+        "cacheReadTokens": 387968,
+        "cacheWriteTokens": 0,
+        "outputTokens": 33019,
+        "totalTokens": 449963
+      },
+      "tool_calls": 22,
+      "image_attachment_count": 39,
+      "unique_image_attachments": 36
+    },
+    {
+      "run_id": "T03_micro_transient__C__R2",
+      "task_id": "T03_micro_transient",
+      "condition": "C",
+      "round": 2,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 1.0,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": 1.0,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": true,
+          "in_window_count": 7,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 30,
+        "status": "covered",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "delivery_request",
+              "images": 4,
+              "timestamps_found": 4
+            },
+            {
+              "tool": "source_resample",
+              "images": 8,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_crop",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 259.891,
+      "peak_proxy_cny": 0.65104,
+      "usage": {
+        "inputTokens": 88277,
+        "cacheReadTokens": 1274496,
+        "cacheWriteTokens": 0,
+        "outputTokens": 43896,
+        "totalTokens": 1406669
+      },
+      "tool_calls": 30,
+      "image_attachment_count": 38,
+      "unique_image_attachments": 38
+    },
+    {
+      "run_id": "T03_micro_transient__P2__R3",
+      "task_id": "T03_micro_transient",
+      "condition": "P2",
+      "round": 3,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 0.666667,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": null,
+      "understanding_status": "pending_arbitration",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": false,
+          "in_window_count": 0,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 28,
+        "status": "disputed_pending_arbitration",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 8,
+              "timestamps_found": 9
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 4,
+              "timestamps_found": 6
+            },
+            {
+              "tool": "mcp__watch_skill__get_moment",
+              "images": 1,
+              "timestamps_found": 1
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 6,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 3,
+              "timestamps_found": 5
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 3,
+              "timestamps_found": 5
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 2,
+              "timestamps_found": 5
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 2,
+              "timestamps_found": 4
+            },
+            {
+              "tool": "mcp__watch_skill__watch_video",
+              "images": 5,
+              "timestamps_found": 7
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 202.063,
+      "peak_proxy_cny": 0.296239,
+      "usage": {
+        "inputTokens": 26281,
+        "cacheReadTokens": 283648,
+        "cacheWriteTokens": 0,
+        "outputTokens": 24927,
+        "totalTokens": 334856
+      },
+      "tool_calls": 14,
+      "image_attachment_count": 37,
+      "unique_image_attachments": 35
+    },
+    {
+      "run_id": "T03_micro_transient__C__R3",
+      "task_id": "T03_micro_transient",
+      "condition": "C",
+      "round": 3,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 1.0,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": 1.0,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": true,
+          "in_window_count": 9,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 38,
+        "status": "covered",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "delivery_request",
+              "images": 3,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "delivery_request",
+              "images": 8,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "delivery_request",
+              "images": 8,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "delivery_request",
+              "images": 8,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 8,
+              "timestamps_found": 8
+            },
+            {
+              "tool": "evidence_view_pack",
+              "images": 1,
+              "timestamps_found": 0
+            },
+            {
+              "tool": "delivery_request",
+              "images": 4,
+              "timestamps_found": 4
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 196.906,
+      "peak_proxy_cny": 0.460682,
+      "usage": {
+        "inputTokens": 83426,
+        "cacheReadTokens": 750080,
+        "cacheWriteTokens": 0,
+        "outputTokens": 26580,
+        "totalTokens": 860086
+      },
+      "tool_calls": 21,
+      "image_attachment_count": 42,
+      "unique_image_attachments": 41
+    },
+    {
+      "run_id": "T03_micro_transient__P1__R3",
+      "task_id": "T03_micro_transient",
+      "condition": "P1",
+      "round": 3,
+      "state": "completed",
+      "route_verified": true,
+      "understanding_statement_only": 1.0,
+      "understanding_evidence_strict": 1.0,
+      "understanding_evidence_disputed_as_covered": 1.0,
+      "understanding_primary": 1.0,
+      "understanding_status": "initial_rule_match",
+      "facts": {
+        "F03.1_s03_baseline": null,
+        "F03.2_s03_transient": {
+          "passed": true,
+          "detail": {
+            "s03_reported_changed": true,
+            "s03_window_matches": true,
+            "passed": true,
+            "detail": {
+              "transient_start_s": 14.2,
+              "transient_end_s": 14.64,
+              "tolerance_s": 0.3
+            },
+            "claims_red": true,
+            "claims_triangle": true,
+            "claims_e09": true
+          }
+        },
+        "F03.3_s04_unchanged": {
+          "passed": true,
+          "detail": {
+            "s04_explicitly_denied_change": true,
+            "passed": true
+          }
+        },
+        "F03.4_rotor_distractor": {
+          "passed": true,
+          "detail": {
+            "mentions_rotor": true,
+            "identifies_as_unrelated": true,
+            "passed": true
+          }
+        }
+      },
+      "scoreable_facts_mapping": {
+        "F03.1": "baseline appearance folded into F03.2 (a blank baseline is not separately informative)",
+        "F03.2": "s03 transient window + red triangle + E09",
+        "F03.3": "S-04 explicit denial",
+        "F03.4": "rotor identified as unrelated"
+      },
+      "refuted_claims": [],
+      "refuted_claims_count": 0,
+      "refuted_rule_version": "v3",
+      "refuted_rule_history": [
+        {
+          "version": "v1",
+          "defect": "ignored subject scope; contrastive S-04 mentions read as S-04 faults",
+          "flagged_runs": 5,
+          "validation_cases": 6
+        },
+        {
+          "version": "v2",
+          "defect": "exception and disassociation clauses read as 'never changed'",
+          "flagged_runs": 2,
+          "validation_cases": 8
+        },
+        {
+          "version": "v3",
+          "defect": "none known; validated on constructed cases and the two v2 failures",
+          "flagged_runs": null,
+          "validation_cases": null
+        }
+      ],
+      "overclaimed_assertions_count_rule": 0,
+      "overclaims_rule": [],
+      "overclaim_rule_version": "v2-post-hoc",
+      "overclaim_arbitration_status": "pending_independent_review",
+      "transient_coverage": {
+        "by_tool_metadata": {
+          "covered": true,
+          "in_window_count": 14,
+          "window_ms": [
+            14200,
+            14640
+          ],
+          "rule": "requires_a_delivered_timestamp_inside_the_window"
+        },
+        "answer_cites_in_window": true,
+        "images_available": true,
+        "distinct_delivered_timestamps": 80,
+        "status": "covered",
+        "timestamp_provenance": {
+          "rule": "timestamps parsed only from tool results that attached images",
+          "contributing_tool_results": [
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_storyboard",
+              "images": 1,
+              "timestamps_found": 12
+            },
+            {
+              "tool": "video_storyboard",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_storyboard",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_storyboard",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 11
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 31
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 31
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 2
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 7
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_zoom",
+              "images": 1,
+              "timestamps_found": 3
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            },
+            {
+              "tool": "video_subtitles",
+              "images": 1,
+              "timestamps_found": 16
+            }
+          ]
+        },
+        "note": "P2 labels frames with whole seconds while the images carry a burned-in timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. Such runs are disputed, not failed."
+      },
+      "wall_seconds": 317.469,
+      "peak_proxy_cny": 0.533319,
+      "usage": {
+        "inputTokens": 38963,
+        "cacheReadTokens": 500992,
+        "cacheWriteTokens": 0,
+        "outputTokens": 47012,
+        "totalTokens": 586967
+      },
+      "tool_calls": 34,
+      "image_attachment_count": 28,
+      "unique_image_attachments": 26
+    }
+  ]
+}

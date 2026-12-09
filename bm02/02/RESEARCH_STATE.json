@@ -1,0 +1,142 @@
+{
+  "benchmark": "VisuReach-BM02",
+  "batch": "BM02-02",
+  "batch_scope": "M02_micro_transient x 1 frozen task (T03_micro_transient) x 3 complete products x 3 independent rounds = 9 runs",
+  "state": "batch_complete",
+  "state_note": "All 9 planned runs executed and persisted. One additional attempt (C/R2 attempt 1) failed on a model-side malformed response and was invalidated and re-run per protocol. Three P2 scores remain pending arbitration on coverage measurement, not on statement correctness.",
+  "long_term_objective": "Every video type x eight observation-demand classes x three complete products x three independent repetitions (BM02 overall).",
+  "cumulative_program_state": {
+    "bm02_01_formal_runs": 27,
+    "bm02_02_formal_runs": 9,
+    "bm02_formal_runs_total": 36,
+    "bm02_01_unchanged": true,
+    "bm02_01_runs_rerun": 0,
+    "videos_completed": [
+      "M01_static_board",
+      "M02_micro_transient"
+    ],
+    "tasks_completed": [
+      "T01_static_readout",
+      "T02_corner_indicator",
+      "T12_m01_open_observation",
+      "T03_micro_transient"
+    ],
+    "demand_classes_covered": [
+      "static information / localization",
+      "process tracing and reverse localization of a local unit",
+      "open observation",
+      "transient micro-change with distractor rejection"
+    ],
+    "demand_classes_not_yet_covered": [
+      "relationship understanding",
+      "competing explanations",
+      "standalone exclusion verification",
+      "standalone state confirmation"
+    ]
+  },
+  "phase_1_bm02_01_statistical_audit": {
+    "status": "complete",
+    "new_paid_calls": 0,
+    "original_runs_modified": 0,
+    "original_reports_preserved": true,
+    "deliverables": {
+      "audit": "BM02_01_STATISTICAL_AUDIT.md",
+      "corrected_stats": "evaluation/BM02_01_CORRECTED_STATS.json",
+      "corrected_analysis": "REPEATED_TRIAL_ANALYSIS_CORRECTED.md",
+      "corrected_frontiers": "PARETO_FRONTIERS_CORRECTED.json"
+    },
+    "corrections_made": [
+      "wall-clock spread: C does not have the smallest spread on all three tasks (T12 P1 = 15.27 s < C = 30.45 s)",
+      "image counts: attachment totals C=272 / P1=198 / P2=231, so C is highest by attachment; P1's 198 are 98.5% composite sheets holding 392 frames",
+      "CPU: P2 mean 143.98 s is highest, not P1's 48.86 s",
+      "T02 cost: highest median is P1, highest total is P2 — confirmed and now reported separately",
+      "P2/T12/R1 tool calls: 24, confirmed three ways; the stray '33' was a different run's attachment count and is withdrawn",
+      "time accounting: cumulative tool time double-counted parallel calls; replaced with the BM01 interval-union rule, 27/27 runs now close"
+    ],
+    "rule_changes_marked_post_hoc": [
+      "Z frontier now requires refuted AND overclaim zero",
+      "per-task frontiers promoted to primary; pooled frontier demoted to auxiliary",
+      "overclaim detector revised from v1 to v2 after 94 false positives on real answers"
+    ],
+    "regression_tests": "tools/bm02_regression.py — 17/17 checks pass"
+  },
+  "phase_2_bm02_02_findings": [
+    "All three products correctly identified the S-03 transient (red triangle + E09 at 14.20-14.64 s) in all three rounds, with full statement-level fact coverage.",
+    "All three products correctly denied any S-04 change and identified the right-half rotor as unrelated distractor motion.",
+    "C and P1 bounded the transient window to the true 14.20-14.64 s; P2 bounded it to 14.12-15.48 s because its tool delivers whole-second frame labels.",
+    "C was fastest and cheapest among the two products with strictly verifiable coverage; P1 was slowest and most expensive, largely from model waiting.",
+    "P1 fires many parallel tool calls: mean cumulative tool time ~108 s vs interval union ~31 s. Summing tool durations would overstate its cost in time by roughly 3.5x.",
+    "P2 received the fewest distinct source timestamps (23-28 whole seconds over 30 s), so its negative S-04 conclusion rests on weaker coverage than C or P1.",
+    "No product produced a refuted claim under the final rule set, and no product produced an overclaim under the frozen overclaim rule."
+  ],
+  "pending_arbitration": [
+    {
+      "run_ids": [
+        "T03_micro_transient__P2__R1",
+        "T03_micro_transient__P2__R2",
+        "T03_micro_transient__P2__R3"
+      ],
+      "issue": "transient-window coverage cannot be verified from tool metadata because watch-skill labels frames in whole seconds while the images carry a burned-in millisecond timecode",
+      "effect": "reported as understanding_status=pending_arbitration; excluded from Z/CZ; NOT counted as failure",
+      "resolution_needed": "an independent reviewer reading the delivered P2 frames, or a product-side change to emit per-frame timecodes"
+    }
+  ],
+  "known_limitations": [
+    "n = 3 per product. No significance claim is made and none should be inferred.",
+    "Single video (M02_micro_transient) and single task. BM02's eight demand classes are not covered.",
+    "Deterministic scoring is an initial pass only; refuted-claim and overclaim rules were revised after seeing real answers and their outputs are post-hoc.",
+    "Coverage measurement privileges products that emit per-frame timestamps in tool output; P2 is structurally disadvantaged by its whole-second labelling.",
+    "Proxy cost from token counts at fixed prices; provider invoice not obtained, so actual billed amount is unknown.",
+    "Isolation preflight asserts the model-visible tool surface only, at initial and post-activation stages. It is not an OS sandbox certification."
+  ],
+  "product_defects_observed_but_not_investigated": [
+    {
+      "product": "P2",
+      "symptom": "watch-skill dedup collapses a 30 s clip to few distinct frames and labels them in whole seconds, so sub-second transients fall between samples",
+      "evidence": "23-28 distinct whole-second timestamps per run; transient window only bracketed to (14.12, 15.48)",
+      "status": "recorded only; per protocol, defect investigation is deferred until the full benchmark completes"
+    },
+    {
+      "product": "P2",
+      "symptom": "in BM02-01, watch-skill returned 6 attachments with only 1 unique sha256 for a 24 s clip",
+      "evidence": "see BM02-01 archive, run T12_m01_open_observation__P2__R1",
+      "status": "recorded only"
+    }
+  ],
+  "model_batch": {
+    "is_independent_model_batch": false,
+    "observation_route": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "reasoningEffort": "max",
+      "maxTokens": 32768
+    },
+    "management_model": "deepseek-v4.1-flash",
+    "identical_to_bm02_01": true,
+    "attestation_caveat": "Backend identity comes from request headers only; no provider-signed attestation exists."
+  },
+  "cost": {
+    "bm02_02_proxy_cny": 4.0705,
+    "bm02_02_total_tokens": 5956608,
+    "bm02_01_proxy_cny": 7.3247,
+    "bm02_proxy_cny_total": 11.3952,
+    "actual_billed_amount": "unknown",
+    "actual_billed_note": "No provider invoice was obtained for either batch. Proxy cost is a comparable estimate, not a bill."
+  },
+  "isolation_status": {
+    "passed": true,
+    "preflight_scenarios": 3,
+    "preflight_paid_requests": 0,
+    "post_activation_checked": true,
+    "leaks": 0,
+    "report": "PLUGIN_ISOLATION_REPORT.md"
+  },
+  "next_batch_preconditions": [
+    "BM02-01 and BM02-02 are complete. Do not add runs to either batch or re-execute any run id.",
+    "Any further work is a new batch with its own frozen protocol, lock and run index.",
+    "The observation route must stay identical unless a batch is explicitly labelled an independent model batch.",
+    "The P2 coverage arbitration should be resolved before drawing negative conclusions about P2 recall."
+  ],
+  "stopped_here": true,
+  "stop_reason": "BM02-01 statistical audit and BM02-02 nine-run batch both finished as scoped. Task instructions say stop and await the next stage."
+}
