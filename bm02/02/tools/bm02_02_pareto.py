@@ -222,9 +222,10 @@ def main() -> None:
             "understanding has three reported forms: statement_only (does the text state the facts), "
             "evidence_strict (does delivered imagery also cover the transient window), and "
             "understanding_primary (null when the coverage measure itself is disputed). "
-            "P2 runs are disputed because its tool output labels frames in whole seconds while the "
-            "images carry a burned-in millisecond timecode, so a text-only coverage parser cannot "
-            "confirm or refute that P2 saw 14.52 s."
+            "The P2 coverage flags were resolved by direct inspection of the delivered image "
+            "attachments (evaluation/ARBITRATION.json): each received a frame with a burned-in "
+            "14.52/14.64/14.56 s timecode showing the transient. Their evidence-strict score is "
+            "now 1.00 and they are eligible for Z/CZ."
         ),
     }
     out = runner.BM02_ROOT / "PARETO_FRONTIERS.json"

@@ -150,14 +150,33 @@ def main() -> None:
     )["scores"]
     disputed = [s for s in scores if s["understanding_status"] == "pending_arbitration"]
     check(
-        "the three disputed runs are exactly the P2 runs",
-        sorted(s["run_id"] for s in disputed)
+        "no runs remain in arbitration after image-backed resolution",
+        not disputed,
+        str([s["run_id"] for s in disputed]),
+    )
+    arbitration_path = runner.BM02_ROOT / "evaluation" / "ARBITRATION.json"
+    arbitration = json.loads(arbitration_path.read_text(encoding="utf-8")) if arbitration_path.exists() else {"verdicts": []}
+    check(
+        "all three P2 runs have an image-backed arbitration verdict",
+        sorted(v["run_id"] for v in arbitration.get("verdicts", []))
         == [
             "T03_micro_transient__P2__R1",
             "T03_micro_transient__P2__R2",
             "T03_micro_transient__P2__R3",
         ],
-        str([s["run_id"] for s in disputed]),
+    )
+    check(
+        "all arbitrated verdicts are covered with an in-window timecode",
+        all(
+            v["verdict"] == "covered"
+            and 14200 <= v["evidence"]["burned_in_timecode_s"] * 1000 <= 14640
+            for v in arbitration.get("verdicts", [])
+        ),
+    )
+    check(
+        "all nine runs have evidence-strict understanding 1.00",
+        all(s["understanding_evidence_strict"] == 1.0 for s in scores),
+        str([(s["run_id"], s["understanding_evidence_strict"]) for s in scores if s["understanding_evidence_strict"] != 1.0]),
     )
     check(
         "every score records a scoring status",

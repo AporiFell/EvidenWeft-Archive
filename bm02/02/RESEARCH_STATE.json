@@ -69,18 +69,27 @@
     "P2 received the fewest distinct source timestamps (23-28 whole seconds over 30 s), so its negative S-04 conclusion rests on weaker coverage than C or P1.",
     "No product produced a refuted claim under the final rule set, and no product produced an overclaim under the frozen overclaim rule."
   ],
-  "pending_arbitration": [
-    {
-      "run_ids": [
-        "T03_micro_transient__P2__R1",
-        "T03_micro_transient__P2__R2",
-        "T03_micro_transient__P2__R3"
-      ],
-      "issue": "transient-window coverage cannot be verified from tool metadata because watch-skill labels frames in whole seconds while the images carry a burned-in millisecond timecode",
-      "effect": "reported as understanding_status=pending_arbitration; excluded from Z/CZ; NOT counted as failure",
-      "resolution_needed": "an independent reviewer reading the delivered P2 frames, or a product-side change to emit per-frame timecodes"
-    }
-  ],
+  "pending_arbitration": {
+    "status": "resolved",
+    "resolution": "Direct inspection of the delivered image attachments confirmed that all three P2 runs received a frame inside the 14.20-14.64 s window; see evaluation/ARBITRATION.json.",
+    "evidence_sha256": [
+      "76ab23bdf2f1062cf9486eaefb05aeeb25ca55820b8d9d5e68633de9b23b6ac3",
+      "98649d89eddc2ecd417846804b6e10c2bf2a10c2d0665c52f61d9126a1d1de3f",
+      "1be4664a866fdc848a298d0575eb5388ca5af117f1221417cff8ebc5ac2c31e7"
+    ],
+    "original_issue": [
+      {
+        "run_ids": [
+          "T03_micro_transient__P2__R1",
+          "T03_micro_transient__P2__R2",
+          "T03_micro_transient__P2__R3"
+        ],
+        "issue": "transient-window coverage cannot be verified from tool metadata because watch-skill labels frames in whole seconds while the images carry a burned-in millisecond timecode",
+        "effect": "reported as understanding_status=pending_arbitration; excluded from Z/CZ; NOT counted as failure",
+        "resolution_needed": "an independent reviewer reading the delivered P2 frames, or a product-side change to emit per-frame timecodes"
+      }
+    ]
+  },
   "known_limitations": [
     "n = 3 per product. No significance claim is made and none should be inferred.",
     "Single video (M02_micro_transient) and single task. BM02's eight demand classes are not covered.",

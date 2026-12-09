@@ -74,7 +74,7 @@ def image_composition(result: dict) -> dict:
     }
 
 
-def transient_coverage(result: dict, answer: str) -> dict:
+def transient_coverage(result: dict, answer: str, verdict: dict | None = None) -> dict:
     stamps_ms, prov = coverage.delivered_timestamps(result)
     total_ms = coverage.duration_ms(result)
     strict = coverage.coverage(stamps_ms, TRANSIENT_START_MS, TRANSIENT_END_MS, total_ms)
@@ -88,6 +88,8 @@ def transient_coverage(result: dict, answer: str) -> dict:
 
     if strict["covered"]:
         status = "covered"
+    elif verdict and verdict.get("verdict") == "covered":
+        status = "covered_by_arbitration"
     elif cited_in_window and has_images:
         status = "disputed_pending_arbitration"
     else:
@@ -100,15 +102,30 @@ def transient_coverage(result: dict, answer: str) -> dict:
         "distinct_delivered_timestamps": len(stamps_ms),
         "status": status,
         "timestamp_provenance": prov,
+        "arbitration": (
+            {
+                "sha256": verdict["evidence"]["attachment_sha256"],
+                "burned_in_timecode_s": verdict["evidence"]["burned_in_timecode_s"],
+                "observed_content": verdict["evidence"]["observed_content"],
+            }
+            if verdict
+            else None
+        ),
         "note": (
             "P2 labels frames with whole seconds while the images carry a burned-in "
-            "timecode, so a strict text-only parser cannot see that P2 looked at 14.52 s. "
-            "Such runs are disputed, not failed."
+            "timecode, so a strict text-only parser under-credits it. Direct inspection "
+            "of the delivered attachment resolves the coverage question."
         ),
     }
 
 
 def main() -> None:
+    arbitration_path = runner.BM02_ROOT / "evaluation" / "ARBITRATION.json"
+    arbitration = {
+        v["run_id"]: v
+        for v in json.loads(arbitration_path.read_text(encoding="utf-8"))["verdicts"]
+    } if arbitration_path.exists() else {}
+
     index = runner.load_index()
     runs = []
     for entry in index["plan"]:
@@ -125,7 +142,7 @@ def main() -> None:
         score = scorer.score(answer)
         refuted = refuted_mod.refuted_claims_v3(answer)
         over = overclaim.count_overclaims(answer)
-        cov = transient_coverage(result, answer)
+        cov = transient_coverage(result, answer, arbitration.get(run_id))
 
         # Understanding: statement correctness, plus two evidence-aware variants.
         statement_coverage = score["supported_fact_coverage"]
@@ -135,7 +152,7 @@ def main() -> None:
         # F03.2 is the only fact whose evidence coverage is genuinely in question;
         # F03.3 and F03.4 are full-clip statements satisfied by any delivered frame.
         f032_stated = bool(score["facts"]["F03.2_s03_transient"]["passed"])
-        if cov["status"] == "covered":
+        if cov["status"] in ("covered", "covered_by_arbitration"):
             f032_supported = f032_stated
         else:
             f032_supported = False
@@ -166,7 +183,11 @@ def main() -> None:
                 "understanding_status": (
                     "pending_arbitration"
                     if cov["status"] == "disputed_pending_arbitration"
-                    else "initial_rule_match"
+                    else (
+                        "resolved_by_arbitration"
+                        if cov["status"] == "covered_by_arbitration"
+                        else "initial_rule_match"
+                    )
                 ),
                 "facts": score["facts"],
                 "scoreable_facts_mapping": score["scoreable_facts_mapping"],

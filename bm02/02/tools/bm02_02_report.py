@@ -53,7 +53,7 @@ def main() -> None:
     a("- 批次：BM02-02（M02_micro_transient / T03_micro_transient）")
     a(f"- 计划场次：**{len(index['plan'])}**；完成：**{len(S)}**")
     a(f"- 累计代理费用：**CNY {total_cny:.4f}**；累计 token：**{total_tokens:,}**")
-    a(f"- 待仲裁评分：**{pending}** 场（P2，覆盖率测量口径待仲裁，非失败）")
+    a(f"- 待仲裁评分：**{pending}** 场（P2 覆盖率已经图像仲裁解决，见 `evaluation/ARBITRATION.json`）")
     a("")
     a("## 1. 执行总览")
     a("")
@@ -110,7 +110,7 @@ def main() -> None:
         a(
             f"| **{product}** | {f(row['understanding_statement_mean'])} | "
             f"{f(row['understanding_strict_mean'])} | "
-            f"{'瞬态窗口由工具元数据可核验' if product != 'P2' else '工具元数据只标整秒，窗口覆盖待仲裁'} |"
+            f"{'瞬态窗口由工具元数据可核验' if product != 'P2' else '工具元数据只标整秒；已经图像仲裁确认覆盖'} |"
         )
     a("")
     a("### 4.2 Speed（实际速度，区间并集口径）")
@@ -361,6 +361,14 @@ def main() -> None:
         else:
             b(f"| `{run_id}` | {run_id.split('__')[1]} | {obs['level']} | 0 | — | — |")
     b("")
+    b("> **先澄清两件不同的事，避免与时间闭合混淆：**")
+    b(">")
+    b("> 1. **时间分项闭合：9/9 全部闭合。**")
+    b(">    `startup + model_wait + tool_union + tail + unaccounted = wall`，九场差额均为 0.000 s。")
+    b("> 2. **AUBT/AUBC 可积分性：2/9 可积分，7/9 为 endpoint_only。**")
+    b(">    这取决于该场是否在过程中向对话输出过中间文本，与时间是否闭合无关。")
+    b(">    7 场没有中间文本，因此没有可积分的理解轨迹数据，按协议记 `unavailable`。")
+    b("")
     b("**只有 2 场具备真实同期记录**（C/R1 与 P2/R1），其余 7 场只有终点回答，")
     b("按协议记 `unavailable`，**不用最终答案或图片数量反推中间理解过程**。")
     b("")
@@ -369,8 +377,10 @@ def main() -> None:
     b("所以理解值在终点前保持 0，直到最终答案才跃升。")
     b("这不是曲线计算缺陷，而是产品在观察过程中不向对话输出阶段性结论。")
     b("")
-    b("注意 P2/R1 的终点值 0.67 反映的是**待仲裁的严格覆盖口径**；")
-    b("其陈述层面为 1.00。")
+    b("注意：P2 的覆盖率最初因工具只标整秒而被列为待仲裁，")
+    b("但已通过**直接查看实际交付的图像附件**解决（见 `evaluation/ARBITRATION.json`）：")
+    b("三场分别收到了烧录时码 014.52 / 014.64 / 014.56 s 的帧，均在真值窗口内，")
+    b("证据严格覆盖已改为 1.00，并进入 Z/CZ 前沿。")
     b("")
     b("## 8. 限制")
     b("")
