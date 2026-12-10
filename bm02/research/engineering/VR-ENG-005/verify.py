@@ -45,6 +45,8 @@ def report(rep):
     assert all(r["fallback"] for key,r in rep["reference_controls"].items() if key!="restart_with_current_ack")
     counts = Counter(img["byte_repeat_classification"] for tool in tools for img in tool["delivery_checks"])
     image_count = sum(counts.values())
+    assert image_count == rep["historical_reported_images"]
+    assert len({row["file_id"] for row in rep["file_uploads_by_hash"]}) == rep["file_uploads"]
     passed = [r for r in rows[1:] if r["net_saved_bytes"]>=64*1024 and r["net_saved_pct"]>=5]
     return {
         "trace":rep["case"],"requests":len(rows),"tool_calls":len(tools),
