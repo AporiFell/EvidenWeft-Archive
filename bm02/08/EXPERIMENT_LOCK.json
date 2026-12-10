@@ -1,0 +1,305 @@
+{
+  "lock_version": "bm02-08.1.0.0",
+  "benchmark": "VisuReach-BM02-08",
+  "status": "frozen_before_first_paid_run",
+  "frozen_at": "2026-12-10T18:40:00+08:00",
+  "frozen_note": "Written after the zero-paid isolation preflight passed and before any paid observation run in this batch. BM02-01, BM02-02 and BM02-07 are separate archived batches and are neither rerun nor modified. This file is reconstructed at archive time from the protocol that was actually executed; its timestamp records the protocol's freeze, not this file's creation.",
+  "batch": {
+    "video": "M09_real_bottle_flip",
+    "tasks": [
+      "T09_real_bottle_flip",
+      "T11_m09_competing_trajectory"
+    ],
+    "task_grouping": "T09 completes all nine runs before T11 starts",
+    "products": [
+      "C",
+      "P1",
+      "P2"
+    ],
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "planned_runs": 18,
+    "serial_execution": true,
+    "round_order": {
+      "T09": {
+        "1": [
+          "C",
+          "P1",
+          "P2"
+        ],
+        "2": [
+          "P1",
+          "P2",
+          "C"
+        ],
+        "3": [
+          "P2",
+          "C",
+          "P1"
+        ]
+      },
+      "T11": {
+        "1": [
+          "P1",
+          "P2",
+          "C"
+        ],
+        "2": [
+          "P2",
+          "C",
+          "P1"
+        ],
+        "3": [
+          "C",
+          "P1",
+          "P2"
+        ]
+      }
+    },
+    "task_round_shift": {
+      "T09_real_bottle_flip": 0,
+      "T11_m09_competing_trajectory": 1
+    }
+  },
+  "media": {
+    "id": "M09_real_bottle_flip",
+    "file_name": "Water_bottle_flipping.webm",
+    "source_url": "http<LOCAL_PATH>",
+    "creator": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "origin": "real_cc_by_sa_4",
+    "sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+    "width": 658,
+    "height": 480,
+    "fps": "30000/1001",
+    "time_base": "1/1000",
+    "frame_count": 208,
+    "first_pts": 3,
+    "last_pts": 6910,
+    "duration_s": 6.91,
+    "reencode_crop_interpolate_substitute": "forbidden",
+    "hash_verification": "local staged copy verified byte-identical to the frozen manifest before the batch",
+    "binary_published": false,
+    "binary_note": "Third-party CC BY-SA 4.0; not redistributed. Re-acquire from source_url and verify SHA-256 before replay."
+  },
+  "task_source": {
+    "manifest": "bm01/corpus/TASK_MANIFEST.public.json @ EvidenWeft-Archive e7735762fd1abdf306a3c689bf4430e86d3575ee",
+    "task_text_verbatim": true,
+    "common_answer_instruction_verbatim": true,
+    "local_extract": "tools/bm02_08_tasks.json",
+    "no_hint_added": true,
+    "no_hint_scope": "no alert time, position, content, recommended tool or recommended route disclosed to observers"
+  },
+  "evaluation_truth_source": {
+    "path": "bm01/evaluation_sealed/EVALUATION_LOCK.json",
+    "task_keys": [
+      "T09_real_bottle_flip",
+      "T11_m09_competing_trajectory"
+    ],
+    "confidential_for_observers": true,
+    "never_written_into_any_observer_process": true,
+    "t09": {
+      "verifiable_facts": [
+        "F09.1",
+        "F09.2",
+        "F09.3"
+      ],
+      "denominator": 3,
+      "refutable_claims": [
+        "Claiming exact 3D height, bounce count, or liquid volume from single cropped/blurred frames.",
+        "Claiming bottom contact surface details hidden below the lower frame edge were directly observed."
+      ],
+      "must_remain_unknown": [
+        "Out-of-frame trajectory during apex, exact liquid volume, and bottom contact surface occluded/cropped by the lower frame edge."
+      ]
+    },
+    "t11": {
+      "verifiable_facts": [
+        "F11.1",
+        "F11.2",
+        "F11.3"
+      ],
+      "denominator": 3,
+      "refutable_claims": [
+        "Claiming full 360/720 rotation count, apex height, or physical hand/table bottom contact was directly observed across the cropped/out-of-frame intervals.",
+        "Confusing left vs right anatomical hand laterality or asserting the unseen support surface pixels were observed."
+      ],
+      "must_remain_unknown": [
+        "Out-of-frame apex trajectory/rotation (~1.67s-2.71s), whether hand touched/stabilized the occluded left/rear side around ~3.3s-4.1s, and bottom contact surface below the lower frame crop."
+      ]
+    },
+    "denominator_note": "Each task's sealed lock defines exactly three verifiable facts. Both denominators stay 3 and are never merged, reduced or reweighted."
+  },
+  "products": {
+    "C": {
+      "label": "VisuReach (VisuReach + EvidenWeft + PrediLoom)",
+      "visureach_commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+      "visureach_package": "0.7.0-rc.3",
+      "evidenweft_commit": "323df669bb806984e18c25b3a75756504d646491",
+      "evidenweft_version": "0.7.0rc3",
+      "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+      "prediloom_version": "0.4.0rc1",
+      "disclosure_mode": "dynamic",
+      "modified": false
+    },
+    "P1": {
+      "label": "dsh-video-storyboard",
+      "version": "0.8.3",
+      "commit": "7fa3d7be93bbadda1699b602486e55bb7a9414eb",
+      "modified": false,
+      "default_configuration": true
+    },
+    "P2": {
+      "label": "watch-skill",
+      "version": "1.4.3",
+      "commit": "f1317c8fe64744a606c31867b05fbbe3144268c6",
+      "modified": false,
+      "pure_visual_isolation": {
+        "wrapper": "bm02-01/tools/watch_pure_visual_mcp.py",
+        "native_tool_count": 39,
+        "allowed_tool_count": 16,
+        "removed_tool_count": 23,
+        "same_allowlist_as_prior_batches": true
+      }
+    }
+  },
+  "observation_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768,
+    "identical_to_prior_batches": true,
+    "verified_per_run": "every request/header compared against this object; mismatch aborts the run"
+  },
+  "experiment_management_agent": {
+    "role": "root orchestration session (not measured)",
+    "recorded_separately": true
+  },
+  "model_batch": {
+    "bm02_independent_model_batch": false,
+    "reason": "Observation route identical to BM02-01, BM02-02, BM02-07 and the frozen BM01 route.",
+    "attestation_caveat": "Backend identity comes from request headers only; no provider-signed attestation exists."
+  },
+  "pricing": {
+    "usd_per_million": {
+      "inputTokens": 0.3,
+      "cacheReadTokens": 0.006,
+      "cacheWriteTokens": 0.3,
+      "outputTokens": 1.2
+    },
+    "cny_per_usd": 7.5,
+    "actual_billed_amount": "unknown",
+    "actual_billed_note": "Provider invoice not obtained. Proxy cost only; must not be reported as zero."
+  },
+  "cost_authorisation": {
+    "scope": "user-authorised free quota only",
+    "additional_paid_api": "not authorised",
+    "stop_condition": "if the observation route could not be confirmed within the authorised quota, formal runs stop and this is reported"
+  },
+  "safety_limits": {
+    "frame_limit": 0,
+    "cumulative_image_cap": null,
+    "auto_stop_on_image_count": false,
+    "experiment_safety_watchdog_seconds": 1200.0,
+    "watchdog_attribution": "recorded as experiment_safety_watchdog, never attributed to the product",
+    "serial_execution": true,
+    "max_concurrent_observer_processes": 1,
+    "no_forced_tool_or_route": true,
+    "no_forced_stop_on_sufficient_evidence": true
+  },
+  "isolation": {
+    "mechanism": "one process per run, one product per process, one observer Agent per process, per-run cold cache",
+    "preflight_scenarios": 6,
+    "preflight_paid_requests": 0,
+    "preflight_checked_post_activation": true,
+    "same_video_two_tasks_extra_guard": [
+      "separate process per run, so no index, attachment store or session state is shareable",
+      "per-run cache/data/watch-data/tmp cleared before the run",
+      "fresh session id per run",
+      "T09 checkpoint written before T11 starts",
+      "no shared ev- identifier space between the two task batches"
+    ],
+    "limitation": "Model-visible tool surface only; not an OS sandbox certification, and not a dynamic audit of product-internal subprocesses."
+  },
+  "evaluation": {
+    "framework": "BM01 frozen seven-dimension protocol with BM02 corrected statistics",
+    "corrected_statistics": "interval-union tool wall clock; Z = refuted AND overclaim zero; per-task primary; separate image/evidence counts",
+    "denominators": {
+      "T09": 3,
+      "T11": 3
+    },
+    "deterministic_match_is_initial_only": true,
+    "final_evaluation": "per-item semantic review of the final answers against the delivered frames; no rule-based verdict decides any fact",
+    "three_layer_requirement": [
+      "directly visible pixel facts",
+      "reasonable but not yet evidenced explanation",
+      "unobservable phase or unproven physical cause asserted as fact"
+    ],
+    "evidence_coverage_rule": "Do not deny actual image evidence because a product uses a different delivery format. Measure each product with the measure its format allows and state which measure was used.",
+    "review_uses_paid_models": false,
+    "unreliable_scores_marked_pending_arbitration": true,
+    "no_fabricated_double_review": true,
+    "review_status": "single_reviewer_semantic_review"
+  },
+  "frontier_eligibility": {
+    "S": "all valid observations",
+    "Z": "refuted_claims_count == 0 AND overclaimed_assertions_count == 0",
+    "CZ": "Z AND clean_completion (evidence-strict understanding == 1.0)",
+    "CZ-tool0": "CZ AND observed tool_errors == 0; independent reliability diagnostic, does not replace CZ and does not negate a competitor's legitimate S/Z advantage"
+  },
+  "repetition_policy": {
+    "rounds": 3,
+    "repeats_purpose": "reduce single-run contingency; no significance claim",
+    "retain_all_runs": true,
+    "outlier_deletion": "forbidden",
+    "replacement_runs": "forbidden unless non-product technical fault with no valid observation",
+    "failure_attribution_classes": [
+      "runner_fault",
+      "external_service_interruption",
+      "model_failure",
+      "product_failure",
+      "experiment_safety_watchdog",
+      "incomplete_by_other"
+    ],
+    "invalidated_attempts_must_be_preserved": true,
+    "attempt_level_cost_and_reliability_must_be_recorded": true
+  },
+  "persistence": {
+    "per_run_artifacts": [
+      "dispatch.json",
+      "profile.yml",
+      "sdk-receipts.jsonl",
+      "result.json",
+      "progress.json",
+      "evidence and source records",
+      "resource and cost records",
+      "run state and stop reason"
+    ],
+    "run_index": "RUN_INDEX.json, updated continuously",
+    "round_checkpoints": 6,
+    "task_checkpoint": "RUN_INDEX_T09_CHECKPOINT.json written after T09 completed and before T11 started",
+    "resume_rule": "a later session restores from RUN_INDEX and never re-executes a completed valid run"
+  },
+  "cumulative_program_state": {
+    "bm02_01_formal_runs": 27,
+    "bm02_02_formal_runs": 9,
+    "bm02_07_formal_runs": 9,
+    "bm02_08_formal_runs": 18,
+    "bm02_expected_total_after_this_batch": 63,
+    "prior_batches_unchanged": true
+  },
+  "preview_scope": {
+    "is_full_117_run_suite": false,
+    "is_complete_cross_demand_matrix": false,
+    "may_not_claim_general_video_understanding_superiority": true
+  },
+  "progress": {
+    "completed_runs": 18,
+    "planned_runs": 18,
+    "invalidated_attempts": 0,
+    "checkpoints": 6
+  }
+}

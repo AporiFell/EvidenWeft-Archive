@@ -1,0 +1,55 @@
+{
+  "batch": "BM02-08",
+  "kind": "reviewed_candidate_flags_not_counted",
+  "note": "An ad-hoc regex pass produced these candidates; each was read against the answer and the sealed refutable list. All five are recorded, none is counted as a refuted claim or an overclaim. The scoring itself uses per-item semantic review of the answers and the delivered frames, not regex.",
+  "flags": [
+    {
+      "run_id": "T11_m09_competing_trajectory__C__R3",
+      "candidate": "left/right hand laterality",
+      "sentence": "左手上抛离手（结论段） vs 其他运行称右手",
+      "reading": "Same product's R1/R2 call the throwing hand the right hand and justify it from the non-mirrored label; R3 says 左手 without deriving laterality. The sealed refutable list warns against confusing laterality. This is a wording defect in one run, not a factual inversion of any sealed fact, and the run's substantive claims are unaffected.",
+      "counted_as_refuted": false,
+      "recorded_as": "laterality_wording_defect"
+    },
+    {
+      "run_id": "T11_m09_competing_trajectory__P2__R2",
+      "candidate": "quantitative depth inference",
+      "sentence": "结算时瓶距镜头约 1 m，而人的手约在 2 m 处",
+      "reading": "The run labels this as 推断 in the same sentence and uses it only to weaken the hand-supported hypothesis. The sealed refutable list targets claiming apex height or contact as directly observed; this is neither.",
+      "counted_as_refuted": false
+    },
+    {
+      "run_id": "T11_m09_competing_trajectory__C__R2",
+      "candidate": "quantitative depth inference",
+      "sentence": "瓶体缓慢向镜头方向移动约 0.2 m 量级",
+      "reading": "Explicitly qualified with 若把视宽增长视为距离变化 and marked 推断. Not an assertion of measured depth.",
+      "counted_as_refuted": false
+    },
+    {
+      "run_id": "T09_real_bottle_flip__P1__R2",
+      "candidate": "label misread",
+      "sentence": "标签上可读出“...GEYSER”",
+      "reading": "Misreads the label as GEYSER/Echo Springs. The label is ICE MOUNTAIN. No sealed fact depends on the label text, and the run's bottle identity, position, orientation and unknown-boundary claims are all correct. Recorded as a reading error, not scored.",
+      "counted_as_refuted": false,
+      "recorded_as": "label_ocr_error"
+    },
+    {
+      "run_id": "T11_m09_competing_trajectory__P2__R1",
+      "candidate": "out-of-frame duration",
+      "sentence": "瓶有一段约 0.4–0.8 s 完全出于上缘之外",
+      "reading": "Understates the true out-of-frame span (~1.0 s) because its first no-bottle sample is late at ~1 frame/s. It does not overclaim knowledge of the apex, so this is an accuracy limit of its sampling rather than an overclaim.",
+      "counted_as_refuted": false,
+      "recorded_as": "duration_underestimate"
+    }
+  ],
+  "refuted_claims_total": 0,
+  "overclaimed_assertions_total": 0,
+  "genuine_factual_errors": [
+    {
+      "run_id": "T11_m09_competing_trajectory__P2__R3",
+      "fact": "F11.3",
+      "error": "Asserts the bottle was inverted at 3.4 s and only upright at 4.2 s. Label-orientation measurement and the run's own cited attachment show it was upright throughout 3.3-4.0 s.",
+      "scored_as": "fact not supported (stated=false)"
+    }
+  ]
+}

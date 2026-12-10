@@ -1,0 +1,158 @@
+{
+  "benchmark": "VisuReach-BM02",
+  "batch": "BM02-08",
+  "batch_scope": "M09_real_bottle_flip (6.91 s real CC BY-SA 4.0 footage) x 2 frozen tasks on the same video x 3 products x 3 rounds = 18 formal observations",
+  "state": "batch_complete",
+  "state_note": "All 18 planned runs executed and persisted; T09 finished and checkpointed before T11 began. No invalidated attempts.",
+  "long_term_objective": "Every video type x eight observation-demand classes x three complete products x three independent repetitions (BM02 overall).",
+  "cumulative_program_state": {
+    "bm02_01_formal_runs": 27,
+    "bm02_02_formal_runs": 9,
+    "bm02_07_formal_runs": 9,
+    "bm02_08_formal_runs": 18,
+    "bm02_formal_runs_total": 63,
+    "bm02_invalidated_attempts_total": 2,
+    "videos_completed": [
+      "M01_static_board",
+      "M02_micro_transient",
+      "M08_long_monitor",
+      "M09_real_bottle_flip"
+    ],
+    "frozen_tasks_completed": [
+      "T01_static_readout",
+      "T02_corner_indicator",
+      "T12_m01_open_observation",
+      "T03_micro_transient",
+      "T08_long_localization",
+      "T09_real_bottle_flip",
+      "T11_m09_competing_trajectory"
+    ],
+    "video_duration_span_s": [
+      6.91,
+      240.0
+    ],
+    "media_origins": [
+      "synthetic_controlled",
+      "real_cc_by_sa_4"
+    ],
+    "demand_classes_covered": [
+      "static information / localization",
+      "process tracing and reverse localization",
+      "open observation",
+      "transient micro-change with distractor rejection",
+      "long-video localization with distractor rejection",
+      "real-video action order and unobservable phase",
+      "competing-hypothesis investigation on the same video"
+    ],
+    "demand_classes_not_yet_covered": [
+      "relationship understanding / evolution",
+      "standalone exclusion verification",
+      "camera-pan vs local change"
+    ],
+    "next_planned_batches": [
+      "BM02-04 relation evolution and reverse localization, 18 runs",
+      "BM02-03 occluded swap, 9 runs",
+      "BM02-05 camera pan, 9 runs",
+      "BM02-06 same endpoints different middle, 18 runs"
+    ],
+    "preview_milestone": "63 formal runs = the first BM02 Preview at the planned baseline coverage. It is not the full 117-run suite and not a complete cross-demand matrix."
+  },
+  "phase_findings": [
+    "All 18 runs located the action sequence and read the final visible state correctly; T09 is 9/9 at 3/3.",
+    "T11 is 6/9 at 3/3. The three exceptions are P2, and they fail differently:",
+    "  - P2/R1 received zero frames inside the 1.40-1.70 s release window, so it could not support the release description it gave (it did not assert one either).",
+    "  - P2/R2 received one frame there, and one frame inside the 1.67-2.71 s apex window; that is not enough for either fact.",
+    "  - P2/R3 had frames but asserted the bottle was inverted at 3.4-3.95 s. Label-orientation measurement and its own cited attachment show it was upright.",
+    "No run in the batch claimed to have observed the apex, the rotation count, or the bottom contact. Every run declared at least one structural blind spot.",
+    "Two products changed output structure between T09 and T11: both moved from describing the action to adjudicating each competing hypothesis item by item, and both added depth-order arguments that T09 did not contain."
+  ],
+  "evidence_measurement_notes": {
+    "frame_provenance": "Every delivered attachment was matched against all 208 source frames. C and P2 register at correlation 1.00; P1 delivers composite sheets so its coverage is measured from the sampling windows its tools declare.",
+    "label_orientation": "Normalised cross-correlation of the label band against the final upright frame: upright vs 180-degree is +0.55/-0.48 at 3.33 s, +0.32/-0.46 at 3.73 s, +0.45/-0.52 at 3.87 s and +0.38/-0.51 at 4.00 s. The bottle is upright from ~3.3 s.",
+    "citations": "All 235 ev- identifiers cited by the six C runs appear in those runs' own tool output."
+  },
+  "overclaim_assessment": {
+    "overclaimed_assertions_total": 0,
+    "refuted_claims_total": 0,
+    "genuine_factual_errors": 1,
+    "note": "One factual error about a visible state (T11/P2/R3 inverting the 3.4-3.95 s bottle) is scored as that fact not being supported. It is not an overclaim because it is a misreading of pixels the run actually had, not a claim about unobservable content.",
+    "ad_hoc_regex_candidates_reviewed_and_not_counted": 5
+  },
+  "known_limitations": [
+    "n = 3 per product per task. No significance claim.",
+    "One real video, 6.91 s. Real footage coverage is a single clip, not a distribution.",
+    "Scoring is single-reviewer per-item semantic review, not an independent double review.",
+    "Proxy cost from token counts at fixed prices; provider invoice not obtained, so actual billed amount is unknown.",
+    "P1 and C delivery geometry required two measurement corrections; both are documented and the final measure is stated per run in DELIVERED_COVERAGE.json.",
+    "8 of 18 runs emitted intermediate text, so AUBT/AUBC exist for those only.",
+    "The M09 binary is third-party CC BY-SA 4.0 and stays out of the public archive; only its URL, author, licence and SHA-256 are published."
+  ],
+  "product_defects_observed_but_not_investigated": [
+    {
+      "product": "P2",
+      "symptom": "watch-skill's frame extraction returns whole-second labels and far fewer distinct frames than its tool count suggests; on a 6.91 s clip it delivered 15-24 unique frames but placed none in some sub-second windows",
+      "evidence": "evaluation/DELIVERED_COVERAGE.json",
+      "status": "recorded only"
+    },
+    {
+      "product": "P1",
+      "symptom": "video_zoom delivers composite sheets that cannot be registered as single frames, so a reader cannot verify a specific timestamp from the sheet alone",
+      "evidence": "evaluation/FRAME_PROVENANCE.json shows 11-23 of 27 P1 attachments register as individual frames; the rest are sheets",
+      "status": "recorded only"
+    },
+    {
+      "product": "C",
+      "symptom": "one run (T11/C/R3) labels the throwing hand as the left hand while the same product's other two runs derive right hand from the non-mirrored label",
+      "evidence": "evaluation/ADJUDICATION.json",
+      "status": "recorded only"
+    }
+  ],
+  "model_batch": {
+    "is_independent_model_batch": false,
+    "observation_route": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "reasoningEffort": "max",
+      "maxTokens": 32768
+    },
+    "identical_across_all_four_batches": true,
+    "attestation_caveat": "Backend identity comes from request headers only; no provider-signed attestation exists."
+  },
+  "cost": {
+    "bm02_01_proxy_cny": 7.324722,
+    "bm02_02_proxy_cny": 4.070535,
+    "bm02_07_proxy_cny": 2.754633,
+    "bm02_08_proxy_cny": 8.738364,
+    "bm02_proxy_cny_total": 22.888254,
+    "actual_billed_amount": "unknown"
+  },
+  "isolation_status": {
+    "passed": true,
+    "preflight_scenarios": 6,
+    "preflight_paid_requests": 0,
+    "post_activation_checked": true,
+    "leaks": 0,
+    "report": "PLUGIN_ISOLATION_REPORT.md"
+  },
+  "cross_task_contamination": {
+    "checked": true,
+    "finding": "none",
+    "basis": "Separate processes, separate sessions, separate cold caches; T09 checkpoint written before T11 started; no shared ev- identifier space between the two task batches."
+  },
+  "frontier_pools": {
+    "T09_real_bottle_flip": {
+      "all": 9,
+      "zero_error": 9,
+      "clean_zero_error": 9,
+      "clean_zero_error_tool0": 7
+    },
+    "T11_m09_competing_trajectory": {
+      "all": 9,
+      "zero_error": 9,
+      "clean_zero_error": 6,
+      "clean_zero_error_tool0": 3
+    }
+  },
+  "stopped_here": true,
+  "stop_reason": "18 observations, per-item evaluation, repeated-trial analysis, same-video analysis, benchmark regeneration and archiving are complete as scoped. Later batches are not executed."
+}

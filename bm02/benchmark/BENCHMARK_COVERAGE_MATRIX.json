@@ -2,7 +2,8 @@
   "generated_from": [
     "BM02-01",
     "BM02-02",
-    "BM02-07"
+    "BM02-07",
+    "BM02-08"
   ],
   "videos": {
     "M01_static_board": {
@@ -22,6 +23,12 @@
       "frames": 2400,
       "origin": "synthetic_controlled",
       "type": "long monitoring feed"
+    },
+    "M09_real_bottle_flip": {
+      "duration_s": 6.91,
+      "frames": 208,
+      "origin": "real_cc_by_sa_4",
+      "type": "real handheld action"
     }
   },
   "tasks": {
@@ -32,7 +39,6 @@
         "static_information",
         "localization"
       ],
-      "demand_note": "static field readout plus a negative control for change",
       "video_duration_s": 24.0
     },
     "T02_corner_indicator": {
@@ -42,7 +48,6 @@
         "process_tracing",
         "reverse_localization"
       ],
-      "demand_note": "state sequence and boundaries of one local unit",
       "video_duration_s": 24.0
     },
     "T12_m01_open_observation": {
@@ -51,7 +56,6 @@
       "demand": [
         "open_observation"
       ],
-      "demand_note": "no preset component; identify units and changes",
       "video_duration_s": 24.0
     },
     "T03_micro_transient": {
@@ -61,7 +65,6 @@
         "transient_micro_change",
         "distractor_rejection"
       ],
-      "demand_note": "sub-second transient plus rejection of large-scale distractor motion",
       "video_duration_s": 30.0
     },
     "T08_long_localization": {
@@ -71,31 +74,148 @@
         "long_video_localization",
         "distractor_rejection"
       ],
-      "demand_note": "locate a unique alarm in a 240 s clip and exclude a second one",
       "video_duration_s": 240.0
+    },
+    "T09_real_bottle_flip": {
+      "batch": "BM02-08",
+      "video": "M09_real_bottle_flip",
+      "demand": [
+        "real_video",
+        "occlusion_unobservable"
+      ],
+      "video_duration_s": 6.91
+    },
+    "T11_m09_competing_trajectory": {
+      "batch": "BM02-08",
+      "video": "M09_real_bottle_flip",
+      "demand": [
+        "competing_hypotheses",
+        "same_video_multi_goal"
+      ],
+      "video_duration_s": 6.91
     }
   },
   "coverage_separation": {
-    "video_types_covered": [
-      "M01_static_board",
-      "M02_micro_transient",
-      "M08_long_monitor"
+    "video_types": [
+      {
+        "id": "M01_static_board",
+        "label": "M01 static board",
+        "duration_s": 24.0,
+        "frames": 600,
+        "origin": "synthetic_controlled",
+        "type": "static panel"
+      },
+      {
+        "id": "M02_micro_transient",
+        "label": "M02 micro-transient",
+        "duration_s": 30.0,
+        "frames": 750,
+        "origin": "synthetic_controlled",
+        "type": "transient with distractor"
+      },
+      {
+        "id": "M08_long_monitor",
+        "label": "M08 long monitor",
+        "duration_s": 240.0,
+        "frames": 2400,
+        "origin": "synthetic_controlled",
+        "type": "long monitoring feed"
+      },
+      {
+        "id": "M09_real_bottle_flip",
+        "label": "M09 real bottle flip",
+        "duration_s": 6.91,
+        "frames": 208,
+        "origin": "real_cc_by_sa_4",
+        "type": "real handheld action"
+      }
     ],
-    "video_duration_span_s": [
-      24.0,
-      30.0,
+    "duration_span_s": [
+      6.91,
       240.0
     ],
+    "media_origins": [
+      "real_cc_by_sa_4",
+      "synthetic_controlled"
+    ],
+    "tasks": [
+      {
+        "task_id": "T01_static_readout",
+        "batch": "BM02-01",
+        "video": "M01_static_board",
+        "demand": [
+          "static_information",
+          "localization"
+        ]
+      },
+      {
+        "task_id": "T02_corner_indicator",
+        "batch": "BM02-01",
+        "video": "M01_static_board",
+        "demand": [
+          "process_tracing",
+          "reverse_localization"
+        ]
+      },
+      {
+        "task_id": "T12_m01_open_observation",
+        "batch": "BM02-01",
+        "video": "M01_static_board",
+        "demand": [
+          "open_observation"
+        ]
+      },
+      {
+        "task_id": "T03_micro_transient",
+        "batch": "BM02-02",
+        "video": "M02_micro_transient",
+        "demand": [
+          "transient_micro_change",
+          "distractor_rejection"
+        ]
+      },
+      {
+        "task_id": "T08_long_localization",
+        "batch": "BM02-07",
+        "video": "M08_long_monitor",
+        "demand": [
+          "long_video_localization",
+          "distractor_rejection"
+        ]
+      },
+      {
+        "task_id": "T09_real_bottle_flip",
+        "batch": "BM02-08",
+        "video": "M09_real_bottle_flip",
+        "demand": [
+          "real_video",
+          "occlusion_unobservable"
+        ]
+      },
+      {
+        "task_id": "T11_m09_competing_trajectory",
+        "batch": "BM02-08",
+        "video": "M09_real_bottle_flip",
+        "demand": [
+          "competing_hypotheses",
+          "same_video_multi_goal"
+        ]
+      }
+    ],
     "demand_classes_covered": [
+      "competing_hypotheses",
       "distractor_rejection",
       "localization",
       "long_video_localization",
+      "occlusion_unobservable",
       "open_observation",
       "process_tracing",
+      "real_video",
       "reverse_localization",
+      "same_video_multi_goal",
       "static_information",
       "transient_micro_change"
     ],
-    "note": "Duration coverage and type coverage are different axes. Three tasks on M01 cover one video type and one duration, not three independent capabilities. T01/T02/T12 share M01_static_board, so they are not counted as independent video-type coverage."
+    "separate_axes_note": "Video type coverage and video duration coverage are different axes. The three M01 tasks share one video, so they are one video type and one duration, not three independent capability coverages. Duration span is 6.91-240 s, i.e. 34x, but that is a range, not a set of independent samples."
   }
 }
