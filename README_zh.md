@@ -1,0 +1,51 @@
+# EvidenWeft Archive
+
+<img align="right" src="assets/brand/logo.svg" width="104" alt="EvidenWeft Archive 标识" />
+
+**面向自主、可溯源视频观察的研究证据归档。**
+
+[English](README.md) · [完整基准报告](BENCHMARK.md) · [冻结源报告](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [历史归档索引](INDEX.md) · [归档发布](https://github.com/AporiFell/EvidenWeft-Archive/releases)
+
+本仓库保存 VisuReach 研究生态的实验报告、冻结协议、复现工具、负面结果与来源记录。软件源码分别由 [VisuReach](https://github.com/AporiFell/dsh-visureach)、[EvidenWeft](https://github.com/AporiFell/EvidenWeft) 和 [PrediLoom](https://github.com/AporiFell/PrediLoom) 维护。
+
+## BM02 — 自主视频观察基准
+
+**Preview 02 · 63 次正式观察 · 7 项冻结任务 · 4 个视频来源 · 3 个完整产品**
+
+| 系统 | 平均受证据支持的事实覆盖率 | 语义 CZ | CZ 且无观测工具错误 |
+| --- | ---: | ---: | ---: |
+| VisuReach CP04 | 100.0% | 21/21 | 19/21 |
+| Storyboard | 98.8% | 20/21 | 13/21 |
+| Watch-skill | 82.1% | 11/21 | 11/21 |
+
+![完整产品帕累托前沿](https://raw.githubusercontent.com/AporiFell/EvidenWeft-Archive/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/pareto_product.svg)
+
+BM02 研究 Agent 如何获取、回查并以视觉证据支撑观察结论，同时考虑成本、时间、工具可靠性与资源开销之间的权衡。这是完整系统基准，而非视觉语言模型排行榜。每个产品运行 21 次；预览共完成计划中的 63/117 次运行，且仅有一段真实短视频。上述结果仅描述冻结任务，不能证明通用视频理解优势。
+
+| 入口 | 内容 |
+| --- | --- |
+| [BENCHMARK.md](BENCHMARK.md) | 完整公开报告（英文）：协议、结果、帕累托图、局限性与复现方法 |
+| [诊断 JSON](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/PARETO_DIAGNOSTICS.json) | 逐运行坐标与工程诊断前沿 |
+| [冻结 BM02 源码](https://github.com/AporiFell/EvidenWeft-Archive/tree/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02) | 权威发布目录与支撑记录 |
+| [历史索引](INDEX.md) | 以往研究阶段、归档发布包与校验值 |
+
+## 复现报告
+
+使用冻结源码树，而不是仅供阅读的文档副本：
+
+```sh
+git clone https://github.com/AporiFell/EvidenWeft-Archive.git
+cd EvidenWeft-Archive
+git checkout --detach e78cdabf09af45101ff4cc1f4b5b4337db8edf12
+node bm02/benchmark/tools/bm02_publish.mjs
+```
+
+该命令使用已归档数据重新生成报告，无需模型调用；它**不会**重新执行原始模型观察实验。
+
+## 归档规则
+
+历史 Release 保存按类别组织的研究记录、校验值及来源记录。参见 [INDEX.md](INDEX.md)、[WORKFLOW.md](WORKFLOW.md) 与 [AGENTS.md](AGENTS.md)。私有视频、凭据及受限制资料不默认允许再次分发；应遵循各数据集及产物的许可证和来源说明。
+
+[VisuReach](https://github.com/AporiFell/dsh-visureach) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft) · [PrediLoom](https://github.com/AporiFell/PrediLoom) · [研究归档](https://github.com/AporiFell/EvidenWeft-Archive)
+
+[分支与版本索引](BRANCH_REGISTRY.md) · [品牌素材](assets/brand/)
