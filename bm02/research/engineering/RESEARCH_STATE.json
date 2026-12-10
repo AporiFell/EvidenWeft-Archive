@@ -9,11 +9,13 @@
     "commit": "87f41cc242458f422821e18de9f971d0205e07cc",
     "url": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc"
   },
-  "scope": "Independent frozen Linux MCP transfer on published M01; T12 BM02-01 C R1 tool arguments",
+  "scope": "Linux static MCP, T12 / M01 original public synthetic-controlled clip. Verified improvement applies to the global-first engineering control.",
   "limits": [
-    "Windows DSH unavailable",
-    "No live Agent run",
-    "M01 is original public synthetic-controlled video"
+    "Only one independent public M01 clip, originally synthetic-controlled",
+    "Two matched cold-cache pairs per scenario with reversed arm order",
+    "Engineering reordering was chosen by the replay client",
+    "Linux MCP static tool surface only. Windows DSH and live Agent effects unmeasured",
+    "No formal observations and no paid calls"
   ],
   "evidence_commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
   "cp04": "e7735762fd1abdf306a3c689bf4430e86d3575ee",
@@ -22,10 +24,8 @@
   "task": "VR-ENG-003",
   "window_start_utc": "2026-12-10T19:41:00Z",
   "round": 2,
-  "status": "IN_PROGRESS",
-  "running": [
-    "VR-ENG-003"
-  ],
+  "status": "COMPLETED",
+  "running": [],
   "history": [
     {
       "task": "VR-ENG-001",
@@ -47,18 +47,407 @@
       "task": "VR-ENG-003",
       "window_start_utc": "2026-12-10T19:41:00Z",
       "round": 2,
-      "status": "IN_PROGRESS"
+      "status": "COMPLETED",
+      "final_classification": "VERIFIED_IMPROVEMENT",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/3badeb4ea7d2cd0ce871f0d7da1f1d72f42977e8"
     }
   ],
-  "final_classification": null,
+  "final_classification": "VERIFIED_IMPROVEMENT",
   "links": {
-    "initial_002_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/2edcb1a74f977b570bac9941427064716a3568c0",
-    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/094e68cb6cbdcf93083853ace2f38620ed1626b6",
-    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/094e68cb6cbdcf93083853ace2f38620ed1626b6/bm02/research/engineering/VR-ENG-002/REPORT.md",
-    "results": "https://github.com/AporiFell/EvidenWeft-Archive/blob/094e68cb6cbdcf93083853ace2f38620ed1626b6/bm02/research/engineering/VR-ENG-002/results/summary.json",
-    "candidate": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc",
-    "ew_baseline": "https://github.com/AporiFell/EvidenWeft/commit/323df669bb806984e18c25b3a75756504d646491",
-    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/9a832e646d88d2564a5aa6e2b2d5f1f703b38317/bm02/research/engineering/RESEARCH_STATE.json"
+    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/9a832e646d88d2564a5aa6e2b2d5f1f703b38317/bm02/research/engineering/RESEARCH_STATE.json",
+    "initial_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/6378e8c2165f72498bb6af2b38136e72a13dd058",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/3badeb4ea7d2cd0ce871f0d7da1f1d72f42977e8",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/3badeb4ea7d2cd0ce871f0d7da1f1d72f42977e8/bm02/research/engineering/VR-ENG-003/REPORT.md",
+    "results": "https://github.com/AporiFell/EvidenWeft-Archive/blob/3badeb4ea7d2cd0ce871f0d7da1f1d72f42977e8/bm02/research/engineering/VR-ENG-003/results/summary.json",
+    "candidate": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc"
   },
-  "source_sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1"
+  "source_sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1",
+  "completed_at_utc": "2026-12-10T19:53:36Z",
+  "metrics": {
+    "history": {
+      "pairs": 2,
+      "orders": {
+        "ab": {
+          "baseline": {
+            "wall_s": 16.29653,
+            "cpu_s": 22.43,
+            "peak_rss_mib": 372.7,
+            "final_cache_bytes": 107896025,
+            "final_cache_files": 60,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 1,
+                "bytes": 277633
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "31": {
+                "wall_s": 3.93423,
+                "cpu_s": 5.11,
+                "registration_pairs_computed": 599,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "38": {
+                "wall_s": 3.43168,
+                "cpu_s": 3.71,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 0
+              },
+              "70": {
+                "wall_s": 1.05901,
+                "cpu_s": 1.34,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              },
+              "72": {
+                "wall_s": 1.05156,
+                "cpu_s": 1.35,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              }
+            }
+          },
+          "candidate": {
+            "wall_s": 16.93373,
+            "cpu_s": 22.98,
+            "peak_rss_mib": 374.04,
+            "final_cache_bytes": 107896163,
+            "final_cache_files": 62,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 1,
+                "bytes": 277633
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "31": {
+                "wall_s": 3.32859,
+                "cpu_s": 4.41,
+                "registration_pairs_computed": 599,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "38": {
+                "wall_s": 3.5477,
+                "cpu_s": 3.82,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 0
+              },
+              "70": {
+                "wall_s": 1.24729,
+                "cpu_s": 1.55,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              },
+              "72": {
+                "wall_s": 1.1368,
+                "cpu_s": 1.42,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              }
+            }
+          }
+        },
+        "ba": {
+          "baseline": {
+            "wall_s": 15.70599,
+            "cpu_s": 21.48,
+            "peak_rss_mib": 372.95,
+            "final_cache_bytes": 107896025,
+            "final_cache_files": 60,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 1,
+                "bytes": 277633
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "31": {
+                "wall_s": 3.36479,
+                "cpu_s": 4.28,
+                "registration_pairs_computed": 599,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "38": {
+                "wall_s": 3.3558,
+                "cpu_s": 3.67,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 0
+              },
+              "70": {
+                "wall_s": 1.121,
+                "cpu_s": 1.47,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              },
+              "72": {
+                "wall_s": 1.46669,
+                "cpu_s": 1.74,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              }
+            }
+          },
+          "candidate": {
+            "wall_s": 15.82275,
+            "cpu_s": 21.75,
+            "peak_rss_mib": 373.81,
+            "final_cache_bytes": 107896164,
+            "final_cache_files": 62,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 1,
+                "bytes": 277633
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "31": {
+                "wall_s": 3.40976,
+                "cpu_s": 4.32,
+                "registration_pairs_computed": 599,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "38": {
+                "wall_s": 3.4836,
+                "cpu_s": 3.81,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 0
+              },
+              "70": {
+                "wall_s": 1.22182,
+                "cpu_s": 1.5,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              },
+              "72": {
+                "wall_s": 0.97302,
+                "cpu_s": 1.32,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "control": {
+      "pairs": 2,
+      "orders": {
+        "ab": {
+          "baseline": {
+            "wall_s": 9.51857,
+            "cpu_s": 11.93,
+            "peak_rss_mib": 356.47,
+            "final_cache_bytes": 105020327,
+            "final_cache_files": 31,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 1,
+                "bytes": 277633
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "38": {
+                "wall_s": 4.5907,
+                "cpu_s": 5.62,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "31": {
+                "wall_s": 2.70412,
+                "cpu_s": 2.97,
+                "registration_pairs_computed": 599,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 0
+              }
+            }
+          },
+          "candidate": {
+            "wall_s": 7.0252,
+            "cpu_s": 9.36,
+            "peak_rss_mib": 358.6,
+            "final_cache_bytes": 104742760,
+            "final_cache_files": 31,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 0,
+                "bytes": 0
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "38": {
+                "wall_s": 3.86887,
+                "cpu_s": 4.78,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "31": {
+                "wall_s": 0.99204,
+                "cpu_s": 1.32,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              }
+            }
+          }
+        },
+        "ba": {
+          "baseline": {
+            "wall_s": 8.70433,
+            "cpu_s": 11.16,
+            "peak_rss_mib": 359.75,
+            "final_cache_bytes": 105020327,
+            "final_cache_files": 31,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 1,
+                "bytes": 277633
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "38": {
+                "wall_s": 4.05559,
+                "cpu_s": 5.18,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "31": {
+                "wall_s": 2.45208,
+                "cpu_s": 2.72,
+                "registration_pairs_computed": 599,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 0
+              }
+            }
+          },
+          "candidate": {
+            "wall_s": 7.22751,
+            "cpu_s": 9.49,
+            "peak_rss_mib": 358.55,
+            "final_cache_bytes": 104742760,
+            "final_cache_files": 31,
+            "motion_cache_storage": {
+              "roi_registration": {
+                "files": 0,
+                "bytes": 0
+              },
+              "global_motion": {
+                "files": 1,
+                "bytes": 58423
+              }
+            },
+            "queries": {
+              "38": {
+                "wall_s": 3.94984,
+                "cpu_s": 4.87,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 0,
+                "analysis_raster_emits": 600
+              },
+              "31": {
+                "wall_s": 1.04534,
+                "cpu_s": 1.32,
+                "registration_pairs_computed": 0,
+                "registration_pairs_reused": 599,
+                "analysis_raster_emits": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "semantics": {
+    "history": {
+      "ab": {
+        "matching_calls": 19,
+        "query_semantics_matches": 4,
+        "native_png_and_source_rgb_matches": 23,
+        "transport_matches": 28,
+        "errors": []
+      },
+      "ba": {
+        "matching_calls": 19,
+        "query_semantics_matches": 4,
+        "native_png_and_source_rgb_matches": 23,
+        "transport_matches": 28,
+        "errors": []
+      }
+    },
+    "control": {
+      "ab": {
+        "matching_calls": 5,
+        "query_semantics_matches": 2,
+        "native_png_and_source_rgb_matches": 4,
+        "transport_matches": 4,
+        "errors": []
+      },
+      "ba": {
+        "matching_calls": 5,
+        "query_semantics_matches": 2,
+        "native_png_and_source_rgb_matches": 4,
+        "transport_matches": 4,
+        "errors": []
+      }
+    }
+  },
+  "findings": {
+    "history": "Actual candidate global motion hits at events 70 and 72. Earlier event 31 already populated the baseline ROI cache. Both arms reuse 599 pairs per later ROI, so no pair-compute saving on this history.",
+    "engineering": "Global first, no preceding ROI cache. Both repetitions eliminate all 599 redundant pairs and the ROI cache copy. ROI query latency 2.704 to 0.992 s and 2.452 to 1.045 s.",
+    "resource_tradeoffs": "Two small candidate telemetry files on history (+138 to 139 bytes). Historical wall and RSS differences are small and not attributable to the patch. Engineering control total cache saves 277567 bytes."
+  },
+  "open_questions": [
+    "Measured read-path overhead when both caches exist in the actual Windows DSH host",
+    "Migration to public real footage and whole-path timing distribution"
+  ],
+  "next_round_candidates": [
+    "If separately authorized, measure both-cache reading cost on Windows DSH without changing ROI or D5 semantics."
+  ],
+  "window_complete": true
 }
