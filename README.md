@@ -1,21 +1,47 @@
 # EvidenWeft Archive
 
-**[Read the full benchmark / 阅读完整基准报告](BENCHMARK.md)** · [Historical archive index / 历史归档索引](INDEX.md)
+**Research evidence for autonomous, evidence-grounded video observation.**
 
-EvidenWeft 的实验记录按用途打包为 GitHub Release 附件。通过 [分类索引](INDEX.md) 查找报告、评测、失败、去标识观察记录和来源清单。每包附数据版权说明和 SHA-256 清单。
+[**Read the full benchmark**](BENCHMARK.md) · [Frozen source report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [Archive index](INDEX.md) · [Releases](https://github.com/AporiFell/EvidenWeft-Archive/releases)
 
-算法代码和运行配置见 [EvidenWeft](https://github.com/AporiFell/EvidenWeft)。插件代码见 [VisuReach](https://github.com/AporiFell/dsh-visureach)。维护过程见 [AGENTS.md](AGENTS.md) 和 [归档说明](WORKFLOW.md)。
+This repository preserves experimental reports, frozen protocols, reproducibility tools, negative results and provenance records for the VisuReach research ecosystem. 软件源码分别由 [VisuReach](https://github.com/AporiFell/dsh-visureach)、[EvidenWeft](https://github.com/AporiFell/EvidenWeft) 和 [PrediLoom](https://github.com/AporiFell/PrediLoom) 维护。
 
-## Research entry point / 研究入口
+## BM02 — Autonomous Video Observation Benchmark
 
-This archive preserves experimental results, protocol locks, failure cases and reproducibility tooling for agent-driven video observation. The algorithm and installable plugin are maintained in their respective repositories. Historical release bundles remain available through the index above.
+**Preview 02 · 63 formal observations · 7 frozen tasks · 4 video sources · 3 complete products**
 
-### BM02: Autonomous Video Observation Benchmark (Preview 02)
+| System | Mean supported fact coverage | Semantic CZ | CZ + zero observed tool errors |
+| --- | ---: | ---: | ---: |
+| VisuReach CP04 | 100.0% | 21/21 | 19/21 |
+| Storyboard | 98.8% | 20/21 | 13/21 |
+| Watch-skill | 82.1% | 11/21 | 11/21 |
 
-- [Full report at repository root](BENCHMARK.md) · [Frozen BM02 Preview 02](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md): frozen report, protocol, results, limitations and reproduction command.
-- [Pareto diagnostics](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/PARETO_DIAGNOSTICS.json): machine-readable run-level coordinates and diagnostic fronts.
-- [Frozen source tree](https://github.com/AporiFell/EvidenWeft-Archive/tree/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02): benchmark source and archived results.
+![Product Pareto frontiers](https://raw.githubusercontent.com/AporiFell/EvidenWeft-Archive/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/pareto_product.svg)
 
-The preview includes 63 formal observations (7 frozen tasks, 4 video sources, 3 complete products). VisuReach CP04 reached full recorded fact coverage and semantic CZ in 21/21 runs, with 19/21 also free of observed tool errors. This is a complete-system benchmark, not a standalone VLM leaderboard or an isolated algorithm comparison. The preview covers 63/117 planned runs; real-footage coverage is one short clip. The report preserves negative results, scoring caveats and cost/time trade-offs.
+BM02 studies how agents acquire, revisit and ground visual evidence, with cost, time, tool reliability and resource trade-offs. It is a complete-system benchmark, not a VLM leaderboard. Each product has 21 runs; the preview covers 63/117 planned runs and only one short real clip. These results describe the frozen tasks and do not establish general video-understanding superiority.
 
-To reproduce the report from the frozen source tree, run `node bm02/benchmark/tools/bm02_publish.mjs` from the repository root at the linked commit. This rebuilds the publication from archived data without model calls; it does not reproduce the original model observations. Private source footage is not implied to be publicly redistributable.
+| Explore | What it contains |
+| --- | --- |
+| [BENCHMARK.md](BENCHMARK.md) | Complete reading copy: protocol, results, Pareto figures, limitations and reproduction |
+| [Diagnostics JSON](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/PARETO_DIAGNOSTICS.json) | Run-level coordinates and engineering fronts |
+| [Frozen BM02 source](https://github.com/AporiFell/EvidenWeft-Archive/tree/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02) | Authoritative publication tree and supporting records |
+| [Historical index](INDEX.md) | Previous stages, release bundles and checksums |
+
+## Reproduce the publication
+
+Use the frozen source tree, not the documentation-only reading copy:
+
+```sh
+git clone https://github.com/AporiFell/EvidenWeft-Archive.git
+cd EvidenWeft-Archive
+git checkout --detach e78cdabf09af45101ff4cc1f4b5b4337db8edf12
+node bm02/benchmark/tools/bm02_publish.mjs
+```
+
+This rebuilds the report from archived data without model calls. It does **not** rerun the original model observations.
+
+## Archive policy / 归档说明
+
+Historical releases contain classified research records, checksums and provenance. See [INDEX.md](INDEX.md), [WORKFLOW.md](WORKFLOW.md) and [AGENTS.md](AGENTS.md). Private footage, credentials and restricted materials are not implied to be redistributable; follow each dataset and artifact's stated license and provenance.
+
+[VisuReach](https://github.com/AporiFell/dsh-visureach) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft) · [PrediLoom](https://github.com/AporiFell/PrediLoom) · [Research archive](https://github.com/AporiFell/EvidenWeft-Archive)
