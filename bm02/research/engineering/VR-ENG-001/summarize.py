@@ -64,6 +64,16 @@ def compare(baseline, candidate):
                 count["query_digests"] += 1
                 count["full_catalogue_checks"] += len(left["catalogues"])
         errors.extend([event, key] for key in keys if not same(left, right, key))
+    if "independent_source" in baseline[-1]:
+        verified = baseline[-1]["independent_source"]
+        if not all(item["equal"] for item in verified) or verified != candidate[-1]["independent_source"]:
+            errors.append(["independent_decode", "source/native RGB"])
+        count["independent_source_ordinals"] = len(verified)
+        for arm, rows in (("baseline", baseline), ("candidate", candidate)):
+            by_event = {row["event"]: row for row in rows}
+            if (by_event["roi-only"]["semantic"] != by_event["immediate-exact"]["semantic"]
+                    or by_event["immediate-exact"]["hit"] is not True):
+                errors.append([arm, "immediate exact semantics / hit"])
     return {"mismatches": errors, **count}
 
 
@@ -86,6 +96,12 @@ def main():
                            "baseline_median": median(b), "candidate_median": median(c),
                            "median_delta_pct": round(100*(median(c)/median(b)-1), 3)}
         report[f"R{round_id}"] = {"runs": traces, "parity": parity, "profiled_summary": paired}
+    b, c = read("fallback-baseline"), read("fallback-candidate")
+    assert len(b) == len(c)
+    fields = ("storage", "order", "step", "roi", "digest")
+    report["fallback"] = {"cases": len(b),
+                          "mismatches": [i for i, (left, right) in enumerate(zip(b, c, strict=True))
+                                         if any(left[k] != right[k] for k in fields)]}
     print(json.dumps(report, indent=2))
 
 
