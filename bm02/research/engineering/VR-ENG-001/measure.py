@@ -25,6 +25,8 @@ calls = list(trace["calls"])
 base = next(c for c in calls if c["name"]=="observation_query" and "roi" in c["arguments"])
 for label, overrides in [("exact",{}), ("roi-only",{"roi":[100,200,190,140]}), ("dimension-only",{"dimensions":["D4"]})]:
     calls.append(dict(base,event_index=label,arguments=base["arguments"] | overrides))
+    if a.unprofiled and label=="roi-only":
+        calls.append(dict(calls[-1],event_index="immediate-exact"))
 conf = dict(isi02FeatureStorage="zlib",isi02LazyTriggerRasters=True,unobservedAxis=True,
             evidenweftPath=str(a.ew),prediloomPath=str(a.pl))
 rows=[]
@@ -104,6 +106,11 @@ with tempfile.TemporaryDirectory(prefix="vr001-") as temp:
                         raw=feature.read_bytes()
                         assert hashlib.sha256(raw[32:]).digest()==raw[:32]
                         row["motion_equal"][window]=json.loads(zlib.decompress(raw[32:]))==prior.load(regs[0])
+            if idx=="valid-crop" and a.unprofiled:
+                from source_check import check_native_pixels
+                row["independent_source"]=check_native_pixels(root/"cache",a.media)
+            if idx=="valid-crop":
+                row["cache_by_area"]=t.cache(root)
             rows.append(row)
             prior.dump(a.out,rows)
             print(idx,name,error,round(timing["wall_s"],3),row.get("error_text","")[:100],flush=True)
