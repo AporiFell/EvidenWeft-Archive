@@ -27,7 +27,10 @@ def replay(root, media, case, client, telemetry, verify_pixels):
     global_query = ("global", "observation_query", query)
     roi_queries = [(name, "observation_query", query | {"roi": roi, "ranking_scope": "roi_local"})
                    for name, roi in rois.items()]
-    calls = [("open", "video_open", {"path": str(media)})]
+    calls = [
+        ("open", "video_open", {"path": str(media)}),
+        ("goal", "observation_goal", {"goal": "Locate changes and inspect the corresponding source frames."}),
+    ]
     calls.extend([global_query, *roi_queries] if before_roi else [*roi_queries, global_query])
     calls.extend([
         ("deliver", "delivery_request", {"pts": [400, 500, 600, 800, 900],

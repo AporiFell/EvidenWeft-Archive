@@ -1,0 +1,9 @@
+{
+  "status": "comparison_harness_mismatch",
+  "control": "off / roi-first / step 0",
+  "baseline_digest": "992fec0eae491cded0bb1d264b4f6ffbf48090645f3cd99247e7cc49b4ff215a",
+  "candidate_digest": "93cc252bf0861b618be7151d15b7d50118a63c5d1368d4d8645b94c2efe4c9da",
+  "diagnosis": "Raw field comparison of the isolated control found differences only in frames[].source_image.source_path, which contains a different TemporaryDirectory per arm.",
+  "recovery": "Normalize that field only when it exactly matches the test input path, alongside the already normalized full_resolution_reference.source_path. Keep source hash, frame addresses, evidence roots, and every other field in parity.",
+  "included_in_comparison": false
+}

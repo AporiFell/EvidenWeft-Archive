@@ -42,7 +42,10 @@ with TemporaryDirectory() as tmp:
                                              feature_storage=storage)
                 frames = json.loads((out / "catalog.json").read_text())["frames"]
                 for f in frames:
-                    f["full_resolution_reference"]["source_path"] = "<fixture>"
+                    for key in ("full_resolution_reference", "source_image"):
+                        reference = f.get(key)
+                        if reference and reference.get("source_path") == str(media):
+                            reference["source_path"] = "<fixture>"
                 semantic = {"coverage": result["coverage"], "frames": frames}
                 digest = sha256(json.dumps(semantic, sort_keys=True).encode()).hexdigest()
                 report.append({"storage": storage, "order": order, "step": step, "roi": roi,
