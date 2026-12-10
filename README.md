@@ -4,9 +4,9 @@
 
 **Research evidence for autonomous, evidence-grounded video observation.**
 
-[**Read the full benchmark**](BENCHMARK.md) · [Frozen source report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [Archive index](INDEX.md) · [Releases](https://github.com/AporiFell/EvidenWeft-Archive/releases)
+[中文](README_zh.md) · [**Read the full benchmark**](BENCHMARK.md) · [Frozen source report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [Archive index](INDEX.md) · [Releases](https://github.com/AporiFell/EvidenWeft-Archive/releases)
 
-This repository preserves experimental reports, frozen protocols, reproducibility tools, negative results and provenance records for the VisuReach research ecosystem. 软件源码分别由 [VisuReach](https://github.com/AporiFell/dsh-visureach)、[EvidenWeft](https://github.com/AporiFell/EvidenWeft) 和 [PrediLoom](https://github.com/AporiFell/PrediLoom) 维护。
+This repository preserves experimental reports, frozen protocols, reproducibility tools, negative results and provenance records for the VisuReach research ecosystem. Software source is maintained in [VisuReach](https://github.com/AporiFell/dsh-visureach), [EvidenWeft](https://github.com/AporiFell/EvidenWeft), and [PrediLoom](https://github.com/AporiFell/PrediLoom).
 
 ## BM02 — Autonomous Video Observation Benchmark
 
