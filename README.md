@@ -1,5 +1,7 @@
 # EvidenWeft Archive
 
+<img align="right" src="assets/brand/logo.svg" width="104" alt="EvidenWeft Archive logo" />
+
 **Research evidence for autonomous, evidence-grounded video observation.**
 
 [**Read the full benchmark**](BENCHMARK.md) · [Frozen source report](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md) · [Archive index](INDEX.md) · [Releases](https://github.com/AporiFell/EvidenWeft-Archive/releases)
@@ -45,3 +47,5 @@ This rebuilds the report from archived data without model calls. It does **not**
 Historical releases contain classified research records, checksums and provenance. See [INDEX.md](INDEX.md), [WORKFLOW.md](WORKFLOW.md) and [AGENTS.md](AGENTS.md). Private footage, credentials and restricted materials are not implied to be redistributable; follow each dataset and artifact's stated license and provenance.
 
 [VisuReach](https://github.com/AporiFell/dsh-visureach) · [EvidenWeft](https://github.com/AporiFell/EvidenWeft) · [PrediLoom](https://github.com/AporiFell/PrediLoom) · [Research archive](https://github.com/AporiFell/EvidenWeft-Archive)
+
+[Branch and revision registry](BRANCH_REGISTRY.md) · [Brand assets](assets/brand/)
