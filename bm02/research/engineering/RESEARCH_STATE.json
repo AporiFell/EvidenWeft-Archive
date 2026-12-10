@@ -9,11 +9,13 @@
     "commit": "87f41cc242458f422821e18de9f971d0205e07cc",
     "url": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc"
   },
-  "scope": "Linux static MCP controlled, original M08",
+  "scope": "Frozen T08, original hash-verified M08, Linux static MCP. Improvement applies to first guarded ROI D2 when full-window motion is already cached.",
   "limits": [
-    "Windows DSH unavailable",
-    "R3 original crop parent PTS undisclosed",
-    "model not run"
+    "Windows DSH dynamic host and candidate package not available in the Linux cloud",
+    "R3 source PTS for historical crops 87/89 unpublished, identical recovery errors retained",
+    "One unprofiled pair per trace. Profiled repeats are a separate measurement group.",
+    "D5 event 37 unaffected by patch, variance contributes to R3 tool wall.",
+    "No paid or live model run and no formal benchmark observations."
   ],
   "evidence_commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
   "cp04": "e7735762fd1abdf306a3c689bf4430e86d3575ee",
@@ -22,23 +24,24 @@
   "task": "VR-ENG-002",
   "window_start_utc": "2026-12-10T19:41:00Z",
   "round": 1,
-  "status": "IN_PROGRESS",
-  "running": [
-    "VR-ENG-002"
-  ],
+  "status": "COMPLETED",
+  "running": [],
   "history": [
     {
       "task": "VR-ENG-001",
       "window_start_utc": "2026-12-10T14:40:00Z",
       "round": 1,
       "status": "PAUSED_BY_USER",
-      "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/add19d109f28f6aceb0337b4d98c33e4aafbc292"
+      "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/add19d109f28f6aceb0337b4d98c33e4aafbc292",
+      "acceptance_completed_by": "VR-ENG-002"
     },
     {
       "task": "VR-ENG-002",
       "window_start_utc": "2026-12-10T19:41:00Z",
       "round": 1,
-      "status": "IN_PROGRESS"
+      "status": "COMPLETED",
+      "final_classification": "VERIFIED_IMPROVEMENT",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/094e68cb6cbdcf93083853ace2f38620ed1626b6"
     }
   ],
   "continuation": {
@@ -48,10 +51,311 @@
       "R3 unprofiled pair",
       "candidate algorithm suite"
     ],
-    "pending": [
-      "R2 unprofiled pair",
-      "small-fixture ordering and cache fallback",
-      "final classification"
-    ]
+    "pending": []
+  },
+  "final_classification": "VERIFIED_IMPROVEMENT",
+  "completed_at_utc": "2026-12-10T19:46:59Z",
+  "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799",
+  "metrics": {
+    "R2": {
+      "unprofiled_pairs": 1,
+      "baseline": {
+        "historical_calls": 19,
+        "historical_errors": [],
+        "tool_wall_s": 48.39509,
+        "tool_cpu_s": 59.98,
+        "sampled_tree_peak_mib": 680.59,
+        "first_roi_wall_s": 10.22363,
+        "first_roi_cpu_s": 10.5,
+        "first_roi_raster_emits": 0,
+        "first_roi_reg_computed": 2392,
+        "first_roi_reg_hits": 0,
+        "cache_total_bytes": 445513175,
+        "cache_total_files": 166
+      },
+      "candidate": {
+        "historical_calls": 19,
+        "historical_errors": [],
+        "tool_wall_s": 40.57985,
+        "tool_cpu_s": 51.03,
+        "sampled_tree_peak_mib": 654.6,
+        "first_roi_wall_s": 4.72534,
+        "first_roi_cpu_s": 5.0,
+        "first_roi_raster_emits": 0,
+        "first_roi_reg_computed": 0,
+        "first_roi_reg_hits": 2392,
+        "cache_total_bytes": 443950278,
+        "cache_total_files": 160
+      },
+      "profiled_pairs_reused": 2,
+      "profiled_first_roi_wall_s": {
+        "baseline": [
+          11.24892,
+          13.05971
+        ],
+        "candidate": [
+          5.71263,
+          5.49032
+        ]
+      },
+      "profiled_baseline_pair_pct_of_tool_path": [
+        12.046,
+        11.962
+      ],
+      "receipt_origin": "VR-ENG-002"
+    },
+    "R3": {
+      "unprofiled_pairs": 1,
+      "baseline": {
+        "historical_calls": 21,
+        "historical_errors": [
+          87,
+          89
+        ],
+        "tool_wall_s": 102.96205,
+        "tool_cpu_s": 110.83,
+        "sampled_tree_peak_mib": 919.04,
+        "first_roi_wall_s": 10.42456,
+        "first_roi_cpu_s": 10.73,
+        "first_roi_raster_emits": 0,
+        "first_roi_reg_computed": 2392,
+        "first_roi_reg_hits": 0,
+        "cache_total_bytes": 446102949,
+        "cache_total_files": 176
+      },
+      "candidate": {
+        "historical_calls": 21,
+        "historical_errors": [
+          87,
+          89
+        ],
+        "tool_wall_s": 94.18646,
+        "tool_cpu_s": 102.06,
+        "sampled_tree_peak_mib": 877.32,
+        "first_roi_wall_s": 4.73021,
+        "first_roi_cpu_s": 5.0,
+        "first_roi_raster_emits": 0,
+        "first_roi_reg_computed": 0,
+        "first_roi_reg_hits": 2392,
+        "cache_total_bytes": 444541142,
+        "cache_total_files": 172
+      },
+      "profiled_pairs_reused": 2,
+      "profiled_first_roi_wall_s": {
+        "baseline": [
+          13.02502,
+          10.63088
+        ],
+        "candidate": [
+          5.09096,
+          6.22014
+        ]
+      },
+      "profiled_baseline_pair_pct_of_tool_path": [
+        6.334,
+        5.347
+      ],
+      "receipt_origin": "VR-ENG-001"
+    }
+  },
+  "semantics": {
+    "R2": {
+      "mismatches": [],
+      "calls": 24,
+      "native_frames": 72,
+      "transport_images": 76,
+      "query_digests": 6,
+      "full_catalogue_checks": 15,
+      "independent_source_ordinals": 72
+    },
+    "R3": {
+      "mismatches": [],
+      "calls": 26,
+      "native_frames": 37,
+      "transport_images": 38,
+      "query_digests": 9,
+      "full_catalogue_checks": 42,
+      "independent_source_ordinals": 37
+    },
+    "mcp_fixture": {
+      "global-first": {
+        "matching_calls": 7,
+        "independent_source_ordinals": 5,
+        "baseline_candidate_stage_counts": {
+          "roi-a": [
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            }
+          ],
+          "roi-b": [
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            }
+          ]
+        }
+      },
+      "roi-first": {
+        "matching_calls": 7,
+        "independent_source_ordinals": 5,
+        "baseline_candidate_stage_counts": {
+          "roi-a": [
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 12
+            },
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 12
+            }
+          ],
+          "roi-b": [
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            }
+          ]
+        }
+      },
+      "corrupt": {
+        "matching_calls": 7,
+        "independent_source_ordinals": 5,
+        "baseline_candidate_stage_counts": {
+          "roi-a": [
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            }
+          ],
+          "roi-b": [
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            }
+          ]
+        }
+      },
+      "missing": {
+        "matching_calls": 7,
+        "independent_source_ordinals": 5,
+        "baseline_candidate_stage_counts": {
+          "roi-a": [
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            }
+          ],
+          "roi-b": [
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            }
+          ]
+        }
+      },
+      "unreadable": {
+        "matching_calls": 7,
+        "independent_source_ordinals": 5,
+        "baseline_candidate_stage_counts": {
+          "roi-a": [
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 11,
+              "registration_cache_hits": 0,
+              "raster_emitted_by_decoder": 0
+            }
+          ],
+          "roi-b": [
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            },
+            {
+              "registration_pairs_computed": 0,
+              "registration_cache_hits": 11,
+              "raster_emitted_by_decoder": 0
+            }
+          ]
+        }
+      }
+    },
+    "algorithm_fixture": {
+      "matching_cases": 24
+    },
+    "archived_candidate_unit_tests": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "resource_tradeoffs": [
+    "Lower CPU in both unprofiled pairs. Sampled peak RSS was lower in single unprofiled pairs, but profiled R2 candidate RSS was slightly higher.",
+    "About 1.56 MB fewer final cache bytes in each unprofiled pair. Analysis raster and global feature cache size matched.",
+    "Exact request and subsequent ROI already benefited from frozen caches. Absent or bad motion falls back to ROI computation."
+  ],
+  "open_questions": [
+    "Candidate behavior through actual Windows DSH dynamic registration and file I/O",
+    "Cross-media and whole-path performance distribution",
+    "Real Agent understanding, autonomy, cost and elapsed time"
+  ],
+  "next_round_candidates": [
+    "Test reuse across the Windows DSH product path on the same source, including cold ROI and unavailable feature fallback. No round scheduled."
+  ],
+  "links": {
+    "initial_002_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/2edcb1a74f977b570bac9941427064716a3568c0",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/094e68cb6cbdcf93083853ace2f38620ed1626b6",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/094e68cb6cbdcf93083853ace2f38620ed1626b6/bm02/research/engineering/VR-ENG-002/REPORT.md",
+    "results": "https://github.com/AporiFell/EvidenWeft-Archive/blob/094e68cb6cbdcf93083853ace2f38620ed1626b6/bm02/research/engineering/VR-ENG-002/results/summary.json",
+    "candidate": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc",
+    "ew_baseline": "https://github.com/AporiFell/EvidenWeft/commit/323df669bb806984e18c25b3a75756504d646491"
   }
 }
