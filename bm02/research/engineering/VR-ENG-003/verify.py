@@ -1,4 +1,5 @@
 """Check M01 semantic parity and report historical and order-control measurements."""
+import argparse
 import json
 from pathlib import Path
 
@@ -84,11 +85,14 @@ def check_mechanism(case, baseline, candidate):
 
 
 def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("results", nargs="?", type=Path, default=RESULTS)
+    args = parser.parse_args()
     result = {}
     for case in ("history", "control"):
         result[case] = {}
         for order in ("ab", "ba"):
-            baseline, candidate = (json.loads((RESULTS / f"{case}-{arm}-{order}.json").read_text())
+            baseline, candidate = (json.loads((args.results / f"{case}-{arm}-{order}.json").read_text())
                                    for arm in EW)
             parity = check_parity(baseline, candidate)
             assert not parity["errors"], parity

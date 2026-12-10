@@ -41,10 +41,12 @@ for order in ab ba; do
     if [[ "$order" == ba ]]; then arms=(candidate baseline); fi
     for arm in "${arms[@]}"; do
         bash "$study/run.sh" "$study" "$arm" history "results/history-$arm-$order.json"
+    done
+    for arm in "${arms[@]}"; do
         bash "$study/run.sh" "$study" "$arm" global-first-control "results/control-$arm-$order.json"
     done
 done
-python3 -B "$study/verify.py"
+python3 -B "$study/verify.py" results
 ```
 
-校验脚本默认读归档目录内的收据。在可写副本中把新结果复制到 `VR-ENG-003/results/` 即可核验新测量。 [候选代码](https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc)
+省略校验脚本的目录参数时会读取归档收据。 [候选代码](https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc)
