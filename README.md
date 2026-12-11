@@ -22,6 +22,8 @@ This repository preserves experimental reports, frozen protocols, reproducibilit
 
 BM02 studies how agents acquire, revisit and ground visual evidence, with cost, time, tool reliability and resource trade-offs. It is a complete-system benchmark, not a VLM leaderboard. Each product has 21 runs; the preview covers 63/117 planned runs and only one short real clip. These results describe the frozen tasks and do not establish general video-understanding superiority.
 
+**Timing and reproducibility:** Non-tool elapsed times (including model wait and total wall time) are reference-only due to network fluctuations and other provider/host effects. Tool time is measured separately but depends on workload and hardware. Performance and Pareto fronts describe relative results under the recorded conditions; neither absolute values nor relative ordering are guaranteed to transfer. Model-side and hardware-side reproducibility are not guaranteed; algorithm/tool replay is supported only within documented controlled cases. [Full reproducibility policy](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/REPRODUCIBILITY.md).
+
 | Explore | What it contains |
 | --- | --- |
 | [BENCHMARK.md](BENCHMARK.md) | Complete reading copy: protocol, results, Pareto figures, limitations and reproduction |
