@@ -1,0 +1,350 @@
+{
+  "classification": "VERIFIED_IMPROVEMENT",
+  "pairs": {
+    "ab": {
+      "baseline": {
+        "complete_wall_s": 18.721400000000003,
+        "complete_cpu_s": 20.639999999999997,
+        "complete_peak_RSS_bytes": 539672576,
+        "D5_wall_s": 16.40847,
+        "D5_cpu_s": 17.31,
+        "D5_peak_RSS_bytes": 539672576,
+        "chronological_through_recheck_wall_s": 18.8235023659945,
+        "MCP_initialize_wall_s": 0.11173803498968482
+      },
+      "live": {
+        "complete_wall_s": 12.047649999999999,
+        "complete_cpu_s": 21.25,
+        "complete_peak_RSS_bytes": 843091968,
+        "D5_wall_s": 9.80749,
+        "D5_cpu_s": 17.98,
+        "D5_peak_RSS_bytes": 843091968,
+        "chronological_through_recheck_wall_s": 12.148627326008864,
+        "MCP_initialize_wall_s": 0.07088178300182335
+      },
+      "low": {
+        "complete_wall_s": 18.24067,
+        "complete_cpu_s": 20.150000000000002,
+        "complete_peak_RSS_bytes": 536219648,
+        "D5_wall_s": 16.03349,
+        "D5_cpu_s": 16.94,
+        "D5_peak_RSS_bytes": 536219648,
+        "chronological_through_recheck_wall_s": 18.334581882998464,
+        "MCP_initialize_wall_s": 0.0687165559938876
+      },
+      "complete_gain_s": 6.673750000000004,
+      "complete_gain_pct": 35.64770797055777,
+      "D5_gain_pct": 40.22910118981235,
+      "D5_cpu_increase_pct": 3.8705950317735605,
+      "D5_peak_RSS_gain_mib": 289.36328125,
+      "D5_peak_RSS_ratio": 1.5622286651082304,
+      "low_wall_overhead_s": -0.4807300000000012,
+      "low_D5_peak_RSS_overhead_mib": -3.29296875,
+      "parallel_gate_pass": true,
+      "serial_gate_pass": true
+    },
+    "ba": {
+      "baseline": {
+        "complete_wall_s": 17.761110000000002,
+        "complete_cpu_s": 19.61,
+        "complete_peak_RSS_bytes": 539369472,
+        "D5_wall_s": 15.60039,
+        "D5_cpu_s": 16.45,
+        "D5_peak_RSS_bytes": 539369472,
+        "chronological_through_recheck_wall_s": 17.849334438011283,
+        "MCP_initialize_wall_s": 0.06637101499654818
+      },
+      "live": {
+        "complete_wall_s": 11.49964,
+        "complete_cpu_s": 20.14,
+        "complete_peak_RSS_bytes": 843218944,
+        "D5_wall_s": 9.26605,
+        "D5_cpu_s": 16.96,
+        "D5_peak_RSS_bytes": 843218944,
+        "chronological_through_recheck_wall_s": 11.609888418010087,
+        "MCP_initialize_wall_s": 0.06565338200016413
+      },
+      "low": {
+        "complete_wall_s": 17.8735,
+        "complete_cpu_s": 19.669999999999998,
+        "complete_peak_RSS_bytes": 537231360,
+        "D5_wall_s": 15.76367,
+        "D5_cpu_s": 16.63,
+        "D5_peak_RSS_bytes": 537231360,
+        "chronological_through_recheck_wall_s": 17.97033290201216,
+        "MCP_initialize_wall_s": 0.07197067400556989
+      },
+      "complete_gain_s": 6.261470000000003,
+      "complete_gain_pct": 35.2538214109366,
+      "D5_gain_pct": 40.603728496531176,
+      "D5_cpu_increase_pct": 3.1003039513678,
+      "D5_peak_RSS_gain_mib": 289.7734375,
+      "D5_peak_RSS_ratio": 1.5633419905529988,
+      "low_wall_overhead_s": 0.11238999999999777,
+      "low_D5_peak_RSS_overhead_mib": -2.0390625,
+      "parallel_gate_pass": true,
+      "serial_gate_pass": true
+    }
+  },
+  "paths": {
+    "live-audit": [
+      {
+        "parallel": true,
+        "headroom": {
+          "kind": "observe_headroom",
+          "thread": "MainThread",
+          "pid": 57804,
+          "at_ns": 102713052447372,
+          "actual_bytes": 7839834112,
+          "policy_input_bytes": 7839834112,
+          "injected": false,
+          "cgroup": {
+            "memory.current": "750100480",
+            "memory.max": "8589934592",
+            "memory.high": "max"
+          }
+        },
+        "required_bytes": 1334217984,
+        "threads": [
+          "d5-window_0",
+          "d5-window_1"
+        ],
+        "pool_created": true,
+        "published": [
+          "0-77ddc5356d8e28474dd9325d626132b399d769c75f70870eab858fb2fdc9680a-foreground.zlib",
+          "0-D5.json",
+          "1-8201f8e53494835d411786b3e7883a1ed94f2eb23323d406d47885f77dbccfb2-foreground.zlib",
+          "1-D5.json",
+          "complete.json"
+        ]
+      }
+    ],
+    "low-ab": [
+      {
+        "parallel": false,
+        "headroom": {
+          "kind": "observe_headroom",
+          "thread": "MainThread",
+          "pid": 57158,
+          "at_ns": 102643035485536,
+          "actual_bytes": 7829127168,
+          "policy_input_bytes": 402653184,
+          "injected": true,
+          "cgroup": {
+            "memory.current": "760807424",
+            "memory.max": "8589934592",
+            "memory.high": "max"
+          }
+        },
+        "required_bytes": 1334217984,
+        "threads": [
+          "MainThread"
+        ],
+        "pool_created": false,
+        "published": [
+          "0-77ddc5356d8e28474dd9325d626132b399d769c75f70870eab858fb2fdc9680a-foreground.zlib",
+          "0-D5.json",
+          "1-8201f8e53494835d411786b3e7883a1ed94f2eb23323d406d47885f77dbccfb2-foreground.zlib",
+          "1-D5.json",
+          "complete.json"
+        ]
+      }
+    ],
+    "low-ba": [
+      {
+        "parallel": false,
+        "headroom": {
+          "kind": "observe_headroom",
+          "thread": "MainThread",
+          "pid": 57324,
+          "at_ns": 102662474225789,
+          "actual_bytes": 7840784384,
+          "policy_input_bytes": 402653184,
+          "injected": true,
+          "cgroup": {
+            "memory.current": "749150208",
+            "memory.max": "8589934592",
+            "memory.high": "max"
+          }
+        },
+        "required_bytes": 1334217984,
+        "threads": [
+          "MainThread"
+        ],
+        "pool_created": false,
+        "published": [
+          "0-77ddc5356d8e28474dd9325d626132b399d769c75f70870eab858fb2fdc9680a-foreground.zlib",
+          "0-D5.json",
+          "1-8201f8e53494835d411786b3e7883a1ed94f2eb23323d406d47885f77dbccfb2-foreground.zlib",
+          "1-D5.json",
+          "complete.json"
+        ]
+      }
+    ],
+    "unknown": [
+      {
+        "parallel": false,
+        "headroom": {
+          "kind": "observe_headroom",
+          "thread": "MainThread",
+          "pid": 57961,
+          "at_ns": 102727670273303,
+          "actual_bytes": 7848423424,
+          "policy_input_bytes": null,
+          "injected": true,
+          "cgroup": {
+            "memory.current": "741511168",
+            "memory.max": "8589934592",
+            "memory.high": "max"
+          }
+        },
+        "required_bytes": null,
+        "threads": [
+          "MainThread"
+        ],
+        "pool_created": false,
+        "published": [
+          "0-77ddc5356d8e28474dd9325d626132b399d769c75f70870eab858fb2fdc9680a-foreground.zlib",
+          "0-D5.json",
+          "1-8201f8e53494835d411786b3e7883a1ed94f2eb23323d406d47885f77dbccfb2-foreground.zlib",
+          "1-D5.json",
+          "complete.json"
+        ]
+      }
+    ],
+    "candidate-default": [
+      {
+        "parallel": false,
+        "headroom": null,
+        "required_bytes": null,
+        "threads": [
+          "MainThread"
+        ],
+        "pool_created": false,
+        "published": [
+          "0-77ddc5356d8e28474dd9325d626132b399d769c75f70870eab858fb2fdc9680a-foreground.zlib",
+          "0-D5.json",
+          "1-8201f8e53494835d411786b3e7883a1ed94f2eb23323d406d47885f77dbccfb2-foreground.zlib",
+          "1-D5.json",
+          "complete.json"
+        ]
+      }
+    ],
+    "failure-retry": [
+      {
+        "parallel": true,
+        "headroom": {
+          "kind": "observe_headroom",
+          "thread": "MainThread",
+          "pid": 58125,
+          "at_ns": 102748064662048,
+          "actual_bytes": 7861858304,
+          "policy_input_bytes": 7861858304,
+          "injected": false,
+          "cgroup": {
+            "memory.current": "728076288",
+            "memory.max": "8589934592",
+            "memory.high": "max"
+          }
+        },
+        "required_bytes": 1334217984,
+        "threads": [
+          "d5-window_0",
+          "d5-window_1"
+        ],
+        "pool_created": true,
+        "published": []
+      },
+      {
+        "parallel": true,
+        "headroom": {
+          "kind": "observe_headroom",
+          "thread": "MainThread",
+          "pid": 58152,
+          "at_ns": 102757494247899,
+          "actual_bytes": 7751217152,
+          "policy_input_bytes": 7751217152,
+          "injected": false,
+          "cgroup": {
+            "memory.current": "838717440",
+            "memory.max": "8589934592",
+            "memory.high": "max"
+          }
+        },
+        "required_bytes": 1334217984,
+        "threads": [
+          "d5-window_0",
+          "d5-window_1"
+        ],
+        "pool_created": true,
+        "published": [
+          "0-77ddc5356d8e28474dd9325d626132b399d769c75f70870eab858fb2fdc9680a-foreground.zlib",
+          "0-D5.json",
+          "1-8201f8e53494835d411786b3e7883a1ed94f2eb23323d406d47885f77dbccfb2-foreground.zlib",
+          "1-D5.json",
+          "complete.json"
+        ]
+      }
+    ]
+  },
+  "verified_nonempty_by_window": {
+    "0": 6,
+    "1": 6
+  },
+  "verified_source_PTS": 599,
+  "verified_originals": [
+    {
+      "pts": 8900,
+      "time_base": "1/1000",
+      "source_frame": 89,
+      "png_sha256": "a7452970c47744049eb96469ce1de9fabceecb54af8212573fc19176b540e898",
+      "attachment_sha256": "e12f461ea6f59d9a6d1ceee883612064e1f7abe785aee1eb8c491d8c746cf9d5",
+      "independent_rgb_sha256": "91e649f483288912fec26dc4e21a9ce84b666ff4f12a84c2b5c6e1ca63246402"
+    },
+    {
+      "pts": 18600,
+      "time_base": "1/1000",
+      "source_frame": 186,
+      "png_sha256": "e521c49854f9a1e75b086e2ec91c2979ce88d638cd152204a0168caa8e7cdf9c",
+      "attachment_sha256": "cab5f652c3474c5fbbd0bf686ac50f01b4479e05a7eb38e1b2d1b33b75ea2c7b",
+      "independent_rgb_sha256": "90a69252c03014aadb11b88b4f0e654c2b8878564694c4adff18989f4636ccd8"
+    },
+    {
+      "pts": 38900,
+      "time_base": "1/1000",
+      "source_frame": 389,
+      "png_sha256": "a7452970c47744049eb96469ce1de9fabceecb54af8212573fc19176b540e898",
+      "attachment_sha256": "e12f461ea6f59d9a6d1ceee883612064e1f7abe785aee1eb8c491d8c746cf9d5",
+      "independent_rgb_sha256": "91e649f483288912fec26dc4e21a9ce84b666ff4f12a84c2b5c6e1ca63246402"
+    },
+    {
+      "pts": 48600,
+      "time_base": "1/1000",
+      "source_frame": 486,
+      "png_sha256": "e521c49854f9a1e75b086e2ec91c2979ce88d638cd152204a0168caa8e7cdf9c",
+      "attachment_sha256": "cab5f652c3474c5fbbd0bf686ac50f01b4479e05a7eb38e1b2d1b33b75ea2c7b",
+      "independent_rgb_sha256": "90a69252c03014aadb11b88b4f0e654c2b8878564694c4adff18989f4636ccd8"
+    }
+  ],
+  "ordered_cache_and_evidence_parity": true,
+  "failure": {
+    "later_worker_result_before_first_exception": true,
+    "later_result_published": false,
+    "all_demand_workers_released": true,
+    "status_after_failure": "uncomputed",
+    "retry_raster_redecodes": 0,
+    "error_timing": {
+      "wall_s": 9.52938,
+      "cpu_s": 10.54,
+      "peak_tree_rss_bytes": 536158208,
+      "rss_samples": 161
+    },
+    "retry_timing": {
+      "wall_s": 9.57367,
+      "cpu_s": 16.34,
+      "peak_tree_rss_bytes": 842350592,
+      "rss_samples": 165
+    }
+  },
+  "real_tighter_cgroup_test": false
+}
