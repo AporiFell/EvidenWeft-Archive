@@ -264,6 +264,13 @@
         "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/run.sh",
         "verifier": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/verify_receipts.py"
       }
+    },
+    {
+      "task": "VR-ENG-013",
+      "round": 2,
+      "window_start_utc": "2026-12-11T10:41:00Z",
+      "window_end_utc": "2026-12-11T15:41:00Z",
+      "status": "IN_PROGRESS"
     }
   ],
   "prior_engineering_candidate": {
@@ -274,30 +281,28 @@
   "archive_branch": "research/visureach-engineering",
   "window_start_utc": "2026-12-11T10:41:00Z",
   "window_end_utc": "2026-12-11T15:41:00Z",
-  "task": "VR-ENG-012",
-  "round": 1,
-  "status": "COMPLETED",
-  "running": [],
+  "task": "VR-ENG-013",
+  "round": 2,
+  "status": "IN_PROGRESS",
+  "running": [
+    "VR-ENG-013"
+  ],
   "candidate": null,
-  "hypothesis": "Window-local reuse of equally prepared D5 registration node inputs can materially reduce historical cold-prefix time while preserving every directed edge and visible evidence.",
+  "hypothesis": "At most two requested, independent D5 cold foreground windows can compute concurrently with original ordered completion and evidence semantics.",
   "acceptance": {
-    "binding_to_D5_each_pair_minimum_reduction_pct": 5,
-    "binding_to_D5_each_pair_minimum_saved_s": 3.5,
-    "D5_each_pair_minimum_reduction_pct": 5,
-    "two_reversed_product_pairs_if_justified": true,
-    "max_rolling_node_data_mib": 8,
-    "exact_edge_measurements_and_evidence_required": true
+    "complete_cold_prefix_min_reduction_pct_each": 15,
+    "complete_cold_prefix_min_reduction_s_each": 10,
+    "D5_min_reduction_pct_each": 20,
+    "D5_max_CPU_increase_pct_each": 20,
+    "D5_max_peak_RSS_increase_mib_each": 384,
+    "D5_max_peak_RSS_ratio_each": 1.5,
+    "workers_max": 2,
+    "reverse_pairs": 2,
+    "ordered_failure_and_evidence_parity_required": true
   },
   "links": {
-    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/e68c5fd936a070c93878a9528a37e972216f6882/bm02/research/engineering/RESEARCH_STATE.json",
-    "stage_attribution": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md",
-    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/5647045cac44e111dd8bbac34605320f2579b4a5",
-    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/REPORT.md",
-    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/results/graph-summary.json",
-    "raw_measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/results/graph-raw.json",
-    "frozen_evidence_checks": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/results/capture-check.json",
-    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/run.sh",
-    "verifier": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5647045cac44e111dd8bbac34605320f2579b4a5/bm02/research/engineering/VR-ENG-012/verify_receipts.py"
+    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/f4b3f68bd1d8b1aed0b28891e3d436073fba5676/bm02/research/engineering/RESEARCH_STATE.json",
+    "frozen_attribution": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md"
   },
   "prior_native_batch_candidate": {
     "repo": "dsh-visureach",
@@ -307,317 +312,5 @@
     "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
     "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
   },
-  "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799",
-  "completed_at_utc": "2026-12-11T14:12:25Z",
-  "final_classification": "NEGATIVE_RESULT",
-  "metrics": {
-    "screens": {
-      "M08": {
-        "windows": 8,
-        "frames": 2400,
-        "edges": 19040,
-        "rejected_edges": 0,
-        "captured_registration_wall_s": 11.563151448,
-        "ordered_edge_measurements_match": {
-          "native": true,
-          "prepared": true,
-          "spectrum": true
-        },
-        "peak_node_payload_bytes": {
-          "native": 0,
-          "prepared": 2073600,
-          "spectrum": 2073600
-        },
-        "node_misses": {
-          "native": 38080,
-          "prepared": 2400,
-          "spectrum": 2400
-        },
-        "whole_window_node_payload_bytes": 69120000,
-        "paired_graph_measurements": [
-          {
-            "native": {
-              "wall_s": 10.392973027,
-              "cpu_s": 10.380093576,
-              "peak_rss_bytes": 221872128,
-              "peak_minus_input_rss_bytes": 11636736
-            },
-            "prepared": {
-              "wall_s": 9.794223331,
-              "cpu_s": 9.78431952,
-              "peak_rss_bytes": 222105600,
-              "peak_minus_input_rss_bytes": 12181504
-            },
-            "spectrum": {
-              "wall_s": 8.326712587,
-              "cpu_s": 8.316037778,
-              "peak_rss_bytes": 221921280,
-              "peak_minus_input_rss_bytes": 11763712
-            }
-          },
-          {
-            "spectrum": {
-              "wall_s": 8.309418208,
-              "cpu_s": 8.304224943,
-              "peak_rss_bytes": 221970432,
-              "peak_minus_input_rss_bytes": 6352896
-            },
-            "prepared": {
-              "wall_s": 9.72985107,
-              "cpu_s": 9.679895526,
-              "peak_rss_bytes": 222040064,
-              "peak_minus_input_rss_bytes": 7020544
-            },
-            "native": {
-              "wall_s": 10.29772607,
-              "cpu_s": 10.289257773,
-              "peak_rss_bytes": 221884416,
-              "peak_minus_input_rss_bytes": 11653120
-            }
-          }
-        ],
-        "isolated_net_gain_s": {
-          "prepared": [
-            0.5987496960000005,
-            0.567874999999999
-          ],
-          "spectrum": [
-            2.0662604400000006,
-            1.9883078619999992
-          ]
-        },
-        "stage_screens": {
-          "prepared": [
-            {
-              "repeat": 0.512326839,
-              "unique": 0.042112505
-            },
-            {
-              "unique": 0.040274728,
-              "repeat": 0.509411555
-            }
-          ],
-          "spectrum": [
-            {
-              "repeat": 3.677676099,
-              "unique": 0.244360097
-            },
-            {
-              "unique": 0.237870173,
-              "repeat": 3.650505656
-            }
-          ]
-        },
-        "ideal_preparation_avoided_wall_s": {
-          "prepared": [
-            0.47021433399999996,
-            0.46913682700000003
-          ],
-          "spectrum": [
-            3.433316002,
-            3.412635483
-          ]
-        }
-      },
-      "M03": {
-        "windows": 1,
-        "frames": 700,
-        "edges": 5580,
-        "rejected_edges": 0,
-        "captured_registration_wall_s": 3.360465367,
-        "ordered_edge_measurements_match": {
-          "native": true,
-          "prepared": true,
-          "spectrum": true
-        },
-        "peak_node_payload_bytes": {
-          "native": 0,
-          "prepared": 2073600,
-          "spectrum": 2073600
-        },
-        "node_misses": {
-          "native": 11160,
-          "prepared": 700,
-          "spectrum": 700
-        },
-        "whole_window_node_payload_bytes": 161280000,
-        "paired_graph_measurements": [
-          {
-            "native": {
-              "wall_s": 5.453456909,
-              "cpu_s": 5.440203966,
-              "peak_rss_bytes": 113459200,
-              "peak_minus_input_rss_bytes": 7524352
-            },
-            "prepared": {
-              "wall_s": 2.876851561,
-              "cpu_s": 2.874979962,
-              "peak_rss_bytes": 116203520,
-              "peak_minus_input_rss_bytes": 14462976
-            },
-            "spectrum": {
-              "wall_s": 2.437151988,
-              "cpu_s": 2.43512566,
-              "peak_rss_bytes": 114245632,
-              "peak_minus_input_rss_bytes": 8658944
-            }
-          },
-          {
-            "spectrum": {
-              "wall_s": 2.771674613,
-              "cpu_s": 2.768065366,
-              "peak_rss_bytes": 115458048,
-              "peak_minus_input_rss_bytes": 13959168
-            },
-            "prepared": {
-              "wall_s": 2.988250501,
-              "cpu_s": 2.986058609,
-              "peak_rss_bytes": 116080640,
-              "peak_minus_input_rss_bytes": 8744960
-            },
-            "native": {
-              "wall_s": 5.539387868,
-              "cpu_s": 5.534047718,
-              "peak_rss_bytes": 114233344,
-              "peak_minus_input_rss_bytes": 7032832
-            }
-          }
-        ],
-        "isolated_net_gain_s": {
-          "prepared": [
-            2.5766053479999997,
-            2.5511373670000004
-          ],
-          "spectrum": [
-            3.0163049209999997,
-            2.7677132550000003
-          ]
-        },
-        "stage_screens": {
-          "prepared": [
-            {
-              "repeat": 0.155646728,
-              "unique": 0.011159745
-            },
-            {
-              "unique": 0.01081287,
-              "repeat": 0.154748569
-            }
-          ],
-          "spectrum": [
-            {
-              "repeat": 1.160575728,
-              "unique": 0.068037657
-            },
-            {
-              "unique": 0.069561488,
-              "repeat": 1.0832948
-            }
-          ]
-        },
-        "ideal_preparation_avoided_wall_s": {
-          "prepared": [
-            0.144486983,
-            0.143935699
-          ],
-          "spectrum": [
-            1.0925380709999999,
-            1.013733312
-          ]
-        }
-      }
-    },
-    "historical_binding_to_d5_reference_s": [
-      78.58532,
-      80.43598
-    ],
-    "historical_d5_reference_s": [
-      55.58307,
-      56.67432
-    ],
-    "optimistic_minimum_screen_gain_s": 3.929266,
-    "variants_clearing_screen": [],
-    "prior_registration_profile_wall_s": 11.47,
-    "prior_independent_affines_wall_s": 8.981,
-    "prior_independent_affines": 38080,
-    "M08_graph_hits": 35680,
-    "M08_peak_nodes": 9
-  },
-  "semantic_regression": {
-    "M08_ordered_edge_bitwise_equal_count": 19040,
-    "M03_ordered_edge_bitwise_equal_count": 5580,
-    "synthetic_directional_controls": 10,
-    "verified_fields": [
-      "double offsets",
-      "double response",
-      "gate decision",
-      "float32 affine matrix",
-      "edge order"
-    ],
-    "frozen_entry_products": {
-      "M08": {
-        "frozen_product_parity": true,
-        "native_images": 20,
-        "historical_errors": [
-          87,
-          89
-        ],
-        "traced_d5_wall_s_excluded_from_effect_size": 57.93064,
-        "scope_cache": {
-          "D5_nominations": {
-            "files": 8,
-            "bytes": 16
-          },
-          "foreground": {
-            "files": 8,
-            "bytes": 840088
-          },
-          "motion": {
-            "files": 8,
-            "bytes": 471795
-          },
-          "analysis_raster_paks": {
-            "files": 8,
-            "bytes": 414720000
-          },
-          "native_png": {
-            "files": 12,
-            "bytes": 432980
-          }
-        }
-      },
-      "M03": {
-        "fixture": "M03",
-        "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
-        "ordered_pts": [
-          9000,
-          9160,
-          9320,
-          18040,
-          18080,
-          18120,
-          18680,
-          18800,
-          18880,
-          18960,
-          19000
-        ],
-        "count": 11,
-        "keywords_and_evidence_parity": true,
-        "evidence_images": 2,
-        "full_catalogue_digest": "6a1b8983224fe8c9acefcb9b28e3edab7bbb5bfa909f521052643c8b03397bff"
-      }
-    }
-  },
-  "limitations": [
-    "Frozen Linux MCP captured the real graph and verified baseline visible evidence; variants ran as isolated engineering calculations.",
-    "Node timing is an observed optimistic stage budget on one pinned CPU, not a strict theoretical limit or a full product effect.",
-    "M03 independent base timings and prep budget differed from the product trace; cross-boundary attribution remains unknown.",
-    "No modified full MCP, Windows DSH, real Agent, other raster geometry or end-to-end model behavior tested."
-  ],
-  "unresolved": [
-    "M03 isolated-versus-product native runtime difference.",
-    "A fused native dependency path or different geometries were not tested.",
-    "Real Agent and Windows DSH effects remain unknown."
-  ]
+  "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799"
 }
