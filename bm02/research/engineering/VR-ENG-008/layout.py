@@ -107,6 +107,8 @@ def check_parity(captured, repo):
             original = digest(np.stack(images))
             assert original == info['input_sha256']
             assert all(np.isfinite(im).all() and im.min() >= 0 and not np.signbit(im).any() for im in images)
+            last_stack = np.stack(images, axis=-1)
+            assert last_stack.flags.c_contiguous and np.ascontiguousarray(last_stack) is last_stack
             for arm, axis in ARM_AXIS.items():
                 stack = assemble(images, arm)
                 assert stack.flags.c_contiguous and stack.flags.owndata
@@ -208,7 +210,7 @@ def summarize(record):
                             'peak_absolute_mib': {a: row[a]['rss_after_bytes']['VmHWM'] / 1048576 for a in ARM_AXIS}})
         transfer_proxy = sum(record['logical_stack_bytes'] for record in samples)
         receipt[material] = {
-            'sample_count': len(samples), 'neighbor_histogram': dict(Counter(r['shape'][0] for r in samples)),
+            'sample_count': len(samples), 'neighbor_histogram': dict(Counter(str(r['shape'][0]) for r in samples)),
             'windows': len(record['parity']['materials'][material]['windows']),
             'bitwise_matches': sum(r['equal'] for r in samples),
             'sum_stack_payload_bytes': transfer_proxy,
