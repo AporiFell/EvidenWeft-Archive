@@ -12,13 +12,17 @@ BM02 measures how an Agent autonomously acquires, revisits and grounds visual ev
 
 > **Interpretation boundary (post-publication clarification):** non-tool elapsed time, including model wait and total wall time, is reference-only because network fluctuations and other provider/host effects can influence it. Tool wall time is measured separately but remains workload- and hardware-dependent. All performance metrics and Pareto fronts describe relative performance under the recorded conditions only; absolute values and relative ordering are not guaranteed to transfer. Model-side and hardware-side reproducibility are not guaranteed. Controlled algorithm/tool replay is supported only within documented cases and conditions, not as a universal bitwise guarantee. See [reproducibility and interpretation / 复现与解读边界](REPRODUCIBILITY.md).
 
-| Product | Mean supported U¹ | Full semantic CZ | CZ-tool0 | Total wall time | Recorded total tokens | Proxy cost (CNY) | Product CZ tasks | Engineering CZ tasks |
+| Product | Mean supported U¹ | Full semantic CZ | CZ-tool0 | Total wall time | Proxy cost (CNY) | Recorded total tokens (supplementary) | Product CZ tasks | Engineering CZ tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
-| VisuReach CP04 | 100.0% | 21/21 | 19/21 | 73.75 min | 12,408,444 | ¥8.5630 | 4/7 | 7/7 |
-| Storyboard | 98.8% | 20/21 | 13/21 | 74.37 min | 8,308,918 | ¥8.4690 | 2/7 | 5/7 |
-| Watch-skill | 82.1% | 11/21 | 11/21 | 63.61 min | 10,807,080 | ¥5.8563 | 3/7 | 0/7 |
+| VisuReach CP04 | 100.0% | 21/21 | 19/21 | 73.75 min | ¥8.5630 | 12,408,444 | 4/7 | 7/7 |
+| Storyboard | 98.8% | 20/21 | 13/21 | 74.37 min | ¥8.4690 | 8,308,918 | 2/7 | 5/7 |
+| Watch-skill | 82.1% | 11/21 | 11/21 | 63.61 min | ¥5.8563 | 10,807,080 | 3/7 | 0/7 |
 
 ¹ Equal-weight average over 21 runs per product, using the restored T03 four-fact single review. This is a descriptive score on these seven tasks, not a population accuracy estimate or an overall ranking. Total wall and cost are sums of actual runs. CZ counts exclude counted semantic errors; the additional tool0 filter requires zero observed tool errors. Membership in multiple fronts is not a composite score.
+
+**Cost interpretation:** The primary economic metric is estimated proxy cost (CNY), calculated from recorded token classes using the same frozen unit prices and exchange rate for all runs. [DeepSeek uses peak/off-peak API pricing](https://api-docs.deepseek.com/quick_start/pricing/); actual charges may vary by billing period, pricing policy and account route. These amounts are relative reference values only, not verified bills or current price quotes. [Supplementary token breakdown and token-based fronts](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/TOKEN_USAGE.md).
+
+**费用说明：** 以人民币代理费用为主要经济指标，所有场次按记录的各类 Token、统一冻结单价及汇率计算。[DeepSeek API 采用峰谷定价](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)，实际费用可能随计费时段、价格政策及账户路线而变化。因此该金额仅供相对成本比较参考，并非实际账单或现行报价。[补充 Token 分项及独立前沿](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/TOKEN_USAGE.md)。
 
 **Token usage (post-publication supplement):** all 63 formal runs have recorded SDK usage. Total tokens sum mutually exclusive input, cache-read, cache-write and output classes, including repeated context across calls. They are not monetary cost or hardware compute. The frozen CNY proxy remains separately reported; all 63 receipt-derived proxy values match the archived per-run costs within rounding. See [token breakdown, task medians and newly calculated token-based Pareto fronts](TOKEN_USAGE.md) and [machine-readable token coordinates](TOKEN_DIAGNOSTICS.json). The original figures below retain their CNY cost axes and original memberships. The token frontiers are independently recomputed, not relabeled cost charts.
 
