@@ -1,0 +1,180 @@
+{
+  "run_id": "T02_corner_indicator__C__R3",
+  "mode": "single",
+  "source_sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1",
+  "MCP_initialize_wall_s": 0.07021229300880805,
+  "rows": [
+    {
+      "event": 14,
+      "name": "video_open",
+      "arguments_sha256": "171dae68d840a845bfbc52a7f7ca87ca2dbe091e8a4262cd6073d795514d09c0",
+      "error": false,
+      "wall_s": 1.15169,
+      "cpu_s": 1.65,
+      "peak_tree_rss_bytes": 154112000,
+      "rss_samples": 21,
+      "response_sha256": "bf6c0eba0f3f054d708347c2cd112318527e7b7fb088d305576ada638e5a7cc7",
+      "normalized_response": "Video bound: 24s, 1280x720, 600 exact source frames available. Visual measurements are uncomputed. Clock pool has from 600 sampled at all real source PTS. Times are source PTS seconds (time_base 1/1000). Created a new binding.\nVisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": [
+        {
+          "program": "python",
+          "elapsed_ns": 324097453,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "omission": null
+        },
+        {
+          "program": "python",
+          "elapsed_ns": 804294360,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "omission": null
+        }
+      ]
+    },
+    {
+      "event": 19,
+      "name": "observation_goal",
+      "arguments_sha256": "bd1e22b171ea56ea3b1c5edb9c6fabbc454980aabf4ba710ceb998d92802cfa4",
+      "error": false,
+      "wall_s": 0.00313,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 40583168,
+      "rss_samples": 2,
+      "response_sha256": "c2dc1cad3ec0fd259ef64dd549fb399c84af3565c319bfc1ead6347c09f4b658",
+      "normalized_response": "Goal: 只观察右上角 INDICATOR-C 指示灯区域，确定整段视频中的离散状态、切换先后顺序、可核查切换时间界限，并区分像素可确认事实、合理推断和无法确认部分。\nOpened observation task task-mxirp77y-qvmo. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 24,
+      "name": "catalog_search",
+      "arguments_sha256": "0e698509aa14a46512f3aa83e4348ef6387205f73b971d05062c80b6a0c3ac19",
+      "error": false,
+      "wall_s": 0.00209,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 40976384,
+      "rss_samples": 2,
+      "response_sha256": "b09640b5effcf8c3530069124d6db8ab12451cf742a033eae9dad9b4b7f620ae",
+      "normalized_response": "600 frame(s) in 0-24s.\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:0:0:1/1000 | 0s pts=0 source_frame=0 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:21:840:1/1000 | 0.84s pts=840 source_frame=21 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:41:1640:1/1000 | 1.64s pts=1640 source_frame=41 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:62:2480:1/1000 | 2.48s pts=2480 source_frame=62 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:83:3320:1/1000 | 3.32s pts=3320 source_frame=83 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:103:4120:1/1000 | 4.12s pts=4120 source_frame=103 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:124:4960:1/1000 | 4.96s pts=4960 source_frame=124 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:145:5800:1/1000 | 5.8s pts=5800 source_frame=145 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:165:6600:1/1000 | 6.6s pts=6600 source_frame=165 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:186:7440:1/1000 | 7.44s pts=7440 source_frame=186 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:207:8280:1/1000 | 8.28s pts=8280 source_frame=207 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:227:9080:1/1000 | 9.08s pts=9080 source_frame=227 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:248:9920:1/1000 | 9.92s pts=9920 source_frame=248 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:269:10760:1/1000 | 10.76s pts=10760 source_frame=269 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:289:11560:1/1000 | 11.56s pts=11560 source_frame=289 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:310:12400:1/1000 | 12.4s pts=12400 source_frame=310 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:330:13200:1/1000 | 13.2s pts=13200 source_frame=330 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:351:14040:1/1000 | 14.04s pts=14040 source_frame=351 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:372:14880:1/1000 | 14.88s pts=14880 source_frame=372 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:392:15680:1/1000 | 15.68s pts=15680 source_frame=392 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:413:16520:1/1000 | 16.52s pts=16520 source_frame=413 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:434:17360:1/1000 | 17.36s pts=17360 source_frame=434 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:454:18160:1/1000 | 18.16s pts=18160 source_frame=454 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:475:19000:1/1000 | 19s pts=19000 source_frame=475 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:496:19840:1/1000 | 19.84s pts=19840 source_frame=496 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:516:20640:1/1000 | 20.64s pts=20640 source_frame=516 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:537:21480:1/1000 | 21.48s pts=21480 source_frame=537 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:558:22320:1/1000 | 22.32s pts=22320 source_frame=558 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:578:23120:1/1000 | 23.12s pts=23120 source_frame=578 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:599:23960:1/1000 | 23.96s pts=23960 source_frame=599 | visual nomination uncomputed\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1\"} Visual coverage: \"uncomputed\". Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 29,
+      "name": "observer_guide",
+      "arguments_sha256": "229246f3db0b05ce4d11b354136a7d77d7ce04c41e081383ac06ef056bf9c0a1",
+      "error": false,
+      "wall_s": 0.00131,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 41107456,
+      "rss_samples": 2,
+      "response_sha256": "0e602d00bfbe6be68f421260df10e0c6510e2c9c7a43340e261b220b8c00f580",
+      "normalized_response": "{\"id\":\"scope_refinement\",\"parent_id\":null,\"level\":1,\"name\":\"调查范围与尺度细化\",\"summary\":\"Screen change brackets, recheck triggers against source frames, query/refine AMR time-space investigation trees (DACF/AMR), and page stored calculation results.\",\"basis\":\"P2-17 trigger brackets, D2-D5 candidate intervals, hierarchical AMR node bounds (DACF-AMR v3), and content-addressed vo-* result storage.\",\"provides\":\"Candidate brackets, recheck measurements, tree node bounds/proofs, child time/spatial sub-scopes, calculation result_refs, and lossless paged JSON details.\",\"preconditions\":\"Open video; change_triggers/recheck need analysis rasters; AMR needs study arm A2 (amrEnabled: true + planPath).\",\"limits\":\"All refinement and metadata tools deliver zero automatic images; parent measurements remain context only; original observation requires delivery_request or source_resample.\",\"direct_access\":false,\"delivers_images\":false,\"kind\":\"mixed\",\"availability\":{\"status\":\"available\",\"available_children\":5,\"on_demand_children\":0,\"total_children\":5,\"registered_tools\":[\"change_search\",\"change_triggers\",\"change_recheck\",\"amr_query\",\"amr_scope\",\"amr_refine\",\"evidence_detail\"],\"missing_tools\":[\"investigation_regions\"]},\"children\":[{\"id\":\"scope_refinement.change_brackets\",\"name\":\"变化区间筛选与 P2-17 触发器\",\"summary\":\"Screen D2-D5 candidate time windows (change_search) or retrieve P2-17 comparison triggers and abstentions (change_triggers).\",\"tools\":[\"change_search\",\"change_triggers\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"scope_refinement.trigger_recheck\",\"name\":\"触发区间按选定密度回读重测\",\"summary\":\"Re-decode original source frames inside a P2-17 trigger bracket at caller-chosen FPS and compute local feedback measurements.\",\"tools\":[\"change_recheck\"],\"direct_access\":false,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"scope_refinement.amr_tree_query\",\"name\":\"调查范围树与节点证明查询（AMR 查询）\",\"summary\":\"Explore the hierarchical AMR investigation tree by time range or node_id, inspecting bounds, known PTS, stops, wave, links, or proofs.\",\"tools\":[\"amr_query\",\"amr_scope\",\"investigation_regions\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"research_candidate\",\"status\":\"available\"},{\"id\":\"scope_refinement.amr_time_space_refine\",\"name\":\"时间二分与空间四分细化计算（AMR 细化）\",\"summary\":\"Subdivide an AMR node in time (midpoint bisection) or space (quadrant split inside native_xywh) and run pixel calculations without delivering images.\",\"tools\":[\"amr_refine\"],\"direct_access\":false,\"delivers_images\":false,\"kind\":\"research_candidate\",\"status\":\"available\"},{\"id\":\"scope_refinement.stored_result_detail\",\"name\":\"已保存计算结果无损分页读取\",\"summary\":\"Read any nested field or large array/text of a stored vo-* tool result losslessly and in pages.\",\"tools\":[\"evidence_detail\"],\"direct_access\":false,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"}],\"related\":[{\"id\":\"original_access.direct_pts_delivery\",\"relation\":\"inspect_originals\",\"reason\":\"Read native original frames at refined midpoint or ROI PTS.\",\"name\":\"精确原片按 PTS/帧号直取\",\"status\":\"available\"},{\"id\":\"original_access.interval_resample\",\"relation\":\"resample_bracket\",\"reason\":\"Independently resample any bracket or node interval.\",\"name\":\"任意时间区间重采样回源\",\"status\":\"available\"},{\"id\":\"spatial_relation_evidence.evidence_graph_links\",\"relation\":\"node_routes\",\"reason\":\"Query evidence_routes scoped to an AMR node.\",\"name\":\"证据图关联与跨通道路由汇总\",\"status\":\"available\"}],\"tools\":[],\"navigation_note\":\"Tree and related links are non-mandatory discovery aids; choose any available route or read originals directly.\"}",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 36,
+      "name": "delivery_request",
+      "arguments_sha256": "e30ea2a11dd2aded38270517c4e1a13494d1d1a75e792e441ca05a86611f5a96",
+      "error": false,
+      "wall_s": 0.42187,
+      "cpu_s": 0.72,
+      "peak_tree_rss_bytes": 114274304,
+      "rss_samples": 9,
+      "response_sha256": "b6efe3ce9dee8104bde67f5d42077779e1c0cf53d18296c49a6a5f47323ce332",
+      "normalized_response": "Delivered 1 original frame(s) at native 1280x720 from source 35bfdcd557c7e1ab.\n1. 23.96s pts=23960 time_base=1/1000 source_frame=599 1280x720 png_sha256=d13bc3d7cc2bc05e evidence_id=ev-733fb20cb737 (off-index: sampled but never nominated)\nObservable need: 先看整段视频中右上角指示灯区域在均匀间隔时刻的外观，以识别可能的状态段与切换候选。\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "images_sha256": [
+        "22ec16fbce72641a2e42c4b25a5114e732c332931d3fdd6aa28b9565a254f2d0"
+      ],
+      "image_bytes": [
+        133319
+      ],
+      "child_spawns": [
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 407239414,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            599
+          ],
+          "omission": null
+        }
+      ]
+    },
+    {
+      "event": "strict-invalid-pts",
+      "name": "delivery_request",
+      "arguments_sha256": "35347e0e71ee1db0cada435da37c894f27d028d64e546590310c6f92df8790e6",
+      "error": true,
+      "wall_s": 0.0021,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 43773952,
+      "rss_samples": 2,
+      "response_sha256": "1bd91b672be050c0241a64f41ce5787e2cc7999cf589857a71790c30a9433597",
+      "normalized_response": "pts 1 is not a source frame of this video. nearest source candidate(s): {\"requested_pts\":1,\"equidistant_tie\":false,\"min_distance_ticks\":1,\"nearest_candidates\":[{\"pts\":0,\"seconds\":0,\"source_frame\":0,\"delta_ticks\":-1}],\"bilateral_candidates\":[{\"pts\":0,\"seconds\":0,\"source_frame\":0,\"delta_ticks\":-1},{\"pts\":40,\"seconds\":0.04,\"source_frame\":1,\"delta_ticks\":39}],\"available_snap_modes\":[\"nearest_before\",\"nearest_after\",\"nearest\"]}. Pass an exact candidate PTS or specify explicit snap_mode. Recovery: PTS are source ticks, not seconds. For a time interval use source_resample. For an example, call observer_guide with tool=delivery_request.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": "verify-unknown",
+      "name": "observation_coverage",
+      "arguments_sha256": "834af9746ad4fdf0681c1c2b4736d5ffa5b1dc08593aad78ff73d6b364c1f933",
+      "error": false,
+      "wall_s": 0.00529,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 43773952,
+      "rss_samples": 2,
+      "response_sha256": "aa4de4e17f899965d5f843707b28f114115c97a998cac2088b88687022adb445",
+      "normalized_response": "0-24s: visual scan uncomputed, catalogue nominations uncomputed, this agent watched 1 (unique_pts=1, gaps=1, rois=0).\nCurrent purpose: 只观察右上角 INDICATOR-C 指示灯区域，确定整段视频中的离散状态、切换先后顺序、可核查切换时间界限，并区分像素可确认事实、合理推断和无法确认部分。\nComputed scope: dims=[none], uncomputed=[D1,D2,D3,D4,D5,D6].\nDelivered by delivery_request:1.\nCounts cover delivered originals in this range. Scoped visual coverage is reported by each calculation. No cumulative image limit is enforced and stopping remains solely the agent decision. Unwatched frames are unobserved, not empty.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    }
+  ],
+  "verified_originals": [
+    {
+      "event": 36,
+      "frames": [
+        {
+          "source_frame": 599,
+          "pts": 23960,
+          "time_base": "1/1000",
+          "png_sha256": "d13bc3d7cc2bc05e67e646439ecd2b1dfb058781fe7b025769331be133fffc3c",
+          "attachment_sha256": "22ec16fbce72641a2e42c4b25a5114e732c332931d3fdd6aa28b9565a254f2d0",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "22348ab4e0f77c77b3bc00e0a8e62ec51da199766c9a8c9ec77b3e2f74ce529e"
+        }
+      ]
+    }
+  ],
+  "first_delivery": 36,
+  "historical_first_image_result_event": 37,
+  "historical_first_image_elapsed_s": 10.125,
+  "first_usable_and_verified_share_single_tool_result": true,
+  "native_staging_after": [],
+  "cache": {
+    "other": {
+      "bytes": 180412,
+      "files": 11
+    },
+    "native": {
+      "bytes": 133340,
+      "files": 1
+    }
+  },
+  "product_revision": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244"
+}
