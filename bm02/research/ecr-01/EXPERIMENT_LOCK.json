@@ -1,0 +1,244 @@
+{
+  "lock_version": "ecr-01.1.0.0",
+  "benchmark": "ECR-01",
+  "status": "frozen_before_first_paid_run",
+  "frozen_at": "2026-12-11T20:10:00+08:00",
+  "frozen_note": "Written after the zero-paid preflight and the host-capability checks passed, and before the first paid observation of this batch. Does not modify any BM02 sealed score.",
+  "study": {
+    "type": "prompt_intervention",
+    "counts_toward_bm02_official_benchmark": false,
+    "modifies_bm02_frozen_scores": false,
+    "hypothesis": "A maintained, incrementally updated structured evidence table lets the Agent avoid re-organising all prior observations after each new piece of evidence, reducing repeated confirmation and reasoning burden.",
+    "hypothesis_status_at_freeze": "unverified"
+  },
+  "conditions": {
+    "A": {
+      "role": "frozen baseline",
+      "product": "VisuReach CP04",
+      "prompt": "frozen T09 task text + frozen common answer instruction; no evidence-table instruction",
+      "prompt_bytes": 664
+    },
+    "B": {
+      "role": "structured evidence state",
+      "product": "VisuReach CP04 (identical)",
+      "prompt": "A prompt plus the frozen structured-evidence-state instruction",
+      "addendum_file": "tools/ecr01_condition_b.md",
+      "addendum_bytes": 3377,
+      "prompt_bytes": 4043
+    },
+    "C": {
+      "role": "external persistent evidence state",
+      "implemented": false,
+      "executed": false,
+      "note": "Only to be designed after B shows a plausible benefit or reveals a specific context-accumulation limit."
+    }
+  },
+  "single_variable_enforcement": {
+    "mechanism": "both A and B map to the same VisuReach `C` row in the profile composer; profiles generated for A and B with an identical run_dir are byte-identical",
+    "verified": true,
+    "no_new_tools": true,
+    "no_product_code_change": true,
+    "no_change_to_tool_returns_or_sampling": true
+  },
+  "batch": {
+    "media": "M09_real_bottle_flip",
+    "task": "T09_real_bottle_flip",
+    "rounds": [
+      1,
+      2,
+      3
+    ],
+    "planned_runs": 6,
+    "frozen_order": {
+      "1": [
+        "A",
+        "B"
+      ],
+      "2": [
+        "B",
+        "A"
+      ],
+      "3": [
+        "A",
+        "B"
+      ]
+    },
+    "serial_execution": true,
+    "order_hardcoded_not_derived": true
+  },
+  "media": {
+    "id": "M09_real_bottle_flip",
+    "file_name": "Water_bottle_flipping.webm",
+    "source_url": "http<LOCAL_PATH>",
+    "creator": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "origin": "real_cc_by_sa_4",
+    "sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+    "width": 658,
+    "height": 480,
+    "fps": "30000/1001",
+    "time_base": "1/1000",
+    "frame_count": 208,
+    "first_pts": 3,
+    "last_pts": 6910,
+    "duration_s": 6.91,
+    "hash_verification": "staged copy verified byte-identical before the batch",
+    "binary_published": false
+  },
+  "task_source": {
+    "manifest": "bm01/corpus/TASK_MANIFEST.public.json @ EvidenWeft-Archive e7735762fd1abdf306a3c689bf4430e86d3575ee",
+    "task_text_verbatim": true,
+    "common_answer_instruction_verbatim": true,
+    "local_extract": "tools/ecr01_tasks.json",
+    "no_answer_key_or_route_hint": true
+  },
+  "evaluation_truth_source": {
+    "path": "bm01/evaluation_sealed/EVALUATION_LOCK.json",
+    "task_key": "T09_real_bottle_flip",
+    "verifiable_facts": [
+      "F09.1",
+      "F09.2",
+      "F09.3"
+    ],
+    "denominator": 3,
+    "denominator_note": "The frozen T09 fact set and denominator are used unchanged. No fact is merged, dropped or reweighted.",
+    "confidential_for_observers": true,
+    "never_written_into_any_observer_process": true
+  },
+  "products": {
+    "visureach_commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+    "visureach_package": "0.7.0-rc.3",
+    "evidenweft_commit": "323df669bb806984e18c25b3a75756504d646491",
+    "evidenweft_version": "0.7.0rc3",
+    "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+    "prediloom_version": "0.4.0rc1",
+    "modified": false
+  },
+  "observation_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768,
+    "identical_for_both_conditions": true,
+    "verified_per_run": "every request/header compared against this object; mismatch aborts the run"
+  },
+  "host_capability_check": {
+    "done_before_paid_runs": true,
+    "basis": "existing BM02-08 receipts, no extra paid call",
+    "public_text_between_tool_calls": {
+      "required": true,
+      "observed": true,
+      "evidence": "12 of 15 assistant messages in T11_m09_competing_trajectory__P2__R3 sit between two tool calls"
+    },
+    "state_retained_in_context": {
+      "required": true,
+      "observed": true
+    },
+    "incremental_update_timestamped": {
+      "required": true,
+      "observed": true,
+      "evidence": "every assistant message carries elapsed_seconds in the receipt journal"
+    },
+    "state_update_not_treated_as_completion": {
+      "required": true,
+      "observed": true,
+      "evidence": "15 assistant messages, exactly 1 turn/end"
+    },
+    "hidden_chain_of_thought_required": false
+  },
+  "pricing": {
+    "usd_per_million": {
+      "inputTokens": 0.3,
+      "cacheReadTokens": 0.006,
+      "cacheWriteTokens": 0.3,
+      "outputTokens": 1.2
+    },
+    "cny_per_usd": 7.5,
+    "actual_billed_amount": "unknown",
+    "actual_billed_note": "Provider invoice not obtained. Proxy cost only; must not be reported as zero."
+  },
+  "cost_authorisation": {
+    "scope": "user-authorised free observation quota only",
+    "paid_api": "not authorised",
+    "stop_condition": "if the route cannot be confirmed within the authorised quota, formal runs stop and this is reported"
+  },
+  "safety_limits": {
+    "frame_limit": 0,
+    "cumulative_image_cap": null,
+    "experiment_safety_watchdog_seconds": 1200.0,
+    "serial_execution": true,
+    "max_concurrent_observer_processes": 1,
+    "no_new_table_tool": true,
+    "no_forced_tool_or_route": true,
+    "no_forced_stop": true
+  },
+  "isolation": {
+    "mechanism": "one process per run, fresh session, per-run cold cache",
+    "preflight_scenarios": 2,
+    "preflight_paid_requests": 0,
+    "preflight_checked_post_activation": true,
+    "preflight_surface": {
+      "initial_tool_count": 11,
+      "final_tool_count": 18,
+      "leaks": 0
+    },
+    "forbidden_access": [
+      "other runs' answers",
+      "other runs' evidence tables",
+      "scoring records",
+      "other runs' state",
+      "cross-task experience",
+      "PraxiFold or any memory plugin"
+    ],
+    "limitation": "Model-visible tool surface only; not an OS sandbox certification."
+  },
+  "evaluation": {
+    "framework": "BM02 seven dimensions with corrected statistics",
+    "understanding_denominator": 3,
+    "table_supported_claims_not_auto_credited": true,
+    "blinded_review": true,
+    "review_status": "single_reviewer_semantic_review",
+    "not_independent_double_review": true,
+    "reasoning_tokens": "unavailable unless the provider reports them separately",
+    "no_inference_of_hidden_reasoning_from_public_length": true
+  },
+  "screening_criteria_frozen": {
+    "understanding": "B keeps 3/3 full support with zero semantic errors",
+    "model_wait_median_drop": 0.2,
+    "end_to_end_median_drop": 0.15,
+    "proxy_cost_total": "must not increase",
+    "no_obvious_regression_in_evidence_autonomy_or_reliability": true,
+    "amendment_forbidden": true,
+    "not_a_significance_test": true
+  },
+  "result_classes": [
+    "POSITIVE_SIGNAL",
+    "TRADEOFF",
+    "NEGATIVE_RESULT",
+    "INCONCLUSIVE"
+  ],
+  "persistence": {
+    "per_run_artifacts": [
+      "dispatch.json",
+      "profile.yml",
+      "sdk-receipts.jsonl",
+      "result.json",
+      "progress.json",
+      "public state trace",
+      "timing/cost/resource records"
+    ],
+    "run_index": "RUN_INDEX.json",
+    "immediate_persistence": true
+  },
+  "scope_guard": {
+    "do_not_implement_external_state_tool": true,
+    "do_not_modify_products": true,
+    "do_not_execute_T11": true,
+    "do_not_expand_scale": true,
+    "do_not_change_experiment_to_obtain_a_positive_result": true
+  },
+  "progress": {
+    "completed_runs": 0,
+    "planned_runs": 6
+  }
+}
