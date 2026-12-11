@@ -537,16 +537,175 @@
         "candidate": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
         "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/fdf626568831cd096c9f96116e3fa09c72a3eae3"
       }
+    },
+    {
+      "task": "VR-ENG-016",
+      "round": 3,
+      "window_start_utc": "2026-12-11T15:41:00Z",
+      "window_end_utc": "2026-12-11T20:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T19:42:23Z",
+      "final_classification": "VERIFIED_TRADEOFF",
+      "host_adoption_gate": "PASS_NATIVE_LINUX_SDK_CLI_OPT_IN",
+      "extra_round_authorization": true,
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "45b1fd5c177997982a63ccd72e0440118960c5f9",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "baseline_role": "015 static MCP evidence comparator, not a native SDK timing baseline. CP04 pins remain unchanged.",
+      "host_lock": {
+        "package": "@deepseek-ai/dsh@0.2.0-rc.2",
+        "public_source": "https://github.com/deepseek-ai/deepseek-harness/tree/639ed015397290b3745d163aafe02ffee4aa3f84",
+        "cli_sha256": "1a03dee18683483ff6a1b27b2a1e650230da6bcca9a0f55f7d81b3308c3f307f",
+        "sdk_jsonrpc_server_js_sha256": "f935ba0fc284441b8937c45feddd030cd85ae6e2514b3fe64104dc28202d9353",
+        "node": "v24.22.3",
+        "capture": "005 loopback-only native Messages/Files serialization"
+      },
+      "candidate": {
+        "repo": "EvidenWeft",
+        "branch": "research/vr-eng-015-d5-shared-admission",
+        "commit": "f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+        "parent": "45b1fd5c177997982a63ccd72e0440118960c5f9",
+        "tree": "ebf3705867965e5222f00fb5205cc8999675fcf7",
+        "url": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+        "activation": "Linux opt-in EVIDENWEFT_D5_WINDOW_WORKERS=2 and the same private local EVIDENWEFT_D5_ADMISSION_DIR for all cooperating processes. Default serial."
+      },
+      "metrics": {
+        "scope": "Two native DSH CLI processes and one repeatable public M03 derivative per condition",
+        "fixture_sha256": "d31d5968bc6dbb08530962d7c7b200be42cab170196adc9a3abfa93cdaee0e8b",
+        "estimated_budget_bytes": 1334217984,
+        "injected_headroom_bytes": 1434881280,
+        "conditions": {
+          "real": {
+            "admission_states": [
+              "parallel",
+              "parallel"
+            ],
+            "pair_sdk_launch_to_exit_s": 29.459074695,
+            "tools_to_originals_pair_wall_s": 27.595593797,
+            "D5_host_events_wall_s": [
+              24.29681933,
+              21.980847791
+            ],
+            "pair_cpu_s": 54.440719,
+            "D5_peak_contemporaneous_tree_rss_mib": 1843.3125,
+            "D5_peak_cgroup_current_mib": 2640.0078125,
+            "window_overlap_s": 19.908986046
+          },
+          "one": {
+            "admission_states": [
+              "parallel",
+              "serial"
+            ],
+            "pair_sdk_launch_to_exit_s": 30.646544156,
+            "tools_to_originals_pair_wall_s": 29.231843317,
+            "D5_host_events_wall_s": [
+              21.124016464,
+              25.818078759
+            ],
+            "pair_cpu_s": 54.447531,
+            "D5_peak_contemporaneous_tree_rss_mib": 1500.21484375,
+            "D5_peak_cgroup_current_mib": 2251.51953125,
+            "window_overlap_s": 18.913237117
+          },
+          "cancel": {
+            "admission_states": [
+              "cancelled_then_released",
+              "parallel"
+            ],
+            "pair_sdk_launch_to_exit_s": 19.216047951,
+            "tools_to_originals_pair_wall_s": 17.547314474,
+            "D5_host_events_wall_s": [
+              null,
+              13.321367185
+            ],
+            "pair_cpu_s": 33.347425,
+            "D5_peak_contemporaneous_tree_rss_mib": 916.53515625,
+            "D5_peak_cgroup_current_mib": 1722.37109375,
+            "window_overlap_s": null
+          }
+        },
+        "injected_minus_actual_pair_rss_mib": -343.09765625,
+        "injected_minus_actual_pair_sdk_wall_s": 1.1874694609999992,
+        "sdk_shutdown_ack_s": 0.373526833
+      },
+      "semantic_regression": {
+        "completed_native_sessions": 5,
+        "cancelled_native_sessions": 1,
+        "same_scope_and_private_shared_directory_observed": true,
+        "direct_native_plugin_bridge_parent_verified": true,
+        "supported_frames": 599,
+        "catalogue_candidates_pts": [
+          8900,
+          9500,
+          10000,
+          18000,
+          18300,
+          18600,
+          38900,
+          39500,
+          40000,
+          48000,
+          48300,
+          48600
+        ],
+        "verified_originals_pts": [
+          8900,
+          18600,
+          38900,
+          48600
+        ],
+        "evidence_and_unknowns_equal": true,
+        "foreground_motion_and_ordered_cache_equal": true,
+        "native_policy_retained_on_demand_menu": [
+          "evidence_view_pack",
+          "evidence_crop",
+          "visual_compare",
+          "compare_object_views",
+          "relation_figure2",
+          "amr_scope"
+        ],
+        "actual_host_files_payloads_per_completion": 2,
+        "evidence_items_per_completion": 4,
+        "sdk_shutdown_released_shared_lease_and_other_host_reacquired": true,
+        "no_partial_completion": true
+      },
+      "product_changes_this_round": false,
+      "limitations": [
+        "Native Linux SDK CLI opt-in using a common private local directory and same visible cgroup hierarchy. Normal real-application launchers are not tested.",
+        "One pair each for actual available memory and injected observation, plus one SDK-shutdown control. Both timing arms use the same candidate. Raw deltas do not estimate production performance or real resource throttling.",
+        "Actual 8 GiB group remained unchanged, and actual low memory, longer concurrency and fairness were not tested.",
+        "Shutdown cancels the SDK instance. An independent prompt-level cancellation is not supported by this frozen SDK JSON-RPC surface and was not tested.",
+        "Windows DSH, live Agent choices, real model end-to-end and paid API were not exercised. No formal BM02/BM03/AKS observation."
+      ],
+      "unresolved": [
+        "If considered for deployment, prove that the supported launcher can establish one shared private local coordination directory and visible cgroup domain across target host instances.",
+        "Measure ordinary workloads across more concurrency and resource domains before choosing an opt-in deployment policy."
+      ],
+      "next_hypothesis": "A supported deployment launcher can establish a single user-owned local coordination path across all intended Linux host instances, and cleanly preserve serial default when scope cannot be verified.",
+      "links": {
+        "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4e36ab0382dde60a01b3de48cbc6100d3f9becd7/bm02/research/engineering/RESEARCH_STATE.json",
+        "VR-ENG-015_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/REPORT.md",
+        "VR-ENG-005_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ed7eabadffac5d4dd72c8d011e1dbd1e76cb3d75/bm02/research/engineering/VR-ENG-005/REPORT.md",
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/716fad6b2d22bee8db78eef4bdd07b56fa46550a",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/REPORT.md",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/run.sh",
+        "verify": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/verify.py",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/results/summary.json",
+        "provenance": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/results/provenance.json",
+        "cancellation_receipt": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/results/cancel/A.json",
+        "candidate": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+        "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/9d70544"
+      }
     }
   ],
   "task": "VR-ENG-016",
   "round": 3,
   "window_start_utc": "2026-12-11T15:41:00Z",
   "window_end_utc": "2026-12-11T20:41:00Z",
-  "status": "IN_PROGRESS",
-  "running": [
-    "VR-ENG-016"
-  ],
+  "status": "COMPLETED",
+  "running": [],
   "baseline": {
     "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
     "evidenweft": "45b1fd5c177997982a63ccd72e0440118960c5f9",
@@ -565,6 +724,141 @@
   "links": {
     "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4e36ab0382dde60a01b3de48cbc6100d3f9becd7/bm02/research/engineering/RESEARCH_STATE.json",
     "VR-ENG-015_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/REPORT.md",
-    "VR-ENG-005_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ed7eabadffac5d4dd72c8d011e1dbd1e76cb3d75/bm02/research/engineering/VR-ENG-005/REPORT.md"
-  }
+    "VR-ENG-005_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ed7eabadffac5d4dd72c8d011e1dbd1e76cb3d75/bm02/research/engineering/VR-ENG-005/REPORT.md",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/716fad6b2d22bee8db78eef4bdd07b56fa46550a",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/REPORT.md",
+    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/run.sh",
+    "verify": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/verify.py",
+    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/results/summary.json",
+    "provenance": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/results/provenance.json",
+    "cancellation_receipt": "https://github.com/AporiFell/EvidenWeft-Archive/blob/716fad6b2d22bee8db78eef4bdd07b56fa46550a/bm02/research/engineering/VR-ENG-016/results/cancel/A.json",
+    "candidate": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+    "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/9d70544"
+  },
+  "final_classification": "VERIFIED_TRADEOFF",
+  "completed_at_utc": "2026-12-11T19:42:23Z",
+  "host_adoption_gate": "PASS_NATIVE_LINUX_SDK_CLI_OPT_IN",
+  "extra_round_authorization": true,
+  "baseline_role": "015 static MCP evidence comparator, not a native SDK timing baseline. CP04 pins remain unchanged.",
+  "host_lock": {
+    "package": "@deepseek-ai/dsh@0.2.0-rc.2",
+    "public_source": "https://github.com/deepseek-ai/deepseek-harness/tree/639ed015397290b3745d163aafe02ffee4aa3f84",
+    "cli_sha256": "1a03dee18683483ff6a1b27b2a1e650230da6bcca9a0f55f7d81b3308c3f307f",
+    "sdk_jsonrpc_server_js_sha256": "f935ba0fc284441b8937c45feddd030cd85ae6e2514b3fe64104dc28202d9353",
+    "node": "v24.22.3",
+    "capture": "005 loopback-only native Messages/Files serialization"
+  },
+  "metrics": {
+    "scope": "Two native DSH CLI processes and one repeatable public M03 derivative per condition",
+    "fixture_sha256": "d31d5968bc6dbb08530962d7c7b200be42cab170196adc9a3abfa93cdaee0e8b",
+    "estimated_budget_bytes": 1334217984,
+    "injected_headroom_bytes": 1434881280,
+    "conditions": {
+      "real": {
+        "admission_states": [
+          "parallel",
+          "parallel"
+        ],
+        "pair_sdk_launch_to_exit_s": 29.459074695,
+        "tools_to_originals_pair_wall_s": 27.595593797,
+        "D5_host_events_wall_s": [
+          24.29681933,
+          21.980847791
+        ],
+        "pair_cpu_s": 54.440719,
+        "D5_peak_contemporaneous_tree_rss_mib": 1843.3125,
+        "D5_peak_cgroup_current_mib": 2640.0078125,
+        "window_overlap_s": 19.908986046
+      },
+      "one": {
+        "admission_states": [
+          "parallel",
+          "serial"
+        ],
+        "pair_sdk_launch_to_exit_s": 30.646544156,
+        "tools_to_originals_pair_wall_s": 29.231843317,
+        "D5_host_events_wall_s": [
+          21.124016464,
+          25.818078759
+        ],
+        "pair_cpu_s": 54.447531,
+        "D5_peak_contemporaneous_tree_rss_mib": 1500.21484375,
+        "D5_peak_cgroup_current_mib": 2251.51953125,
+        "window_overlap_s": 18.913237117
+      },
+      "cancel": {
+        "admission_states": [
+          "cancelled_then_released",
+          "parallel"
+        ],
+        "pair_sdk_launch_to_exit_s": 19.216047951,
+        "tools_to_originals_pair_wall_s": 17.547314474,
+        "D5_host_events_wall_s": [
+          null,
+          13.321367185
+        ],
+        "pair_cpu_s": 33.347425,
+        "D5_peak_contemporaneous_tree_rss_mib": 916.53515625,
+        "D5_peak_cgroup_current_mib": 1722.37109375,
+        "window_overlap_s": null
+      }
+    },
+    "injected_minus_actual_pair_rss_mib": -343.09765625,
+    "injected_minus_actual_pair_sdk_wall_s": 1.1874694609999992,
+    "sdk_shutdown_ack_s": 0.373526833
+  },
+  "semantic_regression": {
+    "completed_native_sessions": 5,
+    "cancelled_native_sessions": 1,
+    "same_scope_and_private_shared_directory_observed": true,
+    "direct_native_plugin_bridge_parent_verified": true,
+    "supported_frames": 599,
+    "catalogue_candidates_pts": [
+      8900,
+      9500,
+      10000,
+      18000,
+      18300,
+      18600,
+      38900,
+      39500,
+      40000,
+      48000,
+      48300,
+      48600
+    ],
+    "verified_originals_pts": [
+      8900,
+      18600,
+      38900,
+      48600
+    ],
+    "evidence_and_unknowns_equal": true,
+    "foreground_motion_and_ordered_cache_equal": true,
+    "native_policy_retained_on_demand_menu": [
+      "evidence_view_pack",
+      "evidence_crop",
+      "visual_compare",
+      "compare_object_views",
+      "relation_figure2",
+      "amr_scope"
+    ],
+    "actual_host_files_payloads_per_completion": 2,
+    "evidence_items_per_completion": 4,
+    "sdk_shutdown_released_shared_lease_and_other_host_reacquired": true,
+    "no_partial_completion": true
+  },
+  "product_changes_this_round": false,
+  "limitations": [
+    "Native Linux SDK CLI opt-in using a common private local directory and same visible cgroup hierarchy. Normal real-application launchers are not tested.",
+    "One pair each for actual available memory and injected observation, plus one SDK-shutdown control. Both timing arms use the same candidate. Raw deltas do not estimate production performance or real resource throttling.",
+    "Actual 8 GiB group remained unchanged, and actual low memory, longer concurrency and fairness were not tested.",
+    "Shutdown cancels the SDK instance. An independent prompt-level cancellation is not supported by this frozen SDK JSON-RPC surface and was not tested.",
+    "Windows DSH, live Agent choices, real model end-to-end and paid API were not exercised. No formal BM02/BM03/AKS observation."
+  ],
+  "unresolved": [
+    "If considered for deployment, prove that the supported launcher can establish one shared private local coordination directory and visible cgroup domain across target host instances.",
+    "Measure ordinary workloads across more concurrency and resource domains before choosing an opt-in deployment policy."
+  ],
+  "next_hypothesis": "A supported deployment launcher can establish a single user-owned local coordination path across all intended Linux host instances, and cleanly preserve serial default when scope cannot be verified."
 }
