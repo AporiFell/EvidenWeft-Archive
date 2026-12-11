@@ -1,6 +1,6 @@
 # BM02 | Autonomous Video Observation Benchmark
 
-> Public reading copy of the [frozen BM02 publication](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md), source commit `e78cdabf09af45101ff4cc1f4b5b4337db8edf12`. Numerical results and limitations are unchanged; report links and figures point to the frozen source. The original experimental tree remains authoritative. The reproduction command below must be run from that frozen tree, not this documentation-only copy.
+> Public reading copy of the [frozen BM02 publication](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK.md), source commit `e78cdabf09af45101ff4cc1f4b5b4337db8edf12`. Numerical results and the original limitations are preserved; additional interpretation and reproducibility clarifications are identified below; report links and figures point to the frozen source. The original experimental tree remains authoritative. The reproduction command below must be run from that frozen tree, not this documentation-only copy.
 
 **Preview 02 · 63 formal observations · 7 frozen tasks · 4 video sources · 3 complete products**
 
@@ -9,6 +9,8 @@ BM02 measures how an Agent autonomously acquires, revisits and grounds visual ev
 [Research index](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/BM02_INDEX.md) · [Full overview (archived scoring)](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK_OVERVIEW.md) · [Limitations](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK_LIMITATIONS.md) · [Source aggregate](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/BENCHMARK_AGGREGATE_RESULTS.json) · [Recomputed coordinates and fronts](https://github.com/AporiFell/EvidenWeft-Archive/blob/e78cdabf09af45101ff4cc1f4b5b4337db8edf12/bm02/benchmark/PARETO_DIAGNOSTICS.json)
 
 ## 1. Results at a glance
+
+> **Interpretation boundary (post-publication clarification):** non-tool elapsed time, including model wait and total wall time, is reference-only because network fluctuations and other provider/host effects can influence it. Tool wall time is measured separately but remains workload- and hardware-dependent. All performance metrics and Pareto fronts describe relative performance under the recorded conditions only; absolute values and relative ordering are not guaranteed to transfer. Model-side and hardware-side reproducibility are not guaranteed. Controlled algorithm/tool replay is supported only within documented cases and conditions, not as a universal bitwise guarantee. See [reproducibility and interpretation / 复现与解读边界](REPRODUCIBILITY.md).
 
 | Product | Mean supported U¹ | Full semantic CZ | CZ-tool0 | Total wall time | Proxy cost | Product CZ tasks | Engineering CZ tasks |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -133,6 +135,10 @@ All 18 runs acknowledged structural blind spots. In T11, Watch-skill R1 had no d
 The earlier batches reported 17/45 integrable contemporaneous curves. BM02-08 flags 8/18 as having integrable checkpoints, but 0/18 actually contain both numerical AUBT and AUBC values. No missing process scores are imputed or treated as computed curves. No global AUB ranking is reported.
 
 Limitations: three repeats per cell, previously exposed material, only one real clip, mixed rule/semantic single-review scoring, asymmetrical evidence-provenance methods, and no independent double review. A full-clip scan does not mathematically rule out arbitrary unseen events. Tool-visible isolation is not an OS sandbox audit. No cross-task pooled single-run ranking, stitched fastest/cheapest points, or significance claims.
+
+### 6.1 Reproducibility and timing interpretation (post-publication clarification)
+
+See [Reproducibility and interpretation](REPRODUCIBILITY.md) for the distinction between report regeneration, controlled deterministic regression/fixed-request replay and fresh agent observations. Network effects were not separately quantified; tool elapsed time is an interval union and still depends on workload, hardware and runtime conditions. No new experiment, score, timing coordinate or historical protocol was changed by this clarification.
 
 ## 7. Reproduce this publication
 
