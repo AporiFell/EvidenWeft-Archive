@@ -270,7 +270,38 @@
       "round": 2,
       "window_start_utc": "2026-12-11T10:41:00Z",
       "window_end_utc": "2026-12-11T15:41:00Z",
-      "status": "IN_PROGRESS"
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T14:30:20Z",
+      "final_classification": "VERIFIED_IMPROVEMENT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": {
+        "repo": "EvidenWeft",
+        "branch": "research/vr-eng-013-d5-window-workers",
+        "commit": "49e633c382dde1b700d3703f43f63d636888c20d",
+        "tree": "c5c8bda50b102df7f5e6d1e936d4311229a5d3b9",
+        "url": "https://github.com/AporiFell/EvidenWeft/commit/49e633c382dde1b700d3703f43f63d636888c20d",
+        "activation": "Opt-in EVIDENWEFT_D5_WINDOW_WORKERS=2, default serial. D5-only, global, no materialized analysis, cold foreground and nominations, at least two eligible windows."
+      },
+      "passing_reverse_order_pairs": 2,
+      "prefix_wall_reductions_pct": [
+        26.2497455652489,
+        28.068508659160994
+      ],
+      "later_completed_window_unpublished_after_earlier_failure": true,
+      "links": {
+        "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/f4b3f68bd1d8b1aed0b28891e3d436073fba5676/bm02/research/engineering/RESEARCH_STATE.json",
+        "frozen_attribution": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md",
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/217feca504482a369f9d58a592a7acf01d347c01",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/REPORT.md",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/results/summary.json",
+        "ordered_failure_control": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/results/fault-candidate-later-ready.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/run.sh",
+        "candidate": "https://github.com/AporiFell/EvidenWeft/commit/49e633c382dde1b700d3703f43f63d636888c20d"
+      }
     }
   ],
   "prior_engineering_candidate": {
@@ -283,11 +314,16 @@
   "window_end_utc": "2026-12-11T15:41:00Z",
   "task": "VR-ENG-013",
   "round": 2,
-  "status": "IN_PROGRESS",
-  "running": [
-    "VR-ENG-013"
-  ],
-  "candidate": null,
+  "status": "COMPLETED",
+  "running": [],
+  "candidate": {
+    "repo": "EvidenWeft",
+    "branch": "research/vr-eng-013-d5-window-workers",
+    "commit": "49e633c382dde1b700d3703f43f63d636888c20d",
+    "tree": "c5c8bda50b102df7f5e6d1e936d4311229a5d3b9",
+    "url": "https://github.com/AporiFell/EvidenWeft/commit/49e633c382dde1b700d3703f43f63d636888c20d",
+    "activation": "Opt-in EVIDENWEFT_D5_WINDOW_WORKERS=2, default serial. D5-only, global, no materialized analysis, cold foreground and nominations, at least two eligible windows."
+  },
   "hypothesis": "At most two requested, independent D5 cold foreground windows can compute concurrently with original ordered completion and evidence semantics.",
   "acceptance": {
     "complete_cold_prefix_min_reduction_pct_each": 15,
@@ -302,7 +338,13 @@
   },
   "links": {
     "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/f4b3f68bd1d8b1aed0b28891e3d436073fba5676/bm02/research/engineering/RESEARCH_STATE.json",
-    "frozen_attribution": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md"
+    "frozen_attribution": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/217feca504482a369f9d58a592a7acf01d347c01",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/REPORT.md",
+    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/results/summary.json",
+    "ordered_failure_control": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/results/fault-candidate-later-ready.json",
+    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/run.sh",
+    "candidate": "https://github.com/AporiFell/EvidenWeft/commit/49e633c382dde1b700d3703f43f63d636888c20d"
   },
   "prior_native_batch_candidate": {
     "repo": "dsh-visureach",
@@ -312,5 +354,373 @@
     "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
     "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
   },
-  "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799"
+  "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799",
+  "completed_at_utc": "2026-12-11T14:30:20Z",
+  "final_classification": "VERIFIED_IMPROVEMENT",
+  "metrics": {
+    "reverse_order_pairs": {
+      "ab": {
+        "baseline": {
+          "prefix_wall_s": 77.77043,
+          "prefix_cpu_s": 82.22,
+          "prefix_peak_rss_bytes": 920436736,
+          "D5_wall_s": 53.51189,
+          "D5_cpu_s": 53.75,
+          "D5_peak_rss_bytes": 920436736,
+          "foreground_windows_s": [
+            6.827041316,
+            6.413924011,
+            6.548647732,
+            6.406155739,
+            6.388639677,
+            6.512329848,
+            6.44342306,
+            6.350620425
+          ],
+          "window_work_sum_s": 51.890781808,
+          "exact_warm_wall_s": 0.00716,
+          "cache_after_D5": {
+            "D5_nominations": {
+              "files": 8,
+              "bytes": 16
+            },
+            "foreground": {
+              "files": 8,
+              "bytes": 840088
+            },
+            "motion": {
+              "files": 8,
+              "bytes": 471795
+            },
+            "analysis_raster_paks": {
+              "files": 8,
+              "bytes": 414720000
+            },
+            "native_png": {
+              "files": 12,
+              "bytes": 432980
+            }
+          },
+          "verified_originals": 20
+        },
+        "candidate": {
+          "prefix_wall_s": 57.35589,
+          "prefix_cpu_s": 89.52,
+          "prefix_peak_rss_bytes": 1239162880,
+          "D5_wall_s": 32.9564,
+          "D5_cpu_s": 61.04,
+          "D5_peak_rss_bytes": 1239162880,
+          "foreground_windows_s": [
+            6.973341137,
+            7.405915331,
+            7.034830892,
+            7.138698183,
+            6.854101033,
+            7.538809465,
+            10.006199665,
+            9.492152224
+          ],
+          "window_work_sum_s": 62.444047929999996,
+          "exact_warm_wall_s": 0.00677,
+          "cache_after_D5": {
+            "D5_nominations": {
+              "files": 8,
+              "bytes": 16
+            },
+            "foreground": {
+              "files": 8,
+              "bytes": 840088
+            },
+            "motion": {
+              "files": 8,
+              "bytes": 471795
+            },
+            "analysis_raster_paks": {
+              "files": 8,
+              "bytes": 414720000
+            },
+            "native_png": {
+              "files": 12,
+              "bytes": 432980
+            }
+          },
+          "verified_originals": 20
+        },
+        "passed": true,
+        "prefix_saved_s": 20.414540000000002,
+        "prefix_reduction_pct": 26.2497455652489,
+        "D5_reduction_pct": 38.41293962893106,
+        "D5_cpu_change_pct": 13.562790697674416,
+        "D5_peak_rss_change_mib": 303.9609375,
+        "D5_peak_rss_ratio": 1.346277078623685,
+        "serial_ideal_bound": {
+          "serial_window_seconds": 51.890781808,
+          "ideal_two_ordered_workers_seconds": 26.238639320999997,
+          "ideal_saving_seconds": 25.652142487000003
+        }
+      },
+      "ba": {
+        "baseline": {
+          "prefix_wall_s": 76.90006,
+          "prefix_cpu_s": 80.99,
+          "prefix_peak_rss_bytes": 933003264,
+          "D5_wall_s": 53.98118,
+          "D5_cpu_s": 54.21,
+          "D5_peak_rss_bytes": 933003264,
+          "foreground_windows_s": [
+            6.947380857,
+            6.805722887,
+            6.461748003,
+            6.574042195,
+            6.276790998,
+            6.460792223,
+            6.435967605,
+            6.377589663
+          ],
+          "window_work_sum_s": 52.340034431,
+          "exact_warm_wall_s": 0.00591,
+          "cache_after_D5": {
+            "D5_nominations": {
+              "files": 8,
+              "bytes": 16
+            },
+            "foreground": {
+              "files": 8,
+              "bytes": 840088
+            },
+            "motion": {
+              "files": 8,
+              "bytes": 471795
+            },
+            "analysis_raster_paks": {
+              "files": 8,
+              "bytes": 414720000
+            },
+            "native_png": {
+              "files": 12,
+              "bytes": 432980
+            }
+          },
+          "verified_originals": 20
+        },
+        "candidate": {
+          "prefix_wall_s": 55.31536,
+          "prefix_cpu_s": 84.75,
+          "prefix_peak_rss_bytes": 1238503424,
+          "D5_wall_s": 31.41651,
+          "D5_cpu_s": 56.89,
+          "D5_peak_rss_bytes": 1238503424,
+          "foreground_windows_s": [
+            7.742435177,
+            7.120773502,
+            6.715519274,
+            7.155965841,
+            7.123644415,
+            7.34913867,
+            7.755302313,
+            7.606324799
+          ],
+          "window_work_sum_s": 58.569103991,
+          "exact_warm_wall_s": 0.0065,
+          "cache_after_D5": {
+            "D5_nominations": {
+              "files": 8,
+              "bytes": 16
+            },
+            "foreground": {
+              "files": 8,
+              "bytes": 840088
+            },
+            "motion": {
+              "files": 8,
+              "bytes": 471795
+            },
+            "analysis_raster_paks": {
+              "files": 8,
+              "bytes": 414720000
+            },
+            "native_png": {
+              "files": 12,
+              "bytes": 432980
+            }
+          },
+          "verified_originals": 20
+        },
+        "passed": true,
+        "prefix_saved_s": 21.584699999999998,
+        "prefix_reduction_pct": 28.068508659160994,
+        "D5_reduction_pct": 41.80099434654819,
+        "D5_cpu_change_pct": 4.943737317838037,
+        "D5_peak_rss_change_mib": 291.34765625,
+        "D5_peak_rss_ratio": 1.3274373968320865,
+        "serial_ideal_bound": {
+          "serial_window_seconds": 52.340034431,
+          "ideal_two_ordered_workers_seconds": 26.359804938000003,
+          "ideal_saving_seconds": 25.980229492999996
+        }
+      }
+    },
+    "worker_scope": {
+      "one": {
+        "peak_overlapping_foreground_windows": 1,
+        "overlap_seconds": 0.0,
+        "foreground_threads": [
+          "MainThread"
+        ],
+        "cache_writer_threads": [
+          "MainThread"
+        ]
+      },
+      "two": {
+        "peak_overlapping_foreground_windows": 2,
+        "overlap_seconds": 34.333257503,
+        "foreground_threads": [
+          "d5-window_0",
+          "d5-window_1"
+        ],
+        "cache_writer_threads": [
+          "MainThread"
+        ]
+      }
+    },
+    "fault_control": {
+      "error_preserved": true,
+      "lookup_only_after_failure": "uncomputed",
+      "earlier_published_windows": [
+        0,
+        1
+      ],
+      "retry_computed_only_windows": [
+        2,
+        3
+      ],
+      "retry_results_match": true,
+      "no_worker_leak": true,
+      "injected_response_wall_s": {
+        "baseline": 13.58485,
+        "candidate": 8.87158
+      },
+      "retry_wall_s": {
+        "baseline": 13.36473,
+        "candidate": 15.93561
+      }
+    },
+    "fault_after_later_result_control": {
+      "error_preserved": true,
+      "lookup_only_after_failure": "uncomputed",
+      "earlier_published_windows": [
+        0,
+        1
+      ],
+      "retry_computed_only_windows": [
+        2,
+        3
+      ],
+      "retry_results_match": true,
+      "no_worker_leak": true,
+      "injected_response_wall_s": {
+        "baseline": 13.58485,
+        "candidate": 17.40956
+      },
+      "retry_wall_s": {
+        "baseline": 13.36473,
+        "candidate": 16.09838
+      },
+      "later_window_ready_before_failure_and_unpublished": true
+    },
+    "resource_proxy": {
+      "cgroup": {
+        "cpu.max": "200000 100000",
+        "cpuset.cpus.effective": "0-2",
+        "memory.max": "8589934592",
+        "memory.current": "676175872"
+      },
+      "logical_cpu_affinity": [
+        0,
+        1,
+        2
+      ],
+      "opencv_threads_in_worker": 1,
+      "opencv": "5.0.0",
+      "separate_copy_proxy": [
+        {
+          "wall_s": 0.13656783300393727,
+          "workers": 1,
+          "copies_per_worker": 12,
+          "bytes_per_array": 100663296,
+          "logical_read_plus_write_GBps": 17.690249972190365
+        },
+        {
+          "wall_s": 0.211596412002109,
+          "workers": 2,
+          "copies_per_worker": 12,
+          "bytes_per_array": 100663296,
+          "logical_read_plus_write_GBps": 22.83516134456874
+        },
+        {
+          "wall_s": 0.22198670500074513,
+          "workers": 2,
+          "copies_per_worker": 12,
+          "bytes_per_array": 100663296,
+          "logical_read_plus_write_GBps": 21.766340502165573
+        },
+        {
+          "wall_s": 0.08452023300924338,
+          "workers": 1,
+          "copies_per_worker": 12,
+          "bytes_per_array": 100663296,
+          "logical_read_plus_write_GBps": 28.58391438338543
+        }
+      ],
+      "proxy_median_GBps": {
+        "1": 23.137082177787896,
+        "2": 22.300750923367154
+      }
+    }
+  },
+  "semantic_regression": {
+    "M08_originals": 20,
+    "M08_original_PTS_and_native_transport_decoded_RGB_hashes_match": true,
+    "M08_historical_errors_preserved": [
+      87,
+      89
+    ],
+    "M08_support_and_output_pts_count": 2400,
+    "M08_foreground_cache_hashes_match_frozen_all_eight": true,
+    "serial_and_parallel_durable_cache_identical": true,
+    "M03_single_window": {
+      "fixture": "M03",
+      "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+      "ordered_pts": [
+        9000,
+        9160,
+        9320,
+        18040,
+        18080,
+        18120,
+        18680,
+        18800,
+        18880,
+        18960,
+        19000
+      ],
+      "count": 11,
+      "keywords_and_evidence_parity": true,
+      "evidence_images": 2,
+      "full_catalogue_digest": "6a1b8983224fe8c9acefcb9b28e3edab7bbb5bfa909f521052643c8b03397bff"
+    },
+    "existing_repo_tests_passed": 11
+  },
+  "limitations": [
+    "Verified only on the frozen Linux static MCP product, replaying historical C R3 and engineering controls; not a formal benchmark or real Agent/model test.",
+    "Same request-scoped serial writer; only selected cold D5 global windows are concurrent. Default is serial.",
+    "M08 parallel catalogue was empty, and M03 nonempty is a single-window control. Multi-window nonempty workloads and cross-request concurrency were not tested.",
+    "RSS sampling and stand-alone copy rates do not measure hardware contention or DRAM bandwidth in the product.",
+    "Windows DSH and end-to-end observations are unmeasured."
+  ],
+  "unresolved": [
+    "Parallel nonempty windows and cross-request concurrency.",
+    "Resource scaling and hardware contention attribution.",
+    "Windows DSH and live Agent end-to-end effects."
+  ]
 }
