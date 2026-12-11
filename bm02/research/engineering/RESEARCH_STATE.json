@@ -111,6 +111,13 @@
         "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/run.sh",
         "attribution_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md"
       }
+    },
+    {
+      "task": "VR-ENG-008",
+      "round": 1,
+      "window_start_utc": "2026-12-11T05:41:00Z",
+      "window_end_utc": "2026-12-11T10:41:00Z",
+      "status": "IN_PROGRESS"
     }
   ],
   "prior_engineering_candidate": {
@@ -119,143 +126,24 @@
     "url": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc"
   },
   "archive_branch": "research/visureach-engineering",
-  "window_start_utc": "2026-12-11T00:41:00Z",
-  "window_end_utc": "2026-12-11T05:41:00Z",
-  "task": "VR-ENG-007",
-  "round": 2,
-  "status": "COMPLETED",
-  "running": [],
+  "window_start_utc": "2026-12-11T05:41:00Z",
+  "window_end_utc": "2026-12-11T10:41:00Z",
+  "task": "VR-ENG-008",
+  "round": 1,
+  "status": "IN_PROGRESS",
+  "running": [
+    "VR-ENG-008"
+  ],
   "candidate": null,
-  "hypothesis": "Partition exclusively owned temporal median stack in place without changing D5 evidence or semantics",
+  "hypothesis": "A C-contiguous last time axis reduces end-to-end stack construction plus median latency while preserving the frozen median and foreground outputs.",
   "acceptance": {
-    "unprofiled_reverse_order_pairs": 2,
-    "minimum_wall_time_reduction_each_pct": 5,
-    "bitwise_and_evidence_parity_required": true,
-    "nonempty_d5_control_required": true
+    "m08_reversed_order_pairs": 6,
+    "m08_minimum_wall_reduction_pct_each": 15,
+    "m03_maximum_median_wall_regression_pct": 5,
+    "maximum_median_incremental_rss_increase": "4 MiB per material",
+    "bitwise_and_foreground_parity": true
   },
   "links": {
-    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5c0ff436b0c76c14e83c3d43bbc1b9c196f88e26/bm02/research/engineering/RESEARCH_STATE.json",
-    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/fd3db65f1119346be8a656b527a6571db3bf0266",
-    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/REPORT.md",
-    "results": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/results/summary.json",
-    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/run.sh",
-    "attribution_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md"
-  },
-  "completed_at_utc": "2026-12-11T03:56:27Z",
-  "final_classification": "NEGATIVE_RESULT",
-  "experimental_trial": {
-    "repo": "dsh-visureach",
-    "local_ref": "refs/heads/research/vr-eng-007-median",
-    "local_commit": "64ed695c0fa32b601ec1def9d16f2d9e59403384",
-    "tree": "2cb109de53f38d1511c69f4c5fa68dfd178ed74c",
-    "published": false,
-    "disposition": "Reproducible trial only; threshold failed, no product candidate promoted."
-  },
-  "metrics": {
-    "sample_pairs": 2,
-    "threshold_pairs_passed": 0,
-    "pairs": {
-      "ab": {
-        "baseline": {
-          "wall_s": 53.46988,
-          "cpu_s": 53.66,
-          "peak_tree_rss_bytes": 916852736,
-          "prefix_wall_s_through_37": 77.99409
-        },
-        "candidate": {
-          "wall_s": 51.55937,
-          "cpu_s": 51.73,
-          "peak_tree_rss_bytes": 945868800,
-          "prefix_wall_s_through_37": 74.53785
-        },
-        "wall_reduction_pct": 3.5730583274172334,
-        "cpu_delta_pct": -3.59672008945211,
-        "rss_delta_pct": 3.1647464048141227
-      },
-      "ba": {
-        "baseline": {
-          "wall_s": 51.81456,
-          "cpu_s": 52.05,
-          "peak_tree_rss_bytes": 909176832,
-          "prefix_wall_s_through_37": 74.69443
-        },
-        "candidate": {
-          "wall_s": 58.15262,
-          "cpu_s": 58.41,
-          "peak_tree_rss_bytes": 911687680,
-          "prefix_wall_s_through_37": 84.42847
-        },
-        "wall_reduction_pct": -12.232198825967068,
-        "cpu_delta_pct": 12.219020172910655,
-        "rss_delta_pct": 0.27616717800393875
-      }
-    },
-    "cache_equal_across_all_arms": {
-      "D5_nominations": {
-        "files": 8,
-        "bytes": 16
-      },
-      "foreground": {
-        "files": 8,
-        "bytes": 840088
-      },
-      "motion": {
-        "files": 8,
-        "bytes": 471795
-      },
-      "analysis_raster_paks": {
-        "files": 8,
-        "bytes": 414720000
-      },
-      "native_png": {
-        "files": 12,
-        "bytes": 432980
-      }
-    }
-  },
-  "semantic_regression": {
-    "numeric_bitwise_cases": 46,
-    "foreground_cases": 5,
-    "m08": {
-      "support_frames": 2400,
-      "windows": 8,
-      "nominations": 0,
-      "images_with_matching_pts_native_png_transport_sha256_and_decoded_rgb": 20,
-      "preserved_unresolved_evidence_errors": 2,
-      "catalogue_coverage_and_unknown_match": true
-    },
-    "nonempty_control": {
-      "fixture": "M03",
-      "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
-      "ordered_pts": [
-        9000,
-        9160,
-        9320,
-        18040,
-        18080,
-        18120,
-        18680,
-        18800,
-        18880,
-        18960,
-        19000
-      ],
-      "count": 11,
-      "keywords_and_evidence_parity": true,
-      "evidence_images": 2,
-      "full_catalogue_digest": "6a1b8983224fe8c9acefcb9b28e3edab7bbb5bfa909f521052643c8b03397bff"
-    }
-  },
-  "limitations": [
-    "Frozen Linux static MCP stdio product entry; deterministic historical requests, no live Agent or model.",
-    "Windows DSH, real model quality, latency and costs unmeasured.",
-    "Two reversed-order pairs with cold application cache and natural system page cache; no universal slowdown inferred.",
-    "Process-tree RSS sampled at about 50 ms; allocator and memory traffic unmeasured.",
-    "Nonempty M03 is an engineering semantic control, excluded from performance acceptance."
-  ],
-  "unresolved": [
-    "Allocator and memory-traffic attribution.",
-    "Windows DSH and live Agent effects."
-  ],
-  "next_hypothesis": "If separately authorized, first measure the memory traffic of equivalent temporal-axis layouts on representative stacks; only follow with full MCP if the measured benefit warrants it."
+    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4b909be7fe10c1e989157e5580f19dbd07e683f6/bm02/research/engineering/RESEARCH_STATE.json"
+  }
 }
