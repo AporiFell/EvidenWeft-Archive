@@ -48,7 +48,9 @@ def main():
     parser.add_argument('work',type=lambda s:Path(s).resolve())
     parser.add_argument('output',type=Path)
     parser.add_argument('--fault',action='store_true')
+    parser.add_argument('--hold-for-later',action='store_true')
     options=parser.parse_args()
+    assert not options.hold_for_later or options.fault
     sys.path.insert(0,str(options.work/'inputs/bm01/research/isi-02/tools'))
     import telemetry
     prior=telemetry.prior
@@ -59,7 +61,7 @@ def main():
     first_d5=next(c for c in prefix if c[0]==37)
     config={'isi02FeatureStorage':'zlib','isi02LazyTriggerRasters':True,'unobservedAxis':True,
             'evidenweftPath':str(options.work/'ew-baseline'),'prediloomPath':str(options.work/'pl')}
-    output={'fault':options.fault,'workers_env':os.environ['EVIDENWEFT_D5_WINDOW_WORKERS'],'steps':[]}
+    output={'fault':options.fault,'hold_for_later':options.hold_for_later,'workers_env':os.environ['EVIDENWEFT_D5_WINDOW_WORKERS'],'steps':[]}
     with TemporaryDirectory(prefix='vr013-scope-') as tmp:
         root=Path(tmp)
         log=root/'window-log.jsonl'
@@ -67,6 +69,8 @@ def main():
         os.environ.update(PYTHONPATH=str(HERE/'probe'),VR013_WINDOW_LOG=str(log))
         if options.fault:
             os.environ['VR013_FAIL_MARKER']=str(root/'one-failure')
+        if options.hold_for_later:
+            os.environ['VR013_HOLD_FAILURE_FOR_LATER']='1'
         with prior.product(options.work/'visureach/video_observer_offline060/mcp_stdio.js',
                            options.work/'.venv/bin/python',root,[source.parent],config) as (mcp,_):
             handles={}

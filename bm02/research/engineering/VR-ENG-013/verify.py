@@ -1,10 +1,8 @@
 """Validate exact responses, cache bytes, ordered failure, and cold timing gates."""
 from argparse import ArgumentParser
-from collections import Counter
 from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
-from statistics import median
 
 HERE=Path(__file__).resolve().parent
 spec=spec_from_file_location('vr007_verify',HERE.parent/'VR-ENG-007/verify.py')
@@ -132,10 +130,19 @@ def main():
     assert [enabled['complete']['foreground'][str(i)]['canonical_sha256'] for i in range(8)]==[row['foreground_sha256'] for row in previous]
     fixtures=prior.fixture_parity(receipt('fixture-baseline'),receipt('fixture-candidate'))
     fail=failure_parity(receipt('fault-baseline'),receipt('fault-candidate'))
+    out_of_order=receipt('fault-candidate-later-ready')
+    assert out_of_order['hold_for_later']
+    late_failed=failure_parity(receipt('fault-baseline'),out_of_order)
+    error, = [row for row in out_of_order['trace'] if row['kind']=='injected_failure']
+    ready, = [row for row in out_of_order['trace'] if row['kind']=='window_result_ready'
+              and row['first_pts']==90000 and row['pid']==error['pid']]
+    assert ready['at_ns'] < error['at_ns'] and ready['thread'] != error['thread']
+    late_failed['later_window_ready_before_failure_and_unpublished']=True
     classification='VERIFIED_IMPROVEMENT' if all(row['passed'] for row in pairs.values()) else 'VERIFIED_TRADEOFF'
     print(json.dumps({'classification':classification,'reverse_order_pairs':pairs,'worker_scope':scopes,
                       'cached_foreground_all_windows_match_frozen_digest':True,
-                      'stable_cache_hashes':enabled['complete'],'fault_control':fail,'M03_nonempty':fixtures,
+                      'stable_cache_hashes':enabled['complete'],'fault_control':fail,
+                      'fault_after_later_result_control':late_failed,'M03_nonempty':fixtures,
                       'resource_proxy':receipt('resources')},indent=2))
 
 

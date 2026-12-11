@@ -11,6 +11,7 @@ def install(log_path, marker_path, request_path):
     if json.loads(Path(request_path).read_bytes()).get('dimensions') != ['D5']:
         return
     lock = threading.Lock()
+    later_window_ready = threading.Event()
 
     def record(kind, **fields):
         row = {'kind':kind,'at_ns':monotonic_ns(),'pid':os.getpid(),
@@ -33,12 +34,27 @@ def install(log_path, marker_path, request_path):
                     pass
                 else:
                     os.close(fd)
+                    if os.environ.get('VR013_HOLD_FAILURE_FOR_LATER') == '1':
+                        record('holding_failure_until_later_result',first_pts=pts)
+                        if not later_window_ready.wait(timeout=40):
+                            raise RuntimeError('VR-ENG-013 control never observed the later result')
                     record('injected_failure',first_pts=pts)
                     raise RuntimeError('VR-ENG-013 injected foreground failure at PTS 60000')
 
             def completed(_frame, kind, value):
                 if kind == 'return':
                     record('foreground_leave',first_pts=pts,returned=value is not None)
+                return completed
+
+        elif code.co_name == 'analyze' and code.co_filename.endswith('/evidenweft_runtime/indexing.py'):
+            plan = frame.f_locals['plan']
+            pts = plan.frames[0]['pts']
+
+            def completed(_frame, kind, value):
+                if kind == 'return' and value is not None:
+                    record('window_result_ready',first_pts=pts)
+                    if pts == 90000:
+                        later_window_ready.set()
                 return completed
 
         elif code.co_name == 'write_bytes_atomic' and code.co_filename.endswith('/evidenweft_runtime/demand.py'):

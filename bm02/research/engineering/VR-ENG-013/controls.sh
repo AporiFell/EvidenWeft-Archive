@@ -9,6 +9,7 @@ EVIDENWEFT_D5_WINDOW_WORKERS=1 "$python" -B "$study/fault.py" "$PWD/candidate-ar
 EVIDENWEFT_D5_WINDOW_WORKERS=2 "$python" -B "$study/fault.py" "$PWD/candidate-arm" "$out/audit-candidate-two.json"
 EVIDENWEFT_D5_WINDOW_WORKERS=1 "$python" -B "$study/fault.py" "$PWD/baseline-arm" "$out/fault-baseline.json" --fault
 EVIDENWEFT_D5_WINDOW_WORKERS=2 "$python" -B "$study/fault.py" "$PWD/candidate-arm" "$out/fault-candidate.json" --fault
+EVIDENWEFT_D5_WINDOW_WORKERS=2 "$python" -B "$study/fault.py" "$PWD/candidate-arm" "$out/fault-candidate-later-ready.json" --fault --hold-for-later
 for arm in baseline candidate; do
     workers=1
     if [[ $arm == candidate ]]; then workers=2; fi
