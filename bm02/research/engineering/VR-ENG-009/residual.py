@@ -87,6 +87,8 @@ def evaluate_reports(directory, repo):
         absolute = np.abs(delta)
         assert delta.flags.owndata and all(not np.shares_memory(delta, source) for source in (color, background))
         assert absolute.nbytes == delta.nbytes and not np.shares_memory(absolute, delta)
+        np.abs(delta, out=delta)
+        assert delta.dtype == absolute.dtype and digest(delta) == digest(absolute)
         assert all(digest(values[key]) == item['sha256'][key] for key in values)
         result.append(item | {'bitwise_equal': bitwise_equal, 'after_mask_bitwise_equal': mask_equal,
                               'masked_baseline_sha256': digest(a), 'masked_trial_sha256': digest(b),
