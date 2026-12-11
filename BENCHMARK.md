@@ -28,11 +28,15 @@ BM02 measures how an Agent autonomously acquires, revisits and grounds visual ev
 
 ## 2. Protocol and coverage
 
+**Comparison baselines.** [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) (P1, v0.8.3) is a native DSH plugin for scene-aware storyboard compression and targeted zoom; [watch-skill](https://github.com/oxbshw/watch-skill) (P2, v1.4.3) provides persistent video indexing, evidence retrieval and reinspection via MCP. Both support autonomous tool selection and follow-up observation, offer complementary approaches, and continue the frozen BM01 comparisons. P1 uses its default configuration; P2 uses the native MCP engine with 16 of 39 tools exposed under the recorded-video-only isolation policy, not the complete DeepWatch workspace. [Comparison products, selection rationale and fairness boundaries](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/BASELINES.md).
+
+**对照产品与选择依据。** [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard)（P1，v0.8.3）是采用镜头感知分镜压缩及局部放大的 DSH 原生插件；[watch-skill](https://github.com/oxbshw/watch-skill)（P2，v1.4.3）通过 MCP 提供持久化视频索引、证据检索与回查。两者均支持 Agent 自主选择工具和继续观察，技术路线互补，且延续 BM01 的冻结对照。P1 使用默认配置；P2 使用原生 MCP 引擎，在录像观察隔离规则下开放 39 个工具中的 16 个，并非完整 DeepWatch 工作区。[对照产品、选择依据与公平性边界](https://github.com/AporiFell/EvidenWeft-Archive/blob/main/BASELINES.md#中文)。
+
 | Product | ID | Frozen version |
 |---|---|---|
 | VisuReach + EvidenWeft + PrediLoom | C | CP04 (6466eebe / 323df669 / 9e212088) |
-| dsh-video-storyboard | P1 | 0.8.3 (7fa3d7be) |
-| Watch-skill | P2 | 1.4.3 (f1317c8f) |
+| [dsh-video-storyboard](https://github.com/SAOS-3624/dsh-video-storyboard) | P1 | 0.8.3 (7fa3d7be) |
+| [Watch-skill](https://github.com/oxbshw/watch-skill) | P2 | 1.4.3 (f1317c8f) |
 
 | Video | Duration | Origin | Frozen tasks | Observation demand |
 |---|---:|---|---|---|
