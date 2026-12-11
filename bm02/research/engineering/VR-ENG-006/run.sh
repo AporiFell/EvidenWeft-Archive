@@ -11,13 +11,12 @@ mkdir -p "$out"
 git -C "$archive" show "$pin:bm01/corpus/media/bm01_long_monitor.mp4" > M08.mp4
 git -C "$archive" show "$pin:bm02/07/observations/bm02_07_9_receipts_sanitized.json" > receipts-t08.json
 export PYTHONDONTWRITEBYTECODE=1
-for mode in history cold foreground; do
-    .venv/bin/python -B "$study/replay.py" "$PWD" "$out/$mode-a.json" --mode "$mode"
-done
-for mode in foreground cold history; do
-    .venv/bin/python -B "$study/replay.py" "$PWD" "$out/$mode-b.json" --mode "$mode"
-done
-for mode in history cold foreground; do
-    .venv/bin/python -B "$study/replay.py" "$PWD" "$out/$mode-profile.json" --mode "$mode" --profile
+for run in history-a history-profile cold-a foreground-a foreground-b cold-b history-b cold-profile foreground-profile; do
+    mode=${run%-*}
+    options=()
+    if [[ "$run" == *-profile ]]; then
+        options+=(--profile)
+    fi
+    .venv/bin/python -B "$study/replay.py" "$PWD" "$out/$run.json" --mode "$mode" "${options[@]}"
 done
 .venv/bin/python -B "$study/verify.py" "$out" > "$out/summary.json"
