@@ -1,7 +1,7 @@
 {
   "schema": "visureach-ecr-01.sanitized-receipts.v1",
   "study": "ECR-01",
-  "run_count": 3,
+  "run_count": 6,
   "sanitization_note": "Omits credentials, account/session identifiers, raw answer prose, inline image bytes and regenerable caches.",
   "runs": [
     {
@@ -2345,6 +2345,1836 @@
           "arguments": {
             "window_seconds": 0.5,
             "zoom": "windows"
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "T09_real_bottle_flip__A__R2",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "A",
+      "round": 2,
+      "product_label": "VisuReach CP04 (condition A: frozen baseline)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1",
+      "started_at": "2026-12-11T21:37:09+08:00",
+      "finished_at": "2026-12-11T21:41:15+08:00",
+      "state": "completed",
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "route": {
+        "provider": "deepseek-account",
+        "model": "deepseek-flash",
+        "reasoningEffort": "max",
+        "maxTokens": 32768
+      },
+      "route_verified": true,
+      "prompt_sha256": "3ec3e7a26fd645bf98ad23b3736ed5d995f1284afc103c6557b9f5a444fa37dc",
+      "prompt_bytes": 664,
+      "wall_seconds": 246.859,
+      "rtf": 35.725,
+      "model_wait_seconds": 220.531,
+      "tool_execution_seconds": 24.234,
+      "first_image_delivery_latency_s": 8.656,
+      "usage": {
+        "inputTokens": 58997,
+        "cacheReadTokens": 1091584,
+        "cacheWriteTokens": 0,
+        "outputTokens": 39243,
+        "totalTokens": 1189824
+      },
+      "peak_proxy_usd": 0.071340204,
+      "peak_proxy_cny": 0.535052,
+      "tool_calls": 27,
+      "tool_errors": 0,
+      "image_attachment_count": 64,
+      "unique_image_attachments": 64,
+      "duplicate_image_attachments": 0,
+      "journal_lines": 146,
+      "journal_torn_bytes": 0,
+      "in_flight_llm_on_close": false,
+      "resources": {
+        "cpu_user_seconds": 35.172,
+        "cpu_system_seconds": 4.078,
+        "cpu_total_seconds": 39.25,
+        "peak_rss_mb": 546.965,
+        "observed_process_count": 43,
+        "sample_count": 944,
+        "persistent_data_bytes": 13229445,
+        "rebuildable_cache_bytes": 111189980,
+        "cache_bytes": 111189980,
+        "watch_data_bytes": 0
+      },
+      "answer_sha256": "d86c2c6235c8e3327a8292b875912136084a4a6ab4389f71e16ab8b2fdcdc4ab",
+      "answer_bytes": 6836,
+      "public_intermediate_count": 1,
+      "tool_breakdown": {},
+      "calls": [
+        {
+          "event_index": 14,
+          "name": "video_open",
+          "arguments": {
+            "path": "<LOCAL_WORKSPACE>",
+            "analysis": "source"
+          }
+        },
+        {
+          "event_index": 19,
+          "name": "observation_goal",
+          "arguments": {
+            "goal": "观察实拍视频中主要动作展开顺序及动作结束时物体的可见最终状态，给出可从画面复核的手部与物体位置/朝向关系，并区分可确认事实、合理推断与无法确认的内容。"
+          }
+        },
+        {
+          "event_index": 21,
+          "name": "catalog_search",
+          "arguments": {
+            "mode": "overview",
+            "page_size": 30
+          }
+        },
+        {
+          "event_index": 26,
+          "name": "delivery_request",
+          "arguments": {
+            "frame_ids": [
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:0:3:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:29:971:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:57:1905:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:86:2873:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:114:3807:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:150:5008:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:178:5942:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:200:6676:1/1000"
+            ],
+            "reason": "先按时间均匀抽取 8 帧，建立整段动作与最终状态的第一遍观察。"
+          }
+        },
+        {
+          "event_index": 31,
+          "name": "source_resample",
+          "arguments": {
+            "start": 0.2,
+            "end": 2.2,
+            "count": 8,
+            "reason": "细化起手、抛瓶与瓶子离手阶段的姿态和位置变化。"
+          }
+        },
+        {
+          "event_index": 36,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 4.2,
+            "reason": "细化瓶子空中翻转、下落与首次直立出现的时间点及手部脱离状态。",
+            "start": 2.2
+          }
+        },
+        {
+          "event_index": 41,
+          "name": "source_resample",
+          "arguments": {
+            "count": 7,
+            "end": 6.94,
+            "reason": "检查瓶子在动作结束后的位置、朝向是否稳定，以及是否可见支撑/接触。",
+            "start": 4.4
+          }
+        },
+        {
+          "event_index": 46,
+          "name": "observation_query",
+          "arguments": {
+            "goal": "在 3.6–6.94 秒，瓶子是否直立静止、底部是否接触可见桌面或由手支撑？瓶子与双手的像素位置关系如何？",
+            "start": 3.6,
+            "end": 6.94,
+            "roi": [
+              250,
+              180,
+              300,
+              263
+            ],
+            "relation_spatial_mode": "guarded_roi",
+            "page_size": 12
+          }
+        },
+        {
+          "event_index": 51,
+          "name": "observer_guide",
+          "arguments": {
+            "capability": "original_access.localized_crop",
+            "include_schemas": true
+          }
+        },
+        {
+          "event_index": 58,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "views": [
+              {
+                "evidence_id": "ev-2afb2b85173a",
+                "native_xywh": [
+                  260,
+                  190,
+                  280,
+                  253
+                ],
+                "label": "3.640s bottle+hands"
+              },
+              {
+                "evidence_id": "ev-c319efc9af15",
+                "native_xywh": [
+                  260,
+                  190,
+                  280,
+                  253
+                ],
+                "label": "3.807s bottle+hands"
+              },
+              {
+                "evidence_id": "ev-f7c4dca38652",
+                "native_xywh": [
+                  260,
+                  190,
+                  280,
+                  253
+                ],
+                "label": "4.407s bottle+hands"
+              },
+              {
+                "evidence_id": "ev-074967002515",
+                "native_xywh": [
+                  260,
+                  190,
+                  280,
+                  253
+                ],
+                "label": "6.910s final bottle+hands"
+              }
+            ],
+            "reason": "放大比较瓶子直立后期与画面底部、左右手的相对位置，判断是否能看见瓶底接触或握持。",
+            "scale": 2,
+            "max_panel_width": 1400
+          }
+        },
+        {
+          "event_index": 63,
+          "name": "source_resample",
+          "arguments": {
+            "count": 13,
+            "end": 3.68,
+            "page_size": 7,
+            "reason": "高密度检查瓶子在 3 秒前后接近镜头、旋转和落下的连续姿态，避免把模糊帧误判为直立落桌。",
+            "start": 2.9
+          }
+        },
+        {
+          "event_index": 68,
+          "name": "source_resample",
+          "arguments": {
+            "count": 13,
+            "cursor": 7,
+            "end": 3.68,
+            "page_size": 7,
+            "reason": "继续查看同一高密度段的后半，定位瓶子停止运动/落定的时刻。",
+            "start": 2.9
+          }
+        },
+        {
+          "event_index": 73,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1400,
+            "reason": "放大起手、持瓶、举瓶和离手阶段的手部区域，核对手与瓶的可见接触关系。",
+            "scale": 3,
+            "views": [
+              {
+                "evidence_id": "ev-d2035f12d3d2",
+                "label": "0.470s low hold",
+                "native_xywh": [
+                  280,
+                  260,
+                  130,
+                  180
+                ]
+              },
+              {
+                "evidence_id": "ev-828ab17d3548",
+                "label": "0.770s swing",
+                "native_xywh": [
+                  280,
+                  220,
+                  130,
+                  220
+                ]
+              },
+              {
+                "evidence_id": "ev-f1ee57cb2a6d",
+                "label": "1.338s high hold",
+                "native_xywh": [
+                  270,
+                  60,
+                  140,
+                  260
+                ]
+              },
+              {
+                "evidence_id": "ev-8495f0295147",
+                "label": "1.638s after release",
+                "native_xywh": [
+                  280,
+                  150,
+                  140,
+                  230
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 78,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 1.85,
+            "reason": "定位手与瓶从接触到分离的时刻，并确认瓶子是否朝画面上方出画。",
+            "start": 1.35
+          }
+        },
+        {
+          "event_index": 83,
+          "name": "catalog_search",
+          "arguments": {
+            "mode": "latest",
+            "page_size": 5
+          }
+        },
+        {
+          "event_index": 88,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1500,
+            "reason": "比较瓶子直立后不同时间点的瓶身倾斜和标签朝向，判断最终朝向是否稳定。",
+            "scale": 2,
+            "views": [
+              {
+                "evidence_id": "ev-2afb2b85173a",
+                "label": "3.640s",
+                "native_xywh": [
+                  280,
+                  210,
+                  210,
+                  233
+                ]
+              },
+              {
+                "evidence_id": "ev-c319efc9af15",
+                "label": "3.807s",
+                "native_xywh": [
+                  280,
+                  210,
+                  210,
+                  233
+                ]
+              },
+              {
+                "evidence_id": "ev-3dc4eca5fc17",
+                "label": "3.907s",
+                "native_xywh": [
+                  280,
+                  210,
+                  210,
+                  233
+                ]
+              },
+              {
+                "evidence_id": "ev-f7c4dca38652",
+                "label": "4.407s",
+                "native_xywh": [
+                  280,
+                  210,
+                  210,
+                  233
+                ]
+              },
+              {
+                "evidence_id": "ev-f416297ca2db",
+                "label": "5.242s",
+                "native_xywh": [
+                  280,
+                  210,
+                  210,
+                  233
+                ]
+              },
+              {
+                "evidence_id": "ev-074967002515",
+                "label": "6.910s final",
+                "native_xywh": [
+                  280,
+                  210,
+                  210,
+                  233
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 93,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1400,
+            "reason": "放大最终帧左右手与瓶身边缘，确认是否可见握持或接触，以及手是否自然下垂。",
+            "scale": 4,
+            "views": [
+              {
+                "evidence_id": "ev-074967002515",
+                "label": "6.910s left edge / subject right hand",
+                "native_xywh": [
+                  285,
+                  320,
+                  110,
+                  123
+                ]
+              },
+              {
+                "evidence_id": "ev-074967002515",
+                "label": "6.910s right edge / subject left hand",
+                "native_xywh": [
+                  530,
+                  320,
+                  100,
+                  123
+                ]
+              },
+              {
+                "evidence_id": "ev-2afb2b85173a",
+                "label": "3.640s left edge / subject right hand",
+                "native_xywh": [
+                  285,
+                  320,
+                  110,
+                  123
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 98,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1400,
+            "reason": "检查瓶子刚进入直立可见区（3.24–3.64s）时是否仍在倾斜或快速运动，以界定“落定”的可观察时间。",
+            "scale": 2,
+            "views": [
+              {
+                "evidence_id": "ev-1e0d7d04817a",
+                "label": "3.240s",
+                "native_xywh": [
+                  300,
+                  200,
+                  200,
+                  243
+                ]
+              },
+              {
+                "evidence_id": "ev-f21c988000b7",
+                "label": "3.306s",
+                "native_xywh": [
+                  300,
+                  200,
+                  200,
+                  243
+                ]
+              },
+              {
+                "evidence_id": "ev-7e4459c2dcab",
+                "label": "3.406s",
+                "native_xywh": [
+                  300,
+                  200,
+                  200,
+                  243
+                ]
+              },
+              {
+                "evidence_id": "ev-cb4e20039d25",
+                "label": "3.473s",
+                "native_xywh": [
+                  300,
+                  200,
+                  200,
+                  243
+                ]
+              },
+              {
+                "evidence_id": "ev-3ae2500fe4ce",
+                "label": "3.540s",
+                "native_xywh": [
+                  300,
+                  200,
+                  200,
+                  243
+                ]
+              },
+              {
+                "evidence_id": "ev-2afb2b85173a",
+                "label": "3.640s",
+                "native_xywh": [
+                  300,
+                  200,
+                  200,
+                  243
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 103,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1200,
+            "reason": "进一步核看最终帧瓶身左下缘与主体右手之间是否有可见指掌接触。",
+            "scale": 6,
+            "views": [
+              {
+                "evidence_id": "ev-074967002515",
+                "label": "6.910s hand-bottle edge",
+                "native_xywh": [
+                  285,
+                  360,
+                  90,
+                  83
+                ]
+              },
+              {
+                "evidence_id": "ev-074967002515",
+                "label": "6.910s full bottle base region",
+                "native_xywh": [
+                  315,
+                  360,
+                  190,
+                  83
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 108,
+          "name": "observation_coverage",
+          "arguments": {
+            "zoom": "summary"
+          }
+        },
+        {
+          "event_index": 110,
+          "name": "evidence_list",
+          "arguments": {
+            "start": 0,
+            "end": 6.94
+          }
+        },
+        {
+          "event_index": 115,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-074967002515",
+            "native_xywh": [
+              310,
+              415,
+              200,
+              28
+            ],
+            "reason": "检查最终帧最底部是否露出瓶底圆环或桌面接触线。",
+            "scale": 6
+          }
+        },
+        {
+          "event_index": 120,
+          "name": "catalog_search",
+          "arguments": {
+            "start": 1.54,
+            "end": 1.66,
+            "page_size": 8,
+            "mode": "earliest"
+          }
+        },
+        {
+          "event_index": 122,
+          "name": "catalog_search",
+          "arguments": {
+            "start": 2.74,
+            "end": 2.9,
+            "page_size": 8,
+            "mode": "earliest"
+          }
+        },
+        {
+          "event_index": 127,
+          "name": "delivery_request",
+          "arguments": {
+            "reason": "补齐瓶子上缘出画与再入画的两个边界中间帧，精确界定完全不可见区间。",
+            "frame_ids": [
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:48:1605:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:84:2806:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:85:2839:1/1000"
+            ]
+          }
+        },
+        {
+          "event_index": 132,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1400,
+            "reason": "比较 1.571–1.638s 画面上缘，确认瓶子最后可见位置与完全出画的帧。",
+            "scale": 4,
+            "views": [
+              {
+                "evidence_id": "ev-388353e4b8bb",
+                "label": "1.571s",
+                "native_xywh": [
+                  280,
+                  45,
+                  180,
+                  120
+                ]
+              },
+              {
+                "evidence_id": "ev-0907427dce6d",
+                "label": "1.605s",
+                "native_xywh": [
+                  280,
+                  45,
+                  180,
+                  120
+                ]
+              },
+              {
+                "evidence_id": "ev-8495f0295147",
+                "label": "1.638s",
+                "native_xywh": [
+                  280,
+                  45,
+                  180,
+                  120
+                ]
+              },
+              {
+                "evidence_id": "ev-7700630dd99a",
+                "label": "2.772s",
+                "native_xywh": [
+                  280,
+                  45,
+                  180,
+                  120
+                ]
+              },
+              {
+                "evidence_id": "ev-a21d02dfabc1",
+                "label": "2.806s",
+                "native_xywh": [
+                  280,
+                  45,
+                  180,
+                  120
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 137,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "max_panel_width": 1400,
+            "reason": "核看举瓶末段瓶体上下端形状，避免把瓶底/瓶盖方向说过头。",
+            "scale": 5,
+            "views": [
+              {
+                "evidence_id": "ev-f1ee57cb2a6d",
+                "label": "1.338s bottle",
+                "native_xywh": [
+                  292,
+                  45,
+                  75,
+                  180
+                ]
+              },
+              {
+                "evidence_id": "ev-3169838612b9",
+                "label": "1.371s bottle",
+                "native_xywh": [
+                  292,
+                  45,
+                  75,
+                  180
+                ]
+              },
+              {
+                "evidence_id": "ev-a0b949fc878d",
+                "label": "1.438s top fragment",
+                "native_xywh": [
+                  292,
+                  45,
+                  75,
+                  110
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "T09_real_bottle_flip__A__R3",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "A",
+      "round": 3,
+      "product_label": "VisuReach CP04 (condition A: frozen baseline)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1",
+      "started_at": "2026-12-11T21:16:53+08:00",
+      "finished_at": "2026-12-11T21:23:07+08:00",
+      "state": "completed",
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "route": {
+        "provider": "deepseek-account",
+        "model": "deepseek-flash",
+        "reasoningEffort": "max",
+        "maxTokens": 32768
+      },
+      "route_verified": true,
+      "prompt_sha256": "3ec3e7a26fd645bf98ad23b3736ed5d995f1284afc103c6557b9f5a444fa37dc",
+      "prompt_bytes": 664,
+      "wall_seconds": 373.157,
+      "rtf": 54.002,
+      "model_wait_seconds": 353.75,
+      "tool_execution_seconds": 17.346,
+      "first_image_delivery_latency_s": 9.922,
+      "usage": {
+        "inputTokens": 83598,
+        "cacheReadTokens": 1430784,
+        "cacheWriteTokens": 0,
+        "outputTokens": 69333,
+        "totalTokens": 1583715
+      },
+      "peak_proxy_usd": 0.116863704,
+      "peak_proxy_cny": 0.876478,
+      "tool_calls": 34,
+      "tool_errors": 1,
+      "image_attachment_count": 84,
+      "unique_image_attachments": 84,
+      "duplicate_image_attachments": 0,
+      "journal_lines": 148,
+      "journal_torn_bytes": 0,
+      "in_flight_llm_on_close": false,
+      "resources": {
+        "cpu_user_seconds": 36.812,
+        "cpu_system_seconds": 6.422,
+        "cpu_total_seconds": 43.234,
+        "peak_rss_mb": 461.414,
+        "observed_process_count": 72,
+        "sample_count": 1429,
+        "persistent_data_bytes": 17986611,
+        "rebuildable_cache_bytes": 58414591,
+        "cache_bytes": 58414591,
+        "watch_data_bytes": 0
+      },
+      "answer_sha256": "77ba00ef5b2181846f9bf6eb96d5d57f8a74ef9b6ed1885526a45fa8a0f0c057",
+      "answer_bytes": 10756,
+      "public_intermediate_count": 2,
+      "tool_breakdown": {},
+      "calls": [
+        {
+          "event_index": 14,
+          "name": "video_open",
+          "arguments": {
+            "path": "<LOCAL_WORKSPACE>"
+          }
+        },
+        {
+          "event_index": 16,
+          "name": "observation_goal",
+          "arguments": {
+            "goal": "Observe the main action sequence in this real-world bottle-flip video, the visible final state of the object at action end, and the verifiable hand-object position/orientation relations; explicitly flag which exit-of-frame stages, bottom contact, or physical causes cannot be confirmed from the source footage."
+          }
+        },
+        {
+          "event_index": 21,
+          "name": "catalog_search",
+          "arguments": {
+            "mode": "overview",
+            "page_size": 30
+          }
+        },
+        {
+          "event_index": 23,
+          "name": "observation_query",
+          "arguments": {
+            "goal": "Where in the video does the bottle leave the hand, rotate in the air, and land? Identify key phase boundaries.",
+            "intent": "boundary_localization",
+            "page_size": 12
+          }
+        },
+        {
+          "event_index": 28,
+          "name": "source_resample",
+          "arguments": {
+            "start": 0.0,
+            "end": 6.94,
+            "count": 8,
+            "reason": "First-look overview of the whole clip: establish main action phases and where the bottle/hand are in the frame across time."
+          }
+        },
+        {
+          "event_index": 33,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 2,
+            "reason": "Phase 1 detail: check the initial standing posture, arm/hand motion and whether any bottle is visible/held before the bottle appears large in the foreground.",
+            "start": 0
+          }
+        },
+        {
+          "event_index": 35,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 2.6,
+            "reason": "Phase 2 detail: track the moment the bottle first enters the near-field / appears as a blurred shape and whether it is airborne or held.",
+            "start": 1.6
+          }
+        },
+        {
+          "event_index": 40,
+          "name": "observer_guide",
+          "arguments": {
+            "capability": "original_access.localized_crop"
+          }
+        },
+        {
+          "event_index": 42,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 4.4,
+            "reason": "Track how the large bottle enters the near foreground between 2.8s and 4.4s: is it carried by the hand, thrown, falling or already resting?",
+            "start": 2.8
+          }
+        },
+        {
+          "event_index": 49,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "views": [
+              {
+                "evidence_id": "ev-78ec009666c3",
+                "native_xywh": [
+                  240,
+                  50,
+                  200,
+                  200
+                ],
+                "label": "1.438s upper: bottle near his shoulder/face"
+              },
+              {
+                "evidence_id": "ev-78ec009666c3",
+                "native_xywh": [
+                  240,
+                  220,
+                  200,
+                  205
+                ],
+                "label": "1.438s lower: his right forearm/hand"
+              },
+              {
+                "evidence_id": "ev-3baff58cb75e",
+                "native_xywh": [
+                  240,
+                  120,
+                  200,
+                  305
+                ],
+                "label": "1.605s arm/hand region"
+              },
+              {
+                "evidence_id": "ev-68d962a50162",
+                "native_xywh": [
+                  240,
+                  120,
+                  200,
+                  305
+                ],
+                "label": "1.738s arm/hand region"
+              },
+              {
+                "evidence_id": "ev-46c43aa0402f",
+                "native_xywh": [
+                  240,
+                  120,
+                  200,
+                  305
+                ],
+                "label": "1.872s arm/hand region"
+              },
+              {
+                "evidence_id": "ev-29238b6e9b6b",
+                "native_xywh": [
+                  240,
+                  120,
+                  200,
+                  305
+                ],
+                "label": "2.038s arm/hand region"
+              }
+            ],
+            "reason": "Zoom the right-hand/bottle area from 1.44s to 2.04s to decide whether the bottle is still gripped by the hand, when it leaves the hand, and how the hand moves.",
+            "scale": 2.5
+          }
+        },
+        {
+          "event_index": 54,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-78ec009666c3",
+            "native_xywh": [
+              230,
+              20,
+              240,
+              280
+            ],
+            "reason": "See the whole object above his right hand at 1.438s and decide grip vs release (are fingers wrapped around it or open below it?).",
+            "scale": 3
+          }
+        },
+        {
+          "event_index": 56,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 3.4,
+            "reason": "Dense sampling of the bottle re-entering the near field from the top edge: check tilt/tumble and whether it is already falling close to the lens.",
+            "start": 2.65
+          }
+        },
+        {
+          "event_index": 61,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-38cfe801bfb3",
+            "native_xywh": [
+              0,
+              360,
+              658,
+              120
+            ],
+            "reason": "Check the bottom edge of the final frame: is the bottle base/floor or supporting surface visible, or is the base cut off by the letterbox?",
+            "scale": 2
+          }
+        },
+        {
+          "event_index": 63,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-9e1e377092addd2dc7db5e641243f45453aebf26c58b233a616a522b0c7e0b3c",
+            "native_xywh": [
+              320,
+              270,
+              180,
+              160
+            ],
+            "reason": "Determine the bottle's orientation at 3.306s (neck up or base up) while it is still motion-blurred during the landing phase.",
+            "scale": 4
+          }
+        },
+        {
+          "event_index": 65,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-38cfe801bfb3",
+            "native_xywh": [
+              280,
+              220,
+              220,
+              130
+            ],
+            "reason": "Inspect the final-state bottle top (neck/cap shape and tilt) to verify the upright orientation at action end.",
+            "scale": 3
+          }
+        },
+        {
+          "event_index": 70,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Check whether the background (mantel/flower vase) shifts between 3.94s and 6.91s, i.e. whether the camera itself moved or was knocked during the landing, which affects any bottle-position measurement.",
+            "scale": 3,
+            "views": [
+              {
+                "evidence_id": "ev-0e211d379970",
+                "label": "3.940s mantel ref",
+                "native_xywh": [
+                  545,
+                  175,
+                  113,
+                  130
+                ]
+              },
+              {
+                "evidence_id": "ev-7844ab11f7a9",
+                "label": "4.174s mantel ref",
+                "native_xywh": [
+                  545,
+                  175,
+                  113,
+                  130
+                ]
+              },
+              {
+                "evidence_id": "ev-13987a0e2119",
+                "label": "4.374s mantel ref",
+                "native_xywh": [
+                  545,
+                  175,
+                  113,
+                  130
+                ]
+              },
+              {
+                "evidence_id": "ev-6bac19edb22a",
+                "label": "4.975s mantel ref",
+                "native_xywh": [
+                  545,
+                  175,
+                  113,
+                  130
+                ]
+              },
+              {
+                "evidence_id": "ev-e5daa6996697",
+                "label": "5.942s mantel ref",
+                "native_xywh": [
+                  545,
+                  175,
+                  113,
+                  130
+                ]
+              },
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s mantel ref",
+                "native_xywh": [
+                  545,
+                  175,
+                  113,
+                  130
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 72,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Establish the start state: does the person already hold the bottle at his right side before raising it (0.30s to 1.14s)?",
+            "scale": 4,
+            "views": [
+              {
+                "evidence_id": "ev-e18c442231f3",
+                "label": "0.303s right hand",
+                "native_xywh": [
+                  250,
+                  280,
+                  130,
+                  145
+                ]
+              },
+              {
+                "evidence_id": "ev-696ed2c56fa9",
+                "label": "0.570s right hand",
+                "native_xywh": [
+                  250,
+                  280,
+                  130,
+                  145
+                ]
+              },
+              {
+                "evidence_id": "ev-5cf819dfdb65",
+                "label": "0.871s right hand",
+                "native_xywh": [
+                  250,
+                  280,
+                  130,
+                  145
+                ]
+              },
+              {
+                "evidence_id": "ev-74e21be1cac4",
+                "label": "1.137s right hand",
+                "native_xywh": [
+                  250,
+                  280,
+                  130,
+                  145
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 77,
+          "name": "catalog_search",
+          "arguments": {
+            "dimension": "D4",
+            "page_size": 12
+          }
+        },
+        {
+          "event_index": 79,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 6.94,
+            "reason": "Final phase check: does the bottle stay upright and essentially stationary from 4.2s to the last frame, and does the person's hand remain clear of it?",
+            "start": 4.2
+          }
+        },
+        {
+          "event_index": 81,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-38cfe801bfb3",
+            "native_xywh": [
+              245,
+              165,
+              275,
+              260
+            ],
+            "reason": "Wide view of the whole final-state bottle to read its full silhouette: neck/cap up, label position, and where the base is cut by the frame edge.",
+            "scale": 2.5
+          }
+        },
+        {
+          "event_index": 86,
+          "name": "source_resample",
+          "arguments": {
+            "count": 7,
+            "end": 3.62,
+            "reason": "Catch the bottle's orientation frame-by-frame as it settles (3.30-3.62s): is it rotating/tilted just before it becomes sharp and upright?",
+            "start": 3.3
+          }
+        },
+        {
+          "event_index": 88,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Measure whether the static background (chandelier and mantel) sits at the same place in the first and last frames, to test camera drift and warn about using pixel coordinates as an absolute ruler.",
+            "scale": 3,
+            "views": [
+              {
+                "evidence_id": "ev-1e5faf12fc66",
+                "label": "0.003s chandelier",
+                "native_xywh": [
+                  0,
+                  220,
+                  150,
+                  170
+                ]
+              },
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s chandelier",
+                "native_xywh": [
+                  0,
+                  220,
+                  150,
+                  170
+                ]
+              },
+              {
+                "evidence_id": "ev-1e5faf12fc66",
+                "label": "0.003s mantel",
+                "native_xywh": [
+                  560,
+                  175,
+                  98,
+                  130
+                ]
+              },
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s mantel",
+                "native_xywh": [
+                  560,
+                  175,
+                  98,
+                  130
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 90,
+          "name": "evidence_crop",
+          "arguments": {
+            "evidence_id": "ev-68e94fe776a1",
+            "native_xywh": [
+              300,
+              55,
+              190,
+              130
+            ],
+            "reason": "Confirm that at 2.873s the descending bottle is cut off by the top visible edge (i.e. part of it is out of frame).",
+            "scale": 4
+          }
+        },
+        {
+          "event_index": 95,
+          "name": "source_resample",
+          "arguments": {
+            "count": 7,
+            "end": 1.65,
+            "reason": "Pin down the release instant: frames around 1.42-1.65s to see whether the raised hand still holds the bottle or has opened and left it.",
+            "start": 1.42
+          }
+        },
+        {
+          "event_index": 100,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Check the same top-centre patch across the clip: is the dark object there only after the raise (i.e. the bottle rising out of the top edge), and is that patch otherwise just bright wall?",
+            "scale": 6,
+            "views": [
+              {
+                "evidence_id": "ev-e18c442231f3",
+                "label": "0.303s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-5cf819dfdb65",
+                "label": "0.871s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-74e21be1cac4",
+                "label": "1.137s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-78ec009666c3",
+                "label": "1.438s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-0f3eae9f6b75",
+                "label": "1.471s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-d41a2b69f580",
+                "label": "1.538s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-e61cc303a4b1",
+                "label": "1.571s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              },
+              {
+                "evidence_id": "ev-3baff58cb75e",
+                "label": "1.605s top patch",
+                "native_xywh": [
+                  280,
+                  55,
+                  120,
+                  95
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 105,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Check the bottle neck/upper body at a fixed ROI across the final 2.7 s to see whether it keeps still and upright or slowly tilts/settles after landing.",
+            "scale": 4,
+            "views": [
+              {
+                "evidence_id": "ev-108a5460550f",
+                "label": "4.207s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              },
+              {
+                "evidence_id": "ev-24016f280a26",
+                "label": "4.608s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              },
+              {
+                "evidence_id": "ev-22e2cb385cf5",
+                "label": "5.375s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              },
+              {
+                "evidence_id": "ev-f576da6d1ee8",
+                "label": "5.775s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              },
+              {
+                "evidence_id": "ev-86d0fe16301e",
+                "label": "6.142s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              },
+              {
+                "evidence_id": "ev-596081c29f79",
+                "label": "6.543s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              },
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s neck",
+                "native_xywh": [
+                  320,
+                  230,
+                  160,
+                  110
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 107,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Check the person's right hand against the bottle's left silhouette edge in the final seconds: is any finger wrapped on or overlapping in front of the bottle?",
+            "scale": 4,
+            "views": [
+              {
+                "evidence_id": "ev-108a5460550f",
+                "label": "4.207s hand vs bottle",
+                "native_xywh": [
+                  255,
+                  320,
+                  140,
+                  105
+                ]
+              },
+              {
+                "evidence_id": "ev-22e2cb385cf5",
+                "label": "5.375s hand vs bottle",
+                "native_xywh": [
+                  255,
+                  320,
+                  140,
+                  105
+                ]
+              },
+              {
+                "evidence_id": "ev-596081c29f79",
+                "label": "6.543s hand vs bottle",
+                "native_xywh": [
+                  255,
+                  320,
+                  140,
+                  105
+                ]
+              },
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s hand vs bottle",
+                "native_xywh": [
+                  255,
+                  320,
+                  140,
+                  105
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 112,
+          "name": "source_resample",
+          "arguments": {
+            "count": 5,
+            "end": 0.6,
+            "reason": "Document the pick-up phase: how the right hand goes from empty at 0.30s to gripping the bottle by ~0.57s.",
+            "start": 0.36
+          }
+        },
+        {
+          "event_index": 117,
+          "name": "observation_coverage",
+          "arguments": {
+            "zoom": "summary"
+          }
+        },
+        {
+          "event_index": 119,
+          "name": "evidence_list",
+          "arguments": {}
+        },
+        {
+          "event_index": 124,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 4.24,
+            "reason": "Dense look at 3.94-4.24s to characterise the final settle: does the bottle's silhouette change smoothly (still descending/approaching) or discontinuously (impact/bounce), and is the person's hand involved?",
+            "start": 3.94
+          }
+        },
+        {
+          "event_index": 129,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Compare the bottle at the same ROI across 3.94-4.21s to see its descent-to-rest: size change, verticality/tilt, and whether it stops abruptly (impact) or drifts to rest.",
+            "scale": 2,
+            "views": [
+              {
+                "evidence_id": "ev-0e211d379970",
+                "label": "3.940s bottle",
+                "native_xywh": [
+                  260,
+                  140,
+                  240,
+                  285
+                ]
+              },
+              {
+                "evidence_id": "ev-609422702d10",
+                "label": "4.040s bottle",
+                "native_xywh": [
+                  260,
+                  140,
+                  240,
+                  285
+                ]
+              },
+              {
+                "evidence_id": "ev-ffbb22849baa",
+                "label": "4.074s bottle",
+                "native_xywh": [
+                  260,
+                  140,
+                  240,
+                  285
+                ]
+              },
+              {
+                "evidence_id": "ev-8846b82acb59",
+                "label": "4.140s bottle",
+                "native_xywh": [
+                  260,
+                  140,
+                  240,
+                  285
+                ]
+              },
+              {
+                "evidence_id": "ev-108a5460550f",
+                "label": "4.207s bottle",
+                "native_xywh": [
+                  260,
+                  140,
+                  240,
+                  285
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 134,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Determine when the bottle first re-enters the picture: compare the same chest/top region at 2.672, 2.772, 2.806 and 2.873 to see if the white vertical smear is a moving bottle or a lighting artefact.",
+            "scale": 3,
+            "views": [
+              {
+                "evidence_id": "ev-55ba0f0bf2c8",
+                "label": "2.672s chest/top",
+                "native_xywh": [
+                  300,
+                  55,
+                  180,
+                  260
+                ]
+              },
+              {
+                "evidence_id": "ev-45e09388c560",
+                "label": "2.772s chest/top",
+                "native_xywh": [
+                  300,
+                  55,
+                  180,
+                  260
+                ]
+              },
+              {
+                "evidence_id": "ev-f5cd05ffa3b4",
+                "label": "2.806s chest/top",
+                "native_xywh": [
+                  300,
+                  55,
+                  180,
+                  260
+                ]
+              },
+              {
+                "evidence_id": "ev-68e94fe776a1",
+                "label": "2.873s chest/top",
+                "native_xywh": [
+                  300,
+                  55,
+                  180,
+                  260
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "event_index": 139,
+          "name": "evidence_view_pack",
+          "arguments": {
+            "reason": "Final frame check of both of the person's hands: are they visible, empty, and clearly beside the bottle rather than gripping it?",
+            "scale": 4,
+            "views": [
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s right hand",
+                "native_xywh": [
+                  255,
+                  300,
+                  130,
+                  125
+                ]
+              },
+              {
+                "evidence_id": "ev-38cfe801bfb3",
+                "label": "6.910s left hand",
+                "native_xywh": [
+                  515,
+                  300,
+                  143,
+                  125
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "run_id": "T09_real_bottle_flip__B__R3",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "B",
+      "round": 3,
+      "product_label": "VisuReach CP04 (condition B: + structured evidence state)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1",
+      "started_at": "2026-12-11T21:23:07+08:00",
+      "finished_at": "2026-12-11T21:27:00+08:00",
+      "state": "completed",
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "route": {
+        "provider": "deepseek-account",
+        "model": "deepseek-flash",
+        "reasoningEffort": "max",
+        "maxTokens": 32768
+      },
+      "route_verified": true,
+      "prompt_sha256": "3a05da3c0efe48021462dbbb6d68e8c6882e14483505c9cc2cdb094363d06276",
+      "prompt_bytes": 4043,
+      "wall_seconds": 232.891,
+      "rtf": 33.703,
+      "model_wait_seconds": 227.047,
+      "tool_execution_seconds": 4.125,
+      "first_image_delivery_latency_s": 7.391,
+      "usage": {
+        "inputTokens": 42241,
+        "cacheReadTokens": 452480,
+        "cacheWriteTokens": 0,
+        "outputTokens": 39901,
+        "totalTokens": 534622
+      },
+      "peak_proxy_usd": 0.06326838,
+      "peak_proxy_cny": 0.474513,
+      "tool_calls": 16,
+      "tool_errors": 0,
+      "image_attachment_count": 67,
+      "unique_image_attachments": 67,
+      "duplicate_image_attachments": 0,
+      "journal_lines": 98,
+      "journal_torn_bytes": 0,
+      "in_flight_llm_on_close": false,
+      "resources": {
+        "cpu_user_seconds": 16.281,
+        "cpu_system_seconds": 2.578,
+        "cpu_total_seconds": 18.859,
+        "peak_rss_mb": 448.008,
+        "observed_process_count": 18,
+        "sample_count": 892,
+        "persistent_data_bytes": 11374763,
+        "rebuildable_cache_bytes": 11310946,
+        "cache_bytes": 11310946,
+        "watch_data_bytes": 0
+      },
+      "answer_sha256": "41bb35efdd15b42a83c23e1580491e12685b133bc7598cbc440610e219128aa0",
+      "answer_bytes": 7233,
+      "public_intermediate_count": 1,
+      "tool_breakdown": {},
+      "calls": [
+        {
+          "event_index": 14,
+          "name": "video_open",
+          "arguments": {
+            "path": "<LOCAL_WORKSPACE>",
+            "analysis": "source"
+          }
+        },
+        {
+          "event_index": 19,
+          "name": "observation_goal",
+          "arguments": {
+            "goal": "观察该 6.94 秒实拍视频中主要动作的展开顺序、动作结束时物体的可见最终状态，并给出可复核的手部与物体位置/朝向关系；明确哪些出画阶段、底部接触或物理原因无法从原片确认。"
+          }
+        },
+        {
+          "event_index": 24,
+          "name": "catalog_search",
+          "arguments": {
+            "mode": "overview",
+            "page_size": 30
+          }
+        },
+        {
+          "event_index": 29,
+          "name": "delivery_request",
+          "arguments": {
+            "frame_ids": [
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:0:3:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:14:470:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:29:971:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:43:1438:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:57:1905:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:71:2372:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:86:2873:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:100:3340:1/1000"
+            ],
+            "reason": "先观察动作开始至中段：确认手持物体的初始位置、投掷/翻转起始姿态与身体/手部动作。"
+          }
+        },
+        {
+          "event_index": 34,
+          "name": "delivery_request",
+          "arguments": {
+            "frame_ids": [
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:114:3807:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:128:4274:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:143:4774:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:157:5242:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:171:5709:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:186:6209:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:193:6443:1/1000",
+              "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789:207:6910:1/1000"
+            ],
+            "reason": "继续观察中后段至结尾：确认瓶子抛出、腾空、下落与最终可见状态，以及双手是否接住。"
+          }
+        },
+        {
+          "event_index": 39,
+          "name": "source_resample",
+          "arguments": {
+            "start": 0.55,
+            "end": 3.55,
+            "count": 13,
+            "reason": "动作起始到瓶子重新清晰落地之间跨度过大，需要较密的原片帧确认抛掷、手部离开和瓶子上升/落下的顺序。",
+            "page_size": 8
+          }
+        },
+        {
+          "event_index": 44,
+          "name": "source_resample",
+          "arguments": {
+            "cursor": 8,
+            "end": 3.55,
+            "page_size": 8,
+            "reason": "继续看同一密集采样的后半页，补足瓶子离开手后下降至前景停止的路径。",
+            "start": 0.55
+          }
+        },
+        {
+          "event_index": 49,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 3.55,
+            "page_size": 8,
+            "reason": "补看 2.4–3.55 秒瓶子从头顶下落并进入前景的过程，确认其运动方向与停止位置。",
+            "start": 2.4
+          }
+        },
+        {
+          "event_index": 54,
+          "name": "source_resample",
+          "arguments": {
+            "count": 9,
+            "end": 1.95,
+            "page_size": 9,
+            "reason": "细看瓶子被举到面部/头顶并离开手的过程，确认瓶口瓶底朝向及释放时刻。",
+            "start": 1.0
+          }
+        },
+        {
+          "event_index": 59,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 0.9,
+            "page_size": 8,
+            "reason": "确认开头瓶子最初是否已在手中、从画面何处进入，避免把首次看清的时刻误当成出现时刻。",
+            "start": 0.05
+          }
+        },
+        {
+          "event_index": 64,
+          "name": "source_resample",
+          "arguments": {
+            "count": 10,
+            "end": 4.6,
+            "page_size": 10,
+            "reason": "确认瓶子从下降到画面稳定直立的确切时段，区分仍在移动与已静止的帧。",
+            "start": 3.3
+          }
+        },
+        {
+          "event_index": 69,
+          "name": "source_resample",
+          "arguments": {
+            "cursor": 8,
+            "end": 4.6,
+            "page_size": 8,
+            "reason": "补看 4.3–4.6 秒页尾，判断瓶子是否已停止向镜头靠近。",
+            "start": 3.3
+          }
+        },
+        {
+          "event_index": 74,
+          "name": "source_resample",
+          "arguments": {
+            "count": 8,
+            "end": 5.5,
+            "page_size": 8,
+            "reason": "继续核查 4.3–5.5 秒瓶子的屏幕尺寸/位置是否继续变化，以确定最终静止起点。",
+            "start": 4.3
+          }
+        },
+        {
+          "event_index": 79,
+          "name": "source_resample",
+          "arguments": {
+            "count": 6,
+            "end": 1.75,
+            "page_size": 6,
+            "reason": "用更密帧定位瓶子离开手/出画顶边的时刻，供最终时间线复核。",
+            "start": 1.55
+          }
+        },
+        {
+          "event_index": 84,
+          "name": "evidence_list",
+          "arguments": {}
+        },
+        {
+          "event_index": 89,
+          "name": "observation_coverage",
+          "arguments": {
+            "zoom": "summary"
           }
         }
       ]

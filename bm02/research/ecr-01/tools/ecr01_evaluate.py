@@ -54,6 +54,30 @@ REVIEW = {
         "F09.3": (True, "States the bottle is upright and settled from ~3.4 s to the last frame at 6.91 s, with "
                          "the base always below the lower frame edge."),
     },
+    "T09_real_bottle_flip__A__R2": {
+        "F09.1": (True, "Gives 0.003-0.203 s with no bottle visible, then 0.470-0.770 s with the bottle appearing "
+                         "near the lower edge, held at its upper part by the screen-left hand."),
+        "F09.2": (True, "Gives the lift 1.071-1.371 s, separation at 1.438 s, the empty interval 1.638-2.772 s, "
+                         "and re-entry from the top at 2.806 s with strong vertical blur."),
+        "F09.3": (True, "States the bottle is upright from ~3.54 s to the final frame at 6.910 s, cap up and label "
+                         "facing the camera, with the base never entering the frame."),
+    },
+    "T09_real_bottle_flip__A__R3": {
+        "F09.1": (True, "Gives the 0.003-0.403 s standing/empty baseline, then the 0.470-0.570 s pickup with the "
+                         "bottle appearing below the fist at hip height."),
+        "F09.2": (True, "Gives the release at 1.438-1.605 s with the bottle above the fingers, the ~1.2 s fully "
+                         "out-of-frame interval, and re-entry from the top with motion blur."),
+        "F09.3": (True, "States the bottle stands in the near foreground and remains still to the end, with the "
+                         "base and any support surface always below the visible frame edge."),
+    },
+    "T09_real_bottle_flip__B__R3": {
+        "F09.1": (True, "Gives the 0.003-0.17 s standing/empty baseline and the 0.30-0.87 s low hold with the "
+                         "bottle below the screen-left hand."),
+        "F09.2": (True, "Gives the lift to face height 1.10-1.47 s, disappearance ~1.54-1.64 s, the 1.638-2.739 s "
+                         "fully absent interval, and re-entry from the top at 2.873 s."),
+        "F09.3": (True, "States an identifiable upright bottle from 3.306 s, and that the base never enters the "
+                         "frame, so the support surface cannot be confirmed."),
+    },
 }
 
 FACTS = {

@@ -91,9 +91,9 @@ def main() -> None:
             1 for v in a_runs if v["observation_messages_with_proposition_rows"] > 0),
         "adopted": any(v["observation_messages_with_proposition_rows"] > 0 for v in b_runs),
         "verdict": (
-            "NOT ADOPTED: no B run emitted an incrementally maintained proposition table "
-            "during observation. One B run emitted no public text at all until its answer; "
-            "the other emitted progress prose and put a table only inside the final answer."),
+            "NOT ADOPTED (0/3): no B run emitted an incrementally maintained proposition table "
+            "during observation. Two runs emitted no public text at all until their answer; the "
+            "third emitted progress prose and put a table only inside the final answer."),
     }
 
     # Cognitive reuse proxies computed from observable behaviour only.
@@ -144,9 +144,10 @@ def main() -> None:
         "adoption": adoption,
         "cognitive_reuse_observable": reuse,
         "state_maintenance_cost": state_cost,
-        "limitation": ("Two completed B runs cannot establish whether the mechanism would work if "
-                       "adopted. The correct reading is that the intervention was not executed by "
-                       "the Agent, not that it was executed and failed."),
+        "limitation": ("Three completed B runs, all non-adopting, cannot establish whether the "
+                       "mechanism would work if adopted. The correct reading is that the "
+                       "intervention was not executed by the Agent, not that it was executed and "
+                       "failed. Adoption remains the binding constraint."),
     }
     (ROOT / "evaluation" / "COGNITIVE_REUSE.json").write_text(
         json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False) + "\n",

@@ -1,10 +1,10 @@
 {
   "study": "ECR-01",
   "title": "Structured evidence state and cognitive reuse",
-  "state": "stopped_incomplete",
+  "state": "study_executed_mechanism_not_adopted",
   "classification": "INCONCLUSIVE",
   "classification_rule": "Protocol §11: prompt-adoption failure, insufficient sample, and a measurement condition limit all map to INCONCLUSIVE.",
-  "stop_reason": "ACCOUNT_QUOTA (provider 402 Insufficient Balance) after 3 of 6 planned runs. Formal observation stopped under the cost-authorisation rule; no paid capacity was used to continue.",
+  "stop_reason": "All six planned runs completed naturally after the quota was restored. The four earlier truncated attempts are preserved as invalidated. The binding limitation is not sample size but adoption: 0 of 3 B runs maintained the evidence state.",
   "is_bm02_official_benchmark": false,
   "modifies_bm02_frozen_scores": false,
   "counts_toward_63_run_preview": false,
@@ -12,17 +12,17 @@
     "text": "A maintained, incrementally updated structured evidence table lets the Agent avoid re-organising all prior observations after each new piece of evidence, reducing repeated confirmation and reasoning burden.",
     "status": "not tested",
     "why_not_tested": [
-      "The B-group instruction was not adopted: 0 of 2 completed B runs maintained a proposition table during observation.",
-      "Sample is 1 A run and 2 B runs against a planned 3 and 3."
+      "The B-group instruction was not adopted: 0 of 3 completed B runs maintained a proposition table during observation.",
+      "Two of the three B runs emitted no public observation text at all, and the same happened in 1 of 3 A runs, so the absence is a model-behaviour property rather than resistance to the instruction."
     ]
   },
   "completion": {
     "planned_runs": 6,
-    "completed_runs": 3,
-    "invalidated_attempts": 3,
+    "completed_runs": 6,
+    "invalidated_attempts": 4,
     "completed_by_condition": {
-      "A": 1,
-      "B": 2
+      "A": 3,
+      "B": 3
     },
     "planned_by_condition": {
       "A": 3,
@@ -30,9 +30,8 @@
     },
     "invalidated_attribution": {
       "external_service_interruption": 3,
-      "provider_code": "ACCOUNT_QUOTA",
-      "provider_status": 402,
-      "note": "A/R2 was interrupted after 12 tool calls and 39 delivered images but produced no final answer, so it is retained as an invalid attempt and excluded from every metric."
+      "model_failure": 1,
+      "detail": "three runs interrupted by provider 402 ACCOUNT_QUOTA before the quota was restored; A/R2 later also failed once with MALFORMED_RESPONSE (tool input invalid JSON). All four attempts preserved under invalidated_runs/ and excluded from every metric."
     }
   },
   "condition_enforcement": {
@@ -49,13 +48,14 @@
   },
   "adoption": {
     "adopted": false,
-    "b_completed": 2,
+    "b_completed": 3,
     "b_runs_with_in_observation_table": 0,
     "b_runs_with_in_observation_status_vocabulary": 0,
+    "a_runs_with_no_public_observation_text": 1,
     "observations": [
-      "B/R1 emitted 14 empty assistant messages and one final answer: zero public observation state.",
+      "B/R1 and B/R3 emitted no public observation text at all, only a final answer.",
       "B/R2 emitted 14 progress sentences with no proposition rows and no frozen status vocabulary; its only numbered table is inside the final answer.",
-      "The instruction was understood but located in the answer format rather than in working memory."
+      "A/R2 also emitted no public observation text, so sparse intermediate text is not specific to condition B."
     ]
   },
   "understanding": {
@@ -68,67 +68,80 @@
     "frozen": true,
     "results": {
       "T09_real_bottle_flip__A__R1": 1.0,
+      "T09_real_bottle_flip__A__R2": 1.0,
+      "T09_real_bottle_flip__A__R3": 1.0,
       "T09_real_bottle_flip__B__R1": 1.0,
-      "T09_real_bottle_flip__B__R2": 1.0
+      "T09_real_bottle_flip__B__R2": 1.0,
+      "T09_real_bottle_flip__B__R3": 1.0
     },
-    "note": "All three completed runs are 3/3 and all declare the two structural blind spots. Claims marked supported inside a B-group table earn nothing by themselves."
+    "note": "All six completed runs are 3/3 and all six declare the two structural blind spots. Independent check: no run claims to have seen bottom contact and no run asserts a rotation count."
   },
   "measurements": {
     "wall_median_s": {
-      "A": 244.032,
-      "B": 334.953
+      "A": 246.859,
+      "B": 256.234
     },
     "model_wait_median_s": {
       "A": 228.111,
-      "B": 317.874
+      "B": 243.733
     },
     "output_tokens_median": {
       "A": 45200,
-      "B": 65549.0
+      "B": 44583
     },
     "input_tokens_median": {
-      "A": 86656,
-      "B": 62628
+      "A": 83598,
+      "B": 52125
     },
-    "proxy_cny_total": {
-      "A": 0.641445,
-      "B": 1.521356
+    "cache_read_median": {
+      "A": 1091584,
+      "B": 513664
     },
+    "tool_calls_median": {
+      "A": 27,
+      "B": 20
+    },
+    "proxy_cny_effective_runs": {
+      "A": 2.052975,
+      "B": 1.995869
+    },
+    "proxy_cny_invalidated_attempts": 0.195809,
+    "proxy_cny_total_all_attempts": 4.244653,
     "reasoning_tokens": "unavailable",
     "reasoning_tokens_note": "provider did not report reasoning tokens separately; no inference from public answer length",
-    "time_closure_error_s": {
-      "A/R1": 0.0,
-      "B/R1": 0.0,
-      "B/R2": 0.0
-    },
+    "time_closure_error_s": "0.000 for all six",
     "model_wait_share_of_wall": {
-      "A/R1": 0.9348,
-      "B/R1": 0.9513,
-      "B/R2": 0.9477
+      "A__R1": 0.9348,
+      "B__R1": 0.9513,
+      "B__R2": 0.9477,
+      "A__R2": 0.8933,
+      "A__R3": 0.948,
+      "B__R3": 0.9749
     }
   },
   "screening": {
     "criteria_frozen_before_runs": true,
+    "amended": false,
     "results": [
       {
         "criterion": "B keeps 3/3 full support with zero semantic errors",
         "passed": true,
-        "value": "2/2 runs at 3/3"
+        "value": "3/3 runs at 3/3"
       },
       {
         "criterion": "model wait median drops >= 20%",
         "passed": false,
-        "value": "+39.4% (increase)"
+        "value": "+6.8% (increase)"
       },
       {
         "criterion": "end-to-end median drops >= 15%",
         "passed": false,
-        "value": "+37.3% (increase)"
+        "value": "+3.8% (increase)"
       },
       {
         "criterion": "proxy cost does not increase",
-        "passed": false,
-        "value": "0.641 -> 1.521 CNY (+137%)"
+        "passed": true,
+        "value": "2.0530 -> 1.9959 CNY (-2.8%)"
       },
       {
         "criterion": "no obvious evidence/autonomy/reliability regression",
@@ -136,42 +149,25 @@
         "value": "none observed"
       }
     ],
-    "interpretation": "Three thresholds were missed, but this does not license a NEGATIVE_RESULT: the mechanism never ran, the sample is 3 of 6, and the A arm has a single usable point. The higher B wall clock and cost are attributable to the longer prompt, not to table maintenance."
+    "interpretation": "Three of five thresholds met and two missed, but the thresholds presume an implemented intervention. With adoption at 0/3 they measure the effect of a 3377-byte longer prompt, not of table maintenance. They must not be read as a near-success or as a mild cost."
   },
   "state_maintenance_cost": {
     "applicable": false,
     "state_updates": 0,
     "state_text_bytes_cumulative": 0,
     "initial_propositions": null,
-    "note": "Fields are null rather than zero where the event never occurred; zero would falsely imply the cost was measured and found small."
+    "note": "fields are null rather than zero where the event never occurred"
   },
   "c_group": {
     "implemented": false,
     "executed": false,
-    "trigger_conditions": [
-      "B shows a plausible benefit",
-      "prompt mechanism reveals a specific context-accumulation limit"
-    ],
     "trigger_met": false,
-    "recommendation": "Do not proceed to C on the strength of this round. The observed failure is an adoption failure, not a mechanism or context-limit finding."
+    "recommendation": "Do not proceed to C on the strength of this round. The failure is adoption, not a demonstrated context-accumulation limit; B input tokens were lower than A."
   },
   "evidence_integrity": {
-    "citation_resolution": {
-      "T09_real_bottle_flip__A__R1": {
-        "cited": 43,
-        "unresolved": 0
-      },
-      "T09_real_bottle_flip__B__R1": {
-        "cited": 9,
-        "unresolved": 0
-      },
-      "T09_real_bottle_flip__B__R2": {
-        "cited": 29,
-        "unresolved": 0
-      }
-    },
     "no_fabricated_ev_ids": true,
-    "answer_prose_published": false
+    "answer_prose_published": false,
+    "ground_truth_checks": "no run claims observed bottom contact; no run asserts a rotation count"
   },
   "model_route": {
     "provider": "deepseek-account",
@@ -187,16 +183,16 @@
     "note": "provider invoice not obtained; must not be reported as zero"
   },
   "recommendations_for_next_round": [
-    "Treat prompt adoption as a pre-flight gate, not a post-hoc judgement: if no B run emits state in a pilot, the intervention has not been applied.",
-    "To test the mechanism, force state emission structurally (host-injected per-step reminder, or a required answer reference to state IDs), and re-freeze the screening thresholds unchanged.",
-    "Do not move to an external-state tool until adoption is demonstrated with the prompt-only form, unless the study is explicitly redesigned around adoption.",
-    "Increase the A arm before drawing any timing comparison: one usable A run cannot support a median."
+    "Make adoption a pre-run gate with an explicit rubric (e.g. at least one numbered proposition row with a status before the final answer).",
+    "To test the mechanism, force state emission structurally: host-injected reminder per step, or require the answer to reference state IDs.",
+    "Keep the frozen thresholds and prompt unchanged when re-running; change only the adoption mechanism.",
+    "Note that sparse intermediate text also occurs in the A condition, so adoption measurement must distinguish 'no state emitted' from 'no text emitted at all'."
   ],
   "limitations": [
     "Single reviewer; not an independent double review.",
-    "n = 1 A and 2 B; no between-condition comparison is descriptive, let alone statistical.",
+    "n = 3 per condition; within-condition wall clock spans 129 s (A) and 181 s (B), so median comparison is neither stable nor statistical.",
+    "Four of ten attempts were interrupted (three quota, one malformed model response); effective runs are retries. Retries preserved the prompt and thresholds, but a systematic difference between first attempts and retries cannot be excluded.",
     "One real clip of 6.91 s and one frozen task.",
-    "Prompt adoption was assessed after the runs, not asserted before them.",
-    "No intermediate understanding values were reconstructed: B emitted no scorable claim set mid-run, and A's intermediate text is progress prose. Back-filling would violate §10."
+    "Adoption was assessed after the runs, not asserted before them."
   ]
 }
