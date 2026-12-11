@@ -7,11 +7,7 @@ import re
 import sys
 from tempfile import TemporaryDirectory
 
-PUBLIC = {
-    "M03": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
-    "M04": "7d051baac850663a6dadbdb4d30cb3ce1d0ce1c71498e23da8854ba8eae9f035",
-    "M05": "ed70378370061851906b8f4040b25470489888ebecfb8a60a98ba0b4affa6988",
-}
+M03 = "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2"
 
 
 def normalize(value, root, media, evid):
@@ -29,7 +25,6 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     for name in ("work","plugin","media","out"):
         parser.add_argument("--"+name,required=True,type=lambda s:Path(s).resolve())
-    parser.add_argument("--fixture",required=True,choices=(*PUBLIC,"generated"))
     args=parser.parse_args()
     sys.path[:0]=[str(args.work/"inputs/bm01/research/isi-02/tools"),
                   str(Path(__file__).resolve().parents[1]/"VR-ENG-001")]
@@ -37,13 +32,12 @@ def main():
     from source_check import check_native_pixels
     prior=telemetry.prior
     sha=hashlib.sha256(args.media.read_bytes()).hexdigest()
-    if args.fixture in PUBLIC:
-        assert sha==PUBLIC[args.fixture]
+    assert sha==M03
     config={"evidenweftPath":str(args.work/"ew-baseline"),"prediloomPath":str(args.work/"pl"),
             "isi02FeatureStorage":"zlib","isi02LazyTriggerRasters":True,"unobservedAxis":True}
     query={"goal":"Locate measured conflicts and preserve unknowns.", "dimensions":["D5"],"page_size":24}
     evidence={}
-    result={"fixture":args.fixture,"media_sha256":sha,"steps":{}}
+    result={"fixture":"M03","media_sha256":sha,"steps":{}}
     with TemporaryDirectory(prefix="vr007-fixture-") as temp:
         root=Path(temp)
         with prior.product(args.plugin/"video_observer_offline060/mcp_stdio.js",args.work/".venv/bin/python",
