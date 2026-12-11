@@ -1,0 +1,287 @@
+{
+  "run_id": "T12_m01_open_observation__C__R3",
+  "source_sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1",
+  "MCP_initialize_wall_s": 0.07085747599194292,
+  "traced": true,
+  "injected_batch_failure": false,
+  "rows": [
+    {
+      "event": 14,
+      "name": "video_open",
+      "arguments_sha256": "171dae68d840a845bfbc52a7f7ca87ca2dbe091e8a4262cd6073d795514d09c0",
+      "error": false,
+      "wall_s": 1.30736,
+      "cpu_s": 1.93,
+      "peak_tree_rss_bytes": 157511680,
+      "rss_samples": 24,
+      "response_sha256": "bf6c0eba0f3f054d708347c2cd112318527e7b7fb088d305576ada638e5a7cc7",
+      "normalized_response": "Video bound: 24s, 1280x720, 600 exact source frames available. Visual measurements are uncomputed. Clock pool has from 600 sampled at all real source PTS. Times are source PTS seconds (time_base 1/1000). Created a new binding.\nVisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": [
+        {
+          "program": "python",
+          "elapsed_ns": 368114826,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "injected_failure": false
+        },
+        {
+          "program": "python",
+          "elapsed_ns": 917476247,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "injected_failure": false
+        }
+      ]
+    },
+    {
+      "event": 19,
+      "name": "observation_goal",
+      "arguments_sha256": "981615e437909bada286f4b3ef3a5817d61456ab39de0e7596a80ba05091f590",
+      "error": false,
+      "wall_s": 0.00313,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 40579072,
+      "rss_samples": 2,
+      "response_sha256": "80321f2844c80b1ae98b201f2e7c752dc30b5a7f8ad622d8c639c8267dc2b613",
+      "normalized_response": "Goal: Open-ended observation of the entire 24 s static-board video: identify all major information modules / status-indicator units from pixels, read their core content, determine which stay invariant and which change over which time intervals, and explicitly mark system/physical unknowns that cannot be confirmed from imagery.\nOpened observation task task-mxirar5u-9ap0. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 21,
+      "name": "catalog_search",
+      "arguments_sha256": "706f3320666f2cd211170ded4e2f52f71d98a6e4069b02be5250b2614ec34275",
+      "error": false,
+      "wall_s": 0.00235,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 40972288,
+      "rss_samples": 2,
+      "response_sha256": "6e615646128260c79d5db49a69444f13772313d0af0ab63cc28e22737eb69663",
+      "normalized_response": "600 frame(s) in 0-24s.\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:0:0:1/1000 | 0s pts=0 source_frame=0 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:32:1280:1/1000 | 1.28s pts=1280 source_frame=32 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:63:2520:1/1000 | 2.52s pts=2520 source_frame=63 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:95:3800:1/1000 | 3.8s pts=3800 source_frame=95 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:126:5040:1/1000 | 5.04s pts=5040 source_frame=126 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:158:6320:1/1000 | 6.32s pts=6320 source_frame=158 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:189:7560:1/1000 | 7.56s pts=7560 source_frame=189 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:221:8840:1/1000 | 8.84s pts=8840 source_frame=221 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:252:10080:1/1000 | 10.08s pts=10080 source_frame=252 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:284:11360:1/1000 | 11.36s pts=11360 source_frame=284 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:315:12600:1/1000 | 12.6s pts=12600 source_frame=315 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:347:13880:1/1000 | 13.88s pts=13880 source_frame=347 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:378:15120:1/1000 | 15.12s pts=15120 source_frame=378 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:410:16400:1/1000 | 16.4s pts=16400 source_frame=410 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:441:17640:1/1000 | 17.64s pts=17640 source_frame=441 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:473:18920:1/1000 | 18.92s pts=18920 source_frame=473 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:504:20160:1/1000 | 20.16s pts=20160 source_frame=504 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:536:21440:1/1000 | 21.44s pts=21440 source_frame=536 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:567:22680:1/1000 | 22.68s pts=22680 source_frame=567 | visual nomination uncomputed\n35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1:599:23960:1/1000 | 23.96s pts=23960 source_frame=599 | visual nomination uncomputed\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1\"} Visual coverage: \"uncomputed\". Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 26,
+      "name": "delivery_request",
+      "arguments_sha256": "5e225eb978002fc09c0bc787edd96d68548f06c3de9bf454e073d0ac596c5ff5",
+      "error": false,
+      "wall_s": 2.13222,
+      "cpu_s": 3.26,
+      "peak_tree_rss_bytes": 122146816,
+      "rss_samples": 40,
+      "response_sha256": "e88f40767cc30b190aafebf22bcdb489cc923add04637f5ea7acb85ab68a2858",
+      "normalized_response": "Delivered 8 original frame(s) at native 1280x720 from source 35bfdcd557c7e1ab.\n1. 0s pts=0 time_base=1/1000 source_frame=0 1280x720 png_sha256=92347558d31fc319 evidence_id=ev-da66db6fea47 (off-index: sampled but never nominated)\n2. 3.8s pts=3800 time_base=1/1000 source_frame=95 1280x720 png_sha256=ad5a01814c66459f evidence_id=ev-ddf7340da568 (off-index: sampled but never nominated)\n3. 7.56s pts=7560 time_base=1/1000 source_frame=189 1280x720 png_sha256=6112cbb3102a31e0 evidence_id=ev-466414bdcac1 (off-index: sampled but never nominated)\n4. 8.84s pts=8840 time_base=1/1000 source_frame=221 1280x720 png_sha256=d5403be6f14f4c3d evidence_id=ev-c2e1b970f503 (off-index: sampled but never nominated)\n5. 10.08s pts=10080 time_base=1/1000 source_frame=252 1280x720 png_sha256=a3e1213025e9fc65 evidence_id=ev-ec462f98bac3 (off-index: sampled but never nominated)\n6. 12.6s pts=12600 time_base=1/1000 source_frame=315 1280x720 png_sha256=a3788bf564df5335 evidence_id=ev-d6792e0fed76 (off-index: sampled but never nominated)\n7. 16.4s pts=16400 time_base=1/1000 source_frame=410 1280x720 png_sha256=86df2cd9a7cb5d40 evidence_id=ev-d3ec7cdf75ef (off-index: sampled but never nominated)\n8. 23.96s pts=23960 time_base=1/1000 source_frame=599 1280x720 png_sha256=d13bc3d7cc2bc05e evidence_id=ev-101397175651 (off-index: sampled but never nominated)\nObservable need: First full-video pass: identify the board layout, all visible information modules/status units, and apparent changes across the 24 s span.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "images_sha256": [
+        "e83bf7d301914eef20e6e2f1be7a0e98360cec4d8778d348b23f8884e5990848",
+        "dac3e8359f14b42f86114de9592f27c3539c46be88ec4761039d7882a286c189",
+        "97f491371e0ecf38dfe17890e0cea9a0109bb9b4d10769432f382fcb828c6a7d",
+        "ad839106f2370e0e56ecffdd2747b378f3c33f07278d929c78020daf15bf1339",
+        "e52e789aee1903ef9df37c53a5435eb49d32c65421873564eff79699aa75e49f",
+        "65d2f1a41c682f2b527f3c38c56e85d65aec1442307877b4e14df8e8cd3a4c57",
+        "c180666889e2e5317fa78c7a768ca978a1e67518f61be1b4dad8267a6c8248cf",
+        "22ec16fbce72641a2e42c4b25a5114e732c332931d3fdd6aa28b9565a254f2d0"
+      ],
+      "image_bytes": [
+        141510,
+        142334,
+        142374,
+        141782,
+        131759,
+        133621,
+        133595,
+        133319
+      ],
+      "child_spawns": [
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 114715727,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            0
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 161340292,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            95
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 241527900,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            189
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 232917454,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            221
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 245569189,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            252
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 294881106,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            315
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 367636125,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            410
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 435115664,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            599
+          ],
+          "injected_failure": false
+        }
+      ]
+    }
+  ],
+  "verified_originals": [
+    {
+      "event": 26,
+      "frames": [
+        {
+          "source_frame": 0,
+          "pts": 0,
+          "time_base": "1/1000",
+          "png_sha256": "92347558d31fc319c96ff0ca71a994e6bfce5dbdc3579d6fae9e0f3ed52e3eef",
+          "attachment_sha256": "e83bf7d301914eef20e6e2f1be7a0e98360cec4d8778d348b23f8884e5990848",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "0352f08d896ecaa9a7c28a8c7f02273f05b3bbe545995bb8df11843747b93a01"
+        },
+        {
+          "source_frame": 95,
+          "pts": 3800,
+          "time_base": "1/1000",
+          "png_sha256": "ad5a01814c66459f0a615e2e0f53c672cf91ff19b4586137541e498e4abf606a",
+          "attachment_sha256": "dac3e8359f14b42f86114de9592f27c3539c46be88ec4761039d7882a286c189",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "dea0ab11e850a8ce7b4671450fb06fde5e339398ddb88fd5bfefd60402521864"
+        },
+        {
+          "source_frame": 189,
+          "pts": 7560,
+          "time_base": "1/1000",
+          "png_sha256": "6112cbb3102a31e09b2e286a2a1a669a8207d28b0fa215c4d2c58d6a8bf5b54c",
+          "attachment_sha256": "97f491371e0ecf38dfe17890e0cea9a0109bb9b4d10769432f382fcb828c6a7d",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "78fcc6358a0c988dd263a5272ef82d00d9450ab3e421e2c0039e1b7b65aeb721"
+        },
+        {
+          "source_frame": 221,
+          "pts": 8840,
+          "time_base": "1/1000",
+          "png_sha256": "d5403be6f14f4c3dbfe5249454ebc0cefcf2aafee400ee57c21a899487ffa228",
+          "attachment_sha256": "ad839106f2370e0e56ecffdd2747b378f3c33f07278d929c78020daf15bf1339",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "daa15b731709e7712d104fc0380affacaa7897e572832176ca02c5b4a91ce2e2"
+        },
+        {
+          "source_frame": 252,
+          "pts": 10080,
+          "time_base": "1/1000",
+          "png_sha256": "a3e1213025e9fc655084e96151fe9cfb73b2360dbbeaa241cdb91c4be5930512",
+          "attachment_sha256": "e52e789aee1903ef9df37c53a5435eb49d32c65421873564eff79699aa75e49f",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "2d28f225e6f5a3a24871145484a4ee0b3e129d5cc9143d201750f500aacc599d"
+        },
+        {
+          "source_frame": 315,
+          "pts": 12600,
+          "time_base": "1/1000",
+          "png_sha256": "a3788bf564df53350688484682118e579c6c3d79a07178b1e52ae575f26a8589",
+          "attachment_sha256": "65d2f1a41c682f2b527f3c38c56e85d65aec1442307877b4e14df8e8cd3a4c57",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "c12906940ae8c25483c7743893a9686f59c7020780ade72d20f67100909db16e"
+        },
+        {
+          "source_frame": 410,
+          "pts": 16400,
+          "time_base": "1/1000",
+          "png_sha256": "86df2cd9a7cb5d40c017d8dda955f626fbabff6b68f81dd5b5e798204d3c7aef",
+          "attachment_sha256": "c180666889e2e5317fa78c7a768ca978a1e67518f61be1b4dad8267a6c8248cf",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "2b0c56fc4f5047bb6d47169bb485ae17ba9c61a50820d49b638287b419ce9d0f"
+        },
+        {
+          "source_frame": 599,
+          "pts": 23960,
+          "time_base": "1/1000",
+          "png_sha256": "d13bc3d7cc2bc05e67e646439ecd2b1dfb058781fe7b025769331be133fffc3c",
+          "attachment_sha256": "22ec16fbce72641a2e42c4b25a5114e732c332931d3fdd6aa28b9565a254f2d0",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "22348ab4e0f77c77b3bc00e0a8e62ec51da199766c9a8c9ec77b3e2f74ce529e"
+        }
+      ]
+    }
+  ],
+  "first_delivery": 26,
+  "first_usable_and_verified_share_single_tool_result": true,
+  "cache": {
+    "other": {
+      "bytes": 186958,
+      "files": 11
+    },
+    "native": {
+      "bytes": 1100462,
+      "files": 8
+    }
+  },
+  "product_revision": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe"
+}

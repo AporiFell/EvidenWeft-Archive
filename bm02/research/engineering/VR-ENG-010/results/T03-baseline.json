@@ -1,0 +1,344 @@
+{
+  "run_id": "T03_micro_transient__C__R2",
+  "source_sha256": "715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999",
+  "MCP_initialize_wall_s": 0.07041192999167833,
+  "traced": true,
+  "injected_batch_failure": false,
+  "rows": [
+    {
+      "event": 14,
+      "name": "video_open",
+      "arguments_sha256": "0167163cc4a9ebf7e1ce305182a82933577b879715f75c3ce16886c00963edee",
+      "error": false,
+      "wall_s": 1.53287,
+      "cpu_s": 2.06,
+      "peak_tree_rss_bytes": 159248384,
+      "rss_samples": 28,
+      "response_sha256": "45de2836306e484288155562dcbd82d5fc40ca3ba0f7c6495e199f92309d9926",
+      "normalized_response": "Video bound: 30s, 1280x720, 750 exact source frames available. Visual measurements are uncomputed. Clock pool has from 750 sampled at all real source PTS. Times are source PTS seconds (time_base 1/1000). Created a new binding.\nVisuReach capability tree: (1) overview: bind video, goal & coverage; (2) multidimensional_evidence: query coarse catalog, wave & D1-D6; (3) spatial_relation_evidence: Figure 1/2, pair/ROI comparison, relations & evolution; (4) scope_refinement: brackets, recheck & AMR time/space refinement; (5) original_access: direct PTS originals, resampling & crops; (6) observation_ledger: receipts, verification, revisions & audit. Call observer_guide({capability:\"<id>\"}) to expand a branch, observer_guide({tool:\"<name>\"}) for one tool, or observer_guide({dimension:\"D1\"..\"D6\"}) for nomination rules.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": [
+        {
+          "program": "python",
+          "elapsed_ns": 302507999,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "injected_failure": false
+        },
+        {
+          "program": "python",
+          "elapsed_ns": 1202833369,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "injected_failure": false
+        }
+      ]
+    },
+    {
+      "event": 16,
+      "name": "observation_goal",
+      "arguments_sha256": "1527c87ef71481265d5000c46bb7f823fc2df65deae7d4ea08a7ee55c2333008",
+      "error": false,
+      "wall_s": 0.00346,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 42926080,
+      "rss_samples": 2,
+      "response_sha256": "ef44c85794b97a281dfa11a42c83a8001ae91edd4a73c642935042c14459faa6",
+      "normalized_response": "Goal: 核查画面左侧控制面板上的两个小型状态徽章 S-03 与 S-04 在全片中各是否发生过瞬态变化（若有：可验证时段、形状、文字内容；若无：明确否定），并区分右侧大尺度运动干扰。\nOpened observation task task-mxird827-k688. The next image delivery in this task is now allowed.\nA goal constrains what to verify; it does not license any claim the frames do not show. Recording another goal opens a further task; frames already watched stay counted.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 21,
+      "name": "catalog_search",
+      "arguments_sha256": "0ce0758078a91bbbf45ac3c6f520d8e16e15c9d2d18543003e723fa6bc829ade",
+      "error": false,
+      "wall_s": 0.00758,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 44331008,
+      "rss_samples": 2,
+      "response_sha256": "584bb44aa51e55cfeddcff374e37b0f44c178d79dbf154a28a821c63a88e693b",
+      "normalized_response": "750 frame(s) in 0-30s.\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:0:0:1/1000 | 0s pts=0 source_frame=0 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:68:2720:1/1000 | 2.72s pts=2720 source_frame=68 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:136:5440:1/1000 | 5.44s pts=5440 source_frame=136 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:204:8160:1/1000 | 8.16s pts=8160 source_frame=204 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:272:10880:1/1000 | 10.88s pts=10880 source_frame=272 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:340:13600:1/1000 | 13.6s pts=13600 source_frame=340 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:409:16360:1/1000 | 16.36s pts=16360 source_frame=409 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:477:19080:1/1000 | 19.08s pts=19080 source_frame=477 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:545:21800:1/1000 | 21.8s pts=21800 source_frame=545 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:613:24520:1/1000 | 24.52s pts=24520 source_frame=613 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:681:27240:1/1000 | 27.24s pts=27240 source_frame=681 | visual nomination uncomputed\n715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:749:29960:1/1000 | 29.96s pts=29960 source_frame=749 | visual nomination uncomputed\n{\"status\":\"current_source\",\"catalogue_source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\"} Visual coverage: \"uncomputed\". Metadata only. Nomination dimensions and roles are local image measurements, not object identities, events or causes.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 26,
+      "name": "delivery_request",
+      "arguments_sha256": "44b806ca2800d057e15dd10188a0cc36161cac97e3fa4833f5debb0fc0e14991",
+      "error": false,
+      "wall_s": 1.17842,
+      "cpu_s": 1.93,
+      "peak_tree_rss_bytes": 124047360,
+      "rss_samples": 22,
+      "response_sha256": "4ac37ba873245b02f137d2c33482e248733af65b86579705fbb581033b4cd6de",
+      "normalized_response": "Delivered 3 original frame(s) at native 1280x720 from source 715ea3af6764c319.\n1. 0s pts=0 time_base=1/1000 source_frame=0 1280x720 png_sha256=01e7718f59bc81f2 evidence_id=ev-5b11b4562b62 (off-index: sampled but never nominated)\n2. 13.6s pts=13600 time_base=1/1000 source_frame=340 1280x720 png_sha256=01390bebe391d1ec evidence_id=ev-93b0bef9c76d (off-index: sampled but never nominated)\n3. 29.96s pts=29960 time_base=1/1000 source_frame=749 1280x720 png_sha256=a59544f6dc21c07d evidence_id=ev-c4d089939d61 (off-index: sampled but never nominated)\nObservable need: First look at the control panel (left) and badges S-03/S-04 plus right-side motion at start, middle, end.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "images_sha256": [
+        "4874cd54950c27ccba8a270c910948b658537d81ff3ca9c8fa68040fc37fb44c",
+        "b9511892163a07b23d43dc058c401823b418575072e7be03da8497e7cc6abed1",
+        "8cceeefafd96a7f6d4674637ae7696c37ed37b7649d70dfe6c33b84505898989"
+      ],
+      "image_bytes": [
+        75553,
+        100810,
+        99781
+      ],
+      "child_spawns": [
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 109971328,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            0
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 359921935,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            340
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 669886863,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            749
+          ],
+          "injected_failure": false
+        }
+      ]
+    },
+    {
+      "event": 31,
+      "name": "observation_query",
+      "arguments_sha256": "54b93a08f0b63764760a3cb9f046ff14ca9b88d1837bcb00bc09650ba7667d5c",
+      "error": false,
+      "wall_s": 5.10906,
+      "cpu_s": 6.5,
+      "peak_tree_rss_bytes": 444944384,
+      "rss_samples": 93,
+      "response_sha256": "e8ec06b40fcce72a381e9072a011c94c0da27d6086d0a4c97a3996029442350d",
+      "normalized_response": "{\"status\":\"completed\",\"query_understanding\":{\"goal\":\"检测左侧控制面板两个徽章 S-03 与 S-04 区域是否出现局部瞬态变化（颜色、形状、文字）\",\"intent\":\"change_screen\",\"not_restricted_to_enum\":true,\"mapped_dimensions\":[\"D2\"],\"mapped_relations\":[],\"dimension_selection\":\"inferred\",\"relation_selection\":\"inferred\",\"requested_dimensions\":[\"D2\"],\"requested_relations\":[]},\"computed_scope\":{\"bounds_pts\":[0,30000],\"range_seconds\":[0,29.96],\"requested_seconds\":[0,30],\"output_pts_status\":\"source_pts_present\",\"output_pts_count\":750,\"measurements\":{\"dimensions\":{\"D2\":{\"status\":\"computed\",\"spatial_domain\":\"local\",\"actual_region_native_xywh\":[0,0,688,720],\"actual_region_analysis_xywh\":[0,0,172,180]}},\"relations\":{}},\"output_roi_native_xywh\":[60,80,500,560],\"roi_native_xywh\":[60,80,500,560],\"actual_computed_region_native_xywh\":[0,0,688,720],\"actual_computed_region_analysis_xywh\":[0,0,172,180],\"support_neighborhood_px\":32,\"global_shared_context\":[\"full_frame_phase_registration\",\"global_area_denominator\",\"global_sharpness_quality\"],\"ranking_scope\":\"roi_local\",\"parity_with_global_filtered\":false,\"lookup_only\":false,\"demand_cache_hit\":false,\"demand_coverage\":{\"catalogue\":{\"status\":\"computed\",\"outside_output\":\"uncomputed\",\"capabilities\":[\"D2\"],\"ranking_scope\":\"roi_local\",\"parity_with_global_filtered\":false,\"roi_native_xywh\":[60,80,500,560],\"roi_analysis_bounds\":[15,20,140,160],\"actual_computed_region_analysis_xywh\":[0,0,172,180],\"actual_computed_region_native_xywh\":[0,0,688,720],\"support_neighborhood_px\":32,\"closure_expansions\":0,\"global_shared_context\":[\"full_frame_phase_registration\",\"global_area_denominator\",\"global_sharpness_quality\"],\"outside_roi\":\"uncomputed\",\"roi_local_note\":\"roi_local evaluates guarded ROI with global registration and global area denominator; candidates inside ROI are not suppressed by stronger changes outside ROI and are NOT strictly subset-equivalent to global_filtered.\",\"requested_pts\":[0,30000],\"evaluated_source_count\":750,\"support_address_count\":750,\"support_bounds_pts\":[0,29960],\"computation\":{\"dimension_windows_reused\":0,\"raster_emitted_by_decoder\":750,\"registration_pairs_computed\":749,\"dimension_windows_computed\":1}}},\"analysis_status\":\"uncomputed\",\"request_receipt_count\":1,\"computed_dimensions\":[\"D2\"],\"full_frame_computed_dimensions\":[],\"roi_scoped_computations\":[{\"dimensions\":[\"D2\"],\"roi_native_xywh\":[60,80,500,560],\"actual_computed_region_native_xywh\":[0,0,688,720],\"ranking_scope\":\"roi_local\"}],\"uncomputed_dimensions\":[\"D1\",\"D3\",\"D4\",\"D5\",\"D6\"],\"computed_relations\":[],\"uncomputed_relations\":[\"E\",\"R0\",\"R1\",\"R3\",\"R4\",\"spatial\"]},\"uncomputed_scope\":{\"uncomputed_dimensions\":[\"D1\",\"D3\",\"D4\",\"D5\",\"D6\"],\"uncomputed_relations\":[\"E\",\"R0\",\"R1\",\"R3\",\"R4\",\"spatial\"],\"outside_roi_note\":\"Scoped spatial measurements use a guarded ROI and may require global support. Consult per-measurement regions for known extents.\",\"outside_window_note\":\"Query bounded to PTS [0, 30000]; earlier/later intervals untouched unless previously computed.\"},\"candidates\":{\"status\":\"candidates\",\"order\":\"earliest\",\"total_matching\":71,\"known_pts_excluded_count\":0,\"outside_roi_filtered_count\":0,\"items\":[{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:24:960:1/1000\",\"pts\":960,\"seconds\":0.96,\"source_frame\":24,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[29,106,15,2]],\"regions_native_xywh\":[[116,424,60,8]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":960,\"time_base\":\"1/1000\",\"comparison_pts\":[1000],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:24:960:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:25:1000:1/1000:phase_motion\"],\"amr_bounds_pts\":[960,1000]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:25:1000:1/1000\",\"pts\":1000,\"seconds\":1,\"source_frame\":25,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[29,105,15,2]],\"regions_native_xywh\":[[116,420,60,8]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":1000,\"time_base\":\"1/1000\",\"comparison_pts\":[960],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:24:960:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:25:1000:1/1000:phase_motion\"],\"amr_bounds_pts\":[960,1000]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:40:1600:1/1000\",\"pts\":1600,\"seconds\":1.6,\"source_frame\":40,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[30,27,11,5]],\"regions_native_xywh\":[[120,108,44,20]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":1600,\"time_base\":\"1/1000\",\"comparison_pts\":[1640],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:40:1600:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:41:1640:1/1000:phase_motion\"],\"amr_bounds_pts\":[1600,1640]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:41:1640:1/1000\",\"pts\":1640,\"seconds\":1.64,\"source_frame\":41,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,26,7,6],[22,27,11,6]],\"regions_native_xywh\":[[152,104,28,24],[88,108,44,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":1640,\"time_base\":\"1/1000\",\"comparison_pts\":[1600,1680],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:40:1600:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:41:1640:1/1000:phase_motion\",\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:41:1640:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:42:1680:1/1000:phase_motion\"],\"amr_bounds_pts\":[1600,1680]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:42:1680:1/1000\",\"pts\":1680,\"seconds\":1.68,\"source_frame\":42,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[33,26,12,6]],\"regions_native_xywh\":[[132,104,48,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":1680,\"time_base\":\"1/1000\",\"comparison_pts\":[1640],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:41:1640:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:42:1680:1/1000:phase_motion\"],\"amr_bounds_pts\":[1640,1680]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:57:2280:1/1000\",\"pts\":2280,\"seconds\":2.28,\"source_frame\":57,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,27,7,6]],\"regions_native_xywh\":[[152,108,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":2280,\"time_base\":\"1/1000\",\"comparison_pts\":[2320],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:57:2280:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:58:2320:1/1000:phase_motion\"],\"amr_bounds_pts\":[2280,2320]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:73:2920:1/1000\",\"pts\":2920,\"seconds\":2.92,\"source_frame\":73,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,27,7,6]],\"regions_native_xywh\":[[152,108,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":2920,\"time_base\":\"1/1000\",\"comparison_pts\":[2960],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:73:2920:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:74:2960:1/1000:phase_motion\"],\"amr_bounds_pts\":[2920,2960]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:90:3600:1/1000\",\"pts\":3600,\"seconds\":3.6,\"source_frame\":90,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[33,27,8,5]],\"regions_native_xywh\":[[132,108,32,20]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":3600,\"time_base\":\"1/1000\",\"comparison_pts\":[3640],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:90:3600:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:91:3640:1/1000:phase_motion\"],\"amr_bounds_pts\":[3600,3640]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:91:3640:1/1000\",\"pts\":3640,\"seconds\":3.64,\"source_frame\":91,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,26,7,6],[30,27,11,5]],\"regions_native_xywh\":[[152,104,28,24],[120,108,44,20]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":3640,\"time_base\":\"1/1000\",\"comparison_pts\":[3600,3680],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:90:3600:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:91:3640:1/1000:phase_motion\",\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:91:3640:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:92:3680:1/1000:phase_motion\"],\"amr_bounds_pts\":[3600,3680]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:92:3680:1/1000\",\"pts\":3680,\"seconds\":3.68,\"source_frame\":92,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,26,7,6]],\"regions_native_xywh\":[[152,104,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":3680,\"time_base\":\"1/1000\",\"comparison_pts\":[3640],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:91:3640:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:92:3680:1/1000:phase_motion\"],\"amr_bounds_pts\":[3640,3680]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:106:4240:1/1000\",\"pts\":4240,\"seconds\":4.24,\"source_frame\":106,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,27,7,6]],\"regions_native_xywh\":[[152,108,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":4240,\"time_base\":\"1/1000\",\"comparison_pts\":[4280],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:106:4240:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:107:4280:1/1000:phase_motion\"],\"amr_bounds_pts\":[4240,4280]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:108:4320:1/1000\",\"pts\":4320,\"seconds\":4.32,\"source_frame\":108,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,27,7,6]],\"regions_native_xywh\":[[152,108,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":4320,\"time_base\":\"1/1000\",\"comparison_pts\":[4360],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:108:4320:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:109:4360:1/1000:phase_motion\"],\"amr_bounds_pts\":[4320,4360]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:122:4880:1/1000\",\"pts\":4880,\"seconds\":4.88,\"source_frame\":122,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,27,7,6]],\"regions_native_xywh\":[[152,108,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":4880,\"time_base\":\"1/1000\",\"comparison_pts\":[4920],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:122:4880:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:123:4920:1/1000:phase_motion\"],\"amr_bounds_pts\":[4880,4920]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:123:4920:1/1000\",\"pts\":4920,\"seconds\":4.92,\"source_frame\":123,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[53,26,8,6]],\"regions_native_xywh\":[[212,104,32,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":4920,\"time_base\":\"1/1000\",\"comparison_pts\":[4880],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:122:4880:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:123:4920:1/1000:phase_motion\"],\"amr_bounds_pts\":[4880,4920]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:140:5600:1/1000\",\"pts\":5600,\"seconds\":5.6,\"source_frame\":140,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[30,27,11,5]],\"regions_native_xywh\":[[120,108,44,20]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":5600,\"time_base\":\"1/1000\",\"comparison_pts\":[5640],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:140:5600:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:141:5640:1/1000:phase_motion\"],\"amr_bounds_pts\":[5600,5640]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:141:5640:1/1000\",\"pts\":5640,\"seconds\":5.64,\"source_frame\":141,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,26,7,6]],\"regions_native_xywh\":[[152,104,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":5640,\"time_base\":\"1/1000\",\"comparison_pts\":[5600],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:140:5600:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:141:5640:1/1000:phase_motion\"],\"amr_bounds_pts\":[5600,5640]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:155:6200:1/1000\",\"pts\":6200,\"seconds\":6.2,\"source_frame\":155,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[23,27,11,6]],\"regions_native_xywh\":[[92,108,44,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":6200,\"time_base\":\"1/1000\",\"comparison_pts\":[6240],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:155:6200:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:156:6240:1/1000:phase_motion\"],\"amr_bounds_pts\":[6200,6240]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:156:6240:1/1000\",\"pts\":6240,\"seconds\":6.24,\"source_frame\":156,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[33,26,14,6]],\"regions_native_xywh\":[[132,104,56,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":6240,\"time_base\":\"1/1000\",\"comparison_pts\":[6200],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:155:6200:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:156:6240:1/1000:phase_motion\"],\"amr_bounds_pts\":[6200,6240]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:171:6840:1/1000\",\"pts\":6840,\"seconds\":6.84,\"source_frame\":171,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[38,27,7,6]],\"regions_native_xywh\":[[152,108,28,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":6840,\"time_base\":\"1/1000\",\"comparison_pts\":[6880],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:171:6840:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:172:6880:1/1000:phase_motion\"],\"amr_bounds_pts\":[6840,6880]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:172:6880:1/1000\",\"pts\":6880,\"seconds\":6.88,\"source_frame\":172,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[53,26,8,6]],\"regions_native_xywh\":[[212,104,32,24]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":6880,\"time_base\":\"1/1000\",\"comparison_pts\":[6840],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:171:6840:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:172:6880:1/1000:phase_motion\"],\"amr_bounds_pts\":[6840,6880]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:187:7480:1/1000\",\"pts\":7480,\"seconds\":7.48,\"source_frame\":187,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[53,27,8,5]],\"regions_native_xywh\":[[212,108,32,20]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":7480,\"time_base\":\"1/1000\",\"comparison_pts\":[7520],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:187:7480:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:188:7520:1/1000:phase_motion\"],\"amr_bounds_pts\":[7480,7520]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:188:7520:1/1000\",\"pts\":7520,\"seconds\":7.52,\"source_frame\":188,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[50,62,9,9]],\"regions_native_xywh\":[[200,248,36,36]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":7520,\"time_base\":\"1/1000\",\"comparison_pts\":[7480],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:187:7480:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:188:7520:1/1000:phase_motion\"],\"amr_bounds_pts\":[7480,7520]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:204:8160:1/1000\",\"pts\":8160,\"seconds\":8.16,\"source_frame\":204,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[29,106,15,2]],\"regions_native_xywh\":[[116,424,60,8]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":8160,\"time_base\":\"1/1000\",\"comparison_pts\":[8200],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:204:8160:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:205:8200:1/1000:phase_motion\"],\"amr_bounds_pts\":[8160,8200]},\"original\":{\"status\":\"not_delivered\"}},{\"frame_id\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:205:8200:1/1000\",\"pts\":8200,\"seconds\":8.2,\"source_frame\":205,\"dimensions\":[\"D2\"],\"regions_analysis_xywh\":[[29,105,15,2]],\"regions_native_xywh\":[[116,420,60,8]],\"source_address\":{\"source_sha256\":\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999\",\"pts\":8200,\"time_base\":\"1/1000\",\"comparison_pts\":[8160],\"evidence_roots\":[\"715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:204:8160:1/1000|715ea3af6764c31928ad7e93d9560023a9f81100ae8330389714b6a75e55f999:205:8200:1/1000:phase_motion\"],\"amr_bounds_pts\":[8160,8200]},\"original\":{\"status\":\"not_delivered\"}}]},\"delivered_in_window\":{\"count\":3,\"items\":[{\"evidence_id\":\"ev-5b11b4562b62\",\"pts\":0,\"seconds\":0,\"source_frame\":0},{\"evidence_id\":\"ev-93b0bef9c76d\",\"pts\":13600,\"seconds\":13.6,\"source_frame\":340},{\"evidence_id\":\"ev-c4d089939d61\",\"pts\":29960,\"seconds\":29.96,\"source_frame\":749}]},\"further_investigation\":[{\"tool\":\"delivery_request\",\"status\":\"active_in_session\"},{\"tool\":\"source_resample\",\"status\":\"active_in_session\"},{\"tool\":\"evidence_view_pack\",\"status\":\"active_in_session\"},{\"tool\":\"evidence_crop\",\"status\":\"active_in_session\"},{\"tool\":\"visual_compare\",\"status\":\"active_in_session\"},{\"tool\":\"compare_object_views\",\"status\":\"active_in_session\"},{\"tool\":\"relation_figure2\",\"status\":\"active_in_session\"},{\"tool\":\"amr_scope\",\"status\":\"active_in_session\"}],\"boundary_note\":\"Zero images delivered. Empty or uncomputed results in requested capabilities/bounds NEVER mean non-existence; inspect any legal original PTS directly via delivery_request or source_resample, or use any advanced tool above.\"}",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": [
+        {
+          "program": "python",
+          "elapsed_ns": 5081765313,
+          "code": 0,
+          "signal": null,
+          "kind": "other",
+          "indices": [],
+          "injected_failure": false
+        }
+      ]
+    },
+    {
+      "event": 33,
+      "name": "observer_guide",
+      "arguments_sha256": "62da285e0b4a962b7127fdb8176c60ee5abdcaf6983f99e1c9e2ea31a277d57d",
+      "error": false,
+      "wall_s": 0.00172,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 55345152,
+      "rss_samples": 2,
+      "response_sha256": "3aa86123264af192e803635f0cebdcce254404b0a8f11442de774de6c9663b5b",
+      "normalized_response": "{\"id\":\"multidimensional_evidence\",\"parent_id\":null,\"level\":1,\"name\":\"多维视觉证据查询\",\"summary\":\"Navigate coarse frame addresses, discrete I/S wave cues, D1-D6 independent nomination channels, and optional CLIP/OCR/text clues.\",\"basis\":\"Coarse P2-24 nomination inventory (D1-D6), discrete I/S wave over catalogued frames, and optional local CLIP/OCR/subtitle/ASR workers.\",\"provides\":\"Source frame IDs, integer PTS, nomination roles, calculation roots, comparison endpoints, and optional text/semantic clues.\",\"preconditions\":\"Open video via video_open; optional external assets for semantic/OCR/ASR.\",\"limits\":\"Nominations and text clues are low-level measurements or ranked hints, never object identities, causes, or visual proof; zero images delivered.\",\"direct_access\":false,\"delivers_images\":false,\"kind\":\"mixed\",\"availability\":{\"status\":\"available\",\"available_children\":13,\"on_demand_children\":0,\"total_children\":13,\"registered_tools\":[\"catalog_search\",\"evidence_views\",\"reference_sample\",\"wave_query\",\"evidence_search\",\"observer_guide\",\"change_search\",\"semantic_search\",\"frame_ocr\",\"video_text_search\"],\"missing_tools\":[]},\"children\":[{\"id\":\"multidimensional_evidence.catalog\",\"name\":\"粗索引目录与地址筛选\",\"summary\":\"Search sampled and nominated frame IDs, integer PTS, and dimension tags in a source time range.\",\"tools\":[\"catalog_search\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.views\",\"name\":\"只读多视图索引与 CR-05 可选排序\",\"summary\":\"Project catalog and route records into read-only views (time, dimension, temporal_ranges, spatial, common_root, endpoints, evolution_orders, combined) with optional CR-05 ordering strategies.\",\"tools\":[\"evidence_views\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"research_candidate\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.reference_sample\",\"name\":\"变化峰值与静默参照分离抽样（CR-07）\",\"summary\":\"Optional CR-07 selector that picks peak positive change centers and nearby non-positive before/after reference PTS around them.\",\"tools\":[\"reference_sample\"],\"direct_access\":false,\"delivers_images\":false,\"kind\":\"research_candidate\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.wave\",\"name\":\"离散变化波形与盲区提示\",\"summary\":\"Find adjacent-catalogue rises, falls, plateaus, relation-signature changes, peaks, and unobserved gaps.\",\"tools\":[\"wave_query\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.nomination_detail\",\"name\":\"精确地址提名理由、根与对照查询\",\"summary\":\"Filter nominations by range, dimension, root, role, or ROI; or inspect full stored reasons, comparison PTS, and Stage 12/18 spatial supports at one exact PTS.\",\"tools\":[\"evidence_search\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"mixed\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.d1\",\"name\":\"D1 邻域对齐中值局部残差\",\"summary\":\"Localized residual component against a registered temporal median background (+/-4 samples, >=3 registrations, delta >= 0.115).\",\"tools\":[\"catalog_search\",\"evidence_search\",\"observer_guide\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.d2\",\"name\":\"D2 相邻采样双向配准残差\",\"summary\":\"Bidirectional aligned grayscale difference component between two adjacent sampled frames (local_state_comparison_earlier/later).\",\"tools\":[\"catalog_search\",\"evidence_search\",\"change_search\",\"observer_guide\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.d3\",\"name\":\"D3 残差组件邻近稳定边缘\",\"summary\":\"Residual component whose center lies within 28px of an external Canny edge (48/124) in the registered median.\",\"tools\":[\"catalog_search\",\"evidence_search\",\"change_search\",\"observer_guide\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.d4\",\"name\":\"D4 相邻帧相位相关平移\",\"summary\":\"Supported pairwise 2D image translation between adjacent accepted samples (registered_view_shift).\",\"tools\":[\"catalog_search\",\"evidence_search\",\"change_search\",\"observer_guide\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.d5\",\"name\":\"D5 可见间隔与未配准大幅变化\",\"summary\":\"Unresolved comparison leads: transient detection gap (<=1.3s) between two residual nominations, or unregistered raw MAD >= 0.065.\",\"tools\":[\"catalog_search\",\"evidence_search\",\"change_search\",\"observer_guide\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.d6\",\"name\":\"D6 分析窗口时间覆盖锚点\",\"summary\":\"Uniformly spaced rank anchors (up to 8 per analysis window including endpoints) ensuring temporal coverage.\",\"tools\":[\"catalog_search\",\"evidence_search\",\"observer_guide\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"},{\"id\":\"multidimensional_evidence.semantic_clip\",\"name\":\"局部 CLIP 语义相似度检索（可选）\",\"summary\":\"Score catalogued analysis regions against a text query using local CLIP ViT-B/32 ONNX assets.\",\"tools\":[\"semantic_search\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"conditional\",\"reason\":\"Tool registered, but optional config [semanticAssets] is not set (returns dependency_missing until configured).\"},{\"id\":\"multidimensional_evidence.text_tracks\",\"name\":\"画面文字 OCR 与字幕/语音文本线索（可选）\",\"summary\":\"Extract printed text at one exact PTS (OCR) or search embedded subtitle / local Whisper ASR tracks.\",\"tools\":[\"frame_ocr\",\"video_text_search\"],\"direct_access\":true,\"delivers_images\":false,\"kind\":\"formal\",\"status\":\"available\"}],\"related\":[{\"id\":\"spatial_relation_evidence.figure_graph\",\"relation\":\"promote_to_relations\",\"reason\":\"Inspect Figure 1/2 region & relation summaries at a catalogued PTS.\",\"name\":\"区域摘要与二维投影关系图（Figure 1/2）\",\"status\":\"available\"},{\"id\":\"original_access.direct_pts_delivery\",\"relation\":\"verify_originals\",\"reason\":\"Read native original frames at returned PTS.\",\"name\":\"精确原片按 PTS/帧号直取\",\"status\":\"available\"},{\"id\":\"scope_refinement.amr_tree_query\",\"relation\":\"refine_scope\",\"reason\":\"Check or subdivide time/space scopes around candidate intervals.\",\"name\":\"调查范围树与节点证明查询（AMR 查询）\",\"status\":\"available\"}],\"tools\":[],\"navigation_note\":\"Tree and related links are non-mandatory discovery aids; choose any available route or read originals directly.\"}",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": 40,
+      "name": "delivery_request",
+      "arguments_sha256": "0dc7cf40e595c231d706d6fedb46774064a65f53fc07a01379077c8b378070d9",
+      "error": false,
+      "wall_s": 0.61201,
+      "cpu_s": 0.91,
+      "peak_tree_rss_bytes": 130945024,
+      "rss_samples": 12,
+      "response_sha256": "2de98f913fcc434e9db67bcb2a4f958b8178b7385251aafac51ee59fe25dfc33",
+      "normalized_response": "Delivered 3 original frame(s) at native 1280x720 from source 715ea3af6764c319.\n1. 7.48s pts=7480 time_base=1/1000 source_frame=187 1280x720 png_sha256=7b7df5b699083678 evidence_id=ev-ecb577fa37de (off-index: sampled but never nominated)\n2. 7.52s pts=7520 time_base=1/1000 source_frame=188 1280x720 png_sha256=67a1056fad32e6e7 evidence_id=ev-1443adabb907 (off-index: sampled but never nominated)\n3. 0.96s pts=960 time_base=1/1000 source_frame=24 1280x720 png_sha256=21a458f9fc5af883 evidence_id=ev-e42ab04c3ae9 (off-index: sampled but never nominated)\nObservable need: Inspect D2 nominations at 7.48-7.52s (inside S-03 'OK' text area) and 0.96s (S-04 badge edge) to verify whether the badge content actually changes.\nThese are discrete samples; a gap between two frames is unobserved, not a transition.",
+      "images_sha256": [
+        "406bc335408b6e408b14f60efc22c94afb245d504c6546d335cb44c9e088d3ac",
+        "835e205ad3c15fbd7c9912c88e1d4f9f3a95c1930ee1274e5e5f5917a4272a64",
+        "a37e03c6299cdc8ddcdea2fe33e9778168920e0f3abbe09b2ea59389714629ee"
+      ],
+      "image_bytes": [
+        104061,
+        104379,
+        103354
+      ],
+      "child_spawns": [
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 245700039,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            187
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 216551190,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            188
+          ],
+          "injected_failure": false
+        },
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 116686716,
+          "code": 0,
+          "signal": null,
+          "kind": "native_single",
+          "indices": [
+            24
+          ],
+          "injected_failure": false
+        }
+      ]
+    },
+    {
+      "event": "strict-invalid-pts",
+      "name": "delivery_request",
+      "arguments_sha256": "35347e0e71ee1db0cada435da37c894f27d028d64e546590310c6f92df8790e6",
+      "error": true,
+      "wall_s": 0.00508,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 57081856,
+      "rss_samples": 2,
+      "response_sha256": "1bd91b672be050c0241a64f41ce5787e2cc7999cf589857a71790c30a9433597",
+      "normalized_response": "pts 1 is not a source frame of this video. nearest source candidate(s): {\"requested_pts\":1,\"equidistant_tie\":false,\"min_distance_ticks\":1,\"nearest_candidates\":[{\"pts\":0,\"seconds\":0,\"source_frame\":0,\"delta_ticks\":-1}],\"bilateral_candidates\":[{\"pts\":0,\"seconds\":0,\"source_frame\":0,\"delta_ticks\":-1},{\"pts\":40,\"seconds\":0.04,\"source_frame\":1,\"delta_ticks\":39}],\"available_snap_modes\":[\"nearest_before\",\"nearest_after\",\"nearest\"]}. Pass an exact candidate PTS or specify explicit snap_mode. Recovery: PTS are source ticks, not seconds. For a time interval use source_resample. For an example, call observer_guide with tool=delivery_request.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    },
+    {
+      "event": "verify-unknown",
+      "name": "observation_coverage",
+      "arguments_sha256": "834af9746ad4fdf0681c1c2b4736d5ffa5b1dc08593aad78ff73d6b364c1f933",
+      "error": false,
+      "wall_s": 0.00416,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 61145088,
+      "rss_samples": 2,
+      "response_sha256": "252724b3f9370caceab12a85c2d4e3f1dd9e43b0c9912c7def532cd5ece921d2",
+      "normalized_response": "0-30s: visual scan uncomputed, catalogue nominations uncomputed, this agent watched 6 (unique_pts=6, gaps=4, rois=0).\nCurrent purpose: 核查画面左侧控制面板上的两个小型状态徽章 S-03 与 S-04 在全片中各是否发生过瞬态变化（若有：可验证时段、形状、文字内容；若无：明确否定），并区分右侧大尺度运动干扰。\nComputed scope: dims=[D2], uncomputed=[D1,D3,D4,D5,D6].\nDelivered by delivery_request:6.\nCounts cover delivered originals in this range. Scoped visual coverage is reported by each calculation. No cumulative image limit is enforced and stopping remains solely the agent decision. Unwatched frames are unobserved, not empty.",
+      "images_sha256": [],
+      "image_bytes": [],
+      "child_spawns": []
+    }
+  ],
+  "verified_originals": [
+    {
+      "event": 26,
+      "frames": [
+        {
+          "source_frame": 0,
+          "pts": 0,
+          "time_base": "1/1000",
+          "png_sha256": "01e7718f59bc81f22881f8ceb55cf2a5c6e0d5c54373cbed8a7ec880426535d7",
+          "attachment_sha256": "4874cd54950c27ccba8a270c910948b658537d81ff3ca9c8fa68040fc37fb44c",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "c87eb09af807dfe73792464ebe027292ba6669b3d6114f3ae0b98b6f805665d0"
+        },
+        {
+          "source_frame": 340,
+          "pts": 13600,
+          "time_base": "1/1000",
+          "png_sha256": "01390bebe391d1ecfd4b4eae156edf8f2e2f21bcf5803ff76512d5c379349049",
+          "attachment_sha256": "b9511892163a07b23d43dc058c401823b418575072e7be03da8497e7cc6abed1",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "e8f4ca4e491aed0ed60093b9cf0762530bdc6e0ae7aa948fb01ffbfd94560ecb"
+        },
+        {
+          "source_frame": 749,
+          "pts": 29960,
+          "time_base": "1/1000",
+          "png_sha256": "a59544f6dc21c07dde1942de84d5ad24cbb9b5f7c43053ec32bccd4b1fc54b37",
+          "attachment_sha256": "8cceeefafd96a7f6d4674637ae7696c37ed37b7649d70dfe6c33b84505898989",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "05bad051f970fdb9d819f68e3ad8e9586665d1156d88cd7b644c12571fc51752"
+        }
+      ]
+    },
+    {
+      "event": 40,
+      "frames": [
+        {
+          "source_frame": 187,
+          "pts": 7480,
+          "time_base": "1/1000",
+          "png_sha256": "7b7df5b6990836781ab378914ac8c40b4962280fe7d705b0d137ac17e42226ba",
+          "attachment_sha256": "406bc335408b6e408b14f60efc22c94afb245d504c6546d335cb44c9e088d3ac",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "a8aa21462395f6c535812ccf3f4c75a666c2c00e3de00ccddc412b841bdad037"
+        },
+        {
+          "source_frame": 188,
+          "pts": 7520,
+          "time_base": "1/1000",
+          "png_sha256": "67a1056fad32e6e7b8a0aec431a25572af79e231faaee300099206b40ee5b26f",
+          "attachment_sha256": "835e205ad3c15fbd7c9912c88e1d4f9f3a95c1930ee1274e5e5f5917a4272a64",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "5302c277a97e7ce265cdd6cef085d1267a5d80561ee42cb4c254074975a0dd03"
+        },
+        {
+          "source_frame": 24,
+          "pts": 960,
+          "time_base": "1/1000",
+          "png_sha256": "21a458f9fc5af883f01530fff80d24f03047f30addbe7ffd59a232f1e63a3ef8",
+          "attachment_sha256": "a37e03c6299cdc8ddcdea2fe33e9778168920e0f3abbe09b2ea59389714629ee",
+          "presentation": "native_rgb_png",
+          "decoded_source_rgb_sha256": "68b13899dbcf98211b0579c406d738ac8bdb4094d8fb4096f85198639f413a0d"
+        }
+      ]
+    }
+  ],
+  "first_delivery": 26,
+  "first_usable_and_verified_share_single_tool_result": true,
+  "cache": {
+    "other": {
+      "bytes": 1170209,
+      "files": 17
+    },
+    "native": {
+      "bytes": 588064,
+      "files": 6
+    },
+    "nominations": {
+      "bytes": 69064,
+      "files": 1
+    },
+    "rasters": {
+      "bytes": 129611307,
+      "files": 2
+    }
+  },
+  "product_revision": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe"
+}
