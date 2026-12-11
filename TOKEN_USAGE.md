@@ -4,6 +4,8 @@ Post-publication supplementary analysis of the same 63 formal runs, pinned sourc
 
 基于原有 63 场正式实验的补充统计，未新增模型调用、评分或实验。四类互斥 Token 用量来自脱敏收据，逐场校验总量及冻结费用公式。Token 用量为 SDK 记录的全会话累计值，包含缓存读取及重复上下文，不是独立文本长度、实际账单或硬件算力。仅适合同一路由、相同统计定义下的描述性对比；不同模型的 tokenizer 和缓存计量不一定可比。
 
+**Metric policy / 指标口径：** Monetary proxy cost remains the primary economic metric; token usage and token-based frontiers are supplementary. [DeepSeek's peak/off-peak pricing](https://api-docs.deepseek.com/quick_start/pricing/) may affect actual charges; the original cost metric uses a common frozen rate and is relative reference only, not actual billing. 金额代理成本仍为主要经济指标，Token 为辅助指标。峰谷定价可能影响实际费用，冻结统一单价下的金额仅供相对比较参考。
+
 ## Aggregate usage / 总用量（21 runs per product）
 
 | Product | Input | Cache read | Cache write | Output | Total tokens | Non-cache-read tokens | Mean total / run |
