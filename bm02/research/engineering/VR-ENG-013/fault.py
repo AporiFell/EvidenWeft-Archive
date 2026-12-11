@@ -1,6 +1,7 @@
 """Exercise ordered publication, incomplete D5 visibility and recovery via real MCP."""
 from argparse import ArgumentParser
 from hashlib import sha256
+from importlib.util import module_from_spec, spec_from_file_location
 import json
 import os
 from pathlib import Path
@@ -9,8 +10,11 @@ from tempfile import TemporaryDirectory
 import zlib
 
 HERE = Path(__file__).resolve().parent
-sys.path.insert(0,str(HERE.parent/'VR-ENG-006'))
-from replay import MEDIA, scoped_calls
+previous=HERE.parent/'VR-ENG-006'
+sys.path.insert(0,str(previous))
+spec=spec_from_file_location('vr006_replay',previous/'replay.py')
+frozen=module_from_spec(spec)
+spec.loader.exec_module(frozen)
 
 
 def snapshot(cache):
@@ -49,9 +53,9 @@ def main():
     import telemetry
     prior=telemetry.prior
     source=options.work/'M08.mp4'
-    assert sha256(source.read_bytes()).hexdigest()==MEDIA
+    assert sha256(source.read_bytes()).hexdigest()==frozen.MEDIA
     trace=next(row for row in prior.load(options.work/'receipts-t08.json')['runs'] if row['run_id']=='T08_long_localization__C__R3')
-    prefix=list(scoped_calls(trace,'history'))
+    prefix=list(frozen.scoped_calls(trace,'history'))
     first_d5=next(c for c in prefix if c[0]==37)
     config={'isi02FeatureStorage':'zlib','isi02LazyTriggerRasters':True,'unobservedAxis':True,
             'evidenweftPath':str(options.work/'ew-baseline'),'prediloomPath':str(options.work/'pl')}
