@@ -1,0 +1,665 @@
+{
+  "baseline": {
+    "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+    "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+    "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+  },
+  "baseline_lock": {
+    "cp04_lock": {
+      "commit": "e7735762fd1abdf306a3c689bf4430e86d3575ee",
+      "path": "bm01/research/isi-integration/ISI_RELEASE_CANDIDATE_LOCK.json",
+      "sha256": "75dd697f0f1c8d14ea515924ff24d36835b81b1c2b3231639dee2bf8c1449bae"
+    },
+    "bm02_01_lock": {
+      "commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
+      "path": "bm02/01/EXPERIMENT_LOCK.json",
+      "sha256": "bfcad611128853b437fc7cd9e09c1a9f31ecb51694adc0120295f9e6478652a3"
+    },
+    "public_receipts": {
+      "commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
+      "path": "bm02/01/observations/bm02_01_27_receipts_sanitized.json",
+      "sha256": "6f3e6b3ae14f478f041dbb851320f0c13d7021606ccbbe1145a9f2bcbe674b86"
+    },
+    "public_media": {
+      "commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
+      "path": "bm01/corpus/media/bm01_static_board.mp4",
+      "sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1"
+    }
+  },
+  "history": [
+    {
+      "task": "VR-ENG-001",
+      "window_start_utc": "2026-12-10T14:40:00Z",
+      "round": 1,
+      "status": "PAUSED_BY_USER",
+      "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/add19d109f28f6aceb0337b4d98c33e4aafbc292",
+      "acceptance_completed_by": "VR-ENG-002"
+    },
+    {
+      "task": "VR-ENG-002",
+      "window_start_utc": "2026-12-10T19:41:00Z",
+      "round": 1,
+      "status": "COMPLETED",
+      "final_classification": "VERIFIED_IMPROVEMENT",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/094e68cb6cbdcf93083853ace2f38620ed1626b6"
+    },
+    {
+      "task": "VR-ENG-003",
+      "window_start_utc": "2026-12-10T19:41:00Z",
+      "round": 2,
+      "status": "COMPLETED",
+      "final_classification": "VERIFIED_IMPROVEMENT",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/3badeb4ea7d2cd0ce871f0d7da1f1d72f42977e8"
+    },
+    {
+      "task": "VR-ENG-004",
+      "window_start_utc": "2026-12-10T19:41:00Z",
+      "round": 3,
+      "status": "COMPLETED",
+      "final_classification": "INCONCLUSIVE",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/5c7d23760b081d397c33a820e0cf7658bfbe7c67"
+    },
+    {
+      "task": "VR-ENG-005",
+      "window_start_utc": "2026-12-10T19:41:00Z",
+      "round": 4,
+      "status": "COMPLETED",
+      "final_classification": "NEGATIVE_RESULT",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/ed7eabadffac5d4dd72c8d011e1dbd1e76cb3d75"
+    },
+    {
+      "task": "VR-ENG-006",
+      "round": 1,
+      "window_start_utc": "2026-12-11T00:41:00Z",
+      "status": "COMPLETED",
+      "final_classification": "VERIFIED_TRADEOFF",
+      "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/b738f06f0439c0c4b4190a634a99ccc345b7d7a6"
+    },
+    {
+      "task": "VR-ENG-007",
+      "round": 2,
+      "window_start_utc": "2026-12-11T00:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T03:56:27Z",
+      "window_end_utc": "2026-12-11T05:41:00Z",
+      "final_classification": "NEGATIVE_RESULT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "experimental_trial": {
+        "repo": "dsh-visureach",
+        "local_ref": "refs/heads/research/vr-eng-007-median",
+        "local_commit": "64ed695c0fa32b601ec1def9d16f2d9e59403384",
+        "tree": "2cb109de53f38d1511c69f4c5fa68dfd178ed74c",
+        "published": false,
+        "disposition": "Reproducible trial only; threshold failed, no product candidate promoted."
+      },
+      "wall_reduction_pct": {
+        "ab": 3.5730583274172334,
+        "ba": -12.232198825967068
+      },
+      "threshold_pairs_passed": 0,
+      "limits": [
+        "Frozen Linux static MCP stdio product entry; deterministic historical requests, no live Agent or model.",
+        "Windows DSH, real model quality, latency and costs unmeasured.",
+        "Two reversed-order pairs with cold application cache and natural system page cache; no universal slowdown inferred.",
+        "Process-tree RSS sampled at about 50 ms; allocator and memory traffic unmeasured.",
+        "Nonempty M03 is an engineering semantic control, excluded from performance acceptance."
+      ],
+      "links": {
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/fd3db65f1119346be8a656b527a6571db3bf0266",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/REPORT.md",
+        "results": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/results/summary.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/fd3db65f1119346be8a656b527a6571db3bf0266/bm02/research/engineering/VR-ENG-007/run.sh",
+        "attribution_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md"
+      }
+    },
+    {
+      "task": "VR-ENG-008",
+      "round": 1,
+      "window_start_utc": "2026-12-11T05:41:00Z",
+      "window_end_utc": "2026-12-11T10:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T08:40:46Z",
+      "final_classification": "NEGATIVE_RESULT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": null,
+      "minimum_gate_pairs_passed": 0,
+      "m08_wall_reduction_pct": -20.801510279063017,
+      "m03_wall_reduction_pct": -25.43883038287059,
+      "full_product_layout_trial": false,
+      "links": {
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/c34c7e7bf04538b5a28d556b0752c92248a0e0bf",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/c34c7e7bf04538b5a28d556b0752c92248a0e0bf/bm02/research/engineering/VR-ENG-008/REPORT.md",
+        "results": "https://github.com/AporiFell/EvidenWeft-Archive/blob/c34c7e7bf04538b5a28d556b0752c92248a0e0bf/bm02/research/engineering/VR-ENG-008/results/layout-summary.json",
+        "raw_measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/c34c7e7bf04538b5a28d556b0752c92248a0e0bf/bm02/research/engineering/VR-ENG-008/results/layout-raw.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/c34c7e7bf04538b5a28d556b0752c92248a0e0bf/bm02/research/engineering/VR-ENG-008/run.sh",
+        "verification": "https://github.com/AporiFell/EvidenWeft-Archive/blob/c34c7e7bf04538b5a28d556b0752c92248a0e0bf/bm02/research/engineering/VR-ENG-008/verify_receipts.py"
+      }
+    },
+    {
+      "task": "VR-ENG-009",
+      "round": 2,
+      "window_start_utc": "2026-12-11T05:41:00Z",
+      "window_end_utc": "2026-12-11T10:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T08:54:30Z",
+      "final_classification": "NEGATIVE_RESULT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": null,
+      "m08_local_median_wall_reduction_pct": 11.860266552190318,
+      "m08_pairs_meeting_projected_gate": 0,
+      "full_product_candidate_measured": false,
+      "links": {
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/32f102723b4e41053883ebdae2dd79078a4c0047",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/32f102723b4e41053883ebdae2dd79078a4c0047/bm02/research/engineering/VR-ENG-009/REPORT.md",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/32f102723b4e41053883ebdae2dd79078a4c0047/bm02/research/engineering/VR-ENG-009/results/residual-summary.json",
+        "raw_measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/32f102723b4e41053883ebdae2dd79078a4c0047/bm02/research/engineering/VR-ENG-009/results/residual-raw.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/32f102723b4e41053883ebdae2dd79078a4c0047/bm02/research/engineering/VR-ENG-009/run.sh",
+        "verification": "https://github.com/AporiFell/EvidenWeft-Archive/blob/32f102723b4e41053883ebdae2dd79078a4c0047/bm02/research/engineering/VR-ENG-009/verify_receipts.py"
+      }
+    },
+    {
+      "task": "VR-ENG-010",
+      "round": 3,
+      "window_start_utc": "2026-12-11T05:41:00Z",
+      "window_end_utc": "2026-12-11T10:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T09:08:28Z",
+      "final_classification": "INCONCLUSIVE",
+      "mechanism_classification": "VERIFIED_IMPROVEMENT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": {
+        "repo": "dsh-visureach",
+        "branch": "research/vr-eng-010-native-delivery",
+        "commit": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "tree": "a778480fd43e966e48ac369058b0c6ad2e85a4eb",
+        "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
+      },
+      "linux_control_pairs_passed": 2,
+      "T11_exact_replay": false,
+      "links": {
+        "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5d46eef6f3bdbf560e4af0e30728106f39c5c1b8/bm02/research/engineering/RESEARCH_STATE.json",
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/4c2c27a864e176493af20424a9e5e919bf6096c8",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/REPORT.md",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/summary.json",
+        "T11_history": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/T11-history.json",
+        "source_diagnostic": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/source-access.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/run.sh",
+        "candidate": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "independent_clean_replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/clean-replay-summary.json",
+        "independent_clean_replay_raw": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/clean-replay-raw.json.gz"
+      }
+    },
+    {
+      "task": "VR-ENG-011",
+      "round": 4,
+      "window_start_utc": "2026-12-11T05:41:00Z",
+      "window_end_utc": "2026-12-11T10:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T09:14:26Z",
+      "final_classification": "VERIFIED_IMPROVEMENT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": {
+        "repo": "dsh-visureach",
+        "branch": "research/vr-eng-010-native-delivery",
+        "commit": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "tree": "a778480fd43e966e48ac369058b0c6ad2e85a4eb",
+        "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
+      },
+      "historical_pairs_meeting_gate": 2,
+      "single_frame_regression": false,
+      "partial_success_fallback": true,
+      "links": {
+        "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/38450b04c612de811b5621282dad440072e0f697/bm02/research/engineering/RESEARCH_STATE.json",
+        "candidate": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/ae1d7961c089118d1ac178c92a5eff74396e8e87",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/REPORT.md",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/summary.json",
+        "historical_route": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/T02-history.json",
+        "partial_success_control": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/partial-candidate.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/run.sh"
+      }
+    }
+  ],
+  "prior_engineering_candidate": {
+    "repo": "EvidenWeft",
+    "commit": "87f41cc242458f422821e18de9f971d0205e07cc",
+    "url": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc"
+  },
+  "archive_branch": "research/visureach-engineering",
+  "window_start_utc": "2026-12-11T05:41:00Z",
+  "window_end_utc": "2026-12-11T10:41:00Z",
+  "task": "VR-ENG-011",
+  "round": 4,
+  "status": "COMPLETED",
+  "running": [],
+  "candidate": {
+    "repo": "dsh-visureach",
+    "branch": "research/vr-eng-010-native-delivery",
+    "commit": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+    "tree": "a778480fd43e966e48ac369058b0c6ad2e85a4eb",
+    "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+    "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
+  },
+  "hypothesis": "VR-ENG-010 batch candidate preserves exact evidence on T02 C R3 sparse first delivery, keeps exact single-frame path, and falls back when a successful batch omits a PNG.",
+  "acceptance": {
+    "historical_route": "T02_corner_indicator__C__R3",
+    "reversed_pairs": 2,
+    "minimum_prefix_improvement_s_each": 0.5,
+    "minimum_prefix_improvement_pct_each": 20,
+    "single_frame_repeated_regression_rule": "Both pairs candidate first-delivery wall exceeds baseline by at least 0.10 s and 15%.",
+    "partial_batch_exit_zero_missing_one_frame_requires_serial_fallback_and_full_parity": true
+  },
+  "links": {
+    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/38450b04c612de811b5621282dad440072e0f697/bm02/research/engineering/RESEARCH_STATE.json",
+    "candidate": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/ae1d7961c089118d1ac178c92a5eff74396e8e87",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/REPORT.md",
+    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/summary.json",
+    "historical_route": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/T02-history.json",
+    "partial_success_control": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/partial-candidate.json",
+    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/run.sh"
+  },
+  "completed_at_utc": "2026-12-11T09:14:26Z",
+  "final_classification": "VERIFIED_IMPROVEMENT",
+  "metrics": {
+    "historical_pairs": {
+      "ab": {
+        "baseline": {
+          "prefix_wall_s": 3.60882,
+          "MCP_initialize_wall_s": 0.0657613489893265,
+          "prefix_cpu_s": 5.31,
+          "prefix_peak_rss_bytes": 158494720,
+          "first_delivery_wall_s": 2.17929,
+          "first_delivery_cpu_s": 3.35,
+          "first_delivery_peak_rss_bytes": 120807424,
+          "native_child_count": 8,
+          "successful_native_child_count": 8,
+          "native_child_wall_s": 2.12791684,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1101991,
+          "total_verified_images": 8,
+          "total_image_bytes": 1101991,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "candidate": {
+          "prefix_wall_s": 1.76687,
+          "MCP_initialize_wall_s": 0.06912250799359754,
+          "prefix_cpu_s": 2.62,
+          "prefix_peak_rss_bytes": 158609408,
+          "first_delivery_wall_s": 0.54795,
+          "first_delivery_cpu_s": 0.92,
+          "first_delivery_peak_rss_bytes": 129912832,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.510461969,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1101991,
+          "total_verified_images": 8,
+          "total_image_bytes": 1101991,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "first_verified_pts": [
+          [
+            0,
+            3320,
+            6600,
+            9920,
+            13200,
+            16520,
+            20640,
+            23960
+          ],
+          [
+            0,
+            3320,
+            6600,
+            9920,
+            13200,
+            16520,
+            20640,
+            23960
+          ]
+        ],
+        "semantic_sha256": "d1601cbb14b1c9e2fbda9c8049b69d88d0dfca025574fe00363ba7ecb47a01d8",
+        "evidence_and_errors_match": true,
+        "prefix_saved_s": 1.8419500000000002,
+        "prefix_reduction_pct": 51.0402292161981,
+        "first_delivery_delay_s": -1.6313399999999998,
+        "first_delivery_delay_pct": -74.85648995773853,
+        "single_pair_regression": false,
+        "historical_pair_gain": true,
+        "decoder_counts_match": true
+      },
+      "ba": {
+        "baseline": {
+          "prefix_wall_s": 3.36616,
+          "MCP_initialize_wall_s": 0.07698970199271571,
+          "prefix_cpu_s": 5.11,
+          "prefix_peak_rss_bytes": 152678400,
+          "first_delivery_wall_s": 2.16693,
+          "first_delivery_cpu_s": 3.39,
+          "first_delivery_peak_rss_bytes": 115474432,
+          "native_child_count": 8,
+          "successful_native_child_count": 8,
+          "native_child_wall_s": 2.115149801,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1101991,
+          "total_verified_images": 8,
+          "total_image_bytes": 1101991,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "candidate": {
+          "prefix_wall_s": 1.6746100000000002,
+          "MCP_initialize_wall_s": 0.07489484899269883,
+          "prefix_cpu_s": 2.45,
+          "prefix_peak_rss_bytes": 157556736,
+          "first_delivery_wall_s": 0.52973,
+          "first_delivery_cpu_s": 0.89,
+          "first_delivery_peak_rss_bytes": 128770048,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.489096309,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1101991,
+          "total_verified_images": 8,
+          "total_image_bytes": 1101991,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "first_verified_pts": [
+          [
+            0,
+            3320,
+            6600,
+            9920,
+            13200,
+            16520,
+            20640,
+            23960
+          ],
+          [
+            0,
+            3320,
+            6600,
+            9920,
+            13200,
+            16520,
+            20640,
+            23960
+          ]
+        ],
+        "semantic_sha256": "d1601cbb14b1c9e2fbda9c8049b69d88d0dfca025574fe00363ba7ecb47a01d8",
+        "evidence_and_errors_match": true,
+        "prefix_saved_s": 1.6915499999999997,
+        "prefix_reduction_pct": 50.25162202628514,
+        "first_delivery_delay_s": -1.6371999999999998,
+        "first_delivery_delay_pct": -75.5538942190103,
+        "single_pair_regression": false,
+        "historical_pair_gain": true,
+        "decoder_counts_match": true
+      }
+    },
+    "single_frame_engineering_pairs": {
+      "ab": {
+        "baseline": {
+          "prefix_wall_s": 1.5923100000000001,
+          "MCP_initialize_wall_s": 0.07123499798763078,
+          "prefix_cpu_s": 2.35,
+          "prefix_peak_rss_bytes": 157466624,
+          "first_delivery_wall_s": 0.45616,
+          "first_delivery_cpu_s": 0.74,
+          "first_delivery_peak_rss_bytes": 107974656,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.439313239,
+          "first_delivery_images": 1,
+          "first_delivery_image_bytes": 133319,
+          "total_verified_images": 1,
+          "total_image_bytes": 133319,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "candidate": {
+          "prefix_wall_s": 1.63572,
+          "MCP_initialize_wall_s": 0.07066698400012683,
+          "prefix_cpu_s": 2.4299999999999997,
+          "prefix_peak_rss_bytes": 152674304,
+          "first_delivery_wall_s": 0.44306,
+          "first_delivery_cpu_s": 0.75,
+          "first_delivery_peak_rss_bytes": 108163072,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.427453106,
+          "first_delivery_images": 1,
+          "first_delivery_image_bytes": 133319,
+          "total_verified_images": 1,
+          "total_image_bytes": 133319,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "first_verified_pts": [
+          [
+            23960
+          ],
+          [
+            23960
+          ]
+        ],
+        "semantic_sha256": "67d3706822b34d29a2cf05868ec64ad66e668fe773b543340127e81d0d1ec79f",
+        "evidence_and_errors_match": true,
+        "prefix_saved_s": -0.04340999999999995,
+        "prefix_reduction_pct": -2.7262279330029924,
+        "first_delivery_delay_s": -0.0131,
+        "first_delivery_delay_pct": -2.8717993686425816,
+        "single_pair_regression": false,
+        "historical_pair_gain": false,
+        "decoder_counts_match": true
+      },
+      "ba": {
+        "baseline": {
+          "prefix_wall_s": 1.57032,
+          "MCP_initialize_wall_s": 0.07575683599861804,
+          "prefix_cpu_s": 2.42,
+          "prefix_peak_rss_bytes": 157184000,
+          "first_delivery_wall_s": 0.44261,
+          "first_delivery_cpu_s": 0.77,
+          "first_delivery_peak_rss_bytes": 109039616,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.430634129,
+          "first_delivery_images": 1,
+          "first_delivery_image_bytes": 133319,
+          "total_verified_images": 1,
+          "total_image_bytes": 133319,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "candidate": {
+          "prefix_wall_s": 1.5800900000000002,
+          "MCP_initialize_wall_s": 0.07021229300880805,
+          "prefix_cpu_s": 2.38,
+          "prefix_peak_rss_bytes": 154112000,
+          "first_delivery_wall_s": 0.42187,
+          "first_delivery_cpu_s": 0.72,
+          "first_delivery_peak_rss_bytes": 114274304,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.407239414,
+          "first_delivery_images": 1,
+          "first_delivery_image_bytes": 133319,
+          "total_verified_images": 1,
+          "total_image_bytes": 133319,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": null,
+          "query_ordered_pts": null
+        },
+        "first_verified_pts": [
+          [
+            23960
+          ],
+          [
+            23960
+          ]
+        ],
+        "semantic_sha256": "67d3706822b34d29a2cf05868ec64ad66e668fe773b543340127e81d0d1ec79f",
+        "evidence_and_errors_match": true,
+        "prefix_saved_s": -0.009770000000000278,
+        "prefix_reduction_pct": -0.6221661826888965,
+        "first_delivery_delay_s": -0.02073999999999998,
+        "first_delivery_delay_pct": -4.685840807934746,
+        "single_pair_regression": false,
+        "historical_pair_gain": false,
+        "decoder_counts_match": true
+      }
+    },
+    "partial_success_engineering_control": {
+      "pass": true,
+      "batch": [
+        {
+          "program": "ffmpeg",
+          "elapsed_ns": 499554829,
+          "code": 0,
+          "signal": null,
+          "kind": "native_batch",
+          "indices": [
+            0,
+            83,
+            165,
+            248,
+            330,
+            413,
+            516,
+            599
+          ],
+          "omission": {
+            "before": [
+              "0.png",
+              "1.png",
+              "2.png",
+              "3.png",
+              "4.png",
+              "5.png",
+              "6.png",
+              "7.png"
+            ],
+            "removed": "7.png",
+            "after": [
+              "0.png",
+              "1.png",
+              "2.png",
+              "3.png",
+              "4.png",
+              "5.png",
+              "6.png"
+            ]
+          }
+        }
+      ],
+      "single_frame_ffmpeg_indices": [
+        0,
+        83,
+        165,
+        248,
+        330,
+        413,
+        516,
+        599
+      ],
+      "evidence_sha256": "d1601cbb14b1c9e2fbda9c8049b69d88d0dfca025574fe00363ba7ecb47a01d8",
+      "staging_left_after_response": [],
+      "metrics_not_in_performance_gate": {
+        "prefix_wall_s": 3.8740900000000003,
+        "MCP_initialize_wall_s": 0.07028664500103332,
+        "prefix_cpu_s": 5.86,
+        "prefix_peak_rss_bytes": 154001408,
+        "first_delivery_wall_s": 2.71219,
+        "first_delivery_cpu_s": 4.2,
+        "first_delivery_peak_rss_bytes": 123899904,
+        "native_child_count": 9,
+        "successful_native_child_count": 9,
+        "native_child_wall_s": 2.631861208,
+        "first_delivery_images": 8,
+        "first_delivery_image_bytes": 1101991,
+        "total_verified_images": 8,
+        "total_image_bytes": 1101991,
+        "strict_rejection_preserved": true,
+        "query_total_candidates": null,
+        "query_ordered_pts": null
+      }
+    },
+    "acceptance": {
+      "paired_semantics_and_decoder_counts": true,
+      "partial_success_fallback": true,
+      "repeated_single_frame_regression": false,
+      "both_sparse_pairs_meet_gain_gate": true
+    },
+    "official_first_image_s": 10.125,
+    "official_first_original_s": 10.125
+  },
+  "semantic_regression": {
+    "first_usable_and_first_verified_same_response": true,
+    "historical_verified_originals": 8,
+    "bytes_per_historical_delivery": 1101991,
+    "ordered_pts": [
+      0,
+      3320,
+      6600,
+      9920,
+      13200,
+      16520,
+      20640,
+      23960
+    ],
+    "matching_fields": [
+      "response semantics",
+      "source PTS and time base",
+      "original file SHA-256",
+      "transport SHA-256",
+      "independent FFmpeg RGB SHA-256",
+      "strict invalid PTS rejection and unknown coverage"
+    ],
+    "partial_batch_fallback_exact": true,
+    "partial_batch_staging_clean": true
+  },
+  "limitations": [
+    "Only deterministic Linux static MCP T02 C R3, on M01 which is also used by T12; the route and request differ but the source does not.",
+    "Single-frame and partial successful batch are engineering controls. The incomplete-output arm intentionally adds the cost of a batch attempt.",
+    "Other media, unsorted or repeated PTS, T11 exact replay, Windows DSH, real Agent or model end-to-end outcomes were not tested."
+  ],
+  "unresolved": [
+    "Behavior on other source media and untested request orders.",
+    "T11, Windows DSH, real Agent and end-to-end behavior."
+  ]
+}

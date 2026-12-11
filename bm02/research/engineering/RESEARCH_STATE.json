@@ -10,20 +10,15 @@
       "path": "bm01/research/isi-integration/ISI_RELEASE_CANDIDATE_LOCK.json",
       "sha256": "75dd697f0f1c8d14ea515924ff24d36835b81b1c2b3231639dee2bf8c1449bae"
     },
-    "bm02_01_lock": {
+    "bm02_r3_lock": {
       "commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
-      "path": "bm02/01/EXPERIMENT_LOCK.json",
-      "sha256": "bfcad611128853b437fc7cd9e09c1a9f31ecb51694adc0120295f9e6478652a3"
+      "path": "bm02/07/EXPERIMENT_LOCK.json",
+      "sha256": "3e3aab728d8f9624d161189c7f91717481fa05dc306b609e94a365575fa63840"
     },
     "public_receipts": {
       "commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
-      "path": "bm02/01/observations/bm02_01_27_receipts_sanitized.json",
-      "sha256": "6f3e6b3ae14f478f041dbb851320f0c13d7021606ccbbe1145a9f2bcbe674b86"
-    },
-    "public_media": {
-      "commit": "e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
-      "path": "bm01/corpus/media/bm01_static_board.mp4",
-      "sha256": "35bfdcd557c7e1ab34f88e0b5734ec89fb6bba3784b7748267cb7919b2ad2dd1"
+      "path": "bm02/07/observations/bm02_07_9_receipts_sanitized.json",
+      "sha256": "0d572d5848244db792ed795660e5e6c6f719874eb5a54f4e3d81e7d98d836b30"
     }
   },
   "history": [
@@ -240,6 +235,13 @@
         "partial_success_control": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/partial-candidate.json",
         "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/run.sh"
       }
+    },
+    {
+      "task": "VR-ENG-012",
+      "round": 1,
+      "window_start_utc": "2026-12-11T10:41:00Z",
+      "window_end_utc": "2026-12-11T15:41:00Z",
+      "status": "IN_PROGRESS"
     }
   ],
   "prior_engineering_candidate": {
@@ -248,13 +250,29 @@
     "url": "https://github.com/AporiFell/EvidenWeft/commit/87f41cc242458f422821e18de9f971d0205e07cc"
   },
   "archive_branch": "research/visureach-engineering",
-  "window_start_utc": "2026-12-11T05:41:00Z",
-  "window_end_utc": "2026-12-11T10:41:00Z",
-  "task": "VR-ENG-011",
-  "round": 4,
-  "status": "COMPLETED",
-  "running": [],
-  "candidate": {
+  "window_start_utc": "2026-12-11T10:41:00Z",
+  "window_end_utc": "2026-12-11T15:41:00Z",
+  "task": "VR-ENG-012",
+  "round": 1,
+  "status": "IN_PROGRESS",
+  "running": [
+    "VR-ENG-012"
+  ],
+  "candidate": null,
+  "hypothesis": "Window-local reuse of equally prepared D5 registration node inputs can materially reduce historical cold-prefix time while preserving every directed edge and visible evidence.",
+  "acceptance": {
+    "binding_to_D5_each_pair_minimum_reduction_pct": 5,
+    "binding_to_D5_each_pair_minimum_saved_s": 3.5,
+    "D5_each_pair_minimum_reduction_pct": 5,
+    "two_reversed_product_pairs_if_justified": true,
+    "max_rolling_node_data_mib": 8,
+    "exact_edge_measurements_and_evidence_required": true
+  },
+  "links": {
+    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/e68c5fd936a070c93878a9528a37e972216f6882/bm02/research/engineering/RESEARCH_STATE.json",
+    "stage_attribution": "https://github.com/AporiFell/EvidenWeft-Archive/blob/b738f06f0439c0c4b4190a634a99ccc345b7d7a6/bm02/research/engineering/VR-ENG-006/REPORT.md"
+  },
+  "prior_native_batch_candidate": {
     "repo": "dsh-visureach",
     "branch": "research/vr-eng-010-native-delivery",
     "commit": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
@@ -262,404 +280,5 @@
     "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
     "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
   },
-  "hypothesis": "VR-ENG-010 batch candidate preserves exact evidence on T02 C R3 sparse first delivery, keeps exact single-frame path, and falls back when a successful batch omits a PNG.",
-  "acceptance": {
-    "historical_route": "T02_corner_indicator__C__R3",
-    "reversed_pairs": 2,
-    "minimum_prefix_improvement_s_each": 0.5,
-    "minimum_prefix_improvement_pct_each": 20,
-    "single_frame_repeated_regression_rule": "Both pairs candidate first-delivery wall exceeds baseline by at least 0.10 s and 15%.",
-    "partial_batch_exit_zero_missing_one_frame_requires_serial_fallback_and_full_parity": true
-  },
-  "links": {
-    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/38450b04c612de811b5621282dad440072e0f697/bm02/research/engineering/RESEARCH_STATE.json",
-    "candidate": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
-    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/ae1d7961c089118d1ac178c92a5eff74396e8e87",
-    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/REPORT.md",
-    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/summary.json",
-    "historical_route": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/T02-history.json",
-    "partial_success_control": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/results/partial-candidate.json",
-    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/ae1d7961c089118d1ac178c92a5eff74396e8e87/bm02/research/engineering/VR-ENG-011/run.sh"
-  },
-  "completed_at_utc": "2026-12-11T09:14:26Z",
-  "final_classification": "VERIFIED_IMPROVEMENT",
-  "metrics": {
-    "historical_pairs": {
-      "ab": {
-        "baseline": {
-          "prefix_wall_s": 3.60882,
-          "MCP_initialize_wall_s": 0.0657613489893265,
-          "prefix_cpu_s": 5.31,
-          "prefix_peak_rss_bytes": 158494720,
-          "first_delivery_wall_s": 2.17929,
-          "first_delivery_cpu_s": 3.35,
-          "first_delivery_peak_rss_bytes": 120807424,
-          "native_child_count": 8,
-          "successful_native_child_count": 8,
-          "native_child_wall_s": 2.12791684,
-          "first_delivery_images": 8,
-          "first_delivery_image_bytes": 1101991,
-          "total_verified_images": 8,
-          "total_image_bytes": 1101991,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "candidate": {
-          "prefix_wall_s": 1.76687,
-          "MCP_initialize_wall_s": 0.06912250799359754,
-          "prefix_cpu_s": 2.62,
-          "prefix_peak_rss_bytes": 158609408,
-          "first_delivery_wall_s": 0.54795,
-          "first_delivery_cpu_s": 0.92,
-          "first_delivery_peak_rss_bytes": 129912832,
-          "native_child_count": 1,
-          "successful_native_child_count": 1,
-          "native_child_wall_s": 0.510461969,
-          "first_delivery_images": 8,
-          "first_delivery_image_bytes": 1101991,
-          "total_verified_images": 8,
-          "total_image_bytes": 1101991,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "first_verified_pts": [
-          [
-            0,
-            3320,
-            6600,
-            9920,
-            13200,
-            16520,
-            20640,
-            23960
-          ],
-          [
-            0,
-            3320,
-            6600,
-            9920,
-            13200,
-            16520,
-            20640,
-            23960
-          ]
-        ],
-        "semantic_sha256": "d1601cbb14b1c9e2fbda9c8049b69d88d0dfca025574fe00363ba7ecb47a01d8",
-        "evidence_and_errors_match": true,
-        "prefix_saved_s": 1.8419500000000002,
-        "prefix_reduction_pct": 51.0402292161981,
-        "first_delivery_delay_s": -1.6313399999999998,
-        "first_delivery_delay_pct": -74.85648995773853,
-        "single_pair_regression": false,
-        "historical_pair_gain": true,
-        "decoder_counts_match": true
-      },
-      "ba": {
-        "baseline": {
-          "prefix_wall_s": 3.36616,
-          "MCP_initialize_wall_s": 0.07698970199271571,
-          "prefix_cpu_s": 5.11,
-          "prefix_peak_rss_bytes": 152678400,
-          "first_delivery_wall_s": 2.16693,
-          "first_delivery_cpu_s": 3.39,
-          "first_delivery_peak_rss_bytes": 115474432,
-          "native_child_count": 8,
-          "successful_native_child_count": 8,
-          "native_child_wall_s": 2.115149801,
-          "first_delivery_images": 8,
-          "first_delivery_image_bytes": 1101991,
-          "total_verified_images": 8,
-          "total_image_bytes": 1101991,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "candidate": {
-          "prefix_wall_s": 1.6746100000000002,
-          "MCP_initialize_wall_s": 0.07489484899269883,
-          "prefix_cpu_s": 2.45,
-          "prefix_peak_rss_bytes": 157556736,
-          "first_delivery_wall_s": 0.52973,
-          "first_delivery_cpu_s": 0.89,
-          "first_delivery_peak_rss_bytes": 128770048,
-          "native_child_count": 1,
-          "successful_native_child_count": 1,
-          "native_child_wall_s": 0.489096309,
-          "first_delivery_images": 8,
-          "first_delivery_image_bytes": 1101991,
-          "total_verified_images": 8,
-          "total_image_bytes": 1101991,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "first_verified_pts": [
-          [
-            0,
-            3320,
-            6600,
-            9920,
-            13200,
-            16520,
-            20640,
-            23960
-          ],
-          [
-            0,
-            3320,
-            6600,
-            9920,
-            13200,
-            16520,
-            20640,
-            23960
-          ]
-        ],
-        "semantic_sha256": "d1601cbb14b1c9e2fbda9c8049b69d88d0dfca025574fe00363ba7ecb47a01d8",
-        "evidence_and_errors_match": true,
-        "prefix_saved_s": 1.6915499999999997,
-        "prefix_reduction_pct": 50.25162202628514,
-        "first_delivery_delay_s": -1.6371999999999998,
-        "first_delivery_delay_pct": -75.5538942190103,
-        "single_pair_regression": false,
-        "historical_pair_gain": true,
-        "decoder_counts_match": true
-      }
-    },
-    "single_frame_engineering_pairs": {
-      "ab": {
-        "baseline": {
-          "prefix_wall_s": 1.5923100000000001,
-          "MCP_initialize_wall_s": 0.07123499798763078,
-          "prefix_cpu_s": 2.35,
-          "prefix_peak_rss_bytes": 157466624,
-          "first_delivery_wall_s": 0.45616,
-          "first_delivery_cpu_s": 0.74,
-          "first_delivery_peak_rss_bytes": 107974656,
-          "native_child_count": 1,
-          "successful_native_child_count": 1,
-          "native_child_wall_s": 0.439313239,
-          "first_delivery_images": 1,
-          "first_delivery_image_bytes": 133319,
-          "total_verified_images": 1,
-          "total_image_bytes": 133319,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "candidate": {
-          "prefix_wall_s": 1.63572,
-          "MCP_initialize_wall_s": 0.07066698400012683,
-          "prefix_cpu_s": 2.4299999999999997,
-          "prefix_peak_rss_bytes": 152674304,
-          "first_delivery_wall_s": 0.44306,
-          "first_delivery_cpu_s": 0.75,
-          "first_delivery_peak_rss_bytes": 108163072,
-          "native_child_count": 1,
-          "successful_native_child_count": 1,
-          "native_child_wall_s": 0.427453106,
-          "first_delivery_images": 1,
-          "first_delivery_image_bytes": 133319,
-          "total_verified_images": 1,
-          "total_image_bytes": 133319,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "first_verified_pts": [
-          [
-            23960
-          ],
-          [
-            23960
-          ]
-        ],
-        "semantic_sha256": "67d3706822b34d29a2cf05868ec64ad66e668fe773b543340127e81d0d1ec79f",
-        "evidence_and_errors_match": true,
-        "prefix_saved_s": -0.04340999999999995,
-        "prefix_reduction_pct": -2.7262279330029924,
-        "first_delivery_delay_s": -0.0131,
-        "first_delivery_delay_pct": -2.8717993686425816,
-        "single_pair_regression": false,
-        "historical_pair_gain": false,
-        "decoder_counts_match": true
-      },
-      "ba": {
-        "baseline": {
-          "prefix_wall_s": 1.57032,
-          "MCP_initialize_wall_s": 0.07575683599861804,
-          "prefix_cpu_s": 2.42,
-          "prefix_peak_rss_bytes": 157184000,
-          "first_delivery_wall_s": 0.44261,
-          "first_delivery_cpu_s": 0.77,
-          "first_delivery_peak_rss_bytes": 109039616,
-          "native_child_count": 1,
-          "successful_native_child_count": 1,
-          "native_child_wall_s": 0.430634129,
-          "first_delivery_images": 1,
-          "first_delivery_image_bytes": 133319,
-          "total_verified_images": 1,
-          "total_image_bytes": 133319,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "candidate": {
-          "prefix_wall_s": 1.5800900000000002,
-          "MCP_initialize_wall_s": 0.07021229300880805,
-          "prefix_cpu_s": 2.38,
-          "prefix_peak_rss_bytes": 154112000,
-          "first_delivery_wall_s": 0.42187,
-          "first_delivery_cpu_s": 0.72,
-          "first_delivery_peak_rss_bytes": 114274304,
-          "native_child_count": 1,
-          "successful_native_child_count": 1,
-          "native_child_wall_s": 0.407239414,
-          "first_delivery_images": 1,
-          "first_delivery_image_bytes": 133319,
-          "total_verified_images": 1,
-          "total_image_bytes": 133319,
-          "strict_rejection_preserved": true,
-          "query_total_candidates": null,
-          "query_ordered_pts": null
-        },
-        "first_verified_pts": [
-          [
-            23960
-          ],
-          [
-            23960
-          ]
-        ],
-        "semantic_sha256": "67d3706822b34d29a2cf05868ec64ad66e668fe773b543340127e81d0d1ec79f",
-        "evidence_and_errors_match": true,
-        "prefix_saved_s": -0.009770000000000278,
-        "prefix_reduction_pct": -0.6221661826888965,
-        "first_delivery_delay_s": -0.02073999999999998,
-        "first_delivery_delay_pct": -4.685840807934746,
-        "single_pair_regression": false,
-        "historical_pair_gain": false,
-        "decoder_counts_match": true
-      }
-    },
-    "partial_success_engineering_control": {
-      "pass": true,
-      "batch": [
-        {
-          "program": "ffmpeg",
-          "elapsed_ns": 499554829,
-          "code": 0,
-          "signal": null,
-          "kind": "native_batch",
-          "indices": [
-            0,
-            83,
-            165,
-            248,
-            330,
-            413,
-            516,
-            599
-          ],
-          "omission": {
-            "before": [
-              "0.png",
-              "1.png",
-              "2.png",
-              "3.png",
-              "4.png",
-              "5.png",
-              "6.png",
-              "7.png"
-            ],
-            "removed": "7.png",
-            "after": [
-              "0.png",
-              "1.png",
-              "2.png",
-              "3.png",
-              "4.png",
-              "5.png",
-              "6.png"
-            ]
-          }
-        }
-      ],
-      "single_frame_ffmpeg_indices": [
-        0,
-        83,
-        165,
-        248,
-        330,
-        413,
-        516,
-        599
-      ],
-      "evidence_sha256": "d1601cbb14b1c9e2fbda9c8049b69d88d0dfca025574fe00363ba7ecb47a01d8",
-      "staging_left_after_response": [],
-      "metrics_not_in_performance_gate": {
-        "prefix_wall_s": 3.8740900000000003,
-        "MCP_initialize_wall_s": 0.07028664500103332,
-        "prefix_cpu_s": 5.86,
-        "prefix_peak_rss_bytes": 154001408,
-        "first_delivery_wall_s": 2.71219,
-        "first_delivery_cpu_s": 4.2,
-        "first_delivery_peak_rss_bytes": 123899904,
-        "native_child_count": 9,
-        "successful_native_child_count": 9,
-        "native_child_wall_s": 2.631861208,
-        "first_delivery_images": 8,
-        "first_delivery_image_bytes": 1101991,
-        "total_verified_images": 8,
-        "total_image_bytes": 1101991,
-        "strict_rejection_preserved": true,
-        "query_total_candidates": null,
-        "query_ordered_pts": null
-      }
-    },
-    "acceptance": {
-      "paired_semantics_and_decoder_counts": true,
-      "partial_success_fallback": true,
-      "repeated_single_frame_regression": false,
-      "both_sparse_pairs_meet_gain_gate": true
-    },
-    "official_first_image_s": 10.125,
-    "official_first_original_s": 10.125
-  },
-  "semantic_regression": {
-    "first_usable_and_first_verified_same_response": true,
-    "historical_verified_originals": 8,
-    "bytes_per_historical_delivery": 1101991,
-    "ordered_pts": [
-      0,
-      3320,
-      6600,
-      9920,
-      13200,
-      16520,
-      20640,
-      23960
-    ],
-    "matching_fields": [
-      "response semantics",
-      "source PTS and time base",
-      "original file SHA-256",
-      "transport SHA-256",
-      "independent FFmpeg RGB SHA-256",
-      "strict invalid PTS rejection and unknown coverage"
-    ],
-    "partial_batch_fallback_exact": true,
-    "partial_batch_staging_clean": true
-  },
-  "limitations": [
-    "Only deterministic Linux static MCP T02 C R3, on M01 which is also used by T12; the route and request differ but the source does not.",
-    "Single-frame and partial successful batch are engineering controls. The incomplete-output arm intentionally adds the cost of a batch attempt.",
-    "Other media, unsorted or repeated PTS, T11 exact replay, Windows DSH, real Agent or model end-to-end outcomes were not tested."
-  ],
-  "unresolved": [
-    "Behavior on other source media and untested request orders.",
-    "T11, Windows DSH, real Agent and end-to-end behavior."
-  ]
+  "source_sha256": "02ec5a0867074edfeca1fdf26059519f2f1e62edcc2ddcc0d09d817a80375799"
 }
