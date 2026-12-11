@@ -339,26 +339,402 @@
         "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/d19e6b42564decf9990240494c6024bd60a2d460/bm02/research/engineering/VR-ENG-014/run.sh",
         "candidate": "https://github.com/AporiFell/EvidenWeft/commit/45b1fd5c177997982a63ccd72e0440118960c5f9"
       }
+    },
+    {
+      "task": "VR-ENG-015",
+      "round": 2,
+      "window_start_utc": "2026-12-11T15:41:00Z",
+      "window_end_utc": "2026-12-11T20:41:00Z",
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T19:30:50Z",
+      "final_classification": "VERIFIED_TRADEOFF",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "45b1fd5c177997982a63ccd72e0440118960c5f9",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": {
+        "repo": "EvidenWeft",
+        "branch": "research/vr-eng-015-d5-shared-admission",
+        "commit": "f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+        "parent": "45b1fd5c177997982a63ccd72e0440118960c5f9",
+        "tree": "ebf3705867965e5222f00fb5205cc8999675fcf7",
+        "url": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+        "activation": "Linux opt-in EVIDENWEFT_D5_WINDOW_WORKERS=2 and the same private local EVIDENWEFT_D5_ADMISSION_DIR for all cooperating processes. Default serial."
+      },
+      "prior_study_candidates": {
+        "VR-ENG-013": "49e633c382dde1b700d3703f43f63d636888c20d",
+        "VR-ENG-014": "45b1fd5c177997982a63ccd72e0440118960c5f9"
+      },
+      "metrics": {
+        "real_cgroup_memory_limit_bytes": 8589934592,
+        "cgroup_cpu_quota_logical_cpus": 2,
+        "estimated_request_bytes": 1334217984,
+        "injected_headroom_bytes": 1434881280,
+        "arm_pairs": 4,
+        "concurrent_mcp_sessions": 16,
+        "all_preregistered_wall_gates_passed": true,
+        "real_baseline_concurrent_window_work_s": [
+          22.275985712,
+          23.346729127
+        ],
+        "comparisons": {
+          "real_ab": {
+            "baseline_candidate_prefix_s": [
+              28.956760429,
+              29.64565822
+            ],
+            "baseline_candidate_D5_s": [
+              24.649757814,
+              25.664947069
+            ],
+            "baseline_candidate_CPU_prefix_s": [
+              49.629999999999995,
+              49.84
+            ],
+            "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+              1602.41015625,
+              1602.8046875
+            ],
+            "wall_change_s": 0.6888977910000023,
+            "wall_change_pct": 2.3790568447362497,
+            "wall_growth_threshold_s": 2.8956760429,
+            "wall_gate_passed": true,
+            "peak_D5_tree_rss_change_mib": 0.39453125
+          },
+          "real_ba": {
+            "baseline_candidate_prefix_s": [
+              29.771826147,
+              30.769497639
+            ],
+            "baseline_candidate_D5_s": [
+              25.847104327,
+              27.720150732
+            ],
+            "baseline_candidate_CPU_prefix_s": [
+              51.25,
+              51.03
+            ],
+            "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+              1603.62890625,
+              1603.515625
+            ],
+            "wall_change_s": 0.997671492000002,
+            "wall_change_pct": 3.351059108950674,
+            "wall_growth_threshold_s": 2.9771826147000002,
+            "wall_gate_passed": true,
+            "peak_D5_tree_rss_change_mib": -0.11328125
+          },
+          "one_ab": {
+            "baseline_candidate_prefix_s": [
+              28.764180502,
+              31.365155663
+            ],
+            "baseline_candidate_D5_s": [
+              24.924700114,
+              28.018536106
+            ],
+            "baseline_candidate_CPU_prefix_s": [
+              48.06,
+              48.46
+            ],
+            "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+              1606.73828125,
+              1282.12890625
+            ],
+            "wall_change_s": 2.600975161000001,
+            "wall_change_pct": 9.042410093411675,
+            "wall_growth_threshold_s": 4.3146270753,
+            "wall_gate_passed": true,
+            "peak_D5_tree_rss_change_mib": -324.609375
+          },
+          "one_ba": {
+            "baseline_candidate_prefix_s": [
+              29.66007676,
+              30.822766612
+            ],
+            "baseline_candidate_D5_s": [
+              26.582239347,
+              27.739703268
+            ],
+            "baseline_candidate_CPU_prefix_s": [
+              49.8,
+              48.12
+            ],
+            "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+              1604.90234375,
+              1272.4609375
+            ],
+            "wall_change_s": 1.1626898519999997,
+            "wall_change_pct": 3.9200500437275325,
+            "wall_growth_threshold_s": 4.4490115139999995,
+            "wall_gate_passed": true,
+            "peak_D5_tree_rss_change_mib": -332.44140625
+          }
+        }
+      },
+      "semantic_regression": {
+        "fixture": "Two-window engineering material derived from frozen public M03, 599 PTS and six candidates per window",
+        "all_success_sessions_equal": true,
+        "catalogue_pts": [
+          8900,
+          9500,
+          10000,
+          18000,
+          18300,
+          18600,
+          38900,
+          39500,
+          40000,
+          48000,
+          48300,
+          48600
+        ],
+        "independently_verified_original_pts": [
+          8900,
+          18600,
+          38900,
+          48600
+        ],
+        "timestamps_native_and_transport_hashes_order_unknown_and_cache_match": true,
+        "fault_and_retry": {
+          "D5_failure_s": 9.44138,
+          "D5_retry_s": 9.05968,
+          "uncomputed_after_failure": "uncomputed",
+          "original_evidence_and_cache_equal": true,
+          "two_pool_starts": true,
+          "no_partial_commits": true,
+          "raster_emitted_by_decoder_cold": 599,
+          "raster_emitted_by_decoder_retry": 0
+        },
+        "default_serial_unchanged": true,
+        "repository_tests_passed": 11,
+        "first_eligible_session_won_in_both_injected_orders": true
+      },
+      "limitations": [
+        "Actual Linux MCP tools in two Node sessions and independent cold app caches, using one reproducible nonempty fixture.",
+        "Lower headroom used an injected counter. Read-only cgroup was unchanged. No denial caused by actual low memory or OOM was attempted.",
+        "Scope covers cooperating runs with the same private local directory and visible hierarchy, across unrelated source cache locks. It does not enforce hard memory reservations for required serial work or other cgroups, users or processes.",
+        "Timed RSS is a contemporaneous sum of process trees; shared pages may be counted twice. cgroup memory.current includes unrelated allocations and file cache.",
+        "Unverified on Windows DSH, actual Agent trajectories and model end to end. No formal BM02/BM03/AKS or paid calls."
+      ],
+      "unresolved": [
+        "Whether deployment can supply one stable shared coordination directory and cgroup view to all targeted processes.",
+        "Temporary arbiter contention can select serial without waiting. Long-run fairness and realistic mixes at higher concurrency were not tested.",
+        "Physical resource behavior under a real tighter limit is unknown. Conservative budgets still double count some committed and already-used memory."
+      ],
+      "next_hypothesis": "If the actual deployment shares a supported local directory and cgroup topology, test how often the conservative lease policy declines safe parallelism at greater natural concurrency before considering product adoption.",
+      "links": {
+        "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/1a17da4b68f2f4d592e2e264ab2ec464ffb828c4/bm02/research/engineering/RESEARCH_STATE.json",
+        "prior_014_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/d19e6b42564decf9990240494c6024bd60a2d460/bm02/research/engineering/VR-ENG-014/REPORT.md",
+        "prior_013_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/REPORT.md",
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/REPORT.md",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/results/summary.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/run.sh",
+        "verification": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/verify.py",
+        "provenance": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/results/provenance.json",
+        "candidate": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+        "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/fdf626568831cd096c9f96116e3fa09c72a3eae3"
+      }
     }
   ],
   "task": "VR-ENG-015",
   "round": 2,
   "window_start_utc": "2026-12-11T15:41:00Z",
   "window_end_utc": "2026-12-11T20:41:00Z",
-  "status": "IN_PROGRESS",
-  "running": [
-    "VR-ENG-015"
-  ],
+  "status": "COMPLETED",
+  "running": [],
   "baseline": {
     "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
     "evidenweft": "45b1fd5c177997982a63ccd72e0440118960c5f9",
     "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
   },
-  "candidate": null,
+  "candidate": {
+    "repo": "EvidenWeft",
+    "branch": "research/vr-eng-015-d5-shared-admission",
+    "commit": "f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+    "parent": "45b1fd5c177997982a63ccd72e0440118960c5f9",
+    "tree": "ebf3705867965e5222f00fb5205cc8999675fcf7",
+    "url": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+    "activation": "Linux opt-in EVIDENWEFT_D5_WINDOW_WORKERS=2 and the same private local EVIDENWEFT_D5_ADMISSION_DIR for all cooperating processes. Default serial."
+  },
   "hypothesis": "Overlapping D5 cold requests can each pass an independent headroom snapshot in one resource domain. A shared admission control can constrain the excess speculative parallel branch.",
   "links": {
     "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/1a17da4b68f2f4d592e2e264ab2ec464ffb828c4/bm02/research/engineering/RESEARCH_STATE.json",
     "prior_014_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/d19e6b42564decf9990240494c6024bd60a2d460/bm02/research/engineering/VR-ENG-014/REPORT.md",
-    "prior_013_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/REPORT.md"
-  }
+    "prior_013_report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/217feca504482a369f9d58a592a7acf01d347c01/bm02/research/engineering/VR-ENG-013/REPORT.md",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/REPORT.md",
+    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/results/summary.json",
+    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/run.sh",
+    "verification": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/verify.py",
+    "provenance": "https://github.com/AporiFell/EvidenWeft-Archive/blob/a8e84fd2dbcef25f90e1a602a7533dba842e1fc6/bm02/research/engineering/VR-ENG-015/results/provenance.json",
+    "candidate": "https://github.com/AporiFell/EvidenWeft/commit/f6788dc7b18afb08fb068a86b5eb157c97d3c583",
+    "checkpoint": "https://github.com/AporiFell/EvidenWeft-Archive/commit/fdf626568831cd096c9f96116e3fa09c72a3eae3"
+  },
+  "final_classification": "VERIFIED_TRADEOFF",
+  "completed_at_utc": "2026-12-11T19:30:50Z",
+  "prior_study_candidates": {
+    "VR-ENG-013": "49e633c382dde1b700d3703f43f63d636888c20d",
+    "VR-ENG-014": "45b1fd5c177997982a63ccd72e0440118960c5f9"
+  },
+  "metrics": {
+    "real_cgroup_memory_limit_bytes": 8589934592,
+    "cgroup_cpu_quota_logical_cpus": 2,
+    "estimated_request_bytes": 1334217984,
+    "injected_headroom_bytes": 1434881280,
+    "arm_pairs": 4,
+    "concurrent_mcp_sessions": 16,
+    "all_preregistered_wall_gates_passed": true,
+    "real_baseline_concurrent_window_work_s": [
+      22.275985712,
+      23.346729127
+    ],
+    "comparisons": {
+      "real_ab": {
+        "baseline_candidate_prefix_s": [
+          28.956760429,
+          29.64565822
+        ],
+        "baseline_candidate_D5_s": [
+          24.649757814,
+          25.664947069
+        ],
+        "baseline_candidate_CPU_prefix_s": [
+          49.629999999999995,
+          49.84
+        ],
+        "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+          1602.41015625,
+          1602.8046875
+        ],
+        "wall_change_s": 0.6888977910000023,
+        "wall_change_pct": 2.3790568447362497,
+        "wall_growth_threshold_s": 2.8956760429,
+        "wall_gate_passed": true,
+        "peak_D5_tree_rss_change_mib": 0.39453125
+      },
+      "real_ba": {
+        "baseline_candidate_prefix_s": [
+          29.771826147,
+          30.769497639
+        ],
+        "baseline_candidate_D5_s": [
+          25.847104327,
+          27.720150732
+        ],
+        "baseline_candidate_CPU_prefix_s": [
+          51.25,
+          51.03
+        ],
+        "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+          1603.62890625,
+          1603.515625
+        ],
+        "wall_change_s": 0.997671492000002,
+        "wall_change_pct": 3.351059108950674,
+        "wall_growth_threshold_s": 2.9771826147000002,
+        "wall_gate_passed": true,
+        "peak_D5_tree_rss_change_mib": -0.11328125
+      },
+      "one_ab": {
+        "baseline_candidate_prefix_s": [
+          28.764180502,
+          31.365155663
+        ],
+        "baseline_candidate_D5_s": [
+          24.924700114,
+          28.018536106
+        ],
+        "baseline_candidate_CPU_prefix_s": [
+          48.06,
+          48.46
+        ],
+        "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+          1606.73828125,
+          1282.12890625
+        ],
+        "wall_change_s": 2.600975161000001,
+        "wall_change_pct": 9.042410093411675,
+        "wall_growth_threshold_s": 4.3146270753,
+        "wall_gate_passed": true,
+        "peak_D5_tree_rss_change_mib": -324.609375
+      },
+      "one_ba": {
+        "baseline_candidate_prefix_s": [
+          29.66007676,
+          30.822766612
+        ],
+        "baseline_candidate_D5_s": [
+          26.582239347,
+          27.739703268
+        ],
+        "baseline_candidate_CPU_prefix_s": [
+          49.8,
+          48.12
+        ],
+        "baseline_candidate_D5_peak_contemporaneous_rss_mib": [
+          1604.90234375,
+          1272.4609375
+        ],
+        "wall_change_s": 1.1626898519999997,
+        "wall_change_pct": 3.9200500437275325,
+        "wall_growth_threshold_s": 4.4490115139999995,
+        "wall_gate_passed": true,
+        "peak_D5_tree_rss_change_mib": -332.44140625
+      }
+    }
+  },
+  "semantic_regression": {
+    "fixture": "Two-window engineering material derived from frozen public M03, 599 PTS and six candidates per window",
+    "all_success_sessions_equal": true,
+    "catalogue_pts": [
+      8900,
+      9500,
+      10000,
+      18000,
+      18300,
+      18600,
+      38900,
+      39500,
+      40000,
+      48000,
+      48300,
+      48600
+    ],
+    "independently_verified_original_pts": [
+      8900,
+      18600,
+      38900,
+      48600
+    ],
+    "timestamps_native_and_transport_hashes_order_unknown_and_cache_match": true,
+    "fault_and_retry": {
+      "D5_failure_s": 9.44138,
+      "D5_retry_s": 9.05968,
+      "uncomputed_after_failure": "uncomputed",
+      "original_evidence_and_cache_equal": true,
+      "two_pool_starts": true,
+      "no_partial_commits": true,
+      "raster_emitted_by_decoder_cold": 599,
+      "raster_emitted_by_decoder_retry": 0
+    },
+    "default_serial_unchanged": true,
+    "repository_tests_passed": 11,
+    "first_eligible_session_won_in_both_injected_orders": true
+  },
+  "limitations": [
+    "Actual Linux MCP tools in two Node sessions and independent cold app caches, using one reproducible nonempty fixture.",
+    "Lower headroom used an injected counter. Read-only cgroup was unchanged. No denial caused by actual low memory or OOM was attempted.",
+    "Scope covers cooperating runs with the same private local directory and visible hierarchy, across unrelated source cache locks. It does not enforce hard memory reservations for required serial work or other cgroups, users or processes.",
+    "Timed RSS is a contemporaneous sum of process trees; shared pages may be counted twice. cgroup memory.current includes unrelated allocations and file cache.",
+    "Unverified on Windows DSH, actual Agent trajectories and model end to end. No formal BM02/BM03/AKS or paid calls."
+  ],
+  "unresolved": [
+    "Whether deployment can supply one stable shared coordination directory and cgroup view to all targeted processes.",
+    "Temporary arbiter contention can select serial without waiting. Long-run fairness and realistic mixes at higher concurrency were not tested.",
+    "Physical resource behavior under a real tighter limit is unknown. Conservative budgets still double count some committed and already-used memory."
+  ],
+  "next_hypothesis": "If the actual deployment shares a supported local directory and cgroup topology, test how often the conservative lease policy declines safe parallelism at greater natural concurrency before considering product adoption."
 }
