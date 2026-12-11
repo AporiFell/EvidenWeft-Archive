@@ -11,7 +11,7 @@ This clarification was added after the frozen BM02 Preview 02 publication. It ch
 - **Non-tool elapsed time, including model wait and end-to-end wall time, is reference-only.** Network fluctuations during testing, provider-side scheduling/load, generation variance and host overhead can affect these measurements. The published records do not isolate or quantify the contribution of network variance. Do not interpret model wait as pure model inference latency or the difference between products as a causal algorithm speedup.
 - **Tool wall time is the separately measured interval union**, not the sum of overlapping calls. It is a more direct local engineering indicator, not a hardware-independent guarantee: hardware, OS, dependencies, storage, cache state, concurrency and the workload selected by the agent can change it. Any external service used by a tool may introduce network effects as well. Compare matched inputs and request traces for isolated engineering performance.
 - **Hardware-side performance is not guaranteed reproducible.** Absolute time, CPU time, peak RSS, memory and I/O behavior are environment-dependent. All performance numbers and Pareto memberships are descriptive, relative to the recorded tasks, product versions, conditions and runs. Neither absolute metrics nor the relative ordering are guaranteed to transfer to other hardware, providers or workloads.
-- Cost is the recorded token-price proxy, not a verified provider bill. Model-generated token usage and future prices may differ.
+- Cost is the primary economic metric, calculated from recorded token classes with a common frozen price schedule and exchange rate, not a verified provider bill. [DeepSeek's peak/off-peak API pricing](https://api-docs.deepseek.com/quick_start/pricing/), account route and pricing changes may affect actual charges. Monetary figures are relative reference values under the frozen pricing assumptions only. Token usage is supplementary; model-generated usage may vary.
 
 ### Model-side reproducibility
 
@@ -36,7 +36,7 @@ The [B0 configuration](https://github.com/AporiFell/EvidenWeft/blob/main/benchma
 - **除工具耗时外的耗时数据（含模型等待及端到端总耗时）仅供参考。** 测试期间的网络波动、服务端调度或负载、生成差异及宿主开销均可能影响记录。公开记录未独立隔离或量化网络波动的贡献。模型等待时间不是纯模型推理耗时，产品间总耗时差异也不能直接归因为算法加速。
 - **工具耗时单独记录，采用工具执行区间并集**，不重复累加并行调用。它更直接反映本地工程开销，但不是与硬件无关的指标：硬件、操作系统、依赖、存储、缓存、并发及 Agent 所选调用负载均可能影响结果。涉及外部服务的工具亦可能受网络影响。隔离工程性能应采用相同输入及固定请求轨迹对照。
 - **不保证硬件侧性能可复现。** 绝对耗时、CPU 时间、峰值 RSS、内存及 I/O 表现受运行环境影响。所有性能数据和帕累托前沿归属仅描述当时任务、产品版本、测试条件及实测运行的相对表现，不保证换用硬件、服务方或负载后绝对指标或相对排序仍一致。
-- 费用为记录的 token 单价代理成本，并非服务方实际账单；模型生成的 token 用量和未来价格亦可能不同。
+- 费用为主要经济指标，按记录的 Token 分项及统一冻结单价、汇率计算。[DeepSeek API 采用峰谷定价](https://api-docs.deepseek.com/zh-cn/quick_start/pricing/)，实际费用可能随计费时段、账户路线及价格政策变化。金额仅为冻结计价假设下的相对参考，并非实际账单。Token 用量作为辅助指标，模型生成用量可能不同。
 
 ### 模型侧复现
 
