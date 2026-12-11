@@ -174,7 +174,37 @@
       "round": 3,
       "window_start_utc": "2026-12-11T05:41:00Z",
       "window_end_utc": "2026-12-11T10:41:00Z",
-      "status": "IN_PROGRESS"
+      "status": "COMPLETED",
+      "completed_at_utc": "2026-12-11T09:08:28Z",
+      "final_classification": "INCONCLUSIVE",
+      "mechanism_classification": "VERIFIED_IMPROVEMENT",
+      "baseline": {
+        "visureach": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+        "evidenweft": "323df669bb806984e18c25b3a75756504d646491",
+        "prediloom": "9e212088c930bce2e02d24ef74dbc337ab0a0726"
+      },
+      "candidate": {
+        "repo": "dsh-visureach",
+        "branch": "research/vr-eng-010-native-delivery",
+        "commit": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "tree": "a778480fd43e966e48ac369058b0c6ad2e85a4eb",
+        "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
+      },
+      "linux_control_pairs_passed": 2,
+      "T11_exact_replay": false,
+      "links": {
+        "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5d46eef6f3bdbf560e4af0e30728106f39c5c1b8/bm02/research/engineering/RESEARCH_STATE.json",
+        "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/4c2c27a864e176493af20424a9e5e919bf6096c8",
+        "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/REPORT.md",
+        "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/summary.json",
+        "T11_history": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/T11-history.json",
+        "source_diagnostic": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/source-access.json",
+        "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/run.sh",
+        "candidate": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+        "independent_clean_replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/clean-replay-summary.json",
+        "independent_clean_replay_raw": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/clean-replay-raw.json.gz"
+      }
     }
   ],
   "prior_engineering_candidate": {
@@ -187,11 +217,16 @@
   "window_end_utc": "2026-12-11T10:41:00Z",
   "task": "VR-ENG-010",
   "round": 3,
-  "status": "IN_PROGRESS",
-  "running": [
-    "VR-ENG-010"
-  ],
-  "candidate": null,
+  "status": "COMPLETED",
+  "running": [],
+  "candidate": {
+    "repo": "dsh-visureach",
+    "branch": "research/vr-eng-010-native-delivery",
+    "commit": "25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+    "tree": "a778480fd43e966e48ac369058b0c6ad2e85a4eb",
+    "url": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+    "scope": "Short, exact-ID, all-cold native frame deliveries only; fallback uses old serial path."
+  },
   "hypothesis": "Test whether repeated indexed native frame decoding in the first multi-frame delivery can be eliminated by the existing ordinal batch decoder, keeping the distinction between pre-first-image tool time and any post-image provenance gap.",
   "acceptance": {
     "route": "T11 R3 if exact M09 available; T12 C R3 natural history mechanism control otherwise",
@@ -202,6 +237,553 @@
     "evidence_parity_required": true
   },
   "links": {
-    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5d46eef6f3bdbf560e4af0e30728106f39c5c1b8/bm02/research/engineering/RESEARCH_STATE.json"
-  }
+    "predecessor_state": "https://github.com/AporiFell/EvidenWeft-Archive/blob/5d46eef6f3bdbf560e4af0e30728106f39c5c1b8/bm02/research/engineering/RESEARCH_STATE.json",
+    "evidence_commit": "https://github.com/AporiFell/EvidenWeft-Archive/commit/4c2c27a864e176493af20424a9e5e919bf6096c8",
+    "report": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/REPORT.md",
+    "measurements": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/summary.json",
+    "T11_history": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/T11-history.json",
+    "source_diagnostic": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/source-access.json",
+    "replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/run.sh",
+    "candidate": "https://github.com/AporiFell/dsh-visureach/commit/25dc37a4e5670a0a7aab87b60cc8d3e4c93e6244",
+    "independent_clean_replay": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/clean-replay-summary.json",
+    "independent_clean_replay_raw": "https://github.com/AporiFell/EvidenWeft-Archive/blob/4c2c27a864e176493af20424a9e5e919bf6096c8/bm02/research/engineering/VR-ENG-010/results/clean-replay-raw.json.gz"
+  },
+  "completed_at_utc": "2026-12-11T09:08:28Z",
+  "final_classification": "INCONCLUSIVE",
+  "mechanism_classification": "VERIFIED_IMPROVEMENT",
+  "value_examined": {
+    "T11_locked_media_sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+    "T11_post_first_image_verified_tool_gap_s": null,
+    "mechanism": "Repeated decoder starts prior to first native batch, not measured after T11 first image.",
+    "evidence_commit": "4c2c27a864e176493af20424a9e5e919bf6096c8"
+  },
+  "metrics": {
+    "T11_historical": [
+      {
+        "round": 1,
+        "init": {
+          "recorded_started_at": "2026-12-10T19:41:51+08:00",
+          "startup_to_first_model_segment_s": 1.516,
+          "video_bind_event": 14,
+          "video_bind_wall_s": null
+        },
+        "before_image_order": [
+          {
+            "event": 14,
+            "tool": "video_open"
+          },
+          {
+            "event": 16,
+            "tool": "observation_goal"
+          },
+          {
+            "event": 21,
+            "tool": "catalog_search"
+          },
+          {
+            "event": 26,
+            "tool": "source_resample"
+          }
+        ],
+        "first_usable_visual_result": {
+          "call_event": 26,
+          "result_event": 27,
+          "tool": "source_resample",
+          "elapsed_s": 10.031,
+          "native_sized_images": 8,
+          "encoded_image_bytes": 1369453,
+          "call_wall_s": null
+        },
+        "first_verified_original": {
+          "exact_native_requested_pts": null,
+          "archive_has_matched_first_source_ordinal": {
+            "attachment": "e8b50e9f7004",
+            "matched_source_frame": 0,
+            "matched_pts_ms": 0,
+            "corr": 1.0,
+            "resolved": true
+          },
+          "locked_first_source_pts": 3,
+          "image_receipt_to_match_key_published": false,
+          "independently_joinable_first_event": null,
+          "independently_joinable_elapsed_s": null
+        },
+        "final": {
+          "last_tool_call_event": 96,
+          "answer_sha256": "0bc86626a57635fbe91cbb0955e2f6708226ef6c9aebf586a9fa846e72059954",
+          "answer_utf8_bytes": 9251,
+          "answer_event_and_elapsed_s": null,
+          "recorded_finished_at": "2026-12-10T19:47:33+08:00",
+          "run_wall_s": 342.578,
+          "stop": {
+            "kind": "completed",
+            "detail": {
+              "kind": "completed"
+            }
+          }
+        },
+        "whole_run_seconds": {
+          "startup_overhead_s": 1.516,
+          "model_wait_seconds": 337.296,
+          "tool_exec_wall_union_s": 3.515,
+          "tool_exec_cumulative_s": 3.515,
+          "parallel_tool_overlap_s": 0.0,
+          "phase_overlap_s": 0.0,
+          "tail_s": 0.078,
+          "unaccounted_s": 0.173
+        },
+        "first_visual_to_first_independently_joinable_original_s": null
+      },
+      {
+        "round": 2,
+        "init": {
+          "recorded_started_at": "2026-12-10T19:50:20+08:00",
+          "startup_to_first_model_segment_s": 1.485,
+          "video_bind_event": 14,
+          "video_bind_wall_s": null
+        },
+        "before_image_order": [
+          {
+            "event": 14,
+            "tool": "video_open"
+          },
+          {
+            "event": 16,
+            "tool": "observation_goal"
+          },
+          {
+            "event": 21,
+            "tool": "catalog_search"
+          },
+          {
+            "event": 23,
+            "tool": "source_resample"
+          }
+        ],
+        "first_usable_visual_result": {
+          "call_event": 23,
+          "result_event": 24,
+          "tool": "source_resample",
+          "elapsed_s": 8.547,
+          "native_sized_images": 8,
+          "encoded_image_bytes": 1369453,
+          "call_wall_s": null
+        },
+        "first_verified_original": {
+          "exact_native_requested_pts": null,
+          "archive_has_matched_first_source_ordinal": {
+            "attachment": "e8b50e9f7004",
+            "matched_source_frame": 0,
+            "matched_pts_ms": 0,
+            "corr": 1.0,
+            "resolved": true
+          },
+          "locked_first_source_pts": 3,
+          "image_receipt_to_match_key_published": false,
+          "independently_joinable_first_event": null,
+          "independently_joinable_elapsed_s": null
+        },
+        "final": {
+          "last_tool_call_event": 107,
+          "answer_sha256": "16d1668b67baca0831f3797afacb2e02b7768510251800ce31072b04aff0f25e",
+          "answer_utf8_bytes": 10805,
+          "answer_event_and_elapsed_s": null,
+          "recorded_finished_at": "2026-12-10T19:57:45+08:00",
+          "run_wall_s": 444.61,
+          "stop": {
+            "kind": "completed",
+            "detail": {
+              "kind": "completed"
+            }
+          }
+        },
+        "whole_run_seconds": {
+          "startup_overhead_s": 1.485,
+          "model_wait_seconds": 422.346,
+          "tool_exec_wall_union_s": 20.53,
+          "tool_exec_cumulative_s": 20.53,
+          "parallel_tool_overlap_s": 0.0,
+          "phase_overlap_s": 0.0,
+          "tail_s": 0.063,
+          "unaccounted_s": 0.186
+        },
+        "first_visual_to_first_independently_joinable_original_s": null
+      },
+      {
+        "round": 3,
+        "init": {
+          "recorded_started_at": "2026-12-10T20:04:02+08:00",
+          "startup_to_first_model_segment_s": 1.5,
+          "video_bind_event": 14,
+          "video_bind_wall_s": null
+        },
+        "before_image_order": [
+          {
+            "event": 14,
+            "tool": "video_open"
+          },
+          {
+            "event": 19,
+            "tool": "observation_goal"
+          },
+          {
+            "event": 24,
+            "tool": "catalog_search"
+          },
+          {
+            "event": 29,
+            "tool": "delivery_request"
+          }
+        ],
+        "first_usable_visual_result": {
+          "call_event": 29,
+          "result_event": 30,
+          "tool": "delivery_request",
+          "elapsed_s": 18.391,
+          "native_sized_images": 8,
+          "encoded_image_bytes": 1349119,
+          "call_wall_s": null
+        },
+        "first_verified_original": {
+          "exact_native_requested_pts": [
+            3,
+            1204,
+            2372,
+            3106,
+            3807,
+            4541,
+            5242,
+            5942
+          ],
+          "archive_has_matched_first_source_ordinal": {
+            "attachment": "e8b50e9f7004",
+            "matched_source_frame": 0,
+            "matched_pts_ms": 0,
+            "corr": 1.0,
+            "resolved": true
+          },
+          "locked_first_source_pts": 3,
+          "image_receipt_to_match_key_published": false,
+          "independently_joinable_first_event": null,
+          "independently_joinable_elapsed_s": null
+        },
+        "final": {
+          "last_tool_call_event": 108,
+          "answer_sha256": "d99190236b1f7d2b52740a2c14eed78d77754f68c14fe79eeb9436e3964141c1",
+          "answer_utf8_bytes": 7290,
+          "answer_event_and_elapsed_s": null,
+          "recorded_finished_at": "2026-12-10T20:08:55+08:00",
+          "run_wall_s": 292.438,
+          "stop": {
+            "kind": "completed",
+            "detail": {
+              "kind": "completed"
+            }
+          }
+        },
+        "whole_run_seconds": {
+          "startup_overhead_s": 1.5,
+          "model_wait_seconds": 283.326,
+          "tool_exec_wall_union_s": 7.267,
+          "tool_exec_cumulative_s": 7.267,
+          "parallel_tool_overlap_s": 0.0,
+          "phase_overlap_s": 0.0,
+          "tail_s": 0.078,
+          "unaccounted_s": 0.267
+        },
+        "first_visual_to_first_independently_joinable_original_s": null
+      }
+    ],
+    "T12_control_reversed_pairs": {
+      "ab": {
+        "baseline": {
+          "prefix_wall_s": 3.48812,
+          "MCP_initialize_wall_s": 0.11620544901234098,
+          "prefix_cpu_s": 5.17,
+          "prefix_peak_rss_bytes": 153202688,
+          "first_delivery_wall_s": 2.06579,
+          "first_delivery_cpu_s": 3.14,
+          "first_delivery_peak_rss_bytes": 120025088,
+          "native_child_count": 8,
+          "successful_native_child_count": 8,
+          "native_child_wall_s": 2.01668304,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1100294,
+          "total_verified_images": 15,
+          "total_image_bytes": 2057865,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": 4,
+          "query_ordered_pts": [
+            7960,
+            8000,
+            11960,
+            12000
+          ]
+        },
+        "candidate": {
+          "prefix_wall_s": 1.75181,
+          "MCP_initialize_wall_s": 0.07267374299408402,
+          "prefix_cpu_s": 2.63,
+          "prefix_peak_rss_bytes": 157237248,
+          "first_delivery_wall_s": 0.53116,
+          "first_delivery_cpu_s": 0.9,
+          "first_delivery_peak_rss_bytes": 128258048,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.500910054,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1100294,
+          "total_verified_images": 15,
+          "total_image_bytes": 2057865,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": 4,
+          "query_ordered_pts": [
+            7960,
+            8000,
+            11960,
+            12000
+          ]
+        },
+        "prefix_seconds_reduced": 1.7363099999999998,
+        "prefix_reduction_pct": 49.77781727692854,
+        "semantic_sha256": "a73acbfe5d16f9af50133103ed130ede670a86b040e7e52cfe14dfb775530b7c"
+      },
+      "ba": {
+        "baseline": {
+          "prefix_wall_s": 3.23684,
+          "MCP_initialize_wall_s": 0.07163770298939198,
+          "prefix_cpu_s": 4.8,
+          "prefix_peak_rss_bytes": 157007872,
+          "first_delivery_wall_s": 2.09514,
+          "first_delivery_cpu_s": 3.15,
+          "first_delivery_peak_rss_bytes": 112668672,
+          "native_child_count": 8,
+          "successful_native_child_count": 8,
+          "native_child_wall_s": 2.053502616,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1100294,
+          "total_verified_images": 15,
+          "total_image_bytes": 2057865,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": 4,
+          "query_ordered_pts": [
+            7960,
+            8000,
+            11960,
+            12000
+          ]
+        },
+        "candidate": {
+          "prefix_wall_s": 1.7625699999999997,
+          "MCP_initialize_wall_s": 0.07651209700270556,
+          "prefix_cpu_s": 2.6,
+          "prefix_peak_rss_bytes": 153362432,
+          "first_delivery_wall_s": 0.55097,
+          "first_delivery_cpu_s": 0.92,
+          "first_delivery_peak_rss_bytes": 129585152,
+          "native_child_count": 1,
+          "successful_native_child_count": 1,
+          "native_child_wall_s": 0.518542674,
+          "first_delivery_images": 8,
+          "first_delivery_image_bytes": 1100294,
+          "total_verified_images": 15,
+          "total_image_bytes": 2057865,
+          "strict_rejection_preserved": true,
+          "query_total_candidates": 4,
+          "query_ordered_pts": [
+            7960,
+            8000,
+            11960,
+            12000
+          ]
+        },
+        "prefix_seconds_reduced": 1.4742700000000002,
+        "prefix_reduction_pct": 45.54658246932194,
+        "semantic_sha256": "a73acbfe5d16f9af50133103ed130ede670a86b040e7e52cfe14dfb775530b7c"
+      }
+    },
+    "T03_M02_control": {
+      "baseline": {
+        "prefix_wall_s": 2.72233,
+        "MCP_initialize_wall_s": 0.07041192999167833,
+        "prefix_cpu_s": 4.0,
+        "prefix_peak_rss_bytes": 159248384,
+        "first_delivery_wall_s": 1.17842,
+        "first_delivery_cpu_s": 1.93,
+        "first_delivery_peak_rss_bytes": 124047360,
+        "native_child_count": 3,
+        "successful_native_child_count": 3,
+        "native_child_wall_s": 1.139780126,
+        "first_delivery_images": 3,
+        "first_delivery_image_bytes": 276144,
+        "total_verified_images": 6,
+        "total_image_bytes": 587938,
+        "strict_rejection_preserved": true,
+        "query_total_candidates": 71,
+        "query_ordered_pts": [
+          960,
+          1000,
+          1600,
+          1640,
+          1680,
+          2280,
+          2920,
+          3600,
+          3640,
+          3680,
+          4240,
+          4320,
+          4880,
+          4920,
+          5600,
+          5640,
+          6200,
+          6240,
+          6840,
+          6880,
+          7480,
+          7520,
+          8160,
+          8200
+        ]
+      },
+      "candidate": {
+        "prefix_wall_s": 2.25366,
+        "MCP_initialize_wall_s": 0.07059044898778666,
+        "prefix_cpu_s": 3.28,
+        "prefix_peak_rss_bytes": 155049984,
+        "first_delivery_wall_s": 0.70961,
+        "first_delivery_cpu_s": 1.23,
+        "first_delivery_peak_rss_bytes": 125739008,
+        "native_child_count": 1,
+        "successful_native_child_count": 1,
+        "native_child_wall_s": 0.68338633,
+        "first_delivery_images": 3,
+        "first_delivery_image_bytes": 276144,
+        "total_verified_images": 6,
+        "total_image_bytes": 587938,
+        "strict_rejection_preserved": true,
+        "query_total_candidates": 71,
+        "query_ordered_pts": [
+          960,
+          1000,
+          1600,
+          1640,
+          1680,
+          2280,
+          2920,
+          3600,
+          3640,
+          3680,
+          4240,
+          4320,
+          4880,
+          4920,
+          5600,
+          5640,
+          6200,
+          6240,
+          6840,
+          6880,
+          7480,
+          7520,
+          8160,
+          8200
+        ]
+      },
+      "prefix_seconds_reduced": 0.4686699999999999,
+      "prefix_reduction_pct": 17.21576737574063,
+      "semantic_sha256": "f576252edf6617d7b2c42b264afbe5338d65fdda06e38299c189a5932c3af6c8"
+    },
+    "T12_untraced": {
+      "baseline": {
+        "prefix_wall_s": 3.3532100000000002,
+        "MCP_initialize_wall_s": 0.07010398599959444,
+        "prefix_cpu_s": 4.95,
+        "prefix_peak_rss_bytes": 154177536,
+        "first_delivery_wall_s": 2.13017,
+        "first_delivery_cpu_s": 3.24,
+        "first_delivery_peak_rss_bytes": 121561088,
+        "native_child_count": 0,
+        "successful_native_child_count": 0,
+        "native_child_wall_s": 0.0,
+        "first_delivery_images": 8,
+        "first_delivery_image_bytes": 1100294,
+        "total_verified_images": 8,
+        "total_image_bytes": 1100294,
+        "strict_rejection_preserved": false,
+        "query_total_candidates": null,
+        "query_ordered_pts": null
+      },
+      "candidate": {
+        "prefix_wall_s": 1.89086,
+        "MCP_initialize_wall_s": 0.08580016400082968,
+        "prefix_cpu_s": 2.78,
+        "prefix_peak_rss_bytes": 152805376,
+        "first_delivery_wall_s": 0.57365,
+        "first_delivery_cpu_s": 0.95,
+        "first_delivery_peak_rss_bytes": 128561152,
+        "native_child_count": 0,
+        "successful_native_child_count": 0,
+        "native_child_wall_s": 0.0,
+        "first_delivery_images": 8,
+        "first_delivery_image_bytes": 1100294,
+        "total_verified_images": 8,
+        "total_image_bytes": 1100294,
+        "strict_rejection_preserved": false,
+        "query_total_candidates": null,
+        "query_ordered_pts": null
+      },
+      "prefix_seconds_reduced": 1.4623500000000003,
+      "prefix_reduction_pct": 43.61045088139425,
+      "semantic_sha256": "80b0b82f9e969b473740b61065230c0a5353dbe020dd4f0b00c528ab808d6b5b"
+    },
+    "T12_independent_clean_replay": {
+      "ab": {
+        "prefix_baseline_wall_s": 3.2418,
+        "prefix_candidate_wall_s": 1.6441299999999999,
+        "reduction_pct": 49.283422789808135,
+        "semantic_sha256": "a73acbfe5d16f9af50133103ed130ede670a86b040e7e52cfe14dfb775530b7c"
+      },
+      "ba": {
+        "prefix_baseline_wall_s": 3.28157,
+        "prefix_candidate_wall_s": 1.72978,
+        "reduction_pct": 47.288035909640804,
+        "semantic_sha256": "a73acbfe5d16f9af50133103ed130ede670a86b040e7e52cfe14dfb775530b7c"
+      }
+    }
+  },
+  "semantic_regression": {
+    "T12_first_native_frame_and_first_image_same_tool_response": true,
+    "T12_first_delivery_frames": 8,
+    "T12_first_delivery_png_bytes": 1100294,
+    "T12_total_verified_originals": 15,
+    "T12_D2_candidates": 4,
+    "T03_first_delivery_frames": 3,
+    "T03_total_verified_originals": 6,
+    "T03_D2_candidates": 71,
+    "preserved": [
+      "request order",
+      "candidate ordering",
+      "unknown coverage",
+      "strict invalid PTS error",
+      "native source PTS and time base",
+      "native PNG and attachment SHA-256",
+      "independent decoded RGB"
+    ],
+    "injected_batch_exit_code": 47,
+    "fallback_serial_decodes": 8
+  },
+  "limitations": [
+    "The exact M09 source was unavailable: the canonical Wikimedia and Commons endpoints returned proxy CONNECT 403.",
+    "No public attachment-to-source-match join, per-call timing or exact final answer event for T11.",
+    "Performance/equivalence only through deterministic Linux static MCP on T12/M01 and T03/M02 control paths.",
+    "Windows DSH, real Agent selection and model end-to-end impact unmeasured."
+  ],
+  "unresolved": [
+    "T11 exact first verified original time and tool subspans",
+    "Direct comparison on locked M09",
+    "Windows DSH and real Agent outcomes"
+  ],
+  "next_hypothesis": "If exact M09 and a hash-joinable public timeline become available, independently verify whether T11 R3 first image and first verified original are the same result, and measure the original cold prefix with the candidate."
 }
