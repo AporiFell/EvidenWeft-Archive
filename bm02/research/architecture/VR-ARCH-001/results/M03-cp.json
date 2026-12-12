@@ -1,0 +1,1166 @@
+{
+  "material": "M03",
+  "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+  "arm": "cp",
+  "calls": [
+    {
+      "event": "bind",
+      "tool": "video_open",
+      "failed": false,
+      "wall_s": 1.65902,
+      "cpu_s": 2.2,
+      "peak_tree_rss_bytes": 158543872,
+      "rss_samples": 33,
+      "io": {
+        "rchar": 13519103,
+        "wchar": 394081,
+        "syscr": 2856,
+        "syscw": 818,
+        "read_bytes": 0,
+        "write_bytes": 352256,
+        "cancelled_write_bytes": 8192
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": []
+    },
+    {
+      "event": "goal",
+      "tool": "observation_goal",
+      "failed": false,
+      "wall_s": 0.00414,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 40509440,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 5232,
+        "wchar": 1154,
+        "syscr": 24,
+        "syscw": 22,
+        "read_bytes": 0,
+        "write_bytes": 8192,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": []
+    },
+    {
+      "event": "lookup",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 0.00691,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 41558016,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 394196,
+        "wchar": 2887,
+        "syscr": 32,
+        "syscw": 20,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "query_digest": "fa2c475dade9dc4c01e04db08f44dcf62b992a7f732b51d82526f36bd5cc3bc6",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "This request has no completed pixel-domain measurements.",
+        "outside_window_note": "Query bounded to PTS [0, 28000]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D5": {
+            "status": "uncomputed"
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 700,
+      "hit": null,
+      "total": 0,
+      "page_pts": []
+    },
+    {
+      "event": "cold",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 24.08865,
+      "cpu_s": 25.28,
+      "peak_tree_rss_bytes": 927522816,
+      "rss_samples": 467,
+      "io": {
+        "rchar": 128748856,
+        "wchar": 242415882,
+        "syscr": 3963,
+        "syscw": 4984,
+        "read_bytes": 0,
+        "write_bytes": 121491456,
+        "cancelled_write_bytes": 4096
+      },
+      "images": [],
+      "pts": [],
+      "demand": [
+        {
+          "type": "catalogue",
+          "capabilities": [
+            "D5"
+          ],
+          "requested_pts": [
+            0,
+            28000
+          ],
+          "support": 700,
+          "output": 700,
+          "scope": "global_filtered",
+          "stages": {
+            "dimension_windows_reused": 0,
+            "raster_emitted_by_decoder": 700,
+            "dimension_windows_computed": 1
+          }
+        }
+      ],
+      "features": [
+        {
+          "foreground": {
+            "feature": "foreground",
+            "status": "miss",
+            "read_ns": 56644,
+            "compute_ns": 20208351248,
+            "encode_write_ns": 29418354,
+            "bytes": 173588
+          },
+          "motion": {
+            "feature": "motion",
+            "status": "miss",
+            "read_ns": 17529,
+            "compute_ns": 1309320368,
+            "encode_write_ns": 13501240,
+            "bytes": 82139
+          }
+        }
+      ],
+      "query_digest": "d3a29bdebc0ab1a2a2b15f3fdaecc710cbfd8983f5e2e0ab08e18bf1b5ae00ce",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "Evaluated full-frame spatial measurements; the output ROI only selects candidates.",
+        "outside_window_note": "Query bounded to PTS [0, 28000]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D5": {
+            "status": "computed",
+            "spatial_domain": "global",
+            "actual_region_native_xywh": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "actual_region_analysis_xywh": [
+              0,
+              0,
+              320,
+              180
+            ]
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 700,
+      "hit": false,
+      "total": 11,
+      "page_pts": [
+        9000,
+        9160,
+        9320,
+        18040,
+        18080,
+        18120,
+        18680,
+        18800,
+        18880,
+        18960,
+        19000
+      ]
+    },
+    {
+      "event": "repeat",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 0.00728,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 41787392,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 468203,
+        "wchar": 13222,
+        "syscr": 47,
+        "syscw": 32,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "query_digest": "d3a29bdebc0ab1a2a2b15f3fdaecc710cbfd8983f5e2e0ab08e18bf1b5ae00ce",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "Evaluated full-frame spatial measurements; the output ROI only selects candidates.",
+        "outside_window_note": "Query bounded to PTS [0, 28000]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D5": {
+            "status": "computed",
+            "spatial_domain": "global",
+            "actual_region_native_xywh": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "actual_region_analysis_xywh": [
+              0,
+              0,
+              320,
+              180
+            ]
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 700,
+      "hit": true,
+      "total": 11,
+      "page_pts": [
+        9000,
+        9160,
+        9320,
+        18040,
+        18080,
+        18120,
+        18680,
+        18800,
+        18880,
+        18960,
+        19000
+      ]
+    },
+    {
+      "event": "reverse",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 0.00881,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 45588480,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 468230,
+        "wchar": 13228,
+        "syscr": 48,
+        "syscw": 33,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "query_digest": "bc7fbe9e2a58d8f0cd3c3ce468bb5b69efcc7dd4f8569219e4e0b17ab180e64b",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "Evaluated full-frame spatial measurements; the output ROI only selects candidates.",
+        "outside_window_note": "Query bounded to PTS [0, 28000]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D5": {
+            "status": "computed",
+            "spatial_domain": "global",
+            "actual_region_native_xywh": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "actual_region_analysis_xywh": [
+              0,
+              0,
+              320,
+              180
+            ]
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 700,
+      "hit": true,
+      "total": 11,
+      "page_pts": [
+        19000,
+        18960,
+        18880,
+        18800,
+        18680,
+        18120,
+        18080,
+        18040,
+        9320,
+        9160,
+        9000
+      ]
+    },
+    {
+      "event": "reuse",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 1.73277,
+      "cpu_s": 2.02,
+      "peak_tree_rss_bytes": 413896704,
+      "rss_samples": 32,
+      "io": {
+        "rchar": 128541568,
+        "wchar": 768817,
+        "syscr": 2104,
+        "syscw": 127,
+        "read_bytes": 0,
+        "write_bytes": 770048,
+        "cancelled_write_bytes": 4096
+      },
+      "images": [],
+      "pts": [],
+      "demand": [
+        {
+          "type": "catalogue",
+          "capabilities": [
+            "D1",
+            "D3"
+          ],
+          "requested_pts": [
+            0,
+            28000
+          ],
+          "support": 700,
+          "output": 700,
+          "scope": "global_filtered",
+          "stages": {
+            "dimension_windows_reused": 0,
+            "raster_emitted_by_decoder": 0,
+            "dimension_windows_computed": 2
+          }
+        }
+      ],
+      "features": [
+        {
+          "foreground": {
+            "feature": "foreground",
+            "status": "hit",
+            "read_ns": 21632929,
+            "bytes": 173588
+          }
+        }
+      ],
+      "query_digest": "f5fa90c9bfbcddf99a0b32235f4c15db5e3556f24cb918986514076acb03e66f",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "Evaluated full-frame spatial measurements; the output ROI only selects candidates.",
+        "outside_window_note": "Query bounded to PTS [0, 28000]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D1": {
+            "status": "computed",
+            "spatial_domain": "global",
+            "actual_region_native_xywh": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "actual_region_analysis_xywh": [
+              0,
+              0,
+              320,
+              180
+            ]
+          },
+          "D3": {
+            "status": "computed",
+            "spatial_domain": "global",
+            "actual_region_native_xywh": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "actual_region_analysis_xywh": [
+              0,
+              0,
+              320,
+              180
+            ]
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 700,
+      "hit": false,
+      "total": 24,
+      "page_pts": [
+        9000,
+        9320,
+        9360,
+        9400,
+        9440,
+        9480,
+        9920,
+        9960,
+        10000,
+        18000,
+        18040,
+        18120,
+        18280,
+        18320,
+        18400,
+        18440,
+        18480,
+        18520,
+        18560,
+        18600,
+        18640,
+        18680,
+        18880,
+        19000
+      ]
+    },
+    {
+      "event": "form_read",
+      "tool": "requirement_query",
+      "failed": false,
+      "wall_s": 0.10062,
+      "cpu_s": 0.11,
+      "peak_tree_rss_bytes": 60919808,
+      "rss_samples": 3,
+      "io": {
+        "rchar": 2651130,
+        "wchar": 18436,
+        "syscr": 227,
+        "syscw": 38,
+        "read_bytes": 0,
+        "write_bytes": 8192,
+        "cancelled_write_bytes": 4096
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "compatible": [
+        "catalog_search",
+        "evidence_views",
+        "evidence_routes_local",
+        "context_resample",
+        "reference_sample"
+      ],
+      "weights": null,
+      "inventory": {
+        "weight_status": "uncomputed",
+        "measurement_tool": "requirement_query",
+        "measurement_arguments": {
+          "measure_weights": true,
+          "weight_carrier": "D5"
+        }
+      },
+      "native": null
+    },
+    {
+      "event": "form_measure",
+      "tool": "requirement_query",
+      "failed": false,
+      "wall_s": 24.16899,
+      "cpu_s": 25.51,
+      "peak_tree_rss_bytes": 804610048,
+      "rss_samples": 468,
+      "io": {
+        "rchar": 135147236,
+        "wchar": 242179223,
+        "syscr": 4503,
+        "syscw": 4991,
+        "read_bytes": 0,
+        "write_bytes": 121229312,
+        "cancelled_write_bytes": 8192
+      },
+      "images": [],
+      "pts": [],
+      "demand": [
+        {
+          "type": "catalogue",
+          "capabilities": [
+            "D5"
+          ],
+          "requested_pts": [
+            0,
+            27960
+          ],
+          "support": 700,
+          "output": 700,
+          "scope": "global_filtered",
+          "stages": {
+            "dimension_windows_reused": 1
+          }
+        }
+      ],
+      "features": [],
+      "compatible": [
+        "catalog_search",
+        "evidence_views",
+        "evidence_routes_local",
+        "context_resample",
+        "reference_sample"
+      ],
+      "weights": {
+        "D5": {
+          "D1": {
+            "n": 11,
+            "pass": 8,
+            "fail": 3,
+            "unknown": 0,
+            "weight": 0.7272727272727273,
+            "interval": [
+              0.7272727272727273,
+              0.7272727272727273
+            ],
+            "scope": {
+              "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+              "time_base": "1/1000",
+              "pts_bounds": [
+                0,
+                27960
+              ],
+              "native_xywh": null,
+              "coordinate_space": "320-wide analysis raster",
+              "original_context_ids": [
+                "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622"
+              ]
+            },
+            "source": "original_context_predicate"
+          },
+          "D3": {
+            "n": 11,
+            "pass": 8,
+            "fail": 3,
+            "unknown": 0,
+            "weight": 0.7272727272727273,
+            "interval": [
+              0.7272727272727273,
+              0.7272727272727273
+            ],
+            "scope": {
+              "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+              "time_base": "1/1000",
+              "pts_bounds": [
+                0,
+                27960
+              ],
+              "native_xywh": null,
+              "coordinate_space": "320-wide analysis raster",
+              "original_context_ids": [
+                "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622"
+              ]
+            },
+            "source": "original_context_predicate"
+          },
+          "D1_AND_D3": {
+            "n": 11,
+            "pass": 8,
+            "fail": 3,
+            "unknown": 0,
+            "weight": 0.7272727272727273,
+            "interval": [
+              0.7272727272727273,
+              0.7272727272727273
+            ],
+            "scope": {
+              "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+              "time_base": "1/1000",
+              "pts_bounds": [
+                0,
+                27960
+              ],
+              "native_xywh": null,
+              "coordinate_space": "320-wide analysis raster",
+              "original_context_ids": [
+                "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622"
+              ]
+            },
+            "source": "original_context_predicate"
+          }
+        }
+      },
+      "inventory": null,
+      "native": {
+        "windows_computed": [
+          0
+        ],
+        "windows_uncomputed": [],
+        "raster_emitted_by_decoder": 700
+      }
+    },
+    {
+      "event": "form_revisit",
+      "tool": "requirement_query",
+      "failed": false,
+      "wall_s": 0.53066,
+      "cpu_s": 0.93,
+      "peak_tree_rss_bytes": 117764096,
+      "rss_samples": 11,
+      "io": {
+        "rchar": 6877477,
+        "wchar": 22116,
+        "syscr": 673,
+        "syscw": 46,
+        "read_bytes": 0,
+        "write_bytes": 4096,
+        "cancelled_write_bytes": 4096
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "compatible": [
+        "catalog_search",
+        "evidence_views",
+        "evidence_routes_local",
+        "context_resample",
+        "reference_sample"
+      ],
+      "weights": {
+        "D5": {
+          "D1": {
+            "n": 11,
+            "pass": 8,
+            "fail": 3,
+            "unknown": 0,
+            "weight": 0.7272727272727273,
+            "interval": [
+              0.7272727272727273,
+              0.7272727272727273
+            ],
+            "scope": {
+              "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+              "time_base": "1/1000",
+              "pts_bounds": [
+                0,
+                27960
+              ],
+              "native_xywh": null,
+              "coordinate_space": "320-wide analysis raster",
+              "original_context_ids": [
+                "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622"
+              ]
+            },
+            "source": "original_context_predicate"
+          },
+          "D3": {
+            "n": 11,
+            "pass": 8,
+            "fail": 3,
+            "unknown": 0,
+            "weight": 0.7272727272727273,
+            "interval": [
+              0.7272727272727273,
+              0.7272727272727273
+            ],
+            "scope": {
+              "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+              "time_base": "1/1000",
+              "pts_bounds": [
+                0,
+                27960
+              ],
+              "native_xywh": null,
+              "coordinate_space": "320-wide analysis raster",
+              "original_context_ids": [
+                "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622"
+              ]
+            },
+            "source": "original_context_predicate"
+          },
+          "D1_AND_D3": {
+            "n": 11,
+            "pass": 8,
+            "fail": 3,
+            "unknown": 0,
+            "weight": 0.7272727272727273,
+            "interval": [
+              0.7272727272727273,
+              0.7272727272727273
+            ],
+            "scope": {
+              "source_sha256": "37a2d7874f1f0a409b982c28f66f0e1f61e57c4577e66963dede137494de36f2",
+              "time_base": "1/1000",
+              "pts_bounds": [
+                0,
+                27960
+              ],
+              "native_xywh": null,
+              "coordinate_space": "320-wide analysis raster",
+              "original_context_ids": [
+                "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622"
+              ]
+            },
+            "source": "original_context_predicate"
+          }
+        }
+      },
+      "inventory": null,
+      "native": {
+        "windows_computed": [],
+        "windows_uncomputed": [],
+        "raster_emitted_by_decoder": 0
+      }
+    },
+    {
+      "event": "deliver",
+      "tool": "delivery_request",
+      "failed": false,
+      "wall_s": 0.80554,
+      "cpu_s": 1.32,
+      "peak_tree_rss_bytes": 124256256,
+      "rss_samples": 17,
+      "io": {
+        "rchar": 1508485,
+        "wchar": 224118,
+        "syscr": 580,
+        "syscw": 87,
+        "read_bytes": 0,
+        "write_bytes": 106496,
+        "cancelled_write_bytes": 0
+      },
+      "images": [
+        "5cfae29a2dd76eee1b114e262d21ec6b803c6d3bd13baf78b3f6a8effdd1f34d",
+        "187f2d6fe47e04642f1eec65b32e590d63bdab7933db8b7569229d006f0e1f0f"
+      ],
+      "pts": [
+        9000,
+        19000
+      ],
+      "demand": [],
+      "features": []
+    },
+    {
+      "event": "post",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 0.00781,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 49397760,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 487466,
+        "wchar": 13890,
+        "syscr": 58,
+        "syscw": 42,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "query_digest": "495434c0db69ee6d66d0cfa27fc9e596bde90cd8045c6251b1357efafaafecb8",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "Evaluated full-frame spatial measurements; the output ROI only selects candidates.",
+        "outside_window_note": "Query bounded to PTS [0, 28000]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D5": {
+            "status": "computed",
+            "spatial_domain": "global",
+            "actual_region_native_xywh": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "actual_region_analysis_xywh": [
+              0,
+              0,
+              320,
+              180
+            ]
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 700,
+      "hit": true,
+      "total": 11,
+      "page_pts": [
+        9000,
+        9160,
+        9320,
+        18040,
+        18080,
+        18120,
+        18680,
+        18800,
+        18880,
+        18960,
+        19000
+      ]
+    },
+    {
+      "event": "empty",
+      "tool": "observation_query",
+      "failed": false,
+      "wall_s": 0.0029,
+      "cpu_s": 0.01,
+      "peak_tree_rss_bytes": 48902144,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 227510,
+        "wchar": 2911,
+        "syscr": 40,
+        "syscw": 29,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": [],
+      "query_digest": "9493ca1fe9adb9d3e1f3dd092f4cdd3410282197bec28550bc3190b49253d2ec",
+      "unknown": {
+        "uncomputed_dimensions": [
+          "D2",
+          "D4",
+          "D6"
+        ],
+        "uncomputed_relations": [
+          "E",
+          "R0",
+          "R1",
+          "R3",
+          "R4",
+          "spatial"
+        ],
+        "outside_roi_note": "This request has no completed pixel-domain measurements.",
+        "outside_window_note": "Query bounded to PTS [1, 2]; earlier/later intervals untouched unless previously computed."
+      },
+      "measurements": {
+        "dimensions": {
+          "D5": {
+            "status": "no_source_pts"
+          }
+        },
+        "relations": {}
+      },
+      "output_count": 0,
+      "hit": null,
+      "total": 0,
+      "page_pts": []
+    },
+    {
+      "event": "invalid",
+      "tool": "delivery_request",
+      "failed": true,
+      "wall_s": 0.00366,
+      "cpu_s": 0.0,
+      "peak_tree_rss_bytes": 48902144,
+      "rss_samples": 2,
+      "io": {
+        "rchar": 202761,
+        "wchar": 872,
+        "syscr": 22,
+        "syscw": 14,
+        "read_bytes": 0,
+        "write_bytes": 0,
+        "cancelled_write_bytes": 0
+      },
+      "images": [],
+      "pts": [],
+      "demand": [],
+      "features": []
+    }
+  ],
+  "catalogs": [
+    {
+      "sha256": "f26bc80f5d620270510d60919e1e55d8584091f14aea367163e7d41007cef6b7",
+      "count": 24,
+      "span": [
+        0,
+        28000
+      ],
+      "support": 700,
+      "support_hash": "196e26e3a215f361b6b41cd925853f64780e106a6b961ef51588148564dd4c9b",
+      "output_hash": "196e26e3a215f361b6b41cd925853f64780e106a6b961ef51588148564dd4c9b",
+      "capabilities": [
+        "D1",
+        "D3"
+      ],
+      "ranking": "global_filtered"
+    },
+    {
+      "sha256": "1589779433e2af40f0f0f99d6d2883c74c49b56036d808e26c452b3cca88d98a",
+      "count": 11,
+      "span": [
+        0,
+        27960
+      ],
+      "support": 700,
+      "support_hash": "196e26e3a215f361b6b41cd925853f64780e106a6b961ef51588148564dd4c9b",
+      "output_hash": "196e26e3a215f361b6b41cd925853f64780e106a6b961ef51588148564dd4c9b",
+      "capabilities": [
+        "D5"
+      ],
+      "ranking": "global_filtered"
+    },
+    {
+      "sha256": "1589779433e2af40f0f0f99d6d2883c74c49b56036d808e26c452b3cca88d98a",
+      "count": 11,
+      "span": [
+        0,
+        28000
+      ],
+      "support": 700,
+      "support_hash": "196e26e3a215f361b6b41cd925853f64780e106a6b961ef51588148564dd4c9b",
+      "output_hash": "196e26e3a215f361b6b41cd925853f64780e106a6b961ef51588148564dd4c9b",
+      "capabilities": [
+        "D5"
+      ],
+      "ranking": "global_filtered"
+    }
+  ],
+  "files": {
+    "0-6af3fd043eeca75514c1e1766875e18109a2c4ea0b7cad218b1b158f1657577c-foreground.zlib": {
+      "bytes": 173588,
+      "sha256": "1ba594588a448d394ed3cb53af3c87c52b209641822068e4e59f5e09284e5e6b",
+      "frames": 700,
+      "comparisons": 5580,
+      "components": 60,
+      "counts": {
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 692
+      }
+    },
+    "0-6af3fd043eeca75514c1e1766875e18109a2c4ea0b7cad218b1b158f1657577c-motion.zlib": {
+      "bytes": 82139,
+      "sha256": "80b38c4f055adcae482e73ce30cb040628466fd551b83f6748c9a9566b8a4854"
+    },
+    "0-D1.json": {
+      "bytes": 95239,
+      "sha256": "4bba11ec5078647497bb753cc98bb83c5e01b3c40af748493ddfacc360cfd050"
+    },
+    "0-D3.json": {
+      "bytes": 63681,
+      "sha256": "7ffbc0aff41df1af879b043bec010abf613f3589abf8b108f72dad1a3bf461e6"
+    },
+    "0-D5.json": {
+      "bytes": 16555,
+      "sha256": "b599fa3722c8ca755c37441f2d90b8616676e7f61a3b887642971031f86c4b1e"
+    }
+  },
+  "cache": {
+    "other": {
+      "bytes": 1184501,
+      "files": 26
+    },
+    "native": {
+      "bytes": 125950,
+      "files": 3
+    },
+    "nominations": {
+      "bytes": 175475,
+      "files": 3
+    },
+    "features": {
+      "bytes": 255727,
+      "files": 2
+    },
+    "rasters": {
+      "bytes": 241941014,
+      "files": 4
+    }
+  },
+  "native": {
+    "frame_475": "deb7304d427afe0b6de70d298a6d5f72a92c7e0c2a35383897d068b0290624bd",
+    "frame_225": "e5d047ff992bd45e05b0689cf5a89539105561aff672f8cb81a4d5cba499a4d5"
+  },
+  "rgb": [
+    {
+      "ordinal": 225,
+      "native_rgb": "a8f045db5b8281992b8453bf5c8804b863b0b580511012926dbee50bd415923f",
+      "source_rgb": "a8f045db5b8281992b8453bf5c8804b863b0b580511012926dbee50bd415923f",
+      "equal": true
+    },
+    {
+      "ordinal": 475,
+      "native_rgb": "07ce8020b317b7d3ca75e0166c3fdf7a0ab0d4a07a7357e2a7045d95f8f6b338",
+      "source_rgb": "07ce8020b317b7d3ca75e0166c3fdf7a0ab0d4a07a7357e2a7045d95f8f6b338",
+      "equal": true
+    }
+  ],
+  "spans": [
+    {
+      "bounds": [
+        8000,
+        10000
+      ],
+      "counts": {
+        "D1": 21,
+        "D3": 16,
+        "D5": 3
+      },
+      "digest": "36ddcfaf402b58449c490449e6ffdaab0fe8b52f900393646508e73fc6e0db6e"
+    },
+    {
+      "bounds": [
+        18000,
+        20000
+      ],
+      "counts": {
+        "D1": 39,
+        "D3": 32,
+        "D5": 9
+      },
+      "digest": "45eb417a249ef4355034240b022b7b3c1581c2483767333b7ae4bef6c30aab15"
+    },
+    {
+      "bounds": [
+        12000,
+        12000
+      ],
+      "counts": {
+        "D1": 0,
+        "D3": 0,
+        "D5": 0
+      },
+      "digest": "48ca2ea1287ed3e6e390c53c726c45f3459a70958337aefb770997cef47e5a43"
+    }
+  ],
+  "inventory": {
+    "0-D1-D3.json.gz": {
+      "digest": "26db946ab906ca5cadc17f832d622c9544d34953e03f5f744bbe6078454ae604",
+      "schedules": [
+        {
+          "scope": {
+            "context_id": "b0434b5a862e54053efbab80eb1ce1e55015efc88dd655537fbfd1e176e31622",
+            "pts": [
+              0,
+              27960
+            ],
+            "time_base": "1/1000",
+            "neighbors": 4,
+            "maximum_gap_seconds": null,
+            "disabled_dimensions": []
+          },
+          "operations": {
+            "neighborhood_requested": 5580,
+            "neighborhood_computed": 5580,
+            "pair_computed": 0,
+            "pair_gap_skipped": 0,
+            "analysis_frames": 700
+          }
+        }
+      ]
+    }
+  }
+}
