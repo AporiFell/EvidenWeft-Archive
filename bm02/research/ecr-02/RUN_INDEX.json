@@ -1,0 +1,115 @@
+{
+  "benchmark": "VisuReach-BM02-01",
+  "created_at": "2026-12-11T23:30:15+08:00",
+  "runs_root": "<LOCAL_WORKSPACE>/ecr-02/runs",
+  "observation_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "plan": [
+    {
+      "run_id": "T09_real_bottle_flip__A__R1",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "A",
+      "round": 1,
+      "status": "not_started",
+      "product_label": "VisuReach CP04 (ECR-02 condition A: raw baseline)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1"
+    },
+    {
+      "run_id": "T09_real_bottle_flip__B__R1",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "B",
+      "round": 1,
+      "status": "not_started",
+      "product_label": "VisuReach CP04 (ECR-02 condition B: evidence commitment)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1"
+    },
+    {
+      "run_id": "T09_real_bottle_flip__B__R2",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "B",
+      "round": 2,
+      "status": "not_started",
+      "product_label": "VisuReach CP04 (ECR-02 condition B: evidence commitment)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1"
+    },
+    {
+      "run_id": "T09_real_bottle_flip__A__R2",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "A",
+      "round": 2,
+      "status": "not_started",
+      "product_label": "VisuReach CP04 (ECR-02 condition A: raw baseline)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1"
+    },
+    {
+      "run_id": "T09_real_bottle_flip__A__R3",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "A",
+      "round": 3,
+      "status": "not_started",
+      "product_label": "VisuReach CP04 (ECR-02 condition A: raw baseline)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1"
+    },
+    {
+      "run_id": "T09_real_bottle_flip__B__R3",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "B",
+      "round": 3,
+      "status": "not_started",
+      "product_label": "VisuReach CP04 (ECR-02 condition B: evidence commitment)",
+      "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1"
+    },
+    {
+      "run_id": "T09_real_bottle_flip__B__PF",
+      "task_id": "T09_real_bottle_flip",
+      "condition": "B",
+      "round": 0,
+      "status": "completed",
+      "role": "adoption_preflight_not_counted_in_formal_six",
+      "attempt": 3,
+      "started_at": "2026-12-12T08:20:31+08:00",
+      "state": "completed",
+      "stop": {
+        "kind": "completed",
+        "detail": {
+          "kind": "completed"
+        }
+      },
+      "finished_at": "2026-12-12T08:29:08+08:00",
+      "wall_seconds": 516.813,
+      "peak_proxy_cny": 0.988043,
+      "tool_calls": 36,
+      "image_attachment_count": 75,
+      "session_id": "<WITHHELD>",
+      "result_path": "<WITHHELD>",
+      "receipts_path": "<WITHHELD>",
+      "failure_reason": null
+    }
+  ],
+  "updated_at": "2026-12-12T08:29:08+08:00",
+  "counts": {
+    "not_started": 6,
+    "completed": 1
+  },
+  "completed_count": 1,
+  "failed_count": 0,
+  "total_peak_proxy_cny": 0.988043,
+  "invalidated_attempts_archive": [
+    {
+      "run_id": "T09_real_bottle_flip__B__PF",
+      "attempt": 2,
+      "attribution": "external_service_interruption",
+      "provider_code": "TRANSPORT",
+      "provider_message": "DeepSeek Messages transport failed",
+      "tool_calls_before_interruption": null,
+      "answer_produced": false,
+      "wall_seconds": 48.016,
+      "peak_proxy_cny": 0.036019,
+      "preserved": true
+    }
+  ]
+}

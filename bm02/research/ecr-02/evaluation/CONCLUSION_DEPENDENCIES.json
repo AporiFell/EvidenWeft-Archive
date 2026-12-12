@@ -1,0 +1,141 @@
+{
+  "study": "ECR-02",
+  "source_run": "T09_real_bottle_flip__B__PF",
+  "note": "Dependency structure was built correctly by the model, which is further evidence that the format was understood. It was built inside the answer, after observation had ended, so it produced no reuse benefit.",
+  "nodes": [
+    {
+      "id": "P01",
+      "state": "成立",
+      "ev_count": 3,
+      "deps": []
+    },
+    {
+      "id": "P02",
+      "state": "成立（“从画面下缘外被提起”部分）",
+      "ev_count": 6,
+      "deps": [
+        "P01"
+      ]
+    },
+    {
+      "id": "P03",
+      "state": "成立（举起与出画方向）；旋转细节未知",
+      "ev_count": 7,
+      "deps": [
+        "P01"
+      ]
+    },
+    {
+      "id": "P04",
+      "state": "成立（“画面中不可见”）",
+      "ev_count": 11,
+      "deps": [
+        "P03"
+      ]
+    },
+    {
+      "id": "P05",
+      "state": "成立（返回、下落、已竖直可辨）",
+      "ev_count": 9,
+      "deps": [
+        "P03",
+        "P04"
+      ]
+    },
+    {
+      "id": "P06",
+      "state": "成立（可见范围内无抓握）",
+      "ev_count": 2,
+      "deps": [
+        "P05"
+      ]
+    },
+    {
+      "id": "P07",
+      "state": "成立",
+      "ev_count": 10,
+      "deps": [
+        "P05"
+      ]
+    },
+    {
+      "id": "P08",
+      "state": "成立（“不可见/无法确认”这一命题成立）",
+      "ev_count": 1,
+      "deps": [
+        "P01",
+        "P02"
+      ]
+    },
+    {
+      "id": "P09",
+      "state": "未知（保留）",
+      "ev_count": 3,
+      "deps": [
+        "P04"
+      ]
+    },
+    {
+      "id": "P10",
+      "state": "部分成立（“可见范围内无手接住”成立；“落到画面外支撑面”为推断；物理原因未知）",
+      "ev_count": 4,
+      "deps": [
+        "P06",
+        "P08"
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "P01",
+      "to": "P02"
+    },
+    {
+      "from": "P01",
+      "to": "P03"
+    },
+    {
+      "from": "P03",
+      "to": "P04"
+    },
+    {
+      "from": "P03",
+      "to": "P05"
+    },
+    {
+      "from": "P04",
+      "to": "P05"
+    },
+    {
+      "from": "P05",
+      "to": "P06"
+    },
+    {
+      "from": "P05",
+      "to": "P07"
+    },
+    {
+      "from": "P01",
+      "to": "P08"
+    },
+    {
+      "from": "P02",
+      "to": "P08"
+    },
+    {
+      "from": "P04",
+      "to": "P09"
+    },
+    {
+      "from": "P06",
+      "to": "P10"
+    },
+    {
+      "from": "P08",
+      "to": "P10"
+    }
+  ],
+  "derived_conclusions": 9,
+  "total_conclusions": 10,
+  "derived_ratio": 0.9
+}

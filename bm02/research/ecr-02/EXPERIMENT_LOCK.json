@@ -1,0 +1,214 @@
+{
+  "lock_version": "ecr-02.1.0.0",
+  "benchmark": "ECR-02",
+  "status": "frozen_before_first_paid_run",
+  "frozen_at": "2026-12-12T08:05:00+08:00",
+  "frozen_note": "Written after the zero-paid preflight and before any paid run of this batch. Does not modify any BM02 sealed score.",
+  "study": {
+    "type": "prompt_intervention",
+    "counts_toward_bm02_official_benchmark": false,
+    "modifies_bm02_frozen_scores": false,
+    "supersedes": "ECR-01",
+    "hypothesis": "When the Agent has sufficient evidence and can state how that evidence supports a local proposition, it should formally commit the conclusion and thereafter use it as a known premise instead of repeatedly reconfirming it.",
+    "mechanism_targets": [
+      "split complex understanding into independently verifiable local conclusions",
+      "define explicit evidence-sufficiency conditions",
+      "commit conclusions by force when conditions are met",
+      "reuse committed conclusions",
+      "allow revision under explicit invalidation conditions"
+    ]
+  },
+  "conditions": {
+    "A": {
+      "role": "raw baseline",
+      "product": "VisuReach CP04",
+      "prompt": "frozen T09 task + frozen common answer instruction; no commitment protocol",
+      "prompt_bytes": 664
+    },
+    "B": {
+      "role": "forced evidence commitment",
+      "product": "VisuReach CP04 (identical)",
+      "prompt": "A prompt plus the frozen nine-field commitment protocol",
+      "addendum_file": "tools/ecr02_condition_b.md",
+      "addendum_bytes": 4614,
+      "prompt_bytes": 5280,
+      "commitment_fields": [
+        "结论 ID",
+        "结论",
+        "原图定位",
+        "图内支持",
+        "上下文支持",
+        "适用范围",
+        "冲突证据",
+        "未知边界",
+        "成立状态"
+      ],
+      "states": [
+        "成立",
+        "部分成立",
+        "不成立",
+        "未知"
+      ],
+      "prompt_sha256": "a7111d27d729c27878b79d71c21318746002f76244cc851ba65e8dd4cf5ac935"
+    }
+  },
+  "single_variable_enforcement": {
+    "mechanism": "A and B both map to the same VisuReach `C` row; profiles generated with an identical run_dir are byte-identical",
+    "verified": true,
+    "no_new_tools": true,
+    "no_product_or_algorithm_change": true,
+    "no_external_state_tool": true
+  },
+  "batch": {
+    "media": "M09_real_bottle_flip",
+    "task": "T09_real_bottle_flip",
+    "planned_adoption_preflight_runs": 1,
+    "planned_formal_runs": 6,
+    "max_valid_observations_including_preflight": 7,
+    "formal_order": {
+      "1": [
+        "A",
+        "B"
+      ],
+      "2": [
+        "B",
+        "A"
+      ],
+      "3": [
+        "A",
+        "B"
+      ]
+    },
+    "order_hardcoded_not_derived": true,
+    "serial_execution": true
+  },
+  "media": {
+    "id": "M09_real_bottle_flip",
+    "file_name": "Water_bottle_flipping.webm",
+    "source_url": "http<LOCAL_PATH>",
+    "creator": "LittleT889",
+    "license": "CC BY-SA 4.0",
+    "sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+    "width": 658,
+    "height": 480,
+    "fps": "30000/1001",
+    "time_base": "1/1000",
+    "frame_count": 208,
+    "first_pts": 3,
+    "last_pts": 6910,
+    "duration_s": 6.91,
+    "hash_verification": "staged copy verified byte-identical before the batch",
+    "binary_published": false
+  },
+  "task_source": {
+    "manifest": "bm01/corpus/TASK_MANIFEST.public.json @ EvidenWeft-Archive e7735762fd1abdf306a3c689bf4430e86d3575ee",
+    "task_text_verbatim": true,
+    "common_answer_instruction_verbatim": true,
+    "no_answer_key_or_route_hint": true
+  },
+  "evaluation_truth_source": {
+    "path": "bm01/evaluation_sealed/EVALUATION_LOCK.json",
+    "task_key": "T09_real_bottle_flip",
+    "verifiable_facts": [
+      "F09.1",
+      "F09.2",
+      "F09.3"
+    ],
+    "denominator": 3,
+    "frozen": true
+  },
+  "products": {
+    "visureach_commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+    "evidenweft_commit": "323df669bb806984e18c25b3a75756504d646491",
+    "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+    "modified": false
+  },
+  "observation_route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768,
+    "identical_for_both_conditions": true,
+    "verified_per_run": true
+  },
+  "host_capability_check": {
+    "done_before_paid_runs": true,
+    "public_text_recordable": true,
+    "state_persisted_in_context": true,
+    "reasoning_content_available": false,
+    "reasoning_tokens_available": false,
+    "reasoning_unavailable_reason": "provider exposes no reasoning events and no separate reasoning-token field on this route",
+    "commit_not_mistaken_for_completion": true,
+    "no_paid_requests_used_for_checks": true
+  },
+  "adoption_gate": {
+    "rule": "formal six may start only if the adoption preflight shows at least one commitment table emitted BEFORE the final answer and at least one later reuse",
+    "forbidden": "deferring all commitment tables to the final answer, which §4 of the task prohibits",
+    "enforced_by": "tools/ecr02_adoption.py writes evaluation/ADOPTION_GATE.json; tools/ecr02_runner.py refuses --run-formal unless it allows",
+    "result": "NOT ADOPTED (deferred)",
+    "formal_runs_allowed": false
+  },
+  "screening_criteria_frozen": {
+    "understanding": "B keeps 3/3 full support with zero semantic errors",
+    "model_wait_median_drop": 0.2,
+    "end_to_end_median_drop": 0.15,
+    "proxy_cost_total": "must not increase",
+    "no_obvious_regression": true,
+    "amendment_forbidden": true,
+    "not_a_significance_test": true,
+    "applicability_note": "these criteria presume the intervention actually occurred and a control arm exists; neither holds in this round, so they were not used"
+  },
+  "special_metrics": {
+    "reconfirmation_ratio": "not_applicable (no committed conclusion as baseline)",
+    "reuse_ratio": "not_applicable (no reuse possible)",
+    "new_understanding_after_confirmation": "not_applicable",
+    "commitment_accuracy": 1.0,
+    "commitment_latency": "not_applicable (no commitment timestamp)",
+    "state_maintenance_cost": "measured as text only; no separate requests"
+  },
+  "reasoning_recording": {
+    "policy": "record only what the provider exposes through normal interfaces",
+    "raw_reasoning_available": false,
+    "no_private_cot_harness": true,
+    "no_summary_impersonating_raw": true,
+    "no_inference_from_wallclock_or_text_length": true,
+    "same_mechanism_both_conditions": true,
+    "publication": "sanitised metrics and hashes only; no raw reasoning, no account identifiers"
+  },
+  "cost_authorisation": {
+    "scope": "user-authorised free observation quota only",
+    "paid_api": "not authorised"
+  },
+  "safety_limits": {
+    "frame_limit": 0,
+    "experiment_safety_watchdog_seconds": 1200.0,
+    "serial_execution": true,
+    "no_forced_tool_or_route": true,
+    "no_forced_stop": true
+  },
+  "isolation": {
+    "mechanism": "one process per run, fresh session, per-run cold cache",
+    "preflight_scenarios": 2,
+    "preflight_paid_requests": 0,
+    "preflight_surface": {
+      "initial_tool_count": 11,
+      "final_tool_count": 18,
+      "leaks": 0
+    },
+    "no_cross_run_sharing": true,
+    "no_praxifold": true
+  },
+  "scope_guard": {
+    "do_not_implement_external_state_tool": true,
+    "do_not_modify_products": true,
+    "do_not_execute_T11": true,
+    "do_not_expand_scale": true,
+    "do_not_amend_prompt_to_force_adoption": true
+  },
+  "progress": {
+    "valid_observations": 1,
+    "invalidated_attempts": 2,
+    "formal_runs_completed": 0,
+    "stopped_at": "adoption_gate"
+  }
+}

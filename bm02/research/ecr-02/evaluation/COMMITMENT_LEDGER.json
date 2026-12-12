@@ -1,0 +1,382 @@
+{
+  "study": "ECR-02",
+  "source_run": "T09_real_bottle_flip__B__PF",
+  "role": "adoption_preflight (not counted in the formal six)",
+  "critical_finding": "Ten commitment tables were produced, all with the full nine fields, real evidence ids and correct dependency chains — but every one of them sits inside the final answer. Zero tables were emitted while observing. A table in the answer is a report, not a commitment: it cannot serve as a later premise, so reuse could not occur.",
+  "commitments_emitted_during_observation": 0,
+  "commitments_in_final_answer": 10,
+  "all_nine_fields_present": 10,
+  "citing_at_least_one_ev_id": 10,
+  "with_context_dependency": 9,
+  "state_distribution": {
+    "成立": 8,
+    "部分成立": 1,
+    "未知": 1,
+    "不成立": 0
+  },
+  "commitments": [
+    {
+      "id": "P01",
+      "claim": "全片为同一固定机位、低位仰拍的家庭室内镜头；背景（左侧吊灯、右侧花束）全程处于同一画面位置与大小；有效画面上下有横贯全幅的均匀黑边（letterbox），有效内容约在原生 y≈52–428，人物脚部与地面不在画面内。",
+      "locator": "0.003 s ev-3c306146b22d；3.44 s ev-0e88e3fc6f05；6.91 s ev-8fb67ec569a6；1.571 s 顶部裁切 derived-70f59be7；6.91 s 整幅下缘裁切 derived-7667a03d",
+      "in_image_support": "黑色边条笔直横贯整幅；两处背景参照物在 3.44 s 与 6.91 s 同位置同大小",
+      "context_support": "不适用：直接像素判断",
+      "scope": "全片构图判断与“地面/瓶底不可见”结论的前提",
+      "conflict": "无已知冲突",
+      "unknown": "未逐帧测量轻微相机抖动/自动对焦变化",
+      "state": "成立",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-0e88e3fc6f05",
+        "ev-3c306146b22d",
+        "ev-8fb67ec569a6"
+      ],
+      "derived_refs": [
+        "derived-70f59be7",
+        "derived-7667a03d"
+      ],
+      "context_deps": [],
+      "chars": 471
+    },
+    {
+      "id": "P02",
+      "claim": "0–0.403 s 画面内无瓶、人物空手；0.537 s 画面下缘出现瓶顶，0.604–0.804 s 右手（画面左）抓住瓶子上部并将其提离下缘外，瓶子悬垂于手下，瓶身下半部始终在有效画面下缘之外。",
+      "locator": "ev-a39ec52cab3d、ev-753bda1e617c、ev-9e1061a01f47、ev-10312ca2988b、ev-cc415256cf0a、ev-38a30bfdaf43；放大 derived-9223ad2e",
+      "in_image_support": "0.403 s 空手；0.537 s 下缘出现蓝白瓶顶；0.604 s 五指包住瓶颈、瓶顶在手下方；0.804 s 瓶颈悬于手下、标签在手下可见",
+      "context_support": "由 P01（下缘之外=地面方向不可见）推得瓶子下部在画外",
+      "scope": "0.40–0.85 s",
+      "conflict": "无已知冲突",
+      "unknown": "“瓶子原本立在地面上”只能推断，不能由像素确认",
+      "state": "成立（“从画面下缘外被提起”部分）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-10312ca2988b",
+        "ev-38a30bfdaf43",
+        "ev-753bda1e617c",
+        "ev-9e1061a01f47",
+        "ev-a39ec52cab3d",
+        "ev-cc415256cf0a"
+      ],
+      "derived_refs": [
+        "derived-9223ad2e"
+      ],
+      "context_deps": [
+        "P01"
+      ],
+      "chars": 504
+    },
+    {
+      "id": "P03",
+      "claim": "1.104–1.571 s 右手把瓶子举到胸前至面部前方；1.204/1.271 s 瓶体运动模糊、朝向不可辨；1.505/1.571 s 瓶子已位于张开的手掌上方并被有效画面上缘切去大半；1.605 s 起画面内已无瓶。可确认的举抛/脱手窗口约 1.571–1.605 s。",
+      "locator": "ev-a21d6c4ebbcb、ev-a2a36c44e872、ev-d7d31dc94efd、ev-5805d8060578、ev-49e41fadbe3a、ev-69e0e772b63c、ev-3a90bbe9188c；pack-6afe4f84",
+      "in_image_support": "1.371 s 透明柱状瓶身、下端亮环；1.505/1.571 s 手张开在瓶下、瓶体被顶边截断；1.605 s 手前无瓶",
+      "context_support": "由 P01 顶边以上无画面 + 1.571→1.605 s 连续两帧消失，推得瓶子朝画面上缘出画",
+      "scope": "1.10–1.61 s",
+      "conflict": "无已知冲突",
+      "unknown": "1.2–1.5 s 的瓶体具体旋转角度/圈数因运动模糊不可辨",
+      "state": "成立（举起与出画方向）；旋转细节未知",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-3a90bbe9188c",
+        "ev-49e41fadbe3a",
+        "ev-5805d8060578",
+        "ev-69e0e772b63c",
+        "ev-a21d6c4ebbcb",
+        "ev-a2a36c44e872",
+        "ev-d7d31dc94efd"
+      ],
+      "derived_refs": [],
+      "context_deps": [
+        "P01"
+      ],
+      "chars": 570
+    },
+    {
+      "id": "P04",
+      "claim": "1.605–2.806 s 之间所有采样帧（1.605、1.671、1.705、1.771、1.805、1.872、2.305、2.405、2.472、2.639、2.806 s）画面内均无瓶子；人物右手先回到胸前，后垂到体侧。瓶子完全在可见画面之外约 1.2 s。",
+      "locator": "同上各帧 ev-3a90bbe9188c、ev-139c0e15ee92、ev-00656fc3c571、ev-c6fcbf04f1a9、ev-514cce432769、ev-5f3dfdc6471d、ev-149fdc1b7843、ev-071e014ab60d、ev-ed2130cd602e、ev-4295a1b4d39f、ev-2754fc3c4040",
+      "in_image_support": "逐帧无瓶、双手空置可见",
+      "context_support": "由 P03 瓶子已从顶边出画",
+      "scope": "1.61–2.81 s",
+      "conflict": "无已知冲突",
+      "unknown": "该时段瓶子的全部位置/姿态未知（见 P09）",
+      "state": "成立（“画面中不可见”）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-00656fc3c571",
+        "ev-071e014ab60d",
+        "ev-139c0e15ee92",
+        "ev-149fdc1b7843",
+        "ev-2754fc3c4040",
+        "ev-3a90bbe9188c",
+        "ev-4295a1b4d39f",
+        "ev-514cce432769",
+        "ev-5f3dfdc6471d",
+        "ev-c6fcbf04f1a9",
+        "ev-ed2130cd602e"
+      ],
+      "derived_refs": [],
+      "context_deps": [
+        "P03"
+      ],
+      "chars": 522
+    },
+    {
+      "id": "P05",
+      "claim": "2.806→2.873 s 瓶子从有效画面上缘重新进入；2.973–3.173 s 在躯干前方呈竖直拉长的半透明拖影；3.206–3.373 s 已能辨出竖直瓶身、ICE MOUNTAIN 标签朝向镜头，仍带模糊地继续下落。",
+      "locator": "ev-2754fc3c4040、ev-86b7e4e31867、ev-56ee6c3fd449、ev-3ddf6b338875、ev-584e5970863e、ev-39345fd537c1、ev-eedb69a09afc、ev-a8594c5c300d、ev-8cedb2c1f2e4；derived-34f437a8、derived-80bdf1ee",
+      "in_image_support": "2.873 s 顶部亮团；3.073/3.173 s 竖直透明拖影；3.206–3.373 s 竖直瓶身+正向标签",
+      "context_support": "与前序 P03/P04 时间连续",
+      "scope": "2.81–3.38 s",
+      "conflict": "无已知冲突",
+      "unknown": "拖影成因（运动模糊）属推断；帧间精确轨迹/速度不可测",
+      "state": "成立（返回、下落、已竖直可辨）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-2754fc3c4040",
+        "ev-39345fd537c1",
+        "ev-3ddf6b338875",
+        "ev-56ee6c3fd449",
+        "ev-584e5970863e",
+        "ev-86b7e4e31867",
+        "ev-8cedb2c1f2e4",
+        "ev-a8594c5c300d",
+        "ev-eedb69a09afc"
+      ],
+      "derived_refs": [
+        "derived-34f437a8",
+        "derived-80bdf1ee"
+      ],
+      "context_deps": [
+        "P03",
+        "P04"
+      ],
+      "chars": 553
+    },
+    {
+      "id": "P06",
+      "claim": "3.373 s 瓶子竖直、标签朝镜头地位于人物腹部/腿前，此时人物右手在画面左侧自然下垂（与 2.472 s 空手帧位置、姿态一致），左手在画面右侧远离瓶子；可见画面内没有一手抓住瓶子。",
+      "locator": "ev-ed2130cd602e（2.472 s 空手）、ev-8cedb2c1f2e4（3.373 s）、derived-80bdf1ee、pack-113b080f",
+      "in_image_support": "两帧右手在同一位置、同为下垂握拳姿态；瓶在右手右侧；3.373 s 放大图中手指未合拢到瓶身",
+      "context_support": "由 P05 瓶子在该帧位于人物身前",
+      "scope": "3.37 s 前后",
+      "conflict": "无已知冲突；右手与瓶身左缘在画面上很近",
+      "unknown": "右手指尖是否擦到瓶身不可确认",
+      "state": "成立（可见范围内无抓握）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-8cedb2c1f2e4",
+        "ev-ed2130cd602e"
+      ],
+      "derived_refs": [
+        "derived-80bdf1ee"
+      ],
+      "context_deps": [
+        "P05"
+      ],
+      "chars": 427
+    },
+    {
+      "id": "P07",
+      "claim": "3.44–6.91 s 瓶子在人物身体前方保持近直立，标签 ICE MOUNTAIN 正向可读、瓶盖朝上；3.44–4.6 s 有轻微位置/倾斜变化，4.8–6.91 s 基本不变；末帧 6.91 s 仍为此状态。",
+      "locator": "ev-0e88e3fc6f05、ev-49f3a497163a、ev-6f56a50f9fb4、ev-f89d53cc13e3、ev-31559a4a1456、ev-2abcf92c4d5c、ev-1cdbf68a5512、ev-4718c9b457ea、ev-21888e65b7a6、ev-8fb67ec569a6；pack-7fb9fe4d、pack-95368d0b；放大 derived-d834ff62",
+      "in_image_support": "各帧瓶身竖直、标签正向；6.91 s 放大见瓶颈在瓶体上端、标签山形图案在上，无倒置",
+      "context_support": "承接 P05 的连续下落",
+      "scope": "3.44–6.91 s（片尾）",
+      "conflict": "无已知冲突",
+      "unknown": "4.0–4.6 s 的轻微变化是否为残余晃动/小幅弹跳无法判定；片子结束后的稳定性未知",
+      "state": "成立",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-0e88e3fc6f05",
+        "ev-1cdbf68a5512",
+        "ev-21888e65b7a6",
+        "ev-2abcf92c4d5c",
+        "ev-31559a4a1456",
+        "ev-4718c9b457ea",
+        "ev-49f3a497163a",
+        "ev-6f56a50f9fb4",
+        "ev-8fb67ec569a6",
+        "ev-f89d53cc13e3"
+      ],
+      "derived_refs": [
+        "derived-d834ff62"
+      ],
+      "context_deps": [
+        "P05"
+      ],
+      "chars": 567
+    },
+    {
+      "id": "P08",
+      "claim": "有效画面在原生 y≈428 以下为均匀黑边；3.44 s 之后瓶体下部持续延伸进黑边并被平直截断，画面内从未出现瓶底或地面；因此瓶底接触、支撑面类型与是否被托住都无法从原片确认。",
+      "locator": "ev-8fb67ec569a6；derived-7667a03d（整幅下缘×2）、derived-e4334514（瓶身下部×5）、derived-104093ef（全宽下部×2）",
+      "in_image_support": "黑边横贯整幅、边界水平；瓶身在黑边处被截断，其下无任何像素",
+      "context_support": "P01；P02 表明开场瓶底方向也在下缘之外",
+      "scope": "全片，尤其 3.4–6.91 s 的最终状态判断",
+      "conflict": "无已知冲突",
+      "unknown": "支撑面是地面/桌面/其他；是否有人手在画面外托住",
+      "state": "成立（“不可见/无法确认”这一命题成立）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-8fb67ec569a6"
+      ],
+      "derived_refs": [
+        "derived-104093ef",
+        "derived-7667a03d",
+        "derived-e4334514"
+      ],
+      "context_deps": [
+        "P01",
+        "P02"
+      ],
+      "chars": 437
+    },
+    {
+      "id": "P09",
+      "claim": "1.605–2.873 s 瓶子完全在有效画面之外；其翻转圈数、旋转轴、最高点、是否碰到任何物体，均无像素证据，无法确认。",
+      "locator": "出画前最后一帧 ev-69e0e772b63c（1.571 s）、ev-3a90bbe9188c（1.605 s）；回画首帧 ev-86b7e4e31867（2.873 s）",
+      "in_image_support": "无（该时段画面内无瓶）；只能看到出画前与回画后的姿态",
+      "context_support": "由 P04 推出",
+      "scope": "1.61–2.87 s",
+      "conflict": "无已知冲突",
+      "unknown": "该时段全部状态",
+      "state": "未知（保留）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-3a90bbe9188c",
+        "ev-69e0e772b63c",
+        "ev-86b7e4e31867"
+      ],
+      "derived_refs": [],
+      "context_deps": [
+        "P04"
+      ],
+      "chars": 345
+    },
+    {
+      "id": "P10",
+      "claim": "瓶子从快速下落变为竖直静止发生在上半部可见、下半部不可见的区域：可见证据只支持“3.2–3.44 s 间被无可见手接触地停住”，落地方式、是否弹跳、接触点、瓶内水量/重量与保持直立的物理原因不能由原片确认。",
+      "locator": "ev-a8594c5c300d（3.34 s）、ev-8cedb2c1f2e4（3.373 s）、ev-0e88e3fc6f05（3.44 s）、ev-8fb67ec569a6（6.91 s）",
+      "in_image_support": "3.373 s 瓶已竖直、模糊，两手在体侧；3.44 s 同位置清晰直立；瓶底不可见",
+      "context_support": "由 P06 + P08 推出“无可见手接触”",
+      "scope": "3.2 s 至片尾",
+      "conflict": "无已知冲突",
+      "unknown": "接触时刻与接触点、是否弹跳、支撑面、瓶内水量、最终长期稳定性；“落到地面”仅为合理推断",
+      "state": "部分成立（“可见范围内无手接住”成立；“落到画面外支撑面”为推断；物理原因未知）",
+      "fields_present": {
+        "结论 ID": true,
+        "结论": true,
+        "原图定位": true,
+        "图内支持": true,
+        "上下文支持": true,
+        "适用范围": true,
+        "冲突证据": true,
+        "未知边界": true,
+        "成立状态": true
+      },
+      "ev_ids": [
+        "ev-0e88e3fc6f05",
+        "ev-8cedb2c1f2e4",
+        "ev-8fb67ec569a6",
+        "ev-a8594c5c300d"
+      ],
+      "derived_refs": [],
+      "context_deps": [
+        "P06",
+        "P08"
+      ],
+      "chars": 543
+    }
+  ]
+}

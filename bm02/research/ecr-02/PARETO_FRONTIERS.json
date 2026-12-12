@@ -1,0 +1,24 @@
+{
+  "study": "ECR-02",
+  "computed": false,
+  "reason": "Only one valid observation exists and there is no control arm. A Pareto frontier requires multiple points on a shared task; drawing one over a single point would present a non-frontier as a frontier.",
+  "what_would_be_needed": [
+    "At least one A run and one B run, both completed on T09, with adoption actually occurring so the B arm differs from A in something other than prompt length.",
+    "The four required views: Product, Model economy, Time split, and the CZ-tool0 reliability diagnostic."
+  ],
+  "single_valid_run": {
+    "run_id": "T09_real_bottle_flip__B__PF",
+    "condition": "B",
+    "role": "adoption_preflight, not part of a formal six",
+    "understanding": 1.0,
+    "wall_seconds": 516.813,
+    "model_wait_seconds": 492.436,
+    "tool_wall_union_s": 22.346,
+    "peak_proxy_cny": 0.988043,
+    "tool_errors": 1
+  },
+  "cz_tool0": {
+    "computable": false,
+    "reason": "CZ and CZ-tool0 are eligibility pools over a set of runs. With a single run there is no pool to discriminate."
+  }
+}

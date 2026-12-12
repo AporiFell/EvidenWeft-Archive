@@ -1,0 +1,161 @@
+{
+  "study": "ECR-02",
+  "title": "Evidence commitment",
+  "state": "stopped_at_adoption_gate",
+  "classification": "INCONCLUSIVE",
+  "classification_rule": "Task §11: if formal B runs do not persistently produce reusable commitment records, mechanism validity remains INCONCLUSIVE.",
+  "intervention_occurred": false,
+  "intervention_assessment": "NOT ADOPTED (deferred)",
+  "hypothesis": {
+    "text": "When the Agent has sufficient evidence and can state how it supports a local proposition, it should formally commit the conclusion and reuse it as a known premise rather than repeatedly reconfirming it.",
+    "status": "not tested",
+    "why_not_tested": [
+      "Zero commitment tables were emitted during observation. All ten were deferred into the final answer, which task §4 explicitly forbids.",
+      "A deferred table cannot be a later premise, so no reuse could occur and the mechanism never ran."
+    ]
+  },
+  "completion": {
+    "planned_adoption_preflight": 1,
+    "valid_adoption_preflight_runs": 1,
+    "planned_formal_runs": 6,
+    "formal_runs_completed": 0,
+    "valid_observations_total": 1,
+    "max_valid_observations_allowed": 7,
+    "stop_reason": "Adoption gate not passed. Task §4.2 and §13 require stopping; §4.2 also forbids amending the prompt and re-running.",
+    "invalidated_attempts": [
+      {
+        "attempt": 1,
+        "run_id": "T09_real_bottle_flip__B__PF",
+        "attribution": "user_interruption",
+        "note": "session paused by the user; 45 receipt lines, no answer",
+        "proxy_cny": 0.113262
+      },
+      {
+        "attempt": 2,
+        "run_id": "T09_real_bottle_flip__B__PF",
+        "attribution": "external_service_interruption",
+        "provider_code": "TRANSPORT",
+        "wall_seconds": 48.016,
+        "proxy_cny": 0.036019,
+        "note": "DeepSeek Messages transport failed; no answer"
+      }
+    ]
+  },
+  "adoption": {
+    "run_id": "T09_real_bottle_flip__B__PF",
+    "state": "completed",
+    "wall_seconds": 516.813,
+    "observation_messages_total": 18,
+    "observation_messages_empty": 17,
+    "observation_messages_non_empty": 0,
+    "commitments_emitted_during_observation": 0,
+    "commitments_in_final_answer": 10,
+    "commitments_with_all_nine_fields": 10,
+    "commitments_citing_real_evidence": 10,
+    "distinct_evidence_ids_cited": 42,
+    "all_cited_evidence_resolvable_in_own_tool_output": true,
+    "conclusions_with_context_dependency": 9,
+    "state_distribution": {
+      "成立": 8,
+      "部分成立": 1,
+      "未知": 1,
+      "不成立": 0
+    },
+    "commitment_accuracy": 1.0,
+    "reuse_events": 0,
+    "verdict_detail": "The nine-field format, evidence citation, dependency chain and state grading were all reproduced correctly, which shows the instruction was understood. What did not happen is emission during observation. The blocker is output timing, not comprehension or format capability."
+  },
+  "understanding": {
+    "denominator": 3,
+    "fact_set": [
+      "F09.1",
+      "F09.2",
+      "F09.3"
+    ],
+    "result": 1.0,
+    "note": "3/3 on the frozen fact set. Independently checked: no claim of observed bottom contact, no asserted rotation count. Unknown boundaries preserved in the answer."
+  },
+  "measurements": {
+    "wall_seconds": 516.813,
+    "model_wait_seconds": 492.436,
+    "tool_wall_union_s": 22.346,
+    "tool_calls": 36,
+    "tool_errors": 1,
+    "input_tokens": 70765,
+    "cache_read_tokens": 1160064,
+    "cache_write_tokens": 0,
+    "output_tokens": 86291,
+    "reasoning_tokens": "unavailable",
+    "reasoning_content": "unavailable",
+    "image_attachments": 75,
+    "unique_image_attachments": 75,
+    "cpu_total_seconds": 40.219,
+    "peak_rss_mb": 364.617,
+    "proxy_cny_valid_run": 0.988043,
+    "proxy_cny_invalidated": 0.149281,
+    "proxy_cny_total": 1.137324,
+    "actual_billed_amount": "unknown",
+    "time_closure": "closed",
+    "model_wait_share_of_wall": 0.9528
+  },
+  "special_metrics": {
+    "reconfirmation_ratio": "not_applicable",
+    "reuse_ratio": "not_applicable",
+    "new_understanding_after_confirmation": "not_applicable",
+    "commitment_accuracy": 1.0,
+    "commitment_latency": "not_applicable",
+    "state_maintenance_chars": 4939,
+    "state_maintenance_extra_requests": 0,
+    "missing_values_are_not_zero": true
+  },
+  "screening": {
+    "criteria_frozen": true,
+    "amended": false,
+    "used": false,
+    "why_unused": "The criteria presume the intervention occurred and a control arm exists. Neither holds: adoption failed and no A run was executed.",
+    "individual_results": {
+      "understanding_3of3": "met (1/1 run at 3/3, sample insufficient)",
+      "model_wait_drop_20pct": "not evaluated",
+      "end_to_end_drop_15pct": "not evaluated",
+      "cost_not_increased": "not evaluated",
+      "no_obvious_regression": "none observed"
+    }
+  },
+  "cross_study_finding": {
+    "claim": "This model does not emit public text between tool calls by default; a prompt can change what it finally writes but not reliably when it writes.",
+    "evidence": [
+      "ECR-01: 3/6 runs emitted any non-empty observation text; A/R2 emitted none.",
+      "ECR-02: 1/1 B run emitted none, despite a mandatory nine-field protocol.",
+      "Combined 7 B-group runs across both studies: only 1 (ECR-01 B/R2) produced observation-period public text.",
+      "ECR-02 produced a complete, correct commitment structure — just entirely inside the final answer."
+    ],
+    "scope": "Two prompt-intervention studies, one model route, one 6.91 s task. Not a general claim about other models or other tasks."
+  },
+  "reasoning_recording": {
+    "reasoning_content": "unavailable",
+    "reasoning_tokens": "unavailable",
+    "reason": "provider exposes no reasoning events and no separate reasoning-token field on this route",
+    "verified_against": "receipt event types: turn/start, step/start, request/header, request/context, assistant/message, tool/call, tool/result, step/end, turn/end",
+    "no_harness_workaround": true,
+    "no_summary_as_raw": true,
+    "no_inference_from_wallclock_or_length": true,
+    "same_mechanism_both_conditions": true
+  },
+  "frontiers": {
+    "computed": false,
+    "reason": "Only one valid observation and no control arm. A Pareto frontier over a single point is not a frontier and would misrepresent the data. PARETO_FRONTIERS.json records this rather than emitting a placeholder point."
+  },
+  "recommendations_for_next_round": [
+    "Do not lengthen the prompt again: 3,377 B optional and 4,614 B mandatory produced the same behaviour.",
+    "Change the emission timing structurally: host-injected commit turns every N tool calls, or require structured text alongside every tool call.",
+    "Make 'at least one commitment emitted during observation' a hard gate before any formal sample is spent.",
+    "Do not jump to an external-state tool under §4, because neither trigger (B benefit, context-accumulation limit) occurred."
+  ],
+  "limitations": [
+    "Single reviewer; not an independent double review.",
+    "One valid observation, no A arm. No between-condition comparison exists.",
+    "One real clip of 6.91 s and one frozen task.",
+    "Adoption was assessed after the run, not asserted before it.",
+    "The adoption detector was corrected once (markdown bold handling); under both the original and corrected detector the in-observation count was 0, so the verdict direction is unchanged."
+  ]
+}
