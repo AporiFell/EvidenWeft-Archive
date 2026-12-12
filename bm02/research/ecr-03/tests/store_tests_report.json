@@ -1,0 +1,343 @@
+{
+  "generated_at": "2026-12-12T10:12:24.407Z",
+  "module": "claimstore/claim_store.mjs",
+  "host_integration": "not covered here — see ENGINEERING_PREFLIGHT.md for the DSH host probe",
+  "total": 25,
+  "passed": 25,
+  "failed": 0,
+  "all_passed": true,
+  "results": [
+    {
+      "index": 1,
+      "name": "single claim commit assigns a stable id and persists",
+      "passed": true,
+      "detail": {
+        "store": {
+          "session_key": "session-alpha",
+          "claim_ids": [
+            "P01"
+          ],
+          "claims": 1,
+          "versions": 1,
+          "active_claims": 1,
+          "non_usable_claims": 0,
+          "journal_bytes": 1089,
+          "journal_file": "claims-session-alpha.jsonl",
+          "recovered_from_journal": false,
+          "events_replayed": 1
+        }
+      },
+      "ms": 7
+    },
+    {
+      "index": 2,
+      "name": "batch commit stores every claim in one call",
+      "passed": true,
+      "detail": {
+        "accepted": [
+          "P01",
+          "P02",
+          "P03"
+        ]
+      },
+      "ms": 5
+    },
+    {
+      "index": 3,
+      "name": "field query is deterministic and exact",
+      "passed": true,
+      "detail": {
+        "matches": 1,
+        "miss_note": "No claim matches this filter. An empty result means no record exists; it is not evidence that the proposition is false and it does not confirm the negated proposition."
+      },
+      "ms": 6
+    },
+    {
+      "index": 4,
+      "name": "direct id access returns full record and version history",
+      "passed": true,
+      "detail": {
+        "version": 1
+      },
+      "ms": 5
+    },
+    {
+      "index": 5,
+      "name": "time point and time range queries match correctly",
+      "passed": true,
+      "detail": {
+        "point": 1,
+        "range": 2
+      },
+      "ms": 7
+    },
+    {
+      "index": 6,
+      "name": "nonexistent evidence reference is rejected",
+      "passed": true,
+      "detail": {
+        "index": 0,
+        "code": "E_EVIDENCE_UNKNOWN",
+        "message": "evidence id(s) were never delivered in this session: ev-does-not-exist",
+        "unknown_evidence_ids": [
+          "ev-does-not-exist"
+        ]
+      },
+      "ms": 3
+    },
+    {
+      "index": 7,
+      "name": "wrong time positioning is rejected (PTS must match the cited frame)",
+      "passed": true,
+      "detail": {
+        "index": 0,
+        "code": "E_TIME_LOCATOR_MISMATCH",
+        "message": "asserted pts 1500 does not match any cited original evidence's frozen PTS (1000); time localisation must use the source PTS of the image actually cited",
+        "asserted_pts": 1500,
+        "cited_pts": [
+          1000
+        ]
+      },
+      "ms": 2
+    },
+    {
+      "index": 8,
+      "name": "wrong time base is rejected",
+      "passed": true,
+      "detail": {
+        "index": 0,
+        "code": "E_TIME_BASE_MISMATCH",
+        "message": "time_base \"1/90000\" does not match the frozen source time base \"1/1000\""
+      },
+      "ms": 1
+    },
+    {
+      "index": 9,
+      "name": "exact duplicate claim is rejected with the original id",
+      "passed": true,
+      "detail": {
+        "index": 0,
+        "code": "E_DUPLICATE_CLAIM",
+        "message": "exact duplicate of P01; use claim_revise to change an existing claim instead of re-submitting it",
+        "duplicate_of": "P01"
+      },
+      "ms": 4
+    },
+    {
+      "index": 10,
+      "name": "same-scope different-value claims are surfaced as a conflict",
+      "passed": true,
+      "detail": {
+        "accepted": "P02",
+        "conflict": {
+          "claim_id": "P02",
+          "code": "W_CONFLICT_SAME_SCOPE",
+          "with_claim": "P01",
+          "with_version": 1,
+          "other_value": "朝上",
+          "message": "same subject and predicate over an overlapping time span with a different value; both claims are stored and the conflict is surfaced, not resolved by the store"
+        }
+      },
+      "ms": 4
+    },
+    {
+      "index": 11,
+      "name": "same subject and predicate at different time points is not a conflict",
+      "passed": true,
+      "detail": {
+        "conflicts": 0
+      },
+      "ms": 4
+    },
+    {
+      "index": 12,
+      "name": "nonexistent upstream dependency is rejected",
+      "passed": true,
+      "detail": {
+        "index": 0,
+        "code": "E_DEPENDENCY_UNKNOWN",
+        "message": "upstream claim id(s) do not exist: P99",
+        "unknown_dependencies": [
+          "P99"
+        ]
+      },
+      "ms": 3
+    },
+    {
+      "index": 13,
+      "name": "circular dependency is rejected",
+      "passed": true,
+      "detail": {
+        "operation": "claim_revise",
+        "claim_id": "P01",
+        "accepted": false,
+        "code": "E_DEPENDENCY_CYCLE",
+        "message": "dependency cycle would be created: P01 -> P02 -> P01",
+        "cycle": [
+          "P01",
+          "P02",
+          "P01"
+        ],
+        "elapsed_ms": 0
+      },
+      "ms": 6
+    },
+    {
+      "index": 14,
+      "name": "upstream retraction invalidates the downstream dependent",
+      "passed": true,
+      "detail": {
+        "revoked": "P01",
+        "invalidated": [
+          "P02"
+        ],
+        "lifecycle": "needs_revalidation"
+      },
+      "ms": 9
+    },
+    {
+      "index": 15,
+      "name": "mechanism simulation: commit P01 -> get P01 -> derive P02 from P01 -> revoke P01 -> P02 needs re-validation",
+      "passed": true,
+      "detail": {
+        "p01": "P01",
+        "p02": "P02",
+        "lifecycle_after": "needs_revalidation"
+      },
+      "ms": 7
+    },
+    {
+      "index": 16,
+      "name": "narrow may only shrink scope; widening is rejected",
+      "passed": true,
+      "detail": {
+        "widened": "E_NARROW_WIDENS_SCOPE",
+        "narrowed_to": 2
+      },
+      "ms": 4
+    },
+    {
+      "index": 17,
+      "name": "revise requires a recorded reason and keeps version history",
+      "passed": true,
+      "detail": {
+        "versions": 2
+      },
+      "ms": 7
+    },
+    {
+      "index": 18,
+      "name": "independent sessions are stored in isolation",
+      "passed": true,
+      "detail": {
+        "a": [
+          "P01"
+        ],
+        "b": [
+          "P01"
+        ]
+      },
+      "ms": 6
+    },
+    {
+      "index": 19,
+      "name": "in-session persistence: a new store instance recovers the journal",
+      "passed": true,
+      "detail": {
+        "events": 4,
+        "bytes": 3457
+      },
+      "ms": 15
+    },
+    {
+      "index": 20,
+      "name": "original and derived evidence provenance is tracked",
+      "passed": true,
+      "detail": {
+        "direct": "P01",
+        "derived": "P02"
+      },
+      "ms": 6
+    },
+    {
+      "index": 21,
+      "name": "claim with neither evidence nor upstream support is rejected",
+      "passed": true,
+      "detail": {
+        "index": 0,
+        "code": "E_NO_SUPPORT_PATH",
+        "message": "claim cites neither original or derived evidence nor upstream claims; at least one support path is required"
+      },
+      "ms": 2
+    },
+    {
+      "index": 22,
+      "name": "missing field and empty-without-reason are rejected structurally",
+      "passed": true,
+      "detail": {
+        "codes": [
+          "E_FIELD_MISSING",
+          "E_FIELD_EMPTY_WITHOUT_REASON",
+          "E_STATUS_INVALID"
+        ]
+      },
+      "ms": 3
+    },
+    {
+      "index": 23,
+      "name": "every tool response is JSON-serialisable with a measured size",
+      "passed": true,
+      "detail": {
+        "chars": [
+          661,
+          1466,
+          529,
+          367,
+          873
+        ],
+        "total_chars": 3896
+      },
+      "ms": 6
+    },
+    {
+      "index": 24,
+      "name": "trace journal records every operation for later overhead analysis",
+      "passed": true,
+      "detail": {
+        "rows": [
+          {
+            "op": "commit",
+            "ms": 1,
+            "chars": 661
+          },
+          {
+            "op": "query",
+            "ms": 0,
+            "chars": 503
+          },
+          {
+            "op": "get",
+            "ms": 0,
+            "chars": 1466
+          },
+          {
+            "op": "dependencies",
+            "ms": 0,
+            "chars": 367
+          }
+        ]
+      },
+      "ms": 15
+    },
+    {
+      "index": 25,
+      "name": "responses are lossless JSON (no undefined, NaN or Infinity)",
+      "passed": true,
+      "detail": {
+        "responses": 9,
+        "max_chars": 1266
+      },
+      "ms": 7
+    }
+  ]
+}

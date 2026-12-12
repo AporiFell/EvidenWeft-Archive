@@ -1,0 +1,263 @@
+{
+  "study": "ECR-03",
+  "title": "Atomic Claim Store",
+  "state": "completed",
+  "classification": "ADOPTED_QUALITY_FAIL",
+  "classification_rule": "Four layers of task §13 applied in order: ENGINEERING_PASS -> ADOPTED -> QUALITY_FAIL -> fourth layer not reported. QUALITY_FAIL follows from the pre-registered atomic pass-rate threshold (>= 0.8) not being met, even though semantic correctness of the stored claims is 1.00 and the final understanding is intact.",
+  "intervention_occurred": true,
+  "intervention_assessment": "ADOPTED",
+  "hypothesis": {
+    "text": "Exteriorising already-established atomic propositions into a deterministic store reduces the cost of repeatedly reconfirming and re-deriving the same facts.",
+    "status": "mechanism occurred; benefit not demonstrated",
+    "evidence": [
+      "5 commits / 19 claims during observation, all before the final answer",
+      "13 dependency edges: later claims built on earlier stored claims (P05..P10 -> P13..P19)",
+      "1 evidence-driven revision (P18 v1 -> v2 narrowed to the inspected frames with a recorded reason)"
+    ],
+    "what_is_not_supported": [
+      "no claim that the mechanism reduces cost: B is slower and more expensive in this run",
+      "no claim of improved understanding: A already reached 3/3 frozen facts",
+      "no claim about store-based retrieval: claim_query/claim_get/claim_dependencies were never called"
+    ]
+  },
+  "verdicts": {
+    "engineering": "ENGINEERING_PASS",
+    "adoption": "ADOPTED",
+    "quality": "QUALITY_FAIL",
+    "performance_signal": "not_reported",
+    "performance_signal_reason": "task §13 reports the fourth layer only if the first three pass"
+  },
+  "engineering": {
+    "verdict": "ENGINEERING_PASS",
+    "paid_model_calls_during_preflight": 0,
+    "a_cases_passed": 2,
+    "a_cases": 2,
+    "b_cases_passed": 19,
+    "b_cases": 19,
+    "surface_delta": {
+      "only_in_B": [
+        "claim_commit",
+        "claim_dependencies",
+        "claim_get",
+        "claim_query",
+        "claim_revise"
+      ],
+      "only_in_A": [],
+      "claim_tools_in_A": [],
+      "claim_tools_in_B": [
+        "claim_commit",
+        "claim_dependencies",
+        "claim_get",
+        "claim_query",
+        "claim_revise"
+      ],
+      "unexpected_delta": []
+    },
+    "unit_tests": "25/25",
+    "report_sha256": "954d29f7620eacffac7ac272f0a59582a8400963fb1ebfef67f7fa8e048aa08b"
+  },
+  "completion": {
+    "planned_real_observations": 2,
+    "completed_real_observations": 2,
+    "order": [
+      "A",
+      "B"
+    ],
+    "third_observation": false,
+    "adoption_preflight": false,
+    "prompt_retuned_after_b": false,
+    "invalidated_attempts": [],
+    "engineering_preflight_paid_calls": 0,
+    "engineering_retries": 5,
+    "engineering_retry_note": "Five deterministic preflight iterations were needed before the gate passed (guard poisoning the report, a race between session idle and the probe report, non-lossless JSON in two responses, non-existent PTS in the delivery request, and an undisclosed deferred tool). Each was a real defect in the harness, found and fixed with zero paid calls."
+  },
+  "adoption": {
+    "run_id": "T09_real_bottle_flip__B__R1",
+    "state": "completed",
+    "wall_seconds": 393.14,
+    "first_commit_elapsed_s": 288.422,
+    "commits_during_observation": 5,
+    "claims_submitted": 23,
+    "claims_accepted": 19,
+    "claims_rejected": 4,
+    "claims_before_final_answer": 19,
+    "claims_after_final_answer": 0,
+    "query_calls": 0,
+    "get_calls": 0,
+    "dependency_calls": 0,
+    "revise_calls": 1,
+    "dependency_edges": 13,
+    "claims_used_as_premises": [
+      "P05",
+      "P06",
+      "P07",
+      "P08",
+      "P09",
+      "P10",
+      "P11",
+      "P12",
+      "P14",
+      "P15"
+    ],
+    "claim_ids_cited_in_final_answer": 18,
+    "vision_calls_after_first_commit": 0,
+    "verdict_detail": "The mechanism occurred and was used: propositions were published as tool events before the answer, and later propositions cite earlier ones. It is a write-and-cite mechanism, not an interleaved observe->commit loop, and the retrieval tools were never exercised."
+  },
+  "quality": {
+    "quality_pass_thresholds": {
+      "atomic_pass_rate_min": 0.8,
+      "semantic_correctness_min": 0.8
+    },
+    "atomic_pass_rate": 0.5789,
+    "atomic_claims_qualified": 11,
+    "atomic_claims_reviewed": 19,
+    "atomic_pass_rate_alternative_boundary": 0.8947,
+    "semantic_correctness_rate": 1.0,
+    "semantic_claims_reviewed": 19,
+    "contextual_derivation_correctness_rate": 1.0,
+    "structural_validation_pass_rate": 0.8261,
+    "note": "All eight atomicity failures fail only on A1/A2 (bundled facts); none fails on A3-A7 and none is factually wrong. Field completeness and evidence-ID validity are structural and are not counted as semantic correctness."
+  },
+  "understanding": {
+    "denominator": 3,
+    "fact_set": [
+      "F09.1",
+      "F09.2",
+      "F09.3"
+    ],
+    "A": {
+      "result": 1.0,
+      "refutables_made": 0,
+      "unknowns_preserved": true
+    },
+    "B": {
+      "result": 1.0,
+      "refutables_made": 0,
+      "unknowns_preserved": true
+    },
+    "note": "Both conditions support all three frozen facts and preserve the must-remain-unknown set."
+  },
+  "measurements": {
+    "A": {
+      "wall_seconds": 189.375,
+      "model_wait_seconds": 180.202,
+      "tool_wall_union_s": 7.363,
+      "vision_tool_union_s": 7.363,
+      "claim_tool_union_s": 0.0,
+      "tool_calls": 22,
+      "tool_errors": 1,
+      "model_steps": 21,
+      "turns": 1,
+      "input_tokens": 50416,
+      "cache_read_tokens": 609536,
+      "output_tokens": 29496,
+      "total_tokens": 689448,
+      "image_attachments": 71,
+      "unique_image_attachments": 71,
+      "cpu_total_seconds": 18.328,
+      "peak_rss_mb": 357.59,
+      "proxy_cny": 0.406329
+    },
+    "B": {
+      "wall_seconds": 393.14,
+      "model_wait_seconds": 329.281,
+      "tool_wall_union_s": 62.012,
+      "vision_tool_union_s": 61.936,
+      "claim_tool_union_s": 0.076,
+      "tool_calls": 31,
+      "tool_errors": 0,
+      "model_steps": 25,
+      "turns": 1,
+      "input_tokens": 55475,
+      "cache_read_tokens": 1027584,
+      "output_tokens": 50371,
+      "total_tokens": 1133430,
+      "image_attachments": 61,
+      "unique_image_attachments": 61,
+      "cpu_total_seconds": 89.141,
+      "peak_rss_mb": 684.23,
+      "proxy_cny": 0.624399
+    },
+    "reasoning_tokens": "unavailable",
+    "reasoning_content": "unavailable",
+    "actual_billed_amount": "unknown",
+    "total_proxy_cny": 1.030728,
+    "time_closure": "closed",
+    "confound": {
+      "observed": {
+        "A_video_open_arguments": {
+          "path": "<local-path>"
+        },
+        "B_video_open_arguments": {
+          "path": "<local-path>",
+          "analysis": "full"
+        },
+        "A_video_open_seconds": 1.063,
+        "B_video_open_seconds": 55.188
+      },
+      "effect": "Condition B voluntarily requested analysis=full, which runs the full measurement pass; condition A used the default source binding. This is a model choice inside the condition, not an effect of the claim tool, and it accounts for most of the raw wall-clock and vision-tool difference.",
+      "extra_seconds_relative_to_A_opening": 54.125,
+      "wall_seconds_if_opening_were_equal": 339.015,
+      "consequence": "The raw wall-clock and cost difference between A and B must not be read as the cost of the claim mechanism. No correction is applied to the reported numbers; the raw values and this confound are both reported."
+    }
+  },
+  "reasoning_trace": {
+    "conclusion": "unavailable",
+    "note": "CoT classification categories from §11 cannot be filled from reasoning content. Behaviour is reconstructed from the claim ledger, real tool timestamps, the vision-call sequence, read records and explicit dependency edges, and is labelled as behavioural evidence rather than internal reasoning."
+  },
+  "deliverables": {
+    "archive_path": "bm02/research/ecr-03/",
+    "required_by_task_section_14": [
+      "DESIGN.md",
+      "TOOL_CONTRACT.md",
+      "EXPERIMENT_LOCK.json",
+      "ENGINEERING_PREFLIGHT.md",
+      "EXPERIMENT_RESULTS.md",
+      "CLAIM_LEDGER.json",
+      "CLAIM_QUERY_TRACE.json",
+      "CLAIM_DEPENDENCIES.json",
+      "ATOMICITY_EVALUATION.json",
+      "SEMANTIC_EVALUATION.json",
+      "REUSE_ANALYSIS.md",
+      "REASONING_TRACE_MANIFEST.json",
+      "PERFORMANCE_BREAKDOWN.json",
+      "RESEARCH_STATE.json",
+      "raw archived run receipts",
+      "reproducible engineering tests and experiment runner"
+    ],
+    "produced": [
+      "DESIGN.md",
+      "TOOL_CONTRACT.md",
+      "EXPERIMENT_LOCK.json",
+      "ENGINEERING_PREFLIGHT.md",
+      "EXPERIMENT_RESULTS.md",
+      "CLAIM_LEDGER.json",
+      "CLAIM_QUERY_TRACE.json",
+      "CLAIM_DEPENDENCIES.json",
+      "ATOMICITY_EVALUATION.json",
+      "SEMANTIC_EVALUATION.json",
+      "REUSE_ANALYSIS.md",
+      "REASONING_TRACE_MANIFEST.json",
+      "PERFORMANCE_BREAKDOWN.json",
+      "RESEARCH_STATE.json",
+      "runs/ (both run receipts, scrubbed)",
+      "claimstore/ + tools/ (store module, tests, preflight, runner, publishers)"
+    ]
+  },
+  "archive": {
+    "repository": "AporiFell/EvidenWeft-Archive",
+    "branch": "research/ecr-03-atomic-claim-store",
+    "path": "bm02/research/ecr-03/",
+    "product_repository": "AporiFell/dsh-visureach",
+    "product_branch": "research/ecr-03-atomic-claim-store",
+    "public_main_modified": false,
+    "historical_bm02_scores_modified": false,
+    "previous_study_branches_untouched": [
+      "research/bm02-01-m01-observation @ e78cdabf09af45101ff4cc1f4b5b4337db8edf12",
+      "research/ecr-01-structured-evidence @ b01754d1e52e90eac53d08474949168e41721b8a",
+      "research/ecr-02-evidence-commitment @ 7e040c64fb71173edddf35bca375bc2fd48e05ac"
+    ],
+    "commit": "pending_at_state_write"
+  },
+  "next_action": "none — task §14 stop condition: engineering verification and the two real observations are complete"
+}

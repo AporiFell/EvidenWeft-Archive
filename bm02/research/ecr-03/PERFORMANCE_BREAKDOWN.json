@@ -1,0 +1,201 @@
+{
+  "study": "ECR-03",
+  "confounds": [
+    {
+      "observed": {
+        "A_video_open_arguments": {
+          "path": "<local-path>"
+        },
+        "B_video_open_arguments": {
+          "path": "<local-path>",
+          "analysis": "full"
+        },
+        "A_video_open_seconds": 1.063,
+        "B_video_open_seconds": 55.188
+      },
+      "effect": "Condition B voluntarily requested analysis=full, which runs the full measurement pass; condition A used the default source binding. This is a model choice inside the condition, not an effect of the claim tool, and it accounts for most of the raw wall-clock and vision-tool difference.",
+      "extra_seconds_relative_to_A_opening": 54.125,
+      "wall_seconds_if_opening_were_equal": 339.015,
+      "consequence": "The raw wall-clock and cost difference between A and B must not be read as the cost of the claim mechanism. No correction is applied to the reported numbers; the raw values and this confound are both reported."
+    }
+  ],
+  "generated_from": "evaluation/EXTRACT.json + run result.json + claim-store trace",
+  "conditions": {
+    "A": {
+      "wall_seconds": 189.375,
+      "model_wait_seconds": 180.202,
+      "tool_execution_seconds_reported": 7.363,
+      "tool_union_seconds_all": 7.363,
+      "vision_tool_union_seconds": 7.363,
+      "vision_tool_cumulative_seconds": 7.363,
+      "claim_tool_union_seconds": 0.0,
+      "claim_tool_cumulative_seconds": 0,
+      "startup_and_other_seconds": 1.81,
+      "model_steps": 21,
+      "turns": 1,
+      "tool_calls": 22,
+      "tool_errors": 1,
+      "vision_tool_calls": 22,
+      "claim_tool_calls": 0,
+      "image_attachment_count": 71,
+      "unique_image_attachments": 71,
+      "evidence_ids_delivered": 88,
+      "usage": {
+        "inputTokens": 50416,
+        "cacheReadTokens": 609536,
+        "cacheWriteTokens": 0,
+        "outputTokens": 29496,
+        "totalTokens": 689448
+      },
+      "input_tokens": 50416,
+      "cache_read_tokens": 609536,
+      "cache_write_tokens": 0,
+      "output_tokens": 29496,
+      "total_tokens": 689448,
+      "proxy_cost_cny": 0.406329,
+      "cpu_user_seconds": 15.016,
+      "cpu_system_seconds": 3.312,
+      "cpu_total_seconds": 18.328,
+      "peak_rss_mb": 357.59,
+      "persistent_data_bytes": 13887953,
+      "cache_bytes": 10595582,
+      "answer_chars": 3035,
+      "intermediate_public_messages": 0
+    },
+    "B": {
+      "wall_seconds": 393.14,
+      "model_wait_seconds": 329.281,
+      "tool_execution_seconds_reported": 62.012,
+      "tool_union_seconds_all": 62.012,
+      "vision_tool_union_seconds": 61.936,
+      "vision_tool_cumulative_seconds": 61.936,
+      "claim_tool_union_seconds": 0.076,
+      "claim_tool_cumulative_seconds": 0.076,
+      "startup_and_other_seconds": 1.847,
+      "model_steps": 25,
+      "turns": 1,
+      "tool_calls": 31,
+      "tool_errors": 0,
+      "vision_tool_calls": 25,
+      "claim_tool_calls": 6,
+      "image_attachment_count": 61,
+      "unique_image_attachments": 61,
+      "evidence_ids_delivered": 68,
+      "usage": {
+        "inputTokens": 55475,
+        "cacheReadTokens": 1027584,
+        "cacheWriteTokens": 0,
+        "outputTokens": 50371,
+        "totalTokens": 1133430
+      },
+      "input_tokens": 55475,
+      "cache_read_tokens": 1027584,
+      "cache_write_tokens": 0,
+      "output_tokens": 50371,
+      "total_tokens": 1133430,
+      "proxy_cost_cny": 0.624399,
+      "cpu_user_seconds": 77.906,
+      "cpu_system_seconds": 11.234,
+      "cpu_total_seconds": 89.141,
+      "peak_rss_mb": 684.23,
+      "persistent_data_bytes": 11116267,
+      "cache_bytes": 85893798,
+      "answer_chars": 3179,
+      "intermediate_public_messages": 0
+    }
+  },
+  "delta_b_minus_a": {
+    "wall_seconds": 203.765,
+    "model_wait_seconds": 149.079,
+    "model_steps": 4,
+    "model_requests": 0,
+    "tool_calls": 9,
+    "input_tokens": 5059,
+    "output_tokens": 20875,
+    "cache_read_tokens": 418048,
+    "total_tokens": 443982,
+    "proxy_cost_cny": 0.21807,
+    "cpu_total_seconds": 70.813,
+    "peak_rss_mb": 326.64,
+    "image_attachments": -10,
+    "unique_image_attachments": -10,
+    "evidence_ids_delivered": -20
+  },
+  "claim_tool_specific": {
+    "calls": 6,
+    "by_tool": {
+      "claim_commit": 5,
+      "claim_revise": 1
+    },
+    "latency_by_operation": {
+      "commit": {
+        "calls": 5,
+        "total_ms": 9,
+        "chars": 8353,
+        "max_ms": 4,
+        "mean_ms": 1.8
+      },
+      "revise": {
+        "calls": 1,
+        "total_ms": 1,
+        "chars": 1680,
+        "max_ms": 1,
+        "mean_ms": 1.0
+      }
+    },
+    "response_chars_total": 9675,
+    "vision_response_chars_total": 34912,
+    "store_journal_bytes": 34010,
+    "store_journal_files": [
+      "claims-sess-run-B.jsonl",
+      "trace-sess-run-B.jsonl"
+    ],
+    "claims_stored": 19,
+    "versions_stored": 20,
+    "latency_union_seconds": 0.076,
+    "latency_cumulative_seconds": 0.076
+  },
+  "context_overhead": {
+    "prompt_bytes_A": 664,
+    "prompt_bytes_B": 3053,
+    "protocol_addendum_bytes": 2387,
+    "claim_tool_schema_bytes": 6268,
+    "model_facing_schema_delta_bytes": 6267,
+    "tokens_for_addendum_or_schema": "not separately measurable on this route; only the host-reported input token totals are used"
+  },
+  "turn_count_question": {
+    "question": "do the added claim calls raise the model turn count enough to cancel any reuse benefit?",
+    "model_steps_A": 21,
+    "model_steps_B": 25,
+    "tool_calls_A": 22,
+    "tool_calls_B": 31,
+    "interpretation_rule": "n = 1 per condition. Any difference here is a descriptive observation about these two runs, not an estimate of an effect. A single faster or slower run is not evidence that the mechanism works."
+  },
+  "separations_required_by_spec": {
+    "claim_write_seconds": 0.076,
+    "claim_query_get_seconds_separate": {
+      "revise": 0.001
+    },
+    "vision_tool_seconds_separate": 61.936,
+    "note": "Claim-tool time is reported separately from vision-tool time everywhere. The engine is fast; the real cost of the mechanism is model turns and tokens, not store latency."
+  },
+  "budget": {
+    "authorised_free_quota_only": true,
+    "paid_api_calls": false,
+    "total_peak_proxy_cny": 1.030728,
+    "actual_billed": "unknown",
+    "pricing_usd_per_1m_tokens": {
+      "inputTokens": "0.30",
+      "cacheReadTokens": "0.006",
+      "cacheWriteTokens": "0.30",
+      "outputTokens": "1.20"
+    },
+    "fx_cny_per_usd": "7.50"
+  },
+  "limitations": [
+    "n = 1 per condition; all performance statements are descriptive only.",
+    "proxy cost is a peak estimate from host-reported tokens, not a bill.",
+    "tool latency is measured from host receipt timestamps, which include scheduling, not pure compute.",
+    "reasoning tokens are not exposed on this route, so no reasoning-cost split can be reported."
+  ]
+}

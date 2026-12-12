@@ -1,0 +1,368 @@
+{
+  "study": "ECR-03",
+  "method": "Per-claim reading against the rubric frozen in DESIGN.md §9 before the runs. Binary items; no sentence length, connective or regular-expression heuristic is used anywhere.",
+  "rubric": {
+    "atomicity_items": {
+      "A1": "exactly one core predicate judgement",
+      "A2": "distinct attributes are separate claims",
+      "A3": "no cross-time-point merging",
+      "A4": "object relations are separate",
+      "A5": "complex processes decomposed",
+      "A6": "scope not widened beyond evidence",
+      "A7": "speculation not presented as observation"
+    },
+    "semantic_items": {
+      "C1": "cited original evidence genuinely shows the asserted content",
+      "C2": "in_image_support names visible features that are actually there",
+      "C3": "asserted time/space scope matches the evidence",
+      "C4": "derived claims are entailed by cited upstream claims + stated relation",
+      "C5": "established is warranted; unobservable matters use unknown",
+      "C6": "unknown_boundary neither overclaims nor omits an obvious overreach"
+    }
+  },
+  "structural": {
+    "claims_submitted": 23,
+    "claims_structurally_accepted": 19,
+    "structural_validation_pass_rate": 0.8261,
+    "rejected_by_code": {
+      "E_DEPENDENCY_UNKNOWN": 4
+    },
+    "field_completeness_rate": 1.0,
+    "field_completeness_note": "Every accepted claim has all eleven fields by construction (the store rejects otherwise); this is a structural fact and is NOT semantic correctness.",
+    "evidence_reference_validity_rate": 1.0,
+    "evidence_reference_note": "Share of accepted claims that cite delivered original/derived evidence. The store already refuses unknown ids, so this multiplies to 1.0 by construction; it is NOT semantic correctness.",
+    "claims_with_upstream_support": 8
+  },
+  "semantic_atomicity": {
+    "claims_reviewed": 19,
+    "claims_qualified": 11,
+    "atomic_pass_rate": 0.5789,
+    "per_claim": [
+      {
+        "claim_id": "P01",
+        "predicate": "在检查帧中首次清晰出现的位置",
+        "value": "0.570秒时位于画面中下部偏左，瓶口/上端处在画面左侧的手边，瓶身向下延伸",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "位置断言同时断言了瓶子与手的相邻关系（第二个独立可核查事实），不是单一核心谓词。"
+      },
+      {
+        "claim_id": "P02",
+        "predicate": "0.770秒时与画面左侧手的可见关系",
+        "value": "瓶口/上端位于手的下方接触区，瓶身垂直向下悬垂，手在上方",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一关系判断（瓶口/上端与手的上下关系）；瓶身垂向是同一关系的几何描述。"
+      },
+      {
+        "claim_id": "P03",
+        "predicate": "1.338秒时在画面中的高度及与手的关系",
+        "value": "瓶身升至人物脸部/头部高度，位于画面左侧手的上方，瓶体半透明且带运动模糊",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "谓词本身写作“高度及与手的关系”，把两个不同属性合并进一条命题（原子性约束 2）。"
+      },
+      {
+        "claim_id": "P04",
+        "predicate": "1.538秒时的可见姿态",
+        "value": "手指分开并向上伸展，掌心/指间没有可见瓶体；瓶体只剩画面顶缘的一小段浅色模糊",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "手的姿态与“瓶体只剩顶缘模糊”属于两个不同对象的独立事实。"
+      },
+      {
+        "claim_id": "P05",
+        "predicate": "在画面中的可见性",
+        "value": "在1.705、1.905、2.005、2.072、2.138、2.272、2.405、2.572、2.706、2.739秒的检查帧中均不可见",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一谓词（在这些枚举检查帧中不可见）。多个时间点同状态被枚举而非合并为区间内始终成立；unknown_boundary 明确排除中间帧。注：存储层对该记录发出 W_INTERVAL_FROM_DISCRETE_SAMPLES 结构提示。"
+      },
+      {
+        "claim_id": "P06",
+        "predicate": "在2.806秒的画面位置",
+        "value": "首次重新出现在画面顶缘中央、人物头顶上方，呈浅色竖向模糊",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一观察（顶缘何处出现何种模糊）；主体已用“瓶状浅色模糊”限定，未冒充身份确认。"
+      },
+      {
+        "claim_id": "P07",
+        "predicate": "2.973秒时的可见形态",
+        "value": "呈宽阔竖向运动模糊，从头顶附近向下延伸到胸前/上衣前",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一形态判断。"
+      },
+      {
+        "claim_id": "P08",
+        "predicate": "3.273秒时的可见位置",
+        "value": "位于人物躯干前方、下胸至腰腹区域，蓝色标签横带可见，整体仍有强烈运动模糊",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "位置判断之外又断言了“蓝色标签横带可见”这一独立属性，属两个不同属性合并。"
+      },
+      {
+        "claim_id": "P09",
+        "predicate": "3.406秒时的竖直朝向",
+        "value": "标签上的“ICE MOUNTAIN”文字为正常左右方向，透明瓶肩/瓶颈在标签上方，瓶体呈直立方向",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一朝向判断；文字方向、瓶肩在上、长轴近垂直都是同一朝向判断的可见依据。"
+      },
+      {
+        "claim_id": "P10",
+        "predicate": "在最后可见帧（6.910秒）的朝向",
+        "value": "直立，蓝色标签正立面向镜头，“ICE MOUNTAIN”文字正常可读，透明瓶颈/瓶肩在标签上方",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一朝向判断；与 P09 是不同时间点，未被合并。"
+      },
+      {
+        "claim_id": "P11",
+        "predicate": "在6.910秒的可见位置",
+        "value": "垂在瓶体左缘之外、人物髖部下方，五指自然向下，未包住瓶身",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "手的可见位置之外又断言了“五指自然向下”的姿态与“未包住瓶身”的抓握缺失，属三个可独立核查的判断。"
+      },
+      {
+        "claim_id": "P12",
+        "predicate": "在6.910秒的可见位置",
+        "value": "垂在瓶体右缘之外、人物髖部旁，与瓶体分开，未伸向瓶体",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "与 P11 同构：位置 + 姿态/接触缺失合并。"
+      },
+      {
+        "claim_id": "P13",
+        "predicate": "从下坠到静止过程中与可见手部的关系",
+        "value": "在3.273、3.406、3.540、3.673、3.974、5.041、6.309、6.910秒的检查帧中，瓶子均未显示出被某只手接住或抓住的可见关系；两手位于瓶体外侧或身体两侧",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一关系判断（无可见接住/握持），多帧同状态被枚举；unknown_boundary 排除遮挡导致的极小接触。"
+      },
+      {
+        "claim_id": "P14",
+        "predicate": "最后可见帧中的下部边界",
+        "value": "透明瓶身一直延伸到画面内容底边（约y=445），瓶底落在画面外；边界处没有可见的瓶底轮廓、地面或台面接触线",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "下部边界之外又断言了“无可见瓶底轮廓/地面/台面接触线”，是对其他对象存在性的独立断言。"
+      },
+      {
+        "claim_id": "P15",
+        "predicate": "在6.910秒被手抓握/支撑的可见情况",
+        "value": "瓶体前方和两侧没有可见手指或手掌与瓶身接触；两只可见手均在瓶体外侧",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一关系判断（无可见抓握/支撑）；两只手属于同一关系的两个可见实例。"
+      },
+      {
+        "claim_id": "P16",
+        "predicate": "在3.807–6.910秒采样帧中的位置与朝向",
+        "value": "始终可见、保持直立，并占据身体前方同一中下区域；采样帧间未见明显位移或转向",
+        "items": {
+          "A1": false,
+          "A2": false,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": false,
+        "note": "谓词写作“位置与朝向”，两个属性合并（原子性约束 2）；区间为采样帧限定。"
+      },
+      {
+        "claim_id": "P17",
+        "predicate": "从原片可确认的程度",
+        "value": "无法确认：瓶底在画面外，未见地面/台面接触线，也未见手接触瓶体；不能判定是台面、地面、被遮挡支撑还是其他机制，也不能判定直立是自然落稳、被扶正或偶然",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一认知状态判断（支撑原因不可确认），枚举的是同一判断的边界而非多个事实。"
+      },
+      {
+        "claim_id": "P18",
+        "predicate": "从原片可确认的程度",
+        "value": "无法确认：在1.705、1.905、2.005、2.072、2.138、2.272、2.405、2.572、2.706、2.739秒的检查帧中瓶体无可见像素；旋转圈数、最高点、翻转是否完成及横向位移均不可见；原片只能看到出画前的上升与回来后的下坠",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "v2 已将命题收窄为“在枚举检查帧中不可见 + 这些属性不可见”，并记录修正原因；单一不可确认判断。"
+      },
+      {
+        "claim_id": "P19",
+        "predicate": "在2.973–3.106秒下坠时与可见手部的关系",
+        "value": "瓶子作为竖向模糊从胸前下坠时，画面两侧的手臂仍沿身体下垂，手在腰线以下，没有伸入瓶体拖影中",
+        "items": {
+          "A1": true,
+          "A2": true,
+          "A3": true,
+          "A4": true,
+          "A5": true,
+          "A6": true,
+          "A7": true
+        },
+        "qualified": true,
+        "note": "单一关系判断（手臂未伸入瓶体拖影）；两个时间点为同状态枚举。"
+      }
+    ]
+  },
+  "boundary_sensitivity": {
+    "why_reported": "The frozen rubric fixed the items and thresholds but not the line between \"supporting descriptor of the same predicate\" and \"second predicate\". That line was drawn after the run, so its effect on the rate is reported instead of hidden.",
+    "rules_applied": {
+      "primary_strict": "Aligned with the task's own atomicity example (§3: P01 must not also contain motion direction, another time point's orientation, or whether contact occurred). A record that adds a contact/adjacency fact, a label-visibility fact, or a second named attribute fails A1/A2.",
+      "alternative_descriptor_as_support": "Counts an accompanying pose/appearance/adjacency description as support for the head predicate, so only claims whose predicate text itself joins two attributes fail (P03, P16)."
+    },
+    "primary_strict_qualified": 11,
+    "primary_strict_rate": 0.5789,
+    "alternative_qualified": 17,
+    "alternative_rate": 0.8947,
+    "verdict_uses": "primary_strict",
+    "note": "The failing claims fail only on A1/A2 (bundled facts); none fails on A3-A7 and none is factually wrong. Under the alternative boundary the third-layer atomicity threshold would be met, which is why the sensitivity is disclosed rather than quietly resolved."
+  },
+  "explicitly_not_semantic_correctness": [
+    "field completeness rate",
+    "evidence-ID existence / reference validity rate",
+    "structural validation pass rate",
+    "claim count, response size, tool latency"
+  ],
+  "review_source": "evaluation/REVIEW.json",
+  "review_present": true
+}

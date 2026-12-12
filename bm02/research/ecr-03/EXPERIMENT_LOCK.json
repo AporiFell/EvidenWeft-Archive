@@ -1,0 +1,219 @@
+{
+  "lock_version": "ecr-03.1.0.0",
+  "benchmark": "ECR-03",
+  "status": "frozen_before_first_paid_run",
+  "frozen_at": "2026-12-12T18:20:00+08:00",
+  "frozen_note": "Written after the deterministic engineering preflight passed and before any paid observation of this batch. Does not modify any BM02 sealed score or any public main.",
+  "study": {
+    "type": "tool_intervention",
+    "counts_toward_bm02_official_benchmark": false,
+    "modifies_bm02_frozen_scores": false,
+    "follows": [
+      "ECR-01 (INCONCLUSIVE)",
+      "ECR-02 (INCONCLUSIVE, NOT_ADOPTED deferred)"
+    ],
+    "mechanism_change": "publication of an atomic proposition becomes a tool call instead of prose, so the moment of publication is a host-observable event",
+    "hypothesis": "exteriorising already-established atomic propositions reduces repeated confirmation and re-derivation of the same facts",
+    "hypothesis_assumed": false
+  },
+  "conditions": {
+    "A": {
+      "role": "unmodified baseline",
+      "product": "VisReach CP04",
+      "profile": "stock VisReach row only; original prompt and tool contract; no claim tool",
+      "prompt_bytes": 664,
+      "prompt_sha256": "3f79058cee673eab4645d89fba96c68a602b3f395e261de359c3479b52d62a91"
+    },
+    "B": {
+      "role": "atomic claim store + commit protocol",
+      "product": "VisReach CP04 (identical row)",
+      "profile": "stock VisReach row + one experimental claim-store row",
+      "prompt": "A prompt plus the frozen §6 submission/reuse protocol",
+      "addendum_file": "protocols/condition_b_addendum.md",
+      "addendum_bytes": 2387,
+      "prompt_bytes": 3053,
+      "prompt_sha256": "aba1431220111e863309fe585887eba58810a337fde9354521302c8b3b09d561",
+      "tools": [
+        "claim_commit",
+        "claim_query",
+        "claim_get",
+        "claim_revise",
+        "claim_dependencies"
+      ],
+      "base_operations_mapping": {
+        "claim_commit": "claim_commit",
+        "claim_query": "claim_query",
+        "claim_get": "claim_get",
+        "claim_revise": "claim_revise",
+        "claim_dependencies": "claim_dependencies"
+      }
+    }
+  },
+  "single_variable_enforcement": {
+    "mechanism": "both conditions mount the same VisReach row produced by bm02_profile._visureach_row; composed with an identical run directory the profiles differ by exactly one row (the claim-store row) and the VisReach row is byte-identical",
+    "verified_in_preflight": true,
+    "preflight_surface_delta": {
+      "only_in_B": [
+        "claim_commit",
+        "claim_dependencies",
+        "claim_get",
+        "claim_query",
+        "claim_revise"
+      ],
+      "only_in_A": [],
+      "claim_tools_in_A": [],
+      "claim_tools_in_B": [
+        "claim_commit",
+        "claim_dependencies",
+        "claim_get",
+        "claim_query",
+        "claim_revise"
+      ],
+      "unexpected_delta": []
+    },
+    "no_visual_algorithm_change": true,
+    "no_new_visual_tools": true,
+    "claim_tool_imports_product_code": false,
+    "product_code_touched": [],
+    "intervention_is_one_unit": "tool availability and the §6 protocol are introduced together; this study cannot separate their effects"
+  },
+  "implementation": {
+    "modules": {
+      "claimstore/claim_store.mjs": "36c6aa7b28ecbfee7a6b4935dd3db778e44df4f2e973be3734a80f8aa69bf245",
+      "claimstore/evidence_registry.mjs": "c3012c78321bd9a3912b448d28fa75cfcb6112c11b2f617f8f1bb90b034f3cab",
+      "claimstore/claim_tools.mjs": "ac5b355d41aba140282370ba3070dd96c53b95f5d539e92ae8fffe3f14e7cd89"
+    },
+    "tools": {
+      "tools/ecr03_preflight_probe.mjs": "30592904216c743f23a69083dbbcabacf19002a8e5916a4e467f6ccae319f3cf",
+      "tools/ecr03_runner.py": "c8f91d216d8c42ad8cae9e90f27ae18d91bb648d2b2504dc18fd53bbd08d5839",
+      "tools/ecr03_profile.py": "d58a03d89957070482891a5910a971700b2eb5f151d4362ab90a6b41eed0a515",
+      "tools/ecr03_store_tests.mjs": "1d3144f087f731606042721687ab8b344bb0d0c818f9ab33897b62352a362055",
+      "protocols/condition_b_addendum.md": "75c19946e80283b48f421ce87da3e1c8872ddca9907ab324c9149a1b735b57bd",
+      "tools/ecr03_tasks.json": "fc5274f0cc5fe03236f4d38f51fb2a8bd1329aac5751b2582957479fdeb20858"
+    },
+    "store_design": {
+      "storage": "append-only JSONL journal per session",
+      "retrieval": "exact field matching, deterministic range matching, direct id access",
+      "embedding": false,
+      "llm_retrieval": false,
+      "semantic_similarity": false,
+      "extra_model_calls": false,
+      "prediloom_participation": false,
+      "atomicity_decided_by_program": false,
+      "atomicity_decided_by": "model + offline review"
+    },
+    "unit_tests": {
+      "file": "tools/ecr03_store_tests.mjs",
+      "report": "tests/store_tests_report.json",
+      "sha256": "c31b089eb9bee6f091f37298156973850036d793bb94ab6606341055b352490a"
+    }
+  },
+  "environment": {
+    "visureach_commit": "6466eebe6b618598b6e1a8c33a34f2d33ed62dbe",
+    "evidenweft_commit": "323df669bb806984e18c25b3a75756504d646491",
+    "prediloom_commit": "9e212088c930bce2e02d24ef74dbc337ab0a0726",
+    "product_version": "0.7.0-rc.3 / EvidenWeft 0.7.0rc3 / PrediLoom 0.4.0rc1",
+    "route": {
+      "provider": "deepseek-account",
+      "model": "deepseek-flash",
+      "reasoningEffort": "max",
+      "maxTokens": 32768
+    },
+    "pricing_usd_per_1m_tokens": {
+      "inputTokens": "0.30",
+      "cacheReadTokens": "0.006",
+      "cacheWriteTokens": "0.30",
+      "outputTokens": "1.20"
+    },
+    "fx_cny_per_usd": "7.50",
+    "cost_note": "peak proxy cost only; actual billed amount unknown",
+    "reasoning_content": "unavailable on this SDK route (no reasoning events, no reasoning-token field)",
+    "watchdog_seconds": 1200.0
+  },
+  "batch": {
+    "media": "M09_real_bottle_flip",
+    "media_sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+    "media_duration_seconds": 6.91,
+    "media_source_frames": 208,
+    "media_first_pts": 3,
+    "media_last_pts": 6910,
+    "task": "T09_real_bottle_flip",
+    "planned_real_observation_runs": 2,
+    "planned_adoption_preflight_runs": 0,
+    "planned_engineering_preflight_model_calls": 0,
+    "order": [
+      "A",
+      "B"
+    ],
+    "run_ids": {
+      "A": "T09_real_bottle_flip__A__R1",
+      "B": "T09_real_bottle_flip__B__R1"
+    },
+    "replacement_runs_allowed": false,
+    "third_observation_allowed": false,
+    "prompt_retuned_after_first_run_allowed": false
+  },
+  "isolation": {
+    "one_process_per_run": true,
+    "one_session_per_run": true,
+    "cold_application_cache": true,
+    "independent_claim_store": true,
+    "praxifold_loaded": false,
+    "shares_other_experiments_claims_answers_experience": false,
+    "history_trimming": false,
+    "visual_evidence_deletion": false
+  },
+  "evaluation": {
+    "rubric_frozen_in": "DESIGN.md §9 (atomicity A1-A7, semantic correctness C1-C6)",
+    "rubric_sha256": "ee5fa70d6202ae0e373b8644ecb32f07483cddc2fb8749d6c9b7e3278e1a1b14",
+    "adoption_criteria_frozen_in": "DESIGN.md §10",
+    "quality_thresholds": {
+      "atomic_pass_rate_min": 0.8,
+      "semantic_correctness_min": 0.8
+    },
+    "structural_metrics_are_not_semantic_correctness": true,
+    "atomicity_judged_by": "per-claim reading; never sentence length, connectives or regex",
+    "n_per_condition": 1,
+    "performance_statements": "descriptive only; no significance claim"
+  },
+  "engineering_preflight": {
+    "report": "preflight/ENGINEERING_PREFLIGHT.json",
+    "sha256": "954d29f7620eacffac7ac272f0a59582a8400963fb1ebfef67f7fa8e048aa08b",
+    "verdict": "ENGINEERING_PASS",
+    "zero_paid_model_calls": true,
+    "conditions_tested": [
+      "A",
+      "B"
+    ],
+    "b_cases": 19,
+    "b_cases_passed": 19,
+    "a_cases": 2,
+    "a_cases_passed": 2
+  },
+  "deliverables_required_by_spec_section_14": [
+    "DESIGN.md",
+    "TOOL_CONTRACT.md",
+    "EXPERIMENT_LOCK.json",
+    "ENGINEERING_PREFLIGHT.md",
+    "EXPERIMENT_RESULTS.md",
+    "CLAIM_LEDGER.json",
+    "CLAIM_QUERY_TRACE.json",
+    "CLAIM_DEPENDENCIES.json",
+    "ATOMICITY_EVALUATION.json",
+    "SEMANTIC_EVALUATION.json",
+    "REUSE_ANALYSIS.md",
+    "REASONING_TRACE_MANIFEST.json",
+    "PERFORMANCE_BREAKDOWN.json",
+    "RESEARCH_STATE.json",
+    "raw archived run receipts",
+    "reproducible engineering tests and experiment runner"
+  ],
+  "archive": {
+    "repository": "AporiFell/EvidenWeft-Archive",
+    "branch": "research/ecr-03-atomic-claim-store",
+    "path": "bm02/research/ecr-03/",
+    "product_repository": "AporiFell/dsh-visureach",
+    "product_branch": "research/ecr-03-atomic-claim-store",
+    "public_main_modified": false
+  }
+}

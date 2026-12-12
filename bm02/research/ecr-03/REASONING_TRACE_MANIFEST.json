@@ -1,0 +1,79 @@
+{
+  "study": "ECR-03",
+  "route": {
+    "provider": "deepseek-account",
+    "model": "deepseek-flash",
+    "reasoningEffort": "max",
+    "maxTokens": 32768
+  },
+  "recorded_rule": "Only reasoning content and reasoning tokens that the normal interface actually provides are recorded. Nothing is reconstructed from output length or wall time.",
+  "availability": {
+    "A": {
+      "reasoning_events": 0,
+      "reasoning_token_fields": [],
+      "reasoning_text": "unavailable",
+      "evidence": "21 reasoning content block(s) observed, all with empty text; no event type carrying reasoning content or reasoning tokens was observed"
+    },
+    "B": {
+      "reasoning_events": 0,
+      "reasoning_token_fields": [],
+      "reasoning_text": "unavailable",
+      "evidence": "25 reasoning content block(s) observed, all with empty text; no event type carrying reasoning content or reasoning tokens was observed"
+    },
+    "any_reasoning_text": false
+  },
+  "event_types_observed": {
+    "A": {
+      "permission/preset": 1,
+      "sandbox/mode": 1,
+      "approval/policy": 1,
+      "agent/inbox/spliced": 2,
+      "turn/start": 1,
+      "step/start": 21,
+      "system/message": 1,
+      "user/message": 2,
+      "request/header": 2,
+      "request/context": 1,
+      "session/title": 1,
+      "assistant/message": 21,
+      "tool/call": 22,
+      "tool/result": 22,
+      "step/end": 21,
+      "developer/message": 1,
+      "turn/end": 1
+    },
+    "B": {
+      "permission/preset": 1,
+      "sandbox/mode": 1,
+      "approval/policy": 1,
+      "agent/inbox/spliced": 2,
+      "turn/start": 1,
+      "step/start": 25,
+      "system/message": 1,
+      "user/message": 2,
+      "request/header": 2,
+      "request/context": 1,
+      "session/title": 1,
+      "assistant/message": 25,
+      "tool/call": 31,
+      "tool/result": 31,
+      "step/end": 25,
+      "developer/message": 1,
+      "turn/end": 1
+    }
+  },
+  "reasoning_content_blocks": {
+    "A": {
+      "blocks": 21,
+      "text_chars": 0,
+      "note": "the host emits a reasoning block marker but no text payload on this route"
+    },
+    "B": {
+      "blocks": 25,
+      "text_chars": 0,
+      "note": "the host emits a reasoning block marker but no text payload on this route"
+    }
+  },
+  "conclusion": "unavailable",
+  "consequence": "CoT classification categories from §11 cannot be filled from reasoning content. Behaviour is reconstructed from the claim ledger, real tool timestamps, the vision-call sequence, read records and explicit dependency edges, and is labelled as behavioural evidence rather than internal reasoning."
+}

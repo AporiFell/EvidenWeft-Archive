@@ -1,0 +1,2144 @@
+{
+  "study": "ECR-03",
+  "generated_from": "evaluation/EXTRACT.json",
+  "session_key": "sess-run-B",
+  "time_base": "1/1000",
+  "source": {
+    "run_id": "T09_real_bottle_flip__B__R1",
+    "claim_store_dir": "runs/T09_real_bottle_flip__B__R1/claim-store/",
+    "journal_bytes": 34010,
+    "journal_files": [
+      "claims-sess-run-B.jsonl",
+      "trace-sess-run-B.jsonl"
+    ],
+    "events": 20
+  },
+  "counts": {
+    "claim_commit_calls": 5,
+    "claims_submitted": 23,
+    "claims_accepted": 19,
+    "claims_rejected": 4,
+    "versions": 20,
+    "commits_before_final_answer": 5,
+    "commits_after_final_answer_slot": 0,
+    "claims_before_final_answer": 19,
+    "dependency_edges": 13
+  },
+  "claims": [
+    {
+      "claim_id": "P01",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P01.v1",
+      "committed_at": "2026-12-12T10:26:52.902Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "在检查帧中首次清晰出现的位置",
+      "value": "0.570秒时位于画面中下部偏左，瓶口/上端处在画面左侧的手边，瓶身向下延伸",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-f1a1ed467251",
+          "ev-b5711e12ab5b"
+        ],
+        "derived_ids": [
+          "derived-1f3d5005b45e"
+        ],
+        "pts": 570,
+        "time_base": "1/1000",
+        "region": [
+          280,
+          340,
+          150,
+          140
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "0.570秒原图及5倍放大裁切中，深色手指位于透明瓶上端，蓝色标签的瓶身在下方；0.003–0.370秒的检查帧中未见水瓶。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 570,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面中下部偏左",
+        "objects": [
+          "透明塑料水瓶",
+          "画面左侧的手"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无；0.003–0.370秒未见瓶子只说明其尚未进入可见区。",
+      "unknown_boundary": "不能确认它此前在画面下方何处、由什么支撑，也不能确认手指是否已完全包住瓶口。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "0.570秒时位于画面中下部偏左，瓶口/上端处在画面左侧的手边，瓶身向下延伸"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "位置断言同时断言了瓶子与手的相邻关系（第二个独立可核查事实），不是单一核心谓词。",
+        "semantic_note": "0.570 秒帧确认瓶子位于画面中下部偏左且上端靠近手的下缘；位置与手关系均与画面一致。",
+        "frames_examined": [
+          "f017_pts570_first_appear.png",
+          "crop_first_appear_570.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P02",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P02.v1",
+      "committed_at": "2026-12-12T10:26:52.903Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "0.770秒时与画面左侧手的可见关系",
+      "value": "瓶口/上端位于手的下方接触区，瓶身垂直向下悬垂，手在上方",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-60eb991e4d67"
+        ],
+        "derived_ids": [
+          "derived-203c2db81588"
+        ],
+        "pts": 770,
+        "time_base": "1/1000",
+        "region": [
+          280,
+          300,
+          130,
+          150
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "放大裁切显示深色手指在上，透明瓶身及蓝色标签在下，瓶身长轴接近垂直。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 770,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面左侧手及下方",
+        "objects": [
+          "透明塑料水瓶",
+          "画面左侧的手"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "不能确认手指具体包住瓶口还是瓶肩，也不能确认是否有另一只手在画面外辅助。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "瓶口/上端位于手的下方接触区，瓶身垂直向下悬垂，手在上方"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一关系判断（瓶口/上端与手的上下关系）；瓶身垂向是同一关系的几何描述。",
+        "semantic_note": "0.770 秒帧确认瓶子在手下垂直悬垂。",
+        "frames_examined": [
+          "f023_pts770_held_below_hand.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P03",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P03.v1",
+      "committed_at": "2026-12-12T10:26:52.904Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "1.338秒时在画面中的高度及与手的关系",
+      "value": "瓶身升至人物脸部/头部高度，位于画面左侧手的上方，瓶体半透明且带运动模糊",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c15b83e26706"
+        ],
+        "derived_ids": [
+          "derived-4348750a1878"
+        ],
+        "pts": 1338,
+        "time_base": "1/1000",
+        "region": [
+          240,
+          40,
+          200,
+          330
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "1.338秒原图及3倍裁切中，透明瓶体在脸前/头顶高度，深色手位于其下方；与0.770秒相比瓶体明显升高。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 1338,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "人物脸前/头顶高度",
+        "objects": [
+          "透明塑料水瓶",
+          "画面左侧的手",
+          "人物头部"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "单帧不能确认手是否仍接触瓶体，也不能确认瓶体是否已进入自由上抛；画面有运动模糊。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "瓶身升至人物脸部/头部高度，位于画面左侧手的上方，瓶体半透明且带运动模糊"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "谓词本身写作“高度及与手的关系”，把两个不同属性合并进一条命题（原子性约束 2）。",
+        "semantic_note": "1.338 秒帧确认瓶体升至脸/头高度、手在下方。",
+        "frames_examined": [
+          "f040_pts1338_raised.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P04",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P04.v1",
+      "committed_at": "2026-12-12T10:26:52.904Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面左侧的手（人物右侧）",
+      "predicate": "1.538秒时的可见姿态",
+      "value": "手指分开并向上伸展，掌心/指间没有可见瓶体；瓶体只剩画面顶缘的一小段浅色模糊",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c18cec9edaca"
+        ],
+        "derived_ids": [
+          "derived-2d062a1ad410"
+        ],
+        "pts": 1538,
+        "time_base": "1/1000",
+        "region": [
+          270,
+          55,
+          160,
+          200
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "4倍裁切显示手的五指分开，手掌区域为空；其上方画面顶缘有一小段浅色模糊。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 1538,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面左侧手及上方顶缘",
+        "objects": [
+          "画面左侧的手",
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "不能仅凭这一帧判定瓶子已经彻底离手或已经完全出画，释放的精确时刻未定。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "手指分开并向上伸展，掌心/指间没有可见瓶体；瓶体只剩画面顶缘的一小段浅色模糊"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "手的姿态与“瓶体只剩顶缘模糊”属于两个不同对象的独立事实。",
+        "semantic_note": "1.538 秒裁切确认五指分开、掌心无瓶，顶缘有浅色模糊。",
+        "frames_examined": [
+          "f046_pts1538_release.png",
+          "exact_P04_crop_1538.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P05",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P05.v1",
+      "committed_at": "2026-12-12T10:26:52.904Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "在画面中的可见性",
+      "value": "在1.705、1.905、2.005、2.072、2.138、2.272、2.405、2.572、2.706、2.739秒的检查帧中均不可见",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-cf458a0e4633",
+          "ev-712b5745805c",
+          "ev-64d9c87daeb6",
+          "ev-82f756f14d1d",
+          "ev-53764085576f",
+          "ev-168fc5fe1bb6",
+          "ev-f9f2d28e9847",
+          "ev-5094d0a1936e",
+          "ev-ff40784ac32b",
+          "ev-7f4bdbbcadfd"
+        ],
+        "derived_ids": [],
+        "pts": 1705,
+        "time_base": "1/1000",
+        "region": [
+          0,
+          60,
+          658,
+          385
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "逐帧查看全幅内容区，能看到人物、墙面、灯和右侧台面，但没有可辨认的瓶体或蓝色标签。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "interval",
+          "pts": null,
+          "from_pts": 1705,
+          "to_pts": 2739,
+          "time_base": "1/1000"
+        },
+        "space": "画面完整内容区",
+        "objects": [
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无；这一时段与1.538秒的顶缘残留、2.806秒的重新出现相衔接。",
+      "unknown_boundary": "只证明这些采样帧不可见；不能证明中间每一帧都无瓶，也不能确认其出画高度、旋转或横向位置。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "在1.705、1.905、2.005、2.072、2.138、2.272、2.405、2.572、2.706、2.739秒的检查帧中均不可见"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_RZ2QYrLbicYwnznwSm9i1672",
+          "at_elapsed_s": 332.922,
+          "relation": "establishes the bottle is absent in the inspected frames of the gap"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 2,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一谓词（在这些枚举检查帧中不可见）。多个时间点同状态被枚举而非合并为区间内始终成立；unknown_boundary 明确排除中间帧。注：存储层对该记录发出 W_INTERVAL_FROM_DISCRETE_SAMPLES 结构提示。",
+        "semantic_note": "抽查 1705/2072/2739 三帧确认画面内无瓶。",
+        "frames_examined": [
+          "montage_gap.png",
+          "f051_pts1705_gap_first.png",
+          "f062_pts2072_gap_mid.png",
+          "f082_pts2739_gap_last.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P06",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P06.v1",
+      "committed_at": "2026-12-12T10:26:52.904Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "瓶状浅色模糊（后续与蓝色标签水瓶连续）",
+      "predicate": "在2.806秒的画面位置",
+      "value": "首次重新出现在画面顶缘中央、人物头顶上方，呈浅色竖向模糊",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-0b15cecdba11"
+        ],
+        "derived_ids": [],
+        "pts": 2806,
+        "time_base": "1/1000",
+        "region": [
+          300,
+          50,
+          150,
+          80
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "2.806秒帧的顶缘中央有白色/浅色竖向模糊，位于头顶之上；紧邻的2.772秒帧中不明显，之前2.739秒帧不可见。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 2806,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面顶缘中央、人物头顶上方",
+        "objects": [
+          "瓶状浅色模糊"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "该模糊还不足以辨认瓶口、瓶底或标签朝向；把它与前面蓝色标签瓶视为同一物，依赖后续连续轨迹。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "首次重新出现在画面顶缘中央、人物头顶上方，呈浅色竖向模糊"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_RZ2QYrLbicYwnznwSm9i1672",
+          "at_elapsed_s": 332.922,
+          "relation": "establishes re-entry as an unresolvable blur at 2.806 s"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 2,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一观察（顶缘何处出现何种模糊）；主体已用“瓶状浅色模糊”限定，未冒充身份确认。",
+        "semantic_note": "2.806 秒帧确认头顶上方顶缘出现浅色竖向模糊。",
+        "frames_examined": [
+          "f084_pts2806_reentry.png",
+          "montage_gap.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P07",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P07.v1",
+      "committed_at": "2026-12-12T10:26:52.905Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "2.973秒时的可见形态",
+      "value": "呈宽阔竖向运动模糊，从头顶附近向下延伸到胸前/上衣前",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-144c72e3ca34"
+        ],
+        "derived_ids": [],
+        "pts": 2973,
+        "time_base": "1/1000",
+        "region": [
+          300,
+          55,
+          150,
+          340
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "原图中浅色竖向拖影覆盖头部下缘至胸前，透明瓶体无法分辨出清晰轮廓；2.839秒时仅头顶有一团模糊。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 2973,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "人物头顶至胸前",
+        "objects": [
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "无法从该拖影读出瓶体瞬时朝向或旋转方向，只能确认其产生了强烈竖向运动模糊。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "呈宽阔竖向运动模糊，从头顶附近向下延伸到胸前/上衣前"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_RZ2QYrLbicYwnznwSm9i1672",
+          "at_elapsed_s": 332.922,
+          "relation": "establishes the descending blur at 2.973 s"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_P4jxDzyhSpOgWvo6OlyX9832",
+          "at_elapsed_s": 367.5,
+          "relation": "establishes the descending vertical blur at 2.973 s"
+        }
+      ],
+      "citation_count": 2,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一形态判断。",
+        "semantic_note": "2.973 秒帧确认从头顶延伸到胸前的宽阔竖向拖影。",
+        "frames_examined": [
+          "f089_pts2973_descending_blur.png",
+          "montage_motion.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P08",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P08.v1",
+      "committed_at": "2026-12-12T10:26:52.905Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "3.273秒时的可见位置",
+      "value": "位于人物躯干前方、下胸至腰腹区域，蓝色标签横带可见，整体仍有强烈运动模糊",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-dad4ee0e4cc9"
+        ],
+        "derived_ids": [
+          "derived-9e77d7fa1924"
+        ],
+        "pts": 3273,
+        "time_base": "1/1000",
+        "region": [
+          290,
+          250,
+          210,
+          230
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "3.273秒原图/放大裁切中，瓶体遮住躯干前方，蓝色标签带位于瓶身中上部，瓶体边缘和文字都有拖影。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 3273,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "人物躯干前方、下胸至腰腹",
+        "objects": [
+          "透明塑料水瓶",
+          "人物躯干"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "标签上下方向因模糊不可读；尚不能确认瓶体是否已经接触任何支撑面。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "位于人物躯干前方、下胸至腰腹区域，蓝色标签横带可见，整体仍有强烈运动模糊"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "starts the no-catch interval with the bottle in front of the torso"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 2,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "位置判断之外又断言了“蓝色标签横带可见”这一独立属性，属两个不同属性合并。",
+        "semantic_note": "3.273 秒帧确认瓶在躯干前方、蓝色标签带可见、有强运动模糊。",
+        "frames_examined": [
+          "f098_pts3273_torso_blur.png",
+          "montage_motion.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P09",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P09.v1",
+      "committed_at": "2026-12-12T10:26:52.905Z",
+      "committed_at_elapsed_s": 288.422,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.4269,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "3.406秒时的竖直朝向",
+      "value": "标签上的“ICE MOUNTAIN”文字为正常左右方向，透明瓶肩/瓶颈在标签上方，瓶体呈直立方向",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-6af92f2cbd63"
+        ],
+        "derived_ids": [
+          "derived-2e593e10f824"
+        ],
+        "pts": 3406,
+        "time_base": "1/1000",
+        "region": [
+          270,
+          260,
+          220,
+          190
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "3.406秒放大画面可读出正立的“ICE MOUNTAIN”蓝底文字，标签上方是透明收窄的瓶肩/瓶颈区域。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 3406,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "人物躯干前方",
+        "objects": [
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "能读标签不等于看见瓶底或支点；瓶体仍有轻微运动模糊，不能据此确认底部已稳定接触。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "标签上的“ICE MOUNTAIN”文字为正常左右方向，透明瓶肩/瓶颈在标签上方，瓶体呈直立方向"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "extends the same upright orientation from 3.406 s to the last frame"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "confirms upright orientation at the start of the stable phase"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_7ufqjGxMII8OLgjjZ2563495",
+          "at_elapsed_s": 316.969,
+          "relation": "confirms upright orientation at the start of the settled phase"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 4,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一朝向判断；文字方向、瓶肩在上、长轴近垂直都是同一朝向判断的可见依据。",
+        "semantic_note": "3.406 秒原图与按 citing 区域复刻的 2 倍裁切确认标签为正立方向、瓶肩在标签上方（文字有运动模糊）。",
+        "frames_examined": [
+          "f102_pts3406_upright_label.png",
+          "exact_P09_crop_3406.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P10",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P10.v1",
+      "committed_at": "2026-12-12T10:27:12.333Z",
+      "committed_at_elapsed_s": 307.859,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.466149,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "在最后可见帧（6.910秒）的朝向",
+      "value": "直立，蓝色标签正立面向镜头，“ICE MOUNTAIN”文字正常可读，透明瓶颈/瓶肩在标签上方",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [
+          "derived-865a3d87be4f"
+        ],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          290,
+          260,
+          210,
+          220
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "裁切中“ICE MOUNTAIN”文字正立，标签上缘之上是透明收窄的瓶颈/瓶肩，瓶体长轴近垂直。",
+      "context_support": [
+        {
+          "claim_id": "P09",
+          "relation": "extends the same upright orientation from 3.406 s to the last frame"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 6910,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面中下部、人物身体前方",
+        "objects": [
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无；3.273秒尚在强烈模糊中，但3.406秒起已可读出正立标签。",
+      "unknown_boundary": "底部/瓶底仍不可见，因此不能确认它是否完全垂直地落在平面上。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "直立，蓝色标签正立面向镜头，“ICE MOUNTAIN”文字正常可读，透明瓶颈/瓶肩在标签上方"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "same final frame and same bottle"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "confirms upright orientation at the end of the sampled interval"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_7ufqjGxMII8OLgjjZ2563495",
+          "at_elapsed_s": 316.969,
+          "relation": "same final frame and same bottle"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_7ufqjGxMII8OLgjjZ2563495",
+          "at_elapsed_s": 316.969,
+          "relation": "confirms upright orientation at the end of the sampled interval"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 5,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一朝向判断；与 P09 是不同时间点，未被合并。",
+        "semantic_note": "6.910 秒帧与 3 倍裁切确认标签正立、“ICE MOUNTAIN”可读、瓶肩在上。",
+        "frames_examined": [
+          "f207_pts6910_final.png",
+          "crop_final_label_6910.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P11",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P11.v1",
+      "committed_at": "2026-12-12T10:27:12.333Z",
+      "committed_at_elapsed_s": 307.859,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.466149,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面左侧的手（人物右侧）",
+      "predicate": "在6.910秒的可见位置",
+      "value": "垂在瓶体左缘之外、人物髖部下方，五指自然向下，未包住瓶身",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [
+          "derived-f70ece70477e"
+        ],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          240,
+          300,
+          100,
+          170
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "放大裁切中可见棕色前臂沿瓶体左缘下垂，手掌在瓶外，瓶左缘与该手之间没有可见的抓握连接。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 6910,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "瓶体左侧、人物髖部下方",
+        "objects": [
+          "画面左侧的手",
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "不能排除手被瓶体透明部分或身体遮挡的极小接触面积；只能确认没有可见的手指包握。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "垂在瓶体左缘之外、人物髖部下方，五指自然向下，未包住瓶身"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "bottom/base is outside frame"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_7ufqjGxMII8OLgjjZ2563495",
+          "at_elapsed_s": 316.969,
+          "relation": "left-hand position supports no visible grip"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 3,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "手的可见位置之外又断言了“五指自然向下”的姿态与“未包住瓶身”的抓握缺失，属三个可独立核查的判断。",
+        "semantic_note": "6.910 秒帧确认左手垂在瓶体左缘外、掌在瓶外。",
+        "frames_examined": [
+          "f207_pts6910_final.png",
+          "crop_final_left_hand_6910.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P12",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P12.v1",
+      "committed_at": "2026-12-12T10:27:12.334Z",
+      "committed_at_elapsed_s": 307.859,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.466149,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面右侧的手（人物左侧）",
+      "predicate": "在6.910秒的可见位置",
+      "value": "垂在瓶体右缘之外、人物髖部旁，与瓶体分开，未伸向瓶体",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          500,
+          300,
+          110,
+          170
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "画面右侧手臂沿身体下垂，袖口/手部与瓶体右缘之间有背景或衣服可见，手未接触瓶体。",
+      "context_support": [],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 6910,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "瓶体右侧、人物髖部旁",
+        "objects": [
+          "画面右侧的手",
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "只能确认可见画面中未接触；不能排除被遮挡部位。",
+      "empty_reasons": {
+        "context_support": "直接视觉证据足以支持，无需上游命题。"
+      },
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "垂在瓶体右缘之外、人物髖部旁，与瓶体分开，未伸向瓶体"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "left-hand position supports no visible grip"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_7ufqjGxMII8OLgjjZ2563495",
+          "at_elapsed_s": 316.969,
+          "relation": "right-hand position supports no visible grip"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 3,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "与 P11 同构：位置 + 姿态/接触缺失合并。",
+        "semantic_note": "6.910 秒帧确认右手沿体侧下垂、与瓶右缘分开。",
+        "frames_examined": [
+          "f207_pts6910_final.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P13",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P13.v1",
+      "committed_at": "2026-12-12T10:27:12.334Z",
+      "committed_at_elapsed_s": 307.859,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.466149,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "从下坠到静止过程中与可见手部的关系",
+      "value": "在3.273、3.406、3.540、3.673、3.974、5.041、6.309、6.910秒的检查帧中，瓶子均未显示出被某只手接住或抓住的可见关系；两手位于瓶体外侧或身体两侧",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-dad4ee0e4cc9",
+          "ev-6af92f2cbd63",
+          "ev-271f4935ec96",
+          "ev-fdb6e1d123bd",
+          "ev-54aded1c8e8e",
+          "ev-6e9339d69828",
+          "ev-f83f71d99bf0",
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [
+          "derived-bd447a28cbe3"
+        ],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          240,
+          250,
+          360,
+          200
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "这些帧中瓶体始终在躯干前方，而手臂要么沿身体两侧垂下，要么在瓶体外侧自然下垂；没有手伸到瓶顶或环抱瓶身的形态。",
+      "context_support": [
+        {
+          "claim_id": "P08",
+          "relation": "starts the no-catch interval with the bottle in front of the torso"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "interval",
+          "pts": null,
+          "from_pts": 3273,
+          "to_pts": 6910,
+          "time_base": "1/1000"
+        },
+        "space": "人物躯干前方及两侧",
+        "objects": [
+          "透明塑料水瓶",
+          "画面左侧的手",
+          "画面右侧的手"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "0.770–1.338秒瓶子曾经与画面左手相连，但那是本区间之前的抬升阶段，不矛盾。",
+      "unknown_boundary": "不能排除瓶体/衣物遮挡造成的短暂、极小接触；只能确认可见画面没有接住或握持形态，不能证明物理上绝对未接触。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "在3.273、3.406、3.540、3.673、3.974、5.041、6.309、6.910秒的检查帧中，瓶子均未显示出被某只手接住或抓住的可见关系；两手位于瓶体外侧或身体两侧"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "right-hand position supports no visible grip"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 2,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一关系判断（无可见接住/握持），多帧同状态被枚举；unknown_boundary 排除遮挡导致的极小接触。",
+        "semantic_note": "抽查 3273 与 6.910 秒帧确认瓶在躯干前方、双手在瓶体外侧。",
+        "frames_examined": [
+          "f098_pts3273_torso_blur.png",
+          "f207_pts6910_final.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P14",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P14.v1",
+      "committed_at": "2026-12-12T10:27:21.438Z",
+      "committed_at_elapsed_s": 316.969,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.486111,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "最后可见帧中的下部边界",
+      "value": "透明瓶身一直延伸到画面内容底边（约y=445），瓶底落在画面外；边界处没有可见的瓶底轮廓、地面或台面接触线",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [
+          "derived-865a3d87be4f"
+        ],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          290,
+          360,
+          210,
+          90
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "6.910秒帧的下部只有透明瓶身与黑色下边框相接，看不到瓶底或任何支撑面。",
+      "context_support": [
+        {
+          "claim_id": "P10",
+          "relation": "same final frame and same bottle"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 6910,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面底部边界",
+        "objects": [
+          "透明塑料水瓶",
+          "瓶底",
+          "支撑面"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "无法确认瓶底是否接触地面/台面、接触位置，或是否被画面外物体/手支撑；因此底部接触与停止原因均未被原片直接展示。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "透明瓶身一直延伸到画面内容底边（约y=445），瓶底落在画面外；边界处没有可见的瓶底轮廓、地面或台面接触线"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_gJE5RPH9xqNI1Lxojghe0863",
+          "at_elapsed_s": 307.859,
+          "relation": "no visible hand grip/support at the final frame"
+        },
+        {
+          "kind": "context_support",
+          "in_call": "call_00_RZ2QYrLbicYwnznwSm9i1672",
+          "at_elapsed_s": 332.922,
+          "relation": "establishes that the bottle base and any support surface are outside the frame"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 3,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "下部边界之外又断言了“无可见瓶底轮廓/地面/台面接触线”，是对其他对象存在性的独立断言。",
+        "semantic_note": "6.910 秒帧及底部 3 倍裁切确认瓶体延伸到有效画面下缘、边界处无瓶底或支撑面。",
+        "frames_examined": [
+          "f207_pts6910_final.png",
+          "crop_final_base_boundary_6910.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P15",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P15.v1",
+      "committed_at": "2026-12-12T10:27:21.438Z",
+      "committed_at_elapsed_s": 316.969,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.486111,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "在6.910秒被手抓握/支撑的可见情况",
+      "value": "瓶体前方和两侧没有可见手指或手掌与瓶身接触；两只可见手均在瓶体外侧",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [
+          "derived-f70ece70477e"
+        ],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          250,
+          280,
+          280,
+          170
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "末帧中瓶子立于画面中下部，左右手分别垂在瓶体两侧；瓶身表面没有手指或掌心可辨。",
+      "context_support": [
+        {
+          "claim_id": "P11",
+          "relation": "left-hand position supports no visible grip"
+        },
+        {
+          "claim_id": "P12",
+          "relation": "right-hand position supports no visible grip"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 6910,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "瓶体两侧及前方",
+        "objects": [
+          "透明塑料水瓶",
+          "画面左侧的手",
+          "画面右侧的手"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "透明瓶身及身体遮挡可隐藏部分接触，故只能断言“没有可见的抓握”，不能断言绝对无接触。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "瓶体前方和两侧没有可见手指或手掌与瓶身接触；两只可见手均在瓶体外侧"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "context_support",
+          "in_call": "call_00_RZ2QYrLbicYwnznwSm9i1672",
+          "at_elapsed_s": 332.922,
+          "relation": "establishes that no hand grip/support is visible in the final frame"
+        },
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 2,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一关系判断（无可见抓握/支撑）；两只手属于同一关系的两个可见实例。",
+        "semantic_note": "6.910 秒帧确认瓶身两侧无可见手指或掌心接触。",
+        "frames_examined": [
+          "f207_pts6910_final.png",
+          "crop_final_left_hand_6910.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P16",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P16.v1",
+      "committed_at": "2026-12-12T10:27:21.439Z",
+      "committed_at_elapsed_s": 316.969,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.486111,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "在3.807–6.910秒采样帧中的位置与朝向",
+      "value": "始终可见、保持直立，并占据身体前方同一中下区域；采样帧间未见明显位移或转向",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-53c5c2d5d8cb",
+          "ev-4872f15fec25",
+          "ev-6e9339d69828",
+          "ev-9f8f2efc0b94",
+          "ev-f83f71d99bf0",
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          250,
+          280,
+          280,
+          170
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "3.807、4.407、5.041、5.675、6.309、6.910秒帧中，标签高度和文字朝向基本一致，瓶体与背景的相对位置也基本一致。",
+      "context_support": [
+        {
+          "claim_id": "P10",
+          "relation": "confirms upright orientation at the end of the sampled interval"
+        },
+        {
+          "claim_id": "P09",
+          "relation": "confirms upright orientation at the start of the settled phase"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "interval",
+          "pts": null,
+          "from_pts": 3807,
+          "to_pts": 6910,
+          "time_base": "1/1000"
+        },
+        "space": "人物身体前方中下区域",
+        "objects": [
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无；可见的微小位置差异可来自手持相机抖动，不能当成瓶子主动移动。",
+      "unknown_boundary": "不能据此声称每一帧都完全静止；采样帧之间的微动、相机抖动与毫米级位移未测量。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "始终可见、保持直立，并占据身体前方同一中下区域；采样帧间未见明显位移或转向"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": false,
+        "A2": false,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "谓词写作“位置与朝向”，两个属性合并（原子性约束 2）；区间为采样帧限定。",
+        "semantic_note": "抽查 3807/5041/6309/6910 帧确认瓶体保持直立、位于身体前方同一区域。",
+        "frames_examined": [
+          "f114_pts3807.png",
+          "f151_pts5041.png",
+          "f189_pts6309.png",
+          "montage_settled.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P17",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P17.v1",
+      "committed_at": "2026-12-12T10:27:37.393Z",
+      "committed_at_elapsed_s": 332.922,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.513373,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "该水瓶最终直立状态的支撑/停止原因",
+      "predicate": "从原片可确认的程度",
+      "value": "无法确认：瓶底在画面外，未见地面/台面接触线，也未见手接触瓶体；不能判定是台面、地面、被遮挡支撑还是其他机制，也不能判定直立是自然落稳、被扶正或偶然",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-c8398984d119"
+        ],
+        "derived_ids": [
+          "derived-f70ece70477e"
+        ],
+        "pts": 6910,
+        "time_base": "1/1000",
+        "region": [
+          250,
+          280,
+          280,
+          170
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "末帧只展示瓶体中上部与两侧环境；透明瓶身到下边界即截止，两手在瓶体外侧自然下垂。",
+      "context_support": [
+        {
+          "claim_id": "P14",
+          "relation": "establishes that the bottle base and any support surface are outside the frame"
+        },
+        {
+          "claim_id": "P15",
+          "relation": "establishes that no hand grip/support is visible in the final frame"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "point",
+          "pts": 6910,
+          "from_pts": null,
+          "to_pts": null,
+          "time_base": "1/1000"
+        },
+        "space": "画面内外交界处与瓶体两侧",
+        "objects": [
+          "透明塑料水瓶",
+          "瓶底",
+          "支撑面"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "这不是断言“没有支撑”；只是说明原片没有拍到支点/接触面，因此不能指定物理原因。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "无法确认：瓶底在画面外，未见地面/台面接触线，也未见手接触瓶体；不能判定是台面、地面、被遮挡支撑还是其他机制，也不能判定直立是自然落稳、被扶正或偶然"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一认知状态判断（支撑原因不可确认），枚举的是同一判断的边界而非多个事实。",
+        "semantic_note": "末帧与底部裁切确认瓶底、接触线与支撑面均不可见，双手无可见抓握；\"无法确认\"成立。",
+        "frames_examined": [
+          "f207_pts6910_final.png",
+          "crop_final_base_boundary_6910.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P18",
+      "session_key": "sess-run-B",
+      "version": 2,
+      "version_id": "P18.v2",
+      "committed_at": null,
+      "committed_at_elapsed_s": 332.922,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.513373,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "该水瓶出画期间的旋转与最高点",
+      "predicate": "从原片可确认的程度",
+      "value": "无法确认：在1.705、1.905、2.005、2.072、2.138、2.272、2.405、2.572、2.706、2.739秒的检查帧中瓶体无可见像素；旋转圈数、最高点、翻转是否完成及横向位移均不可见；原片只能看到出画前的上升与回来后的下坠",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-cf458a0e4633",
+          "ev-0b15cecdba11",
+          "ev-144c72e3ca34"
+        ],
+        "derived_ids": [],
+        "pts": 1705,
+        "time_base": "1/1000",
+        "region": [
+          0,
+          60,
+          658,
+          385
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "1.705–2.739秒检查帧无瓶体；2.806秒仅在顶缘出现浅色模糊，2.973秒已变成向下拖影，中间没有任何可读的瓶体轮廓。",
+      "context_support": [
+        {
+          "claim_id": "P05",
+          "relation": "establishes the bottle is absent in the inspected frames of the gap"
+        },
+        {
+          "claim_id": "P06",
+          "relation": "establishes re-entry as an unresolvable blur at 2.806 s"
+        },
+        {
+          "claim_id": "P07",
+          "relation": "establishes the descending blur at 2.973 s"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "interval",
+          "pts": null,
+          "from_pts": 1705,
+          "to_pts": 2739,
+          "time_base": "1/1000"
+        },
+        "space": "画面外的上方区域",
+        "objects": [
+          "透明塑料水瓶"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无。",
+      "unknown_boundary": "不能把“出画”扩大为“完成了一次翻转”；也不能推定其最高点高度或旋转方向。出画前后的可见位置只能约束大体上升/下降趋势。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "无法确认：瓶体在1.705–2.739秒无可见像素，旋转圈数、最高点、翻转是否完成及横向位移均不可见；原片只能看到出画前的上升与回来后的下坠"
+        },
+        {
+          "version": 2,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": "P18.v1",
+          "revised_reason": "The interval scope was broader than the discrete samples: the source only establishes absence in the listed inspected frames, not in every intervening frame.",
+          "invalidated_by": null,
+          "value": "无法确认：在1.705、1.905、2.005、2.072、2.138、2.272、2.405、2.572、2.706、2.739秒的检查帧中瓶体无可见像素；旋转圈数、最高点、翻转是否完成及横向位移均不可见；原片只能看到出画前的上升与回来后的下坠"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "v2 已将命题收窄为“在枚举检查帧中不可见 + 这些属性不可见”，并记录修正原因；单一不可确认判断。",
+        "semantic_note": "抽查 1705/2072/2739 帧确认出画区间内无瓶；2.806/2.973 帧确认只见模糊。v1→v2 的收窄是合法纠错。",
+        "frames_examined": [
+          "montage_gap.png",
+          "f084_pts2806_reentry.png",
+          "f089_pts2973_descending_blur.png"
+        ]
+      }
+    },
+    {
+      "claim_id": "P19",
+      "session_key": "sess-run-B",
+      "version": 1,
+      "version_id": "P19.v1",
+      "committed_at": "2026-12-12T10:28:11.968Z",
+      "committed_at_elapsed_s": 367.5,
+      "committed_before_final_answer": true,
+      "evidence_ids_obtained_at_commit": 68,
+      "cumulative_proxy_cny_at_commit": 0.576091,
+      "lifecycle": "active",
+      "usable_as_premise": true,
+      "status": "established",
+      "subject": "画面中的透明塑料水瓶（带蓝色标签）",
+      "predicate": "在2.973–3.106秒下坠时与可见手部的关系",
+      "value": "瓶子作为竖向模糊从胸前下坠时，画面两侧的手臂仍沿身体下垂，手在腰线以下，没有伸入瓶体拖影中",
+      "source_locator": {
+        "evidence_ids": [
+          "ev-144c72e3ca34",
+          "ev-974ca1f70ba1"
+        ],
+        "derived_ids": [],
+        "pts": 2973,
+        "time_base": "1/1000",
+        "region": [
+          0,
+          60,
+          658,
+          385
+        ],
+        "empty_reason": null
+      },
+      "in_image_support": "2.973秒原图中，瓶子拖影位于头/胸前方，左侧前臂在躯干左缘外下垂、右手在躯干右缘外；3.106秒同样如此。",
+      "context_support": [
+        {
+          "claim_id": "P07",
+          "relation": "establishes the descending vertical blur at 2.973 s"
+        }
+      ],
+      "scope": {
+        "time": {
+          "kind": "interval",
+          "pts": null,
+          "from_pts": 2973,
+          "to_pts": 3106,
+          "time_base": "1/1000"
+        },
+        "space": "头/胸前拖影两侧及腰线以下",
+        "objects": [
+          "透明塑料水瓶",
+          "画面左侧的手",
+          "画面右侧的手"
+        ],
+        "conditions": null
+      },
+      "conflicting_evidence": "无；手臂垂放与瓶体拖影位置不重叠。",
+      "unknown_boundary": "快速运动帧中的手部边缘可能被拖影或身体遮挡；只能确认没有可见的伸手/接住姿态，不能证明物理上绝对未接触。",
+      "empty_reasons": {},
+      "version_history": [
+        {
+          "version": 1,
+          "lifecycle": "active",
+          "status": "established",
+          "supersedes": null,
+          "revised_reason": null,
+          "invalidated_by": null,
+          "value": "瓶子作为竖向模糊从胸前下坠时，画面两侧的手臂仍沿身体下垂，手在腰线以下，没有伸入瓶体拖影中"
+        }
+      ],
+      "invalidations": [],
+      "reads": [],
+      "read_count": 0,
+      "citations": [
+        {
+          "kind": "final_answer_mention",
+          "at_elapsed_s": null,
+          "relation": null
+        }
+      ],
+      "citation_count": 1,
+      "review": {
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "A4": true,
+        "A5": true,
+        "A6": true,
+        "A7": true,
+        "C1": true,
+        "C2": true,
+        "C3": true,
+        "C4": true,
+        "C5": true,
+        "C6": true,
+        "atomicity_note": "单一关系判断（手臂未伸入瓶体拖影）；两个时间点为同状态枚举。",
+        "semantic_note": "2.973 与 3.106 秒帧确认双臂沿身体下垂、手在腰线以下、未伸入拖影。",
+        "frames_examined": [
+          "f089_pts2973_descending_blur.png",
+          "f093_pts3106.png",
+          "montage_settled.png"
+        ]
+      }
+    }
+  ],
+  "rejected_submissions": [
+    {
+      "at_elapsed_s": 307.859,
+      "before_final_answer": true,
+      "code": "E_DEPENDENCY_UNKNOWN",
+      "message": "upstream claim id(s) do not exist: P10",
+      "fields": {
+        "index": 1,
+        "unknown_dependencies": [
+          "P10"
+        ]
+      }
+    },
+    {
+      "at_elapsed_s": 307.859,
+      "before_final_answer": true,
+      "code": "E_DEPENDENCY_UNKNOWN",
+      "message": "upstream claim id(s) do not exist: P12, P13",
+      "fields": {
+        "index": 4,
+        "unknown_dependencies": [
+          "P12",
+          "P13"
+        ]
+      }
+    },
+    {
+      "at_elapsed_s": 307.859,
+      "before_final_answer": true,
+      "code": "E_DEPENDENCY_UNKNOWN",
+      "message": "upstream claim id(s) do not exist: P10",
+      "fields": {
+        "index": 6,
+        "unknown_dependencies": [
+          "P10"
+        ]
+      }
+    },
+    {
+      "at_elapsed_s": 307.859,
+      "before_final_answer": true,
+      "code": "E_DEPENDENCY_UNKNOWN",
+      "message": "upstream claim id(s) do not exist: P11, P14",
+      "fields": {
+        "index": 7,
+        "unknown_dependencies": [
+          "P11",
+          "P14"
+        ]
+      }
+    }
+  ],
+  "note": "The ledger is what the store holds, with structural status only. Whether a claim is atomic, true or correctly scoped is decided by offline reading and recorded in ATOMICITY_EVALUATION.json and SEMANTIC_EVALUATION.json; no field here is a semantic verdict."
+}

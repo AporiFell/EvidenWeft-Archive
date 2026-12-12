@@ -1,0 +1,871 @@
+{
+  "generated_at": "2026-12-12T18:18:30+08:00",
+  "paid_model_requests": 0,
+  "conditions": {
+    "A": {
+      "finish": "passed",
+      "paid_model_requests": 0,
+      "session_stop": {
+        "kind": "error",
+        "error": {
+          "message": "BM02_NO_PAID_PREFLIGHT: zero paid model calls",
+          "code": "UNKNOWN"
+        }
+      },
+      "usage_observed": {},
+      "profile_sha256": "4805e4701488f4ff047b8b0f81306d2adcdf78066a8bd8edd3e64ce477181c82",
+      "initial_surface": {
+        "tool_count": 11,
+        "tool_names": [
+          "catalog_search",
+          "delivery_request",
+          "evidence_list",
+          "observation_coverage",
+          "observation_goal",
+          "observation_query",
+          "observer_guide",
+          "requirement_expand",
+          "requirement_query",
+          "source_resample",
+          "video_open"
+        ],
+        "schema_bytes": 12825
+      },
+      "final_surface": {
+        "tool_count": 12,
+        "tool_names": [
+          "catalog_search",
+          "delivery_request",
+          "evidence_crop",
+          "evidence_list",
+          "observation_coverage",
+          "observation_goal",
+          "observation_query",
+          "observer_guide",
+          "requirement_expand",
+          "requirement_query",
+          "source_resample",
+          "video_open"
+        ],
+        "schema_bytes": 13335
+      },
+      "cases": [
+        {
+          "name": "A exposes no claim tool / B exposes exactly the five claim tools",
+          "passed": true,
+          "detail": {
+            "claim_tools_present": [],
+            "schema_bytes_total": 12825,
+            "claim_tool_schema_bytes": 0,
+            "visureach_tool_count": 11
+          },
+          "ms": 0
+        },
+        {
+          "name": "no universal or foreign-product tool is exposed",
+          "passed": true,
+          "detail": {
+            "universal_leaked": [],
+            "other_product_leaked": [],
+            "claim_tools_present": [],
+            "passed": true
+          },
+          "ms": 0
+        }
+      ],
+      "summary": null,
+      "evidence_prep": {
+        "video_open": {
+          "video_sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+          "source_frames": 208,
+          "catalog_frames": 0,
+          "width": 658,
+          "height": 480,
+          "time_base": "1/1000",
+          "reused_index": false
+        },
+        "delivery": {
+          "delivered": 6,
+          "images": 6,
+          "originals": 6,
+          "first": [
+            {
+              "pts": 3,
+              "derived": false
+            },
+            {
+              "pts": 1204,
+              "derived": false
+            },
+            {
+              "pts": 2405,
+              "derived": false
+            }
+          ]
+        },
+        "guide_expose": {
+          "is_error": false,
+          "newly_exposed_tools": [
+            "evidence_crop"
+          ]
+        },
+        "crop": {
+          "derived_ids": [
+            "derived-a2a681956740"
+          ],
+          "parent": "ev-14408b7e5eac"
+        }
+      },
+      "claim_operations": null,
+      "tool_calls_log": [
+        {
+          "tool": "video_open",
+          "is_error": false,
+          "elapsed_ms": 879,
+          "text_chars": 821,
+          "image_blocks": 0
+        },
+        {
+          "tool": "observation_goal",
+          "is_error": false,
+          "elapsed_ms": 6,
+          "text_chars": 370,
+          "image_blocks": 0
+        },
+        {
+          "tool": "delivery_request",
+          "is_error": false,
+          "elapsed_ms": 544,
+          "text_chars": 1159,
+          "image_blocks": 6
+        },
+        {
+          "tool": "evidence_list",
+          "is_error": false,
+          "elapsed_ms": 3,
+          "text_chars": 695,
+          "image_blocks": 0
+        },
+        {
+          "tool": "observer_guide",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1467,
+          "image_blocks": 0
+        },
+        {
+          "tool": "evidence_crop",
+          "is_error": false,
+          "elapsed_ms": 389,
+          "text_chars": 611,
+          "image_blocks": 1
+        }
+      ],
+      "session_key": null,
+      "resources": {
+        "cpu_user_seconds": 2.062,
+        "cpu_system_seconds": 0.875,
+        "cpu_total_seconds": 2.938,
+        "peak_rss_mb": 184.535,
+        "observed_process_count": 16,
+        "sample_count": 127
+      },
+      "error": null
+    },
+    "B": {
+      "finish": "passed",
+      "paid_model_requests": 0,
+      "session_stop": {
+        "kind": "error",
+        "error": {
+          "message": "BM02_NO_PAID_PREFLIGHT: zero paid model calls",
+          "code": "UNKNOWN"
+        }
+      },
+      "usage_observed": {},
+      "profile_sha256": "94eb72bd9d180a03b986d03633fc3910d5ef6a6100c8f84b9aff5fd5a5e06c0f",
+      "initial_surface": {
+        "tool_count": 16,
+        "tool_names": [
+          "catalog_search",
+          "claim_commit",
+          "claim_dependencies",
+          "claim_get",
+          "claim_query",
+          "claim_revise",
+          "delivery_request",
+          "evidence_list",
+          "observation_coverage",
+          "observation_goal",
+          "observation_query",
+          "observer_guide",
+          "requirement_expand",
+          "requirement_query",
+          "source_resample",
+          "video_open"
+        ],
+        "schema_bytes": 19092
+      },
+      "final_surface": {
+        "tool_count": 17,
+        "tool_names": [
+          "catalog_search",
+          "claim_commit",
+          "claim_dependencies",
+          "claim_get",
+          "claim_query",
+          "claim_revise",
+          "delivery_request",
+          "evidence_crop",
+          "evidence_list",
+          "observation_coverage",
+          "observation_goal",
+          "observation_query",
+          "observer_guide",
+          "requirement_expand",
+          "requirement_query",
+          "source_resample",
+          "video_open"
+        ],
+        "schema_bytes": 19602
+      },
+      "cases": [
+        {
+          "name": "A exposes no claim tool / B exposes exactly the five claim tools",
+          "passed": true,
+          "detail": {
+            "claim_tools_present": [
+              "claim_commit",
+              "claim_dependencies",
+              "claim_get",
+              "claim_query",
+              "claim_revise"
+            ],
+            "schema_bytes_total": 19092,
+            "claim_tool_schema_bytes": 6268,
+            "visureach_tool_count": 11
+          },
+          "ms": 1
+        },
+        {
+          "name": "no universal or foreign-product tool is exposed",
+          "passed": true,
+          "detail": {
+            "universal_leaked": [],
+            "other_product_leaked": [],
+            "claim_tools_present": [
+              "claim_commit",
+              "claim_dependencies",
+              "claim_get",
+              "claim_query",
+              "claim_revise"
+            ],
+            "passed": true
+          },
+          "ms": 0
+        },
+        {
+          "name": "a second session cannot see the first session store",
+          "passed": true,
+          "detail": {
+            "second_session_match_count": 0,
+            "second_session_commit_code": "E_EVIDENCE_REGISTRY_UNAVAILABLE",
+            "note": "the second session has no delivery journal, so evidence references fail closed instead of being trusted"
+          },
+          "ms": 16
+        },
+        {
+          "name": "tool responses arrive as structured value plus JSON text block",
+          "passed": true,
+          "detail": {
+            "value_keys": [
+              "operation",
+              "session_key",
+              "submitted",
+              "accepted",
+              "rejected",
+              "conflicts",
+              "warnings",
+              "evidence_registry",
+              "store",
+              "elapsed_ms"
+            ],
+            "text_chars": 908,
+            "image_blocks": 0,
+            "accepted": [
+              {
+                "claim_id": "P01",
+                "version": 1,
+                "status": "established",
+                "lifecycle": "active",
+                "usable_as_premise": true
+              }
+            ]
+          },
+          "ms": 7
+        },
+        {
+          "name": "single commit and batch commit both assign stable ids",
+          "passed": true,
+          "detail": {
+            "single": "P02",
+            "batch": [
+              "P03",
+              "P04",
+              "P05"
+            ],
+            "submitted": 3
+          },
+          "ms": 5
+        },
+        {
+          "name": "query by id access and by exact field",
+          "passed": true,
+          "detail": {
+            "get_version": 1,
+            "field_match": 1,
+            "empty_note": "No claim matches this filter. An empty result means no record exists; it is not evidence that the proposition is false and it does not confirm the negated proposition."
+          },
+          "ms": 6
+        },
+        {
+          "name": "point and range queries resolve against frozen PTS",
+          "passed": true,
+          "detail": {
+            "pts": 3,
+            "point_matches": 5,
+            "range_matches": 5
+          },
+          "ms": 3
+        },
+        {
+          "name": "non-existent evidence reference is rejected",
+          "passed": true,
+          "detail": {
+            "code": "E_EVIDENCE_UNKNOWN",
+            "message": "evidence id(s) were never delivered in this session: ev-deadbeefcafe"
+          },
+          "ms": 1
+        },
+        {
+          "name": "time localisation contradicting the cited frame is rejected",
+          "passed": true,
+          "detail": {
+            "code": "E_TIME_LOCATOR_MISMATCH",
+            "asserted_pts": 103,
+            "cited_pts": [
+              3
+            ]
+          },
+          "ms": 3
+        },
+        {
+          "name": "an exact duplicate proposition is rejected with the original id",
+          "passed": true,
+          "detail": {
+            "code": "E_DUPLICATE_CLAIM",
+            "duplicate_of": "P06"
+          },
+          "ms": 3
+        },
+        {
+          "name": "overlapping scope with a different value is surfaced as a conflict",
+          "passed": true,
+          "detail": {
+            "code": "W_CONFLICT_SAME_SCOPE",
+            "with_claim": "P07"
+          },
+          "ms": 5
+        },
+        {
+          "name": "different time points with different values are not a conflict",
+          "passed": true,
+          "detail": {
+            "accepted": "P09",
+            "conflicts": 0
+          },
+          "ms": 2
+        },
+        {
+          "name": "dependency on a claim that does not exist is rejected",
+          "passed": true,
+          "detail": {
+            "code": "E_DEPENDENCY_UNKNOWN",
+            "unknown": [
+              "P999"
+            ]
+          },
+          "ms": 2
+        },
+        {
+          "name": "derived evidence must keep a traceable original parent",
+          "passed": true,
+          "detail": {
+            "accepted_derived": "P10",
+            "parent": "ev-a4990483d29e",
+            "unknown_derived_code": "E_EVIDENCE_UNKNOWN"
+          },
+          "ms": 5
+        },
+        {
+          "name": "a dependency cycle is rejected",
+          "passed": true,
+          "detail": {
+            "code": "E_DEPENDENCY_CYCLE",
+            "pair": {
+              "upId": "P11",
+              "downId": "P12"
+            }
+          },
+          "ms": 6
+        },
+        {
+          "name": "revising an upstream claim marks dependents as needing re-validation",
+          "passed": true,
+          "detail": {
+            "invalidated": [
+              "P12"
+            ],
+            "dependent_lifecycle": "needs_revalidation",
+            "blocked_new_claim": "E_DEPENDENCY_NOT_USABLE",
+            "downstream_listing": [
+              "P12"
+            ]
+          },
+          "ms": 8
+        },
+        {
+          "name": "commit P01 -> get P01 -> derive P02 from P01 -> revoke P01 -> P02 needs re-validation",
+          "passed": true,
+          "detail": {
+            "p01": "P13",
+            "p02": "P14",
+            "revoke_invalidated": [
+              "P14"
+            ],
+            "p02_lifecycle": "needs_revalidation"
+          },
+          "ms": 10
+        },
+        {
+          "name": "a fresh store instance recovers the same journal state",
+          "passed": true,
+          "detail": {
+            "events": 18,
+            "claims": 14,
+            "versions": 18,
+            "journal_bytes": 17094
+          },
+          "ms": 7
+        },
+        {
+          "name": "dependency traversal exposes the recorded graph",
+          "passed": true,
+          "detail": {
+            "downstream": [
+              "P14"
+            ],
+            "unknown_empty": true
+          },
+          "ms": 2
+        }
+      ],
+      "summary": {
+        "cases": 19,
+        "passed": 19,
+        "failed": []
+      },
+      "evidence_prep": {
+        "video_open": {
+          "video_sha256": "9468eefac873f6c065b57c3f61f3d62ee89e35581881eedafb00c15092d72789",
+          "source_frames": 208,
+          "catalog_frames": 0,
+          "width": 658,
+          "height": 480,
+          "time_base": "1/1000",
+          "reused_index": false
+        },
+        "delivery": {
+          "delivered": 6,
+          "images": 6,
+          "originals": 6,
+          "first": [
+            {
+              "pts": 3,
+              "derived": false
+            },
+            {
+              "pts": 1204,
+              "derived": false
+            },
+            {
+              "pts": 2405,
+              "derived": false
+            }
+          ]
+        },
+        "guide_expose": {
+          "is_error": false,
+          "newly_exposed_tools": [
+            "evidence_crop"
+          ]
+        },
+        "crop": {
+          "derived_ids": [
+            "derived-30ed1e0d3874"
+          ],
+          "parent": "ev-a4990483d29e"
+        }
+      },
+      "claim_operations": {
+        "committed_ids": 14,
+        "claim_tool_calls": 34,
+        "claim_tool_ms": 78,
+        "claim_tool_response_chars": 33134,
+        "vision_tool_calls": 6,
+        "vision_tool_ms": 1983,
+        "by_tool": {
+          "claim_query": {
+            "calls": 5,
+            "ms": 19,
+            "chars": 4372
+          },
+          "claim_commit": {
+            "calls": 19,
+            "ms": 41,
+            "chars": 19397
+          },
+          "claim_get": {
+            "calls": 4,
+            "ms": 8,
+            "chars": 6254
+          },
+          "claim_revise": {
+            "calls": 3,
+            "ms": 6,
+            "chars": 2174
+          },
+          "claim_dependencies": {
+            "calls": 3,
+            "ms": 4,
+            "chars": 937
+          }
+        }
+      },
+      "tool_calls_log": [
+        {
+          "tool": "claim_query",
+          "is_error": false,
+          "elapsed_ms": 13,
+          "text_chars": 395,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 3,
+          "text_chars": 1045,
+          "image_blocks": 0
+        },
+        {
+          "tool": "video_open",
+          "is_error": false,
+          "elapsed_ms": 950,
+          "text_chars": 821,
+          "image_blocks": 0
+        },
+        {
+          "tool": "observation_goal",
+          "is_error": false,
+          "elapsed_ms": 9,
+          "text_chars": 370,
+          "image_blocks": 0
+        },
+        {
+          "tool": "delivery_request",
+          "is_error": false,
+          "elapsed_ms": 576,
+          "text_chars": 1159,
+          "image_blocks": 6
+        },
+        {
+          "tool": "evidence_list",
+          "is_error": false,
+          "elapsed_ms": 3,
+          "text_chars": 695,
+          "image_blocks": 0
+        },
+        {
+          "tool": "observer_guide",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 1467,
+          "image_blocks": 0
+        },
+        {
+          "tool": "evidence_crop",
+          "is_error": false,
+          "elapsed_ms": 444,
+          "text_chars": 611,
+          "image_blocks": 1
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 6,
+          "text_chars": 908,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 914,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 3,
+          "text_chars": 1132,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_get",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1319,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_query",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 526,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_query",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 437,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_query",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 1505,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_query",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1509,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 996,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 3,
+          "text_chars": 1072,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 938,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 1007,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 944,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1512,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 956,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 982,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 967,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1033,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 973,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 979,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_revise",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 198,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_revise",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 982,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_get",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1794,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1063,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_dependencies",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 377,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 985,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_get",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1323,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_commit",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 991,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_revise",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 994,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_get",
+          "is_error": false,
+          "elapsed_ms": 2,
+          "text_chars": 1818,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_dependencies",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 377,
+          "image_blocks": 0
+        },
+        {
+          "tool": "claim_dependencies",
+          "is_error": false,
+          "elapsed_ms": 1,
+          "text_chars": 183,
+          "image_blocks": 0
+        }
+      ],
+      "session_key": "sess-pf-B",
+      "resources": {
+        "cpu_user_seconds": 1.719,
+        "cpu_system_seconds": 0.781,
+        "cpu_total_seconds": 2.5,
+        "peak_rss_mb": 169.242,
+        "observed_process_count": 15,
+        "sample_count": 128
+      },
+      "error": null
+    }
+  },
+  "surface_delta": {
+    "only_in_B": [
+      "claim_commit",
+      "claim_dependencies",
+      "claim_get",
+      "claim_query",
+      "claim_revise"
+    ],
+    "only_in_A": [],
+    "claim_tools_in_A": [],
+    "claim_tools_in_B": [
+      "claim_commit",
+      "claim_dependencies",
+      "claim_get",
+      "claim_query",
+      "claim_revise"
+    ],
+    "unexpected_delta": []
+  },
+  "surface_delta_ok": true,
+  "all_cases_passed": true,
+  "engineering_preflight_passed": true
+}
