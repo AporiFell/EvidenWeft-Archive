@@ -1,0 +1,131 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RTA-01 private B step",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "run_id": {
+      "const": "T09_real_bottle_flip__B__R1"
+    },
+    "step": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 25
+    },
+    "history_message_seqs": {
+      "type": "array",
+      "items": {
+        "type": "integer"
+      }
+    },
+    "prompt_sha256": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "blocks": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "type"
+        ],
+        "properties": {
+          "type": {
+            "enum": [
+              "reasoning",
+              "text",
+              "tool-call"
+            ]
+          }
+        }
+      }
+    },
+    "deltas": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "prefixItems": [
+            {
+              "type": "integer"
+            },
+            {
+              "type": "string"
+            }
+          ]
+        }
+      }
+    },
+    "usage": {
+      "type": "object",
+      "required": [
+        "step",
+        "inputTokens",
+        "outputTokens",
+        "cacheReadTokens",
+        "cacheWriteTokens",
+        "totalTokens",
+        "reasoning_tokens",
+        "final_text_tokens"
+      ]
+    },
+    "timing": {
+      "type": "object",
+      "required": [
+        "step",
+        "sdk_start_ms",
+        "sdk_message_ms",
+        "wait_ms",
+        "after_tools_to_start_ms",
+        "host_start_epoch_ms",
+        "first_block_ms",
+        "first_reasoning_ms",
+        "last_reasoning_ms",
+        "reasoning_span_ms",
+        "transition_ms",
+        "output_kind",
+        "first_output_ms",
+        "last_output_ms",
+        "output_span_ms",
+        "finish_ms",
+        "host_message_ms",
+        "tools"
+      ]
+    },
+    "finish": {
+      "enum": [
+        "stop",
+        "tool-calls"
+      ]
+    },
+    "tool_results": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "seq",
+          "id",
+          "name",
+          "blocks",
+          "failed"
+        ]
+      }
+    }
+  },
+  "required": [
+    "run_id",
+    "step",
+    "history_message_seqs",
+    "prompt_sha256",
+    "blocks",
+    "deltas",
+    "usage",
+    "timing",
+    "finish",
+    "tool_results"
+  ]
+}

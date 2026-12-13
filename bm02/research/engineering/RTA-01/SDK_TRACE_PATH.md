@@ -1,0 +1,6 @@
+# 从流到收据
+
+1. 基准 ecr03_runner.py 25–29 引入 bm02_runner。后者 66、274–291 从 DSH bin.js 启动 SDK profile。dsh-llm/lib/index.js 1170–1207、1269–1284 将块压成 time0、dt 和 texts 或 args。第一项取 time0，后续逐项累加 dt。所有推理、最终正文及工具参数均与对应块核验，参数按 JSON 语义比较。
+2. dsh-agent-loop/lib/index.js 1144–1155 追加 assistant/message 的 message、usage 和 live.stream，再执行工具。dsh-session-persistence-jsonl/lib/index.js 3194–3228 编码并同步追加。dsh-sdk-jsonrpc-server/lib/index.js 68–74 将 session/event 作为 session.event 发出，文件 SHA-256 为 f935ba0fc284441b8937c45feddd030cd85ae6e2514b3fe64104dc28202d9353。没有独立未过滤的标准输出副本。
+3. bm02_runner.py 299–309 用 time.monotonic 相对启动时间记日志，精度取到毫秒。bm02_receipts.py 17–30 的 _public_data 对类型以 reasoning 开头的对象只保留 type，递归跳过 stream 和图像数据。record 50–72 另行筛选请求头再写盘。对原始 25 条 assistant/message 实际调用该投影，25 条与本地收据事件完全相等。该文件 SHA-256 为 ff9e3cf232123f9341401a9fc3a3cf150417917a2ea4b8bf3c8d1e2af1763582。ecr03_extract.py 159–171 在这一层统计，故正文计数为零。
+4. [时间表](PERFORMANCE_TIMELINE.json) 的 sdk_start_ms 为最近 step/start 或 request/header，sdk_message_ms 为消息到达，遵循 bm02_runner.py 515–538。工具起止同用 SDK 相对毫秒，31 对没有交叠。after_tools_to_start_ms 只到下个计时锚。host_start_epoch_ms 为对应宿主事件时间，其余块、推理、输出、finish 和 host_message 偏移均相对此锚。宿主时间按事件记录，单调性无独立保证。首块是宿主块标记，首推理为首个已存增量，finish 是宿主流终态。没有 HTTP 发出、响应头、首网络包或真正的首 Token 时间。不能把两套时钟的绝对值相减。
