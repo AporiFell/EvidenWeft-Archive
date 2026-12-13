@@ -1,5 +1,11 @@
 # 归档索引
 
+## RTA-01 · ECR-03 B 历史推理流审计
+
+[研究报告](bm02/research/engineering/RTA-01/REASONING_ANALYSIS.md) · [固定归档及校验清单](https://github.com/AporiFell/EvidenWeft-Archive/releases/tag/archive-rta-01-ecr03-b-v1)
+
+恢复 25 步宿主流。专属推理 Token 未知。未追加正式观察。五个分类 ZIP 在草稿及发布后均经下载、外层 SHA-256 与内部清单核验。私有会话、正文、工具载荷及媒体不公开。
+
 ## BM02-02 · 微小瞬态观察与重复实验（M02_micro_transient 第二批）
 
 [实验协议](bm02/02/EXPERIMENT_PROTOCOL.md) · [版本锁](bm02/02/EXPERIMENT_LOCK.json) · [插件隔离](bm02/02/PLUGIN_ISOLATION_REPORT.md) · [结果](bm02/02/EXPERIMENT_RESULTS.md) · [三轮重复分析](bm02/02/REPEATED_TRIAL_ANALYSIS.md) · [研究状态](bm02/02/RESEARCH_STATE.json)
